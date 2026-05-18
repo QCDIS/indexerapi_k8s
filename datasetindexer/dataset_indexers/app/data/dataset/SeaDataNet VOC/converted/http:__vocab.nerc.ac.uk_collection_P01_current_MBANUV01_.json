@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Underwater vehicle pressure sensor and altimeter"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MBANUV01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "vehicle",
+    "underwater",
+    "altimeter",
+    "sensor",
+    "pressure"
+  ],
+  "publication_year": [
+    "2024-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MBANUV01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MBANUV01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Bathymetric depth of seafloor relative to instantaneous sea level {sea-floor depth} in the water body by underwater vehicle with pressure sensor and altimeter and summation of vehicle depth below water column surface and height above bed"
+  ],
+  "version": [
+    "2"
+  ]
+}

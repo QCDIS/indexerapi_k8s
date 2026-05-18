@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Various stability and convective potential indices are calculated by \"lifting\" a parcel of air: moving it dry adiabatically from a starting height (often the surface) to the Lifting Condensation Level, and then wet adiabatically from there to an ending height (often the top of the data/model/atmosphere). The quantities with standard names original_air_pressure_of_lifted_parcel and final_air_pressure_of_lifted_parcel are the ambient air pressure at the start and end of lifting, respectively. Air pressure is the force per unit area which would be exerted when the moving gas molecules of which the air is composed strike a theoretical surface of any orientation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::I19BNSXH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07-24T14:37"
+  ],
+  "potential_topics": [
+    "surface",
+    "air",
+    "moving",
+    "standard",
+    "height",
+    "parcel",
+    "lifting",
+    "top",
+    "pressure"
+  ],
+  "publication_year": [
+    "2017-07-24T14:37"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::I19BNSXH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/I19BNSXH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "final_air_pressure_of_lifted_parcel"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Manually analysed sea floor pressure recorder"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::GMNLMP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-06"
+  ],
+  "potential_topics": [
+    "floor",
+    "sea",
+    "recorder",
+    "pressure",
+    "manually"
+  ],
+  "publication_year": [
+    "2018-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GMNLMP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GMNLMP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Wave level minimum of waves on the water body by fixed in-situ pressure sensor and manual record analysis"
+  ],
+  "version": [
+    "3"
+  ]
+}

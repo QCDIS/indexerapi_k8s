@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Alexander Danilov"
+  ],
+  "contributor": [
+    "Antarctic Research Institute"
+  ],
+  "creator": [
+    "Antarctic Research Institute"
+  ],
+  "description": [
+    "The data set contains cruise-after-cruise deep sea sampler (bathometer) and CTD observations made by Russian research vessels.\nThe data are checked visually, syntactically and for limiting values."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "35004002"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Bathymetry and Elevation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-18"
+  ],
+  "potential_topics": [
+    "sampler",
+    "elevation",
+    "research",
+    "deep",
+    "data",
+    "ctd",
+    "checked",
+    "contains",
+    "sea"
+  ],
+  "publication_year": [
+    "1893 - 1998"
+  ],
+  "publisher": [
+    "Antarctic Research Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2469/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1893 - 1998"
+  ],
+  "title": [
+    "Data base of thermohaline characteristics of Barents Sea"
+  ],
+  "version": [
+    null
+  ]
+}

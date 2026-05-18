@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parent identifier for biologically distinct samples that are collected in parallel to capture random biological variation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IDBIRE01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-04"
+  ],
+  "potential_topics": [
+    "collected",
+    "identifier",
+    "random",
+    "biologically",
+    "capture",
+    "parent",
+    "distinct",
+    "biological",
+    "parallel"
+  ],
+  "publication_year": [
+    "2024-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IDBIRE01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IDBIRE01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Identifier of biological replicate"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "contact": [
+    "Science Service General Enquiries (Science Service General Enquiries"
+  ],
+  "contributor": [
+    "Department of Agriculture and Rural Development for"
+  ],
+  "creator": [
+    "Department of Agriculture and Rural Development for"
+  ],
+  "description": [
+    "Programme run by Department of Agriculture for Northern Ireland (DANI), Agricultural and Environmental Science Division (AESD). There are four stations: 38, 38A, 45, 45A. Additional stations are worked during cruises to service moorings. Stations sampled since 1991 at least 6 times per year. Moorings in place at St 38 in April 1995 moved to St38a in Feb 1997 due to trawling disrruption. Moorings in place at St45 in Feb 1996 moved to St45a in Nov 1996. Instruments have thermister chain, CTD and water sampler for nutrients and occasional phytoplankton species composition.  Data used to inform environment and fisheries policies."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "microbe biomass and diversity",
+    "nutrients",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1100002"
+  ],
+  "instrument": [
+    "Plankton nets; discrete water samplers; CTD; thermistor chains"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Dissolved oxygen parameters in the water column; Raw fluorometer output; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Concentration of suspended particulate material in the water column; Phytoplankton taxonomic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "department",
+    "water",
+    "science",
+    "service",
+    "phytoplankton",
+    "moved",
+    "place",
+    "environmental",
+    "concentration",
+    "data",
+    "agriculture",
+    "northern"
+  ],
+  "publication_year": [
+    "1992"
+  ],
+  "publisher": [
+    "Department of Agriculture and Rural Development for"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/898/"
+  ],
+  "spatial_coverage": [
+    "Western Irish Sea"
+  ],
+  "temporal_coverage": [
+    "1992 to present",
+    "1992"
+  ],
+  "title": [
+    "Western Irish Sea Moorings"
+  ],
+  "version": [
+    null
+  ]
+}

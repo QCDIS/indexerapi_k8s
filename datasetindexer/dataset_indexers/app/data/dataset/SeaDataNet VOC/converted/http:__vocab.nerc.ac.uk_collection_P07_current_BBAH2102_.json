@@ -1,0 +1,67 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of icebergs per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::BBAH2102"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-05-15T09:59:16"
+  ],
+  "potential_topics": [
+    "per",
+    "unit",
+    "number"
+  ],
+  "publication_year": [
+    "2018-05-15T09:59:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::BBAH2102"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/BBAH2102/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "number_of_icebergs_per_unit_area"
+  ],
+  "version": [
+    "2"
+  ]
+}

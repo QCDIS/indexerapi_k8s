@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This is the preferred term for this definition.  The alternative codes (PSLTCS01 and PPSUCS01) are undesired duplicates from past errors in BODC history and should not be used."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::PSALPR01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "alternative",
+    "past",
+    "term",
+    "undesired",
+    "preferred",
+    "history"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSALPR01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSALPR01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity of the water body by conductivity cell and computation using UNESCO 1983 algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

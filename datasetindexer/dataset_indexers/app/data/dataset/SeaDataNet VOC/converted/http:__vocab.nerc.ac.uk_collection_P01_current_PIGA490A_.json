@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Diff. of spectrophotometric spectra on GF/F filterered material pre and post methanol extraction"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::PIGA490A"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07"
+  ],
+  "potential_topics": [
+    "extraction",
+    "post",
+    "methanol",
+    "material"
+  ],
+  "publication_year": [
+    "2017-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PIGA490A"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PIGA490A/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Absorbance of electromagnetic radiation (490nm wavelength) {light absorbance} by the suspended particulate material >GF/F [pigment phase] by filtration and spectrophotometry on residue before and after methanol pigment extraction and differencing of the measurements"
+  ],
+  "version": [
+    "2"
+  ]
+}

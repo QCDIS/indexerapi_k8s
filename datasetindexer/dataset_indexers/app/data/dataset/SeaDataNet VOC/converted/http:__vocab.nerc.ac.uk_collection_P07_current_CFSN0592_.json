@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'X_area_fraction' means the fraction of horizontal area occupied by X. 'X_area' means the horizontal area occupied by X within the grid cell. Cloud area fraction is also called 'cloud amount' and 'cloud cover'. The cloud area fraction is for the whole atmosphere column, as seen from the surface or the top of the atmosphere. The cloud area fraction in a layer of the atmosphere has the standard name cloud_area_fraction_in_atmosphere_layer."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0592"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-07-26T09:53:35"
+  ],
+  "potential_topics": [
+    "surface",
+    "called",
+    "name",
+    "fraction",
+    "standard",
+    "cloud",
+    "horizontal",
+    "atmosphere",
+    "occupied",
+    "area"
+  ],
+  "publication_year": [
+    "2010-07-26T09:53:35"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0592"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0592/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "large_scale_cloud_area_fraction"
+  ],
+  "version": [
+    "1"
+  ]
+}

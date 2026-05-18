@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The strength of the the gravity field at a given point on or above the Earth's surface."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GRAVFLDX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-11"
+  ],
+  "potential_topics": [
+    "point",
+    "field",
+    "strength",
+    "given",
+    "gravity"
+  ],
+  "publication_year": [
+    "2010-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GRAVFLDX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GRAVFLDX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Gravity field of the Earth"
+  ],
+  "version": [
+    "1"
+  ]
+}

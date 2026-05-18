@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"toa\" means top of atmosphere. The term \"longwave\" means longwave radiation. \"X_direct_radiative_effect\" refers to the instantaneous radiative impact of X on the Earth's energy balance, excluding secondary effects such as changes in cloud cover which may be caused by X. \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. \"Ambient_aerosol\" means that the aerosol is measured or modelled at the ambient state of pressure, temperature and relative humidity that exists in its immediate environment. \"Ambient aerosol particles\" are aerosol particles that have taken up ambient water through hygroscopic growth. The extent of hygroscopic growth depends on the relative humidity and the composition of the particles. To specify the relative humidity and temperature at which the quantity described by the standard name applies, provide scalar coordinate variables with standard names of \"relative_humidity\" and \"air_temperature\". A phrase \"assuming_condition\" indicates that the named quantity is the value which would obtain if all aspects of the system were unaltered except for the assumption of the circumstances specified by the condition. \"Clear sky\" means in the absence of clouds."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P07::K2I54UFY"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-06"
+  ],
+  "potential_topics": [
+    "name",
+    "system",
+    "humidity",
+    "aerosol",
+    "standard",
+    "cloud",
+    "quantity",
+    "ambient",
+    "relative"
+  ],
+  "publication_year": [
+    "2018-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::K2I54UFY"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/K2I54UFY/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "toa_longwave_dust_ambient_aerosol_particles_direct_radiative_effect_assuming_clear_sky"
+  ],
+  "version": [
+    "1"
+  ]
+}

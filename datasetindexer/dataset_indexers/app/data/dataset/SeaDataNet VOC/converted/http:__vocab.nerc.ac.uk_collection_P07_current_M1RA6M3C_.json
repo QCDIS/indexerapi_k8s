@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::M1RA6M3C"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-26T15:24:29"
+  ],
+  "potential_topics": [
+    "name",
+    "chemical",
+    "constituent",
+    "aerosol",
+    "standard",
+    "mass",
+    "phrase",
+    "used"
+  ],
+  "publication_year": [
+    "2017-06-26T15:24:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::M1RA6M3C"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/M1RA6M3C/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_pm2p5_sea_salt_dry_aerosol_particles_expressed_as_cations_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

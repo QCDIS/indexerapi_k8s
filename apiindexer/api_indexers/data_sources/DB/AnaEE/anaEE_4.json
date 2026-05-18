@@ -1,0 +1,12 @@
+{"API name": ["CREA ERA5 mirror. POST/GET API"],
+  "Description": ["An API to access CREA's mirror of the Copernicus ERA5 dataset: https://developer.anaee.eu/api-details#api=crea-era5-mirror&operation=get-getactiverasterpoints"],
+  "Url": ["https://developer.anaee.eu/apis"],
+  "Category": ["Ecosystem"],
+  "Provider": ["AnaEE"],
+  "ServiceType": ["Open"],
+  "Documentation": [],
+  "Architectural Style": ["REST"],
+  "Endpoint Url": ["https://developer.anaee.eu/api-details#api=crea-era5-mirror&operation=get-getactiverasterpoints"],
+  "Support SSL": ["Yes"],
+  "Logo": [""]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. The \"atmosphere content\" of a quantity refers to the vertical integral from the surface to the top of the atmosphere. For the content between specified levels in the atmosphere, standard names including content_of_atmosphere_layer are used. The chemical formula for HCFC142b is CH3CClF2. The IUPAC name for HCFC142b is 1-chloro-1,1-difluoroethane."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CF12N54"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-12"
+  ],
+  "potential_topics": [
+    "refers",
+    "including",
+    "name",
+    "content",
+    "standard",
+    "quantity",
+    "integral",
+    "formula",
+    "specified"
+  ],
+  "publication_year": [
+    "2018-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N54"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N54/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_mass_content_of_hcfc142b"
+  ],
+  "version": [
+    "2"
+  ]
+}

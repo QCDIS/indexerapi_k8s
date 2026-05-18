@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The phrase \"change_over_time_in_X\" means change in a quantity X over a time interval, which should be defined by the bounds of the time coordinate. Sea water potential density is the density a parcel of sea water would have if moved adiabatically to a reference pressure, by default assumed to be sea level pressure. To specify the reference pressure to which the quantity applies, provide a scalar coordinate variable with standard name reference_pressure. The density of a substance is its mass per unit volume. For sea water potential density, if 1000 kg m-3 is subtracted, the standard name \"sea_water_sigma_theta\" should be chosen instead."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::BBAH2106"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-02-03T16:02:3"
+  ],
+  "potential_topics": [
+    "density",
+    "name",
+    "water",
+    "potential",
+    "reference",
+    "standard",
+    "sea",
+    "quantity",
+    "pressure",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2020-02-03T16:02:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::BBAH2106"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/BBAH2106/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "change_over_time_in_sea_water_potential_density"
+  ],
+  "version": [
+    "2"
+  ]
+}

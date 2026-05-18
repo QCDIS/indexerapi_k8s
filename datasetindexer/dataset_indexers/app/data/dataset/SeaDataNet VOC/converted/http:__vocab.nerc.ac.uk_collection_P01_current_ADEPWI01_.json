@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The altitude measured above the water surface expressed as a depth below water surface by multiplying the measured value by -1."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ADEPWI01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-11"
+  ],
+  "potential_topics": [
+    "value",
+    "surface",
+    "altitude",
+    "water",
+    "measured",
+    "expressed",
+    "depth",
+    "multiplying"
+  ],
+  "publication_year": [
+    "2018-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ADEPWI01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ADEPWI01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth (spatial coordinate) relative to water surface by barometric altimeter"
+  ],
+  "version": [
+    "3"
+  ]
+}

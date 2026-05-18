@@ -1,0 +1,65 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Unavailable"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DTRANSTR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2005-09-02T12:04:46"
+  ],
+  "potential_topics": [
+    "unavailable"
+  ],
+  "publication_year": [
+    "2005-09-02T12:04:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DTRANSTR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DTRANSTR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Distance (transducer to start of sampling volume)"
+  ],
+  "version": [
+    "1"
+  ]
+}

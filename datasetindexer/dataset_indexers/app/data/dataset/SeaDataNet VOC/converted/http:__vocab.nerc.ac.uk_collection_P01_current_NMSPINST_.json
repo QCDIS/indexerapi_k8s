@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The name of the gear or instrument used to collect the sample or make the in-situ measurement or observation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NMSPINST"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-03-14T17:03:17"
+  ],
+  "potential_topics": [
+    "gear",
+    "name",
+    "make",
+    "collect",
+    "sample",
+    "instrument",
+    "measurement",
+    "used"
+  ],
+  "publication_year": [
+    "2024-03-14T17:03:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NMSPINST"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NMSPINST/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Name of sampling instrument"
+  ],
+  "version": [
+    "1"
+  ]
+}

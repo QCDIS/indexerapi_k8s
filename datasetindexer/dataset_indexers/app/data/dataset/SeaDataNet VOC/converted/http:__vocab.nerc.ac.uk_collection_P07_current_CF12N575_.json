@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Sea surface density is the density of sea water near the surface (including the part under sea-ice, if any). \"component_derivative_of_X\" means derivative of X with respect to distance in the component direction, which may be northward, southward, eastward, westward, x or y. The last two indicate derivatives along the axes of the grid, whether or not they are true longitude and latitude.  \"ratio_of_X_to_Y\"  means X/Y.  \"Ocean rigid lid pressure\" means the pressure at the surface of an ocean model assuming that it is bounded above by a rigid lid."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "ocean sound",
+    "ocean colour",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CF12N575"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-01-11T16:56:43"
+  ],
+  "potential_topics": [
+    "surface",
+    "density",
+    "derivative",
+    "rigid",
+    "lid",
+    "true",
+    "sea",
+    "ocean",
+    "pressure"
+  ],
+  "publication_year": [
+    "2013-01-11T16:56:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N575"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N575/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ratio_of_x_derivative_of_ocean_rigid_lid_pressure_to_sea_surface_density"
+  ],
+  "version": [
+    "2"
+  ]
+}

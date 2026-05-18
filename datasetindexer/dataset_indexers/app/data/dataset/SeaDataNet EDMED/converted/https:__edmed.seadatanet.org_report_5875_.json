@@ -1,0 +1,88 @@
+{
+  "contact": [],
+  "contributor": [
+    "Latvian Environmental, Geology and Meteorological Centre"
+  ],
+  "creator": [
+    "Latvian Environmental, Geology and Meteorological Centre"
+  ],
+  "description": [
+    "The bottom sediments are the substantial object in the Latvian marine geology archives. As a result of marine geological survey of the Gulf of Riga a significant number of geological samples or cores were collected by coring devices or sampling instruments. The metadata of these sampling activities are available in a local database \"Access ecobank.mdb\" with position, date, platform, instrument etc. The acquired samples were further analysed in the laboratory using different analyses such as zoobenthos analysis, hydrochemical analysis of near-bottom layer of water, atomic-absorption analysis etc. The results of each of these analyses have stored in a separate table of local database referring to the same metadata of the field sampling. The comprehensive landscape-geoecological investigation were based on the materials of marine geological mapping and the results of the special study of zoobenthos and hydrochemical conditions"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "inorganic carbon",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "marine habitat properties",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "LatDB1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Inorganic chemical composition of sediment or rocks; Zoobenthos taxonomic abundance; Zoobenthos taxonomy-related wet weight biomass per unit area of the bed"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-03-26"
+  ],
+  "potential_topics": [
+    "weight",
+    "sediment",
+    "local",
+    "geological",
+    "bed",
+    "composition",
+    "geology",
+    "sampling",
+    "metadata",
+    "area",
+    "inorganic",
+    "database",
+    "analysis",
+    "marine",
+    "chemical",
+    "unit",
+    "result",
+    "wet"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Latvian Environmental, Geology and Meteorological Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5875/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "01/01/1991 onwards"
+  ],
+  "title": [
+    "Access ecobank of the Gulf of Riga"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A digit from 1 through 28, 29, 30 or 31 representing the number of whole days that have elapsed within a calendar month plus one."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::DAYX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-26T14:40:44"
+  ],
+  "potential_topics": [
+    "month",
+    "elapsed",
+    "calendar",
+    "plus",
+    "whole",
+    "within",
+    "representing",
+    "digit",
+    "number"
+  ],
+  "publication_year": [
+    "2009-04-26T14:40:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::DAYX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/DAYX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "DAY WITHIN MONTH"
+  ],
+  "version": [
+    "3"
+  ]
+}

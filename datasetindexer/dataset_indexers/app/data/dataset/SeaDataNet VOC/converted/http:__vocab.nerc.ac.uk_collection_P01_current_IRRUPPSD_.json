@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The square root of the average of the squares of deviations about the mean of a set of values of the specified measurement."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IRRUPPSD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:32:45"
+  ],
+  "potential_topics": [
+    "mean",
+    "root",
+    "average",
+    "set",
+    "specified",
+    "square"
+  ],
+  "publication_year": [
+    "2019-06-04T17:32:45"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IRRUPPSD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IRRUPPSD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Upwelling 2-pi scalar irradiance as photons standard deviation of electromagnetic radiation (PAR wavelengths) in the water body by 2-pi scalar radiometer"
+  ],
+  "version": [
+    "4"
+  ]
+}

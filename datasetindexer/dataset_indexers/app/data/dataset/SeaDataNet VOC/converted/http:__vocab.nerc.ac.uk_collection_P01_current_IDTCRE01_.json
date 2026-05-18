@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parent identifier for subsamples, or repeated processing, of a parent sample, to capture variation in handling of each replicate, or simply to repeat the processing."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IDTCRE01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-04"
+  ],
+  "potential_topics": [
+    "identifier",
+    "variation",
+    "capture",
+    "parent",
+    "simply",
+    "repeated",
+    "repeat",
+    "handling"
+  ],
+  "publication_year": [
+    "2024-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IDTCRE01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IDTCRE01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Identifier of technical replicate"
+  ],
+  "version": [
+    "1"
+  ]
+}

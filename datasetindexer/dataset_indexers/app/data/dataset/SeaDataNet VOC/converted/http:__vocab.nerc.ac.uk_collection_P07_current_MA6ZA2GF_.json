@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Specific\" means per unit mass. \"Turbulent kinetic energy\" is the kinetic energy of chaotic fluctuations of the fluid flow."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::MA6ZA2GF"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-06"
+  ],
+  "potential_topics": [
+    "unit",
+    "kinetic",
+    "fluid",
+    "energy",
+    "chaotic",
+    "per"
+  ],
+  "publication_year": [
+    "2016-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::MA6ZA2GF"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/MA6ZA2GF/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "specific_turbulent_kinetic_energy_of_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The average wave heigh in a record where wave height is derived from zero-crossing wave analysis and defined as the vertical distance between the lowest and the highest value within the wave period defined by two consecutive zero-up or zero-down-crossing points in the wave record."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::HZAVZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07"
+  ],
+  "potential_topics": [
+    "value",
+    "record",
+    "distance",
+    "wave",
+    "vertical",
+    "derived",
+    "highest",
+    "consecutive",
+    "within",
+    "defined",
+    "analysis",
+    "two"
+  ],
+  "publication_year": [
+    "2018-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HZAVZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HZAVZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Zero-crossing wave height mean of waves {mean Hz} on the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

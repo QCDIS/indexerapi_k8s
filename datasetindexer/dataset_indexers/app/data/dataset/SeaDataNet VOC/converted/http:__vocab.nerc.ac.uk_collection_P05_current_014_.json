@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Features and characteristics of salt water bodies (excluding inland waters).  Examples: tides; tidal waves; coastal information; reefs."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P05::014"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2005-04-27T15:27:44"
+  ],
+  "potential_topics": [
+    "water",
+    "salt",
+    "inland",
+    "coastal",
+    "tidal"
+  ],
+  "publication_year": [
+    "2005-04-27T15:27:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P05::014"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P05/current/014/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "oceans"
+  ],
+  "version": [
+    "1"
+  ]
+}

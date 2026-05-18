@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The maximum vertical distance between a wave crest and the immediately preceding or following trough during a specified obervation period. Dataset metadata should include the obervation period and whether the convention is to use preceding or following troughs."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P09::VCMX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-03-14T14:07:34"
+  ],
+  "potential_topics": [
+    "crest",
+    "preceding",
+    "following",
+    "trough",
+    "metadata",
+    "convention",
+    "maximum",
+    "period",
+    "include",
+    "immediately",
+    "specified",
+    "use"
+  ],
+  "publication_year": [
+    "2008-03-14T14:07:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::VCMX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/VCMX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "MAXIMUM CREST TO TROUGH WAVE HEIGHT"
+  ],
+  "version": [
+    "1"
+  ]
+}

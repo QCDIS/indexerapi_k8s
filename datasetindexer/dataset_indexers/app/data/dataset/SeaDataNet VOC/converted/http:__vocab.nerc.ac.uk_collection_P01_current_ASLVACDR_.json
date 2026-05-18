@@ -1,0 +1,90 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Height of the sea surface relative to the low water plane specified by UK Admiralty. This approximates to Lowest Astonomical Tide but the two are not exactly the same in some geographical areas."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ASLVACDR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-04-23T17:08:46"
+  ],
+  "potential_topics": [
+    "surface",
+    "water",
+    "geographical",
+    "approximates",
+    "tide",
+    "plane",
+    "lowest",
+    "sea",
+    "relative",
+    "height",
+    "exactly",
+    "two",
+    "specified",
+    "low"
+  ],
+  "publication_year": [
+    "2024-04-23T17:08:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ASLVACDR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ASLVACDR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Surface elevation relative to UK Admiralty Chart Datum of the water body by radar water level recorder"
+  ],
+  "version": [
+    "2"
+  ]
+}

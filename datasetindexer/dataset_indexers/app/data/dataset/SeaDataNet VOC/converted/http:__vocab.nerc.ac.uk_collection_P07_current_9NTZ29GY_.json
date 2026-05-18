@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. \"Vegetation\" means any living plants e.g. trees, shrubs, grass. \"Litter\" is dead plant material in or above the soil. The \"soil content\" of a quantity refers to the vertical integral from the surface down to the bottom of the soil model. Examples of \"forestry and agricultural products\" are paper, cardboard, furniture, timber for construction, biofuels and food for both humans and livestock. Models that simulate land use changes have one or more pools of carbon that represent these products in order to conserve carbon and allow its eventual release into the atmosphere, for example, when the products decompose in landfill sites. \"C\" means the element carbon and \"14C\" is the radioactive isotope \"carbon-14\", having six protons and eight neutrons and used in radiocarbon dating."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "surface currents",
+    "inorganic carbon",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::9NTZ29GY"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-03-13T13:56:23"
+  ],
+  "potential_topics": [
+    "surface",
+    "plant",
+    "carbon",
+    "quantity",
+    "soil"
+  ],
+  "publication_year": [
+    "2018-03-13T13:56:23"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::9NTZ29GY"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/9NTZ29GY/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_content_of_14C_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products"
+  ],
+  "version": [
+    "1"
+  ]
+}

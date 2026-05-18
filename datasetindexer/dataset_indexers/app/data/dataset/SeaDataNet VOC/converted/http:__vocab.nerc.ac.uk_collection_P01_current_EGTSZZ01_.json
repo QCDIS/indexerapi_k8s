@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum speed of the wind (distance moved per unit time by a parcel of air) parallel to the ground during a gust event (generally regarded as an increase over sustained speed of more than 5 m/s lasting less than 20 seconds)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::EGTSZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-01-30T15:19:41"
+  ],
+  "potential_topics": [
+    "wind",
+    "gust",
+    "increase",
+    "unit",
+    "speed",
+    "moved",
+    "less",
+    "regarded",
+    "sustained",
+    "maximum",
+    "event",
+    "lasting",
+    "parcel"
+  ],
+  "publication_year": [
+    "2018-01-30T15:19:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EGTSZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EGTSZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed of wind (gust) {wind speed} in the atmosphere"
+  ],
+  "version": [
+    "2"
+  ]
+}

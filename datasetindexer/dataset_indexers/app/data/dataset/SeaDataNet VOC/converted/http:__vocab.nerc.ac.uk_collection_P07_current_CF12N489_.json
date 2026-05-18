@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Mole concentration\" means number of moles per unit volume, also called \"molarity\", and is used in the construction \"mole_concentration_of_X_in_Y\", where X is a material constituent of Y. A chemical or biological species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". In chemistry, a \"radical\" is a highly reactive, and therefore short lived, species."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::CF12N489"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-04T17:29:46"
+  ],
+  "potential_topics": [
+    "also",
+    "unit",
+    "therefore",
+    "chemical",
+    "described",
+    "highly",
+    "short",
+    "material",
+    "per",
+    "number"
+  ],
+  "publication_year": [
+    "2019-03-04T17:29:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N489"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N489/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_concentration_of_nitrate_radical_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

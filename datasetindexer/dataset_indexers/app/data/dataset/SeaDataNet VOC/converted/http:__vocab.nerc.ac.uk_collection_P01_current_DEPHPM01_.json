@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Physical measurement of instrument displacement from the sea surface"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::DEPHPM01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-27T13:49:56"
+  ],
+  "potential_topics": [
+    "displacement",
+    "surface",
+    "sea",
+    "physical",
+    "instrument",
+    "measurement"
+  ],
+  "publication_year": [
+    "2018-09-27T13:49:56"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPHPM01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPHPM01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth (spatial coordinate) relative to water surface in the water body by physical measurement"
+  ],
+  "version": [
+    "2"
+  ]
+}

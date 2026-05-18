@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction mole_fraction_of_X_in_Y, where X is a material constituent of Y.  The chemical formula of water vapor is H2O."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV8N48"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-04-15T14:00"
+  ],
+  "potential_topics": [
+    "water",
+    "constituent",
+    "chemical",
+    "fraction",
+    "mole",
+    "construction",
+    "material",
+    "formula",
+    "vapor",
+    "used"
+  ],
+  "publication_year": [
+    "2008-04-15T14:00"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N48"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N48/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_water_vapor_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

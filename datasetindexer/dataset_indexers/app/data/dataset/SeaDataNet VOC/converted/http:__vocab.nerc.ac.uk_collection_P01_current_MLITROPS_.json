@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation qualifying the transparency of micro-litter particles observed in a sediment sample using categories defined in the EMODnet chemistry micro-litter reporting protocol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MLITROPS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04"
+  ],
+  "potential_topics": [
+    "qualifying",
+    "text",
+    "reporting",
+    "observed",
+    "transparency",
+    "sample",
+    "chemistry",
+    "defined",
+    "sediment",
+    "using"
+  ],
+  "publication_year": [
+    "2021-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITROPS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITROPS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Transparency class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "2"
+  ]
+}

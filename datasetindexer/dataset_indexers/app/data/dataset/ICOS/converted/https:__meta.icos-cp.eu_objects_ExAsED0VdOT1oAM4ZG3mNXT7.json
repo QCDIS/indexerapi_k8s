@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Tuomas Laurila",
+    "Juha Hatakka"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nHatakka, J., Laurila, T. (2024). ICOS ATC CH4 Release, Ut\u00f6 - Baltic sea (57.0 m), 2018-03-09\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/ExAsED0VdOT1oAM4ZG3mNXT7"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/ExAsED0VdOT1oAM4ZG3mNXT7"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole",
+    "sea"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/ExAsED0VdOT1oAM4ZG3mNXT7"
+  ],
+  "spatial_coverage": [
+    "Finland"
+  ],
+  "temporal_coverage": [
+    "2018-03-09T00:00:00Z/2024-03-31T23:00:00Z",
+    "2018-03"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Ut\u00f6 - Baltic sea (57.0 m), 2018-03-09\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

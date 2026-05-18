@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "The data correspond to 8 oceanographic cruises called BALEARES I- VIII carried out in the course of different years and periods between 1985 and 1988, with the purpose of studying the seasonally and distribution of physical, chemical and biological parameters."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "8036039"
+  ],
+  "instrument": [
+    "Plankton nets; salinity sensor; autoanalysers"
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Zooplankton non taxonomy-related abundance per unit volume of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-13"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "zooplankton",
+    "course",
+    "purpose",
+    "oceanographic",
+    "silicate",
+    "column",
+    "nitrite",
+    "data",
+    "volume",
+    "concentration",
+    "called",
+    "abundance",
+    "biological"
+  ],
+  "publication_year": [
+    "July 1985 to June 1988"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2688/"
+  ],
+  "spatial_coverage": [
+    "Balearic Islands"
+  ],
+  "temporal_coverage": [
+    "From July 1985 to June 1988",
+    "July 1985 to June 1988"
+  ],
+  "title": [
+    "Hydrographic, nutrients and plankton data in the waters of the Balearic Islands. BALEARES  (1985-1988)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole concentration means number of moles per unit volume, also called \"molarity\", and is used in the construction mole_concentration_of_X_in_Y, where X is a material constituent of Y.  A chemical species denoted by X may be described by a single term such as 'nitrogen' or a phrase such as 'nox_expressed_as_nitrogen'. The chemical formula for dinitrogen pentoxide is N2O5."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::CF12N451"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T15:41:29"
+  ],
+  "potential_topics": [
+    "called",
+    "chemical",
+    "single",
+    "concentration",
+    "mole",
+    "denoted",
+    "formula",
+    "material",
+    "phrase",
+    "may",
+    "number",
+    "used"
+  ],
+  "publication_year": [
+    "2009-07-06T15:41:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N451"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N451/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_concentration_of_dinitrogen_pentoxide_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Processes and phenomena of the atmosphere.  Examples: cloud cover; weather; climate; atmospheric conditions; climate change; precipitation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P05::004"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2005-04-27T15:27:44"
+  ],
+  "potential_topics": [
+    "cloud",
+    "atmospheric",
+    "climate"
+  ],
+  "publication_year": [
+    "2005-04-27T15:27:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P05::004"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P05/current/004/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "climatologyMeteorologyAtmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

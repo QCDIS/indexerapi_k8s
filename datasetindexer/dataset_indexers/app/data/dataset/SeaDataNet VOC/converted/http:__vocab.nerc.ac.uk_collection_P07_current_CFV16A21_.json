@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Downward\" indicates a vector component which is positive when directed downward (negative upward). Net downward radiation is the difference between radiation from above (downwelling) and radiation from below (upwelling). In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. The term \"shortwave\" means shortwave radiation. The phrase \"sea water surface\" means the upper boundary of the liquid portion of an ocean or sea, including the boundary to floating ice if present."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::CFV16A21"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06"
+  ],
+  "potential_topics": [
+    "boundary",
+    "shortwave",
+    "directed",
+    "upper",
+    "radiation",
+    "downward"
+  ],
+  "publication_year": [
+    "2019-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A21"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A21/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "net_downward_shortwave_flux_at_sea_water_surface"
+  ],
+  "version": [
+    "2"
+  ]
+}

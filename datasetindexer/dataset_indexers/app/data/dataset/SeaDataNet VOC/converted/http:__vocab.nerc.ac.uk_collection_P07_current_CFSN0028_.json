@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Altitude is the (geometric) height above the geoid, which is the reference geopotential surface. The geoid is similar to mean sea level."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0028"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-09-26T18:12:43"
+  ],
+  "potential_topics": [
+    "mean",
+    "altitude",
+    "reference",
+    "sea",
+    "similar",
+    "height"
+  ],
+  "publication_year": [
+    "2006-09-26T18:12:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0028"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0028/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "altitude"
+  ],
+  "version": [
+    "1"
+  ]
+}

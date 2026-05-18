@@ -1,0 +1,65 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Unavailable"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IORTAMDP"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06"
+  ],
+  "potential_topics": [
+    "unavailable"
+  ],
+  "publication_year": [
+    "2019-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IORTAMDP"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IORTAMDP/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atomic ratio of iodine-129/iodine-127 {129I/127I} in the water body [dissolved plus reactive particulate phase] by AgI precipitation and accelerator mass spectrometry"
+  ],
+  "version": [
+    "3"
+  ]
+}

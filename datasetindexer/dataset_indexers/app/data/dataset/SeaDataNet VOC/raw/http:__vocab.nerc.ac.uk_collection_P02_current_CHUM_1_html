@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Atmospheric humidity</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/CHUM/1/">http://vocab.nerc.ac.uk/collection/P02/current/CHUM/1/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Humidity
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Parameters that either quantify the water content of moist air or are specifically used in its determination (eg wet bulb air temperature)</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2004-08-18T09:51:46</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::CHUM</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/dc/terms/isVersionOf">Is Version Of</a></th>
+              <td colspan="2"><a href="/collection/P02/current/CHUM/">CHUM</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G239/">G239</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Humidity</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G239/">G239</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Humidity</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/HUMI/">HUMI</a></code></td>
+                <td>Humidity</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/26/">26</a></code></td>
+                <td>Atmospheric conditions</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M010/">M010</a></code></td>
+                <td>Meteorology</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td/>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P09 MEDATLAS Parameter Usage Vocabulary - (3)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/DEWT/">DEWT</a></code></td>
+                <td>DEW POINT TEMPERATURE</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/RELH/">RELH</a></code></td>
+                <td>RELATIVE HUMIDITY</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WETT/">WETT</a></code></td>
+                <td>WET BULB TEMPERATURE</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (23)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CDEWZZ01/">CDEWZZ01</a></code></td>
+                <td>Dew point temperature of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CDEWCV01/">CDEWCV01</a></code></td>
+                <td>Dew point temperature of the atmosphere by computation from air temperature and relative humidity data</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CDEWCVWD/">CDEWCVWD</a></code></td>
+                <td>Dew point temperature of the atmosphere by computation from wet and dry bulb thermometer data</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CMXRZZ01/">CMXRZZ01</a></code></td>
+                <td>Mixing ratio of water vapour {humidity mixing ratio} per unit dry weight of atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/XH2OWTAT/">XH2OWTAT</a></code></td>
+                <td>Mole fraction of water {H2O CAS 7732-18-5} {xH2O} in the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CPVPZZ01/">CPVPZZ01</a></code></td>
+                <td>Partial pressure of water vapour in the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CREL1001/">CREL1001</a></code></td>
+                <td>Relative humidity 10-minute mean of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CREL1002/">CREL1002</a></code></td>
+                <td>Relative humidity 10-minute mean of the atmosphere by second sensor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRLHXZ01/">CRLHXZ01</a></code></td>
+                <td>Relative humidity hourly maximum of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRLHNZ01/">CRLHNZ01</a></code></td>
+                <td>Relative humidity hourly minimum of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELZZ01/">CRELZZ01</a></code></td>
+                <td>Relative humidity of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CHUMZZ01/">CHUMZZ01</a></code></td>
+                <td>Relative humidity of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELCV01/">CRELCV01</a></code></td>
+                <td>Relative humidity of the atmosphere by computation from wet and dry bulb thermometer data</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELSS01/">CRELSS01</a></code></td>
+                <td>Relative humidity of the atmosphere by humidity sensor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELSS02/">CRELSS02</a></code></td>
+                <td>Relative humidity of the atmosphere by humidity sensor (second sensor)</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELSSMS/">CRELSSMS</a></code></td>
+                <td>Relative humidity of the atmosphere by humidity sensor and taking the average value from two or more sensors</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELZZ02/">CRELZZ02</a></code></td>
+                <td>Relative humidity of the atmosphere by second sensor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CRELSD01/">CRELSD01</a></code></td>
+                <td>Relative humidity standard deviation of the atmosphere by humidity sensor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CHUMSS01/">CHUMSS01</a></code></td>
+                <td>Specific humidity of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CHMSZZ01/">CHMSZZ01</a></code></td>
+                <td>Specific humidity standard deviation of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CWETZZ01/">CWETZZ01</a></code></td>
+                <td>Wet bulb temperature of the atmosphere</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CWETSS01/">CWETSS01</a></code></td>
+                <td>Wet bulb temperature of the atmosphere by psychrometer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CWETSD01/">CWETSD01</a></code></td>
+                <td>Wet bulb temperature standard deviation of the atmosphere by psychrometer</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (76)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N2/">CFV8N2</a></code></td>
+                <td>atmosphere_convective_cloud_condensed_water_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N3/">CFV8N3</a></code></td>
+                <td>atmosphere_convective_cloud_liquid_water_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2100/">BBAD2100</a></code></td>
+                <td>atmosphere_mass_content_of_convective_cloud_condensed_water</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2101/">BBAD2101</a></code></td>
+                <td>atmosphere_mass_content_of_convective_cloud_liquid_water</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2153/">BBAH2153</a></code></td>
+                <td>atmosphere_mass_content_of_water</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N106/">CF12N106</a></code></td>
+                <td>atmosphere_mass_content_of_water_in_ambient_aerosol</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N107/">CF12N107</a></code></td>
+                <td>atmosphere_mass_content_of_water_vapor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N179/">CF12N179</a></code></td>
+                <td>atmosphere_moles_of_water_vapor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0770/">CFSN0770</a></code></td>
+                <td>atmosphere_water_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0771/">CFSN0771</a></code></td>
+                <td>atmosphere_water_vapor_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2152/">BBAH2152</a></code></td>
+                <td>change_over_time_in_atmosphere_mass_content_of_water_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13A3/">CFV13A3</a></code></td>
+                <td>change_over_time_in_atmosphere_water_content_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0743/">CFSN0743</a></code></td>
+                <td>change_over_time_in_atmospheric_water_content_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0701/">CFSN0701</a></code></td>
+                <td>cloud_condensed_water_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0702/">CFSN0702</a></code></td>
+                <td>cloud_ice_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV11N1/">CFV11N1</a></code></td>
+                <td>cloud_ice_mixing_ratio</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0703/">CFSN0703</a></code></td>
+                <td>cloud_liquid_water_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV11N2/">CFV11N2</a></code></td>
+                <td>cloud_liquid_water_mixing_ratio</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0720/">CFSN0720</a></code></td>
+                <td>coriolis_parameter</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0774/">CFSN0774</a></code></td>
+                <td>correction_for_model_negative_specific_humidity</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0607/">CFSN0607</a></code></td>
+                <td>humidity_mixing_ratio</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2146/">BBAH2146</a></code></td>
+                <td>lwe_thickness_of_atmosphere_mass_content_of_water_vapor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0561/">CFSN0561</a></code></td>
+                <td>lwe_thickness_of_atmosphere_water_vapor_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N323/">CF12N323</a></code></td>
+                <td>mass_concentration_of_water_in_ambient_aerosol_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N324/">CF12N324</a></code></td>
+                <td>mass_concentration_of_water_vapor_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2150/">BBAH2150</a></code></td>
+                <td>mass_content_of_cloud_condensed_water_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2149/">BBAH2149</a></code></td>
+                <td>mass_content_of_cloud_ice_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2147/">BBAH2147</a></code></td>
+                <td>mass_content_of_cloud_liquid_water_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2121/">BBAH2121</a></code></td>
+                <td>mass_content_of_water_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2120/">BBAH2120</a></code></td>
+                <td>mass_content_of_water_vapor_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8NS1/">CFV8NS1</a></code></td>
+                <td>mass_fraction_of_convective_cloud_condensed_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0548/">CFSN0548</a></code></td>
+                <td>mass_fraction_of_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N508/">CF12N508</a></code></td>
+                <td>mole_concentration_of_water_vapor_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N48/">CFV8N48</a></code></td>
+                <td>mole_fraction_of_water_vapor_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0413/">CFSN0413</a></code></td>
+                <td>relative_humidity</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0313/">CFSN0313</a></code></td>
+                <td>specific_humidity</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0224/">CFSN0224</a></code></td>
+                <td>surface_specific_humidity</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2142/">BBAH2142</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2141/">BBAH2141</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H2MP3LLX/">H2MP3LLX</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2139/">BBAH2139</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor_due_to_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2137/">BBAH2137</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor_due_to_deep_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2135/">BBAH2135</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor_due_to_shallow_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2134/">BBAH2134</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_water_vapor_due_to_turbulence</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N744/">CF12N744</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_water_vapor</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0193/">CFSN0193</a></code></td>
+                <td>tendency_of_atmosphere_water_content_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0194/">CFSN0194</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0173/">CFSN0173</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0174/">CFSN0174</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content_due_to_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0175/">CFSN0175</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content_due_to_deep_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0176/">CFSN0176</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content_due_to_shallow_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0177/">CFSN0177</a></code></td>
+                <td>tendency_of_atmosphere_water_vapor_content_due_to_turbulence</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2132/">BBAH2132</a></code></td>
+                <td>tendency_of_mass_content_of_water_vapor_in_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2131/">BBAH2131</a></code></td>
+                <td>tendency_of_mass_content_of_water_vapor_in_atmosphere_layer_due_to_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2129/">BBAH2129</a></code></td>
+                <td>tendency_of_mass_content_of_water_vapor_in_atmosphere_layer_due_to_deep_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2128/">BBAH2128</a></code></td>
+                <td>tendency_of_mass_content_of_water_vapor_in_atmosphere_layer_due_to_shallow_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAH2123/">BBAH2123</a></code></td>
+                <td>tendency_of_mass_content_of_water_vapor_in_atmosphere_layer_due_to_turbulence</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0152/">CFSN0152</a></code></td>
+                <td>tendency_of_specific_humidity</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0153/">CFSN0153</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0154/">CFSN0154</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0155/">CFSN0155</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_diffusion</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0825/">CFSN0825</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_large_scale_precipitation</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0156/">CFSN0156</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_model_physics</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N34/">CFV13N34</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_stratiform_cloud_and_precipitation_and_boundary_layer_mixing</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13A10/">CFV13A10</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_stratiform_precipitation</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0132/">CFSN0132</a></code></td>
+                <td>tendency_of_water_vapor_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0133/">CFSN0133</a></code></td>
+                <td>tendency_of_water_vapor_content_of_atmosphere_layer_due_to_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0134/">CFSN0134</a></code></td>
+                <td>tendency_of_water_vapor_content_of_atmosphere_layer_due_to_deep_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0135/">CFSN0135</a></code></td>
+                <td>tendency_of_water_vapor_content_of_atmosphere_layer_due_to_shallow_convection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0136/">CFSN0136</a></code></td>
+                <td>tendency_of_water_vapor_content_of_atmosphere_layer_due_to_turbulence</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0047/">CFSN0047</a></code></td>
+                <td>water_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0031/">CFSN0031</a></code></td>
+                <td>water_vapor_content_of_atmosphere_layer</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A33/">CFV15A33</a></code></td>
+                <td>water_vapor_partial_pressure_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0032/">CFSN0032</a></code></td>
+                <td>water_vapor_pressure</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0033/">CFSN0033</a></code></td>
+                <td>water_vapor_saturation_deficit</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A34/">CFV15A34</a></code></td>
+                <td>water_vapor_saturation_deficit_in_air</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (13)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0722/">CFSN0722</a></code></td>
+                <td>dew_point_depression</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0723/">CFSN0723</a></code></td>
+                <td>dew_point_temperature</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0531/">CFSN0531</a></code></td>
+                <td>mass_fraction_of_cloud_condensed_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0533/">CFSN0533</a></code></td>
+                <td>mass_fraction_of_cloud_liquid_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0535/">CFSN0535</a></code></td>
+                <td>mass_fraction_of_convective_cloud_liquid_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0536/">CFSN0536</a></code></td>
+                <td>mass_fraction_of_convective_condensed_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0824/">CFSN0824</a></code></td>
+                <td>tendency_of_mass_fraction_of_cloud_condensed_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0166/">CFSN0166</a></code></td>
+                <td>tendency_of_mass_fraction_of_cloud_condensed_water_in_air_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0170/">CFSN0170</a></code></td>
+                <td>tendency_of_mass_fraction_of_cloud_liquid_water_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0171/">CFSN0171</a></code></td>
+                <td>tendency_of_mass_fraction_of_cloud_liquid_water_in_air_due_to_advection</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0172/">CFSN0172</a></code></td>
+                <td>tendency_of_mass_fraction_of_cloud_liquid_water_in_air_due_to_diffusion</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0060/">CFSN0060</a></code></td>
+                <td>virtual_temperature</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0035/">CFSN0035</a></code></td>
+                <td>wet_bulb_temperature</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/CHUM/1/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

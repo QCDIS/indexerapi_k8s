@@ -1,0 +1,93 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Malaga Oceanographic Centre"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Malaga Oceanographic Centre"
+  ],
+  "description": [
+    "Includes data from surface sea water along the coast of Malaga from 1966 to 1984, and along the coast of Fuengirola from January 1985 to date. The period from May 1985 to February 1986 is missing. There is one data value per working day."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "8036025"
+  ],
+  "instrument": [
+    "Discrete water samplers; water temperature sensor"
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-01"
+  ],
+  "potential_topics": [
+    "water",
+    "surface",
+    "temperature",
+    "column",
+    "data",
+    "coast",
+    "along",
+    "per",
+    "working"
+  ],
+  "publication_year": [
+    "14 March 1966"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Malaga Oceanographic Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2673/"
+  ],
+  "spatial_coverage": [
+    "Spain",
+    "Malaga",
+    "Fuengirola"
+  ],
+  "temporal_coverage": [
+    "14 March 1966",
+    "From 14 March 1966 onwards"
+  ],
+  "title": [
+    "Daily temperature measurements of the surface coastal waters of Malaga, Spain (since 1966)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction mole_fraction_of_X_in_Y, where X is a material constituent of Y. A chemical species denoted by X may be described by a single term such as &amp;apos;nitrogen&amp;apos; or a phrase such as &amp;apos;nox_expressed_as_nitrogen&amp;apos;. The chemical formula of hydrogen sulfide is H2S."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CADJBCCG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-04-27T15:14:48"
+  ],
+  "potential_topics": [
+    "hydrogen",
+    "chemical",
+    "described",
+    "sulfide",
+    "denoted",
+    "construction",
+    "material",
+    "formula",
+    "phrase",
+    "may",
+    "used"
+  ],
+  "publication_year": [
+    "2012-04-27T15:14:48"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CADJBCCG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CADJBCCG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_hydrogen_sulfide_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

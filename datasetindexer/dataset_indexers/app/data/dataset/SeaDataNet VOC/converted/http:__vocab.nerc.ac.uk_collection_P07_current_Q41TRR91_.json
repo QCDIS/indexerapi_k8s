@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. \"Vegetation\" means any living plants e.g. trees, shrubs, grass. \"C\" means the element carbon and \"13C\" is the stable isotope \"carbon-13\", having six protons and seven neutrons."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::Q41TRR91"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-03-13T13:56:23"
+  ],
+  "potential_topics": [
+    "element",
+    "living",
+    "carbon",
+    "quantity",
+    "six",
+    "isotope",
+    "stable",
+    "indicates"
+  ],
+  "publication_year": [
+    "2018-03-13T13:56:23"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::Q41TRR91"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/Q41TRR91/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "vegetation_mass_content_of_13C"
+  ],
+  "version": [
+    "1"
+  ]
+}

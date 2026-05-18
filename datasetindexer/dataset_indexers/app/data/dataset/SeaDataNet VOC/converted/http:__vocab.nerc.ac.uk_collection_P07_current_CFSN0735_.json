@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'Biomass burning carbon' refers to the rate at which biomass is burned by forest fires etc., expressed as the mass of carbon which it contains. In accordance with common usage in geophysical disciplines, 'flux' implies per unit area, called 'flux density' in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0735"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-09-26T18:12:43"
+  ],
+  "potential_topics": [
+    "refers",
+    "called",
+    "biomass",
+    "geophysical",
+    "carbon",
+    "mass",
+    "expressed",
+    "per",
+    "forest"
+  ],
+  "publication_year": [
+    "2006-09-26T18:12:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0735"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0735/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "biomass_burning_carbon_flux"
+  ],
+  "version": [
+    "1"
+  ]
+}

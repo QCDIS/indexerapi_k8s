@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Geopotential is the sum of the specific gravitational potential energy relative to the geoid and the specific centripetal potential energy."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0627"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-09-26T18:12:43"
+  ],
+  "potential_topics": [
+    "sum",
+    "centripetal",
+    "potential",
+    "gravitational",
+    "energy",
+    "specific",
+    "relative"
+  ],
+  "publication_year": [
+    "2006-09-26T18:12:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0627"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0627/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "geopotential"
+  ],
+  "version": [
+    "1"
+  ]
+}

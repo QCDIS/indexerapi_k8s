@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The change in local mean sea level relative to the local solid surface, i.e. sea floor. The abbreviation \"wrt\" means \"with respect to\". A positive value means sea level rise."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::73ZJGOJB"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-09"
+  ],
+  "potential_topics": [
+    "value",
+    "mean",
+    "respect",
+    "solid",
+    "sea",
+    "local",
+    "abbreviation",
+    "level"
+  ],
+  "publication_year": [
+    "2024-09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::73ZJGOJB"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/73ZJGOJB/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "change_in_mean_sea_level_wrt_solid_surface"
+  ],
+  "version": [
+    "1"
+  ]
+}

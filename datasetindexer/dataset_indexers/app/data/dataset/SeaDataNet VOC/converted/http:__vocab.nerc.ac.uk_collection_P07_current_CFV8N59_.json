@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The construction \"moles_of_X_in_atmosphere\" means the total number of moles of X contained in the entire atmosphere, i.e, summed over the atmospheric column and over the entire globe.  The chemical formula of halon2402 is C2Br2F4.  The IUPAC name for halon 2402 is 1,2-dibromo-1,1,2,2-tetrafluoro-ethane."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV8N59"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T16:30:46"
+  ],
+  "potential_topics": [
+    "contained",
+    "name",
+    "summed",
+    "chemical",
+    "halon",
+    "atmospheric",
+    "entire",
+    "formula",
+    "column",
+    "number"
+  ],
+  "publication_year": [
+    "2009-07-06T16:30:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N59"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N59/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "moles_of_halon2402_in_atmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

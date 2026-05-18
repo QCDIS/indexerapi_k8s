@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'toa' means top of atmosphere. 'Downward' indicates a vector component which is positive when directed downward (negative upward). Net downward radiation is the difference between radiation from above (downwelling) and radiation from below (upwelling). Radiative flux is the sum of shortwave and longwave radiative fluxes. In accordance with common usage in geophysical disciplines, 'flux' implies per unit area, called 'flux density' in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0123"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-09-26T18:12:43"
+  ],
+  "potential_topics": [
+    "called",
+    "unit",
+    "net",
+    "sum",
+    "positive",
+    "shortwave",
+    "flux",
+    "usage",
+    "component",
+    "accordance",
+    "radiation",
+    "downward"
+  ],
+  "publication_year": [
+    "2006-09-26T18:12:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0123"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0123/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "toa_net_downward_radiative_flux"
+  ],
+  "version": [
+    "1"
+  ]
+}

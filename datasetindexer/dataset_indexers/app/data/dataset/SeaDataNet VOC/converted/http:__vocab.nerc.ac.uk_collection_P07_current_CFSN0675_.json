@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Downwelling radiation is radiation from above. It does not mean \"net downward\". The sign convention is that \"upwelling\" is positive upwards and \"downwelling\" is positive downwards. Photon spherical irradiance is the photon flux incident on unit area of a hemispherical (or \"2-pi\") collector. Radiation incident on a 4-pi collector has a standard name referring to \"omnidirectional spherical irradiance\". A photon flux is specified in terms of numbers of photons expressed in moles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFSN0675"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07"
+  ],
+  "potential_topics": [
+    "mean",
+    "name",
+    "spherical",
+    "incident",
+    "collector",
+    "positive",
+    "flux",
+    "standard",
+    "convention",
+    "radiation",
+    "photon"
+  ],
+  "publication_year": [
+    "2018-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0675"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0675/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "downwelling_photon_spherical_irradiance_in_sea_water"
+  ],
+  "version": [
+    "2"
+  ]
+}

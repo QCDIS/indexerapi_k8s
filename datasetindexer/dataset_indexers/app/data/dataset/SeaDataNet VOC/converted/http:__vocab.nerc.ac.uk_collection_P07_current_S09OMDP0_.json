@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Atmosphere y relative vorticity is the y component of the 3D air vorticity vector. \"Relative\" in this context means the vorticity of the air relative to the rotating solid earth reference frame, i.e. excluding the Earth's own rotation. \"y\" indicates a vector component along the grid y-axis, positive with increasing y. A positive value of atmosphere_y_relative_vorticity indicates anticlockwise rotation when viewed by an observer looking along the axis in the direction of decreasing y, i.e. consistent with the \"right hand screw\" rule."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::S09OMDP0"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-10"
+  ],
+  "potential_topics": [
+    "vector",
+    "air",
+    "rotation",
+    "positive",
+    "solid",
+    "component",
+    "rotating",
+    "earth",
+    "along",
+    "relative",
+    "indicates"
+  ],
+  "publication_year": [
+    "2020-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::S09OMDP0"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/S09OMDP0/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_y_relative_vorticity"
+  ],
+  "version": [
+    "1"
+  ]
+}

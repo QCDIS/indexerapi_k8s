@@ -1,0 +1,77 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22HBESS1d6o-q7Y1popzfIDBWJgyj4L48mfgiYHO24RAo%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Martin Steinbacher",
+    "Lukas Emmenegger",
+    "Markus Leuenberger"
+  ],
+  "description": [
+    "Automatically-produced, daily-growing (by data object deprecation) data on molar fraction of atmospheric CH4. The data starts from the last respective L2 release.\nEmmenegger, L., Leuenberger, M., Steinbacher, M. (2023). ICOS ATC NRT CH4 growing time series, Jungfraujoch (5.0 m), 2022-03-01\u20132023-07-02, ICOS RI, https://hdl.handle.net/11676/HBESS1d6o-q7Y1popzfIDBWJ"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/HBESS1d6o-q7Y1popzfIDBWJ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2023-07"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "time",
+    "growing",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2023-07-03"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/HBESS1d6o-q7Y1popzfIDBWJ"
+  ],
+  "spatial_coverage": [
+    "Switzerland"
+  ],
+  "temporal_coverage": [
+    "2022-03-01T00:00:00Z/2023-07-02T23:00:00Z",
+    "2022-03"
+  ],
+  "title": [
+    "ICOS ATC NRT CH4 growing time series, Jungfraujoch (5.0 m), 2022-03-01\u20132023-07-02"
+  ],
+  "version": [
+    null
+  ]
+}

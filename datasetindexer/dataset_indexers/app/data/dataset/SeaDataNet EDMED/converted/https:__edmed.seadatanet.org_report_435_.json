@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "Contracts Office",
+    "CEFAS"
+  ],
+  "contributor": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "creator": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "description": [
+    "The survey consists of 57 stations on the main sole grounds in the English waters of the western English Channel. There has been one vessel change (1989) at the same time as the gear change. The objective is to provide fisheries-independent abundance indices of all age-groups of sole and plaice which are used by the assessment working groups to 'tune' the VPA and to estimate recruitment. Data are collated on other fish species."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "fish abundace",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1029056"
+  ],
+  "instrument": [
+    "Pelagic trawl nets"
+  ],
+  "keywords": [
+    "Fish morphology, age and physiology; Fish abundance in water bodies; Fish taxonomy-related abundance per unit area of the bed; Fish taxonomy-related counts"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "survey",
+    "western",
+    "change",
+    "fish",
+    "sole",
+    "vessel",
+    "data",
+    "abundance"
+  ],
+  "publication_year": [
+    "1985",
+    "September to October each year"
+  ],
+  "publisher": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/435/"
+  ],
+  "spatial_coverage": [
+    "English Channel"
+  ],
+  "temporal_coverage": [
+    "1985",
+    "September to October each year",
+    "From 1985 onwards (September to October each year)"
+  ],
+  "title": [
+    "Western English Channel Groundfish Survey using charter vessels Bogey and Carhelmar (1985-)"
+  ],
+  "version": [
+    null
+  ]
+}

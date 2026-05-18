@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Cell\" refers to a model grid-cell. The extent of an individual grid cell is defined by the horizontal coordinates and any associated coordinate bounds or by a string valued auxiliary coordinate variable with a standard name of \"region\". \"Water\" means water in all phases. \"River\" refers to water in the fluvial system (stream and floodplain)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::162XLWW7"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-10T09:28:29"
+  ],
+  "potential_topics": [
+    "refers",
+    "extent",
+    "name",
+    "auxiliary",
+    "water",
+    "valued",
+    "cell",
+    "variable",
+    "standard",
+    "model",
+    "fluvial",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2018-07-10T09:28:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::162XLWW7"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/162XLWW7/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "river_water_volume_transport_into_cell"
+  ],
+  "version": [
+    "2"
+  ]
+}

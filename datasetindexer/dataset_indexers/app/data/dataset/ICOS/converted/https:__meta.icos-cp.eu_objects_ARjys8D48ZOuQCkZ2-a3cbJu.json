@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Chris Lunder",
+    "Stephen Matthew Platt",
+    "Ove Hermansen",
+    "Cathrine Lund Myhre"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nLund Myhre, C., Platt, S., Lunder, C., Hermansen, O. (2024). ICOS ATC CH4 Release, Birkenes (10.0 m), 2020-09-14\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/ARjys8D48ZOuQCkZ2-a3cbJu"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/ARjys8D48ZOuQCkZ2-a3cbJu"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/ARjys8D48ZOuQCkZ2-a3cbJu"
+  ],
+  "spatial_coverage": [
+    "Norway"
+  ],
+  "temporal_coverage": [
+    "2020-09-14T00:00:00Z/2024-03-31T23:00:00Z",
+    "2020-09"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Birkenes (10.0 m), 2020-09-14\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

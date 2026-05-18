@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Fourier analysis on sea floor pressure recorder - no depth attenuation correction"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::GTDHUP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-08-19T16:35:5"
+  ],
+  "potential_topics": [
+    "correction",
+    "floor",
+    "attenuation",
+    "sea",
+    "analysis",
+    "recorder",
+    "pressure",
+    "depth"
+  ],
+  "publication_year": [
+    "2024-08-19T16:35:5"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GTDHUP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GTDHUP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant wave height of waves {Hs} on the water body by fixed in-situ pressure sensor and computation using Fourier analysis with no depth attenuation correction"
+  ],
+  "version": [
+    "5"
+  ]
+}

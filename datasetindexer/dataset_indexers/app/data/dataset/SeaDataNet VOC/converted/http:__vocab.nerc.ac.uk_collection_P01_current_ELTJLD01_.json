@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The time that has elapsed between 1950-01-01T00:00:00Z (sometimes referred to as present) and the timestamped event."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::ELTJLD01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-26T21:12:38"
+  ],
+  "potential_topics": [
+    "timestamped",
+    "elapsed",
+    "time",
+    "referred"
+  ],
+  "publication_year": [
+    "2019-03-26T21:12:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ELTJLD01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ELTJLD01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Elapsed time relative to 1950-01-01T00:00:00Z"
+  ],
+  "version": [
+    "2"
+  ]
+}

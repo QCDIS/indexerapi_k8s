@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Kordzadze Avtandil"
+  ],
+  "contributor": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "creator": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "description": [
+    "There are results of marine forecast of the salinity field of the Black Sea for the Eastern part of the Black sea including Georgian water area. Forecast is calculated with use of the regional mathematical 3-D model of the Black Sea dynamics developed at M. Nodia Institute of Geophysics (Tbilisi/Georgia, authors: A. Kordzadze, D. Demetrashvili). The forecasting interval is following: 9.06.2010, 00:00 h - 12.06.2010, 00:00 h Calculated prognostic values of salinity are obtained in the points of three dimensional grid, which covers the eastern part of the Black Sea basin with 1km horizontal spacing. Calculated salinity fields are given on depths of 0, 10, 20, 50, 100, 200, 500, 1000 m at time moments 24, 48, 72 hrs after start of integration, also at the initial time moment t = 0."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "subsurface salinity",
+    "sea surface height"
+  ],
+  "identifier": [
+    "IG-GAS-34"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Salinity of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-23"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "forecast",
+    "part",
+    "black",
+    "institute",
+    "geophysics",
+    "field",
+    "calculated",
+    "mathematical",
+    "sea",
+    "eastern"
+  ],
+  "publication_year": [
+    "2010"
+  ],
+  "publisher": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5178/"
+  ],
+  "spatial_coverage": [
+    "the Black Sea",
+    "Caucasus",
+    "western liquid boundary  coinsident"
+  ],
+  "temporal_coverage": [
+    "2010"
+  ],
+  "title": [
+    "Salinity of the Black Sea, 09-12 June 2010"
+  ],
+  "version": [
+    null
+  ]
+}

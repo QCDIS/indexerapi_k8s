@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. The \"atmosphere content\" of a quantity refers to the vertical integral from the surface to the top of the atmosphere. For the content between specified levels in the atmosphere, standard names including content_of_atmosphere_layer are used. The mass is the total mass of the particles. \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. Aerosol particles take up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the particles. \"Dry aerosol particles\" means aerosol particles without any water uptake. \"Secondary particulate organic matter \" means particulate organic matter formed within the atmosphere from gaseous precursors. The sum of primary_particulate_organic_matter_dry_aerosol and secondary_particulate_organic_matter_dry_aerosol is particulate_organic_matter_dry_aerosol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "particulate matter",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::44ANZNZD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T16:23:38"
+  ],
+  "potential_topics": [
+    "organic",
+    "air",
+    "water",
+    "content",
+    "aerosol",
+    "particulate",
+    "matter",
+    "standard",
+    "quantity",
+    "mass",
+    "atmosphere"
+  ],
+  "publication_year": [
+    "2015-01-07T16:23:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::44ANZNZD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/44ANZNZD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_mass_content_of_secondary_particulate_organic_matter_dry_aerosol_particles"
+  ],
+  "version": [
+    "2"
+  ]
+}

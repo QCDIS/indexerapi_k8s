@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Swell waves are waves on the ocean surface and are the low frequency portion of a bimodal wave frequency spectrum. The tertiary swell wave is the third most energetic swell wave. Significant wave height is a statistic computed from wave measurements and corresponds to the mean height of the highest one third of the waves, where the height is defined as the vertical distance from a wave trough to the following wave crest."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "ocean sound",
+    "ocean colour",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::VKBFPUCH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-08"
+  ],
+  "potential_topics": [
+    "surface",
+    "wave",
+    "following",
+    "frequency",
+    "swell",
+    "ocean",
+    "height",
+    "defined",
+    "energetic",
+    "third"
+  ],
+  "publication_year": [
+    "2018-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::VKBFPUCH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/VKBFPUCH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sea_surface_tertiary_swell_wave_significant_height"
+  ],
+  "version": [
+    "1"
+  ]
+}

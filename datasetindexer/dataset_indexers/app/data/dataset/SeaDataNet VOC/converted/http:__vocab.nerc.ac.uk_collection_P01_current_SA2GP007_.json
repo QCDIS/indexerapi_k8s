@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Height or altitude from which the observation is made. This is a code created for marine litter observations from ships or planes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties"
+  ],
+  "identifier": [
+    "SDN:P01::SA2GP007"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-09-27T00:02:48"
+  ],
+  "potential_topics": [
+    "altitude",
+    "marine",
+    "observation",
+    "litter",
+    "code",
+    "created",
+    "height"
+  ],
+  "publication_year": [
+    "2022-09-27T00:02:48"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SA2GP007"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SA2GP007/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Height (spatial coordinate) of measurement platform"
+  ],
+  "version": [
+    "1"
+  ]
+}

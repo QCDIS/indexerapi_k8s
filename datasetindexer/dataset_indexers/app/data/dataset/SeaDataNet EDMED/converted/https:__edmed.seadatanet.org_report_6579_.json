@@ -1,0 +1,95 @@
+{
+  "contact": [],
+  "contributor": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "creator": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "description": [
+    "The National Institute for Marine Research and Development \"Grigore Antipa\" is the national operator of the integrated physical, chemical and biological monitoring system of the marine environment and is responsible for sampling, quality controlling, analyzing, interpreting and reporting the data. One of the aims of the Monitoring Programme is to study the spatial and temporal distribution of of physical and chemical parameters (Ammonium, Nitrate, Nitrite, Phosphate, Silicate, Oxygen, Chlorophyll) in the abiotic components of the coastal marine ecosystem, under different sources of pollution (Danube river in the northern area, land based sources in the southern one like waste water discharges, etc.). Sea water samples (surface level) are collected.  The data are fully quality controlled. The data are compared with historical data sets and with the other physical, chemical and biological parameters that were monitored and with data from neighboring sites in the Black Sea region."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "41002009"
+  ],
+  "instrument": [
+    "Continuous water samplers; pH sensors; spectrophotometers; discrete water samplers"
+  ],
+  "keywords": [
+    "Alkalinity, acidity and pH of the water column; Phosphate concentration parameters in the water column; Secchi disk depth; Salinity of the water column; Temperature of the water column; Nitrate concentration parameters in the water column; Ammonium and ammonia concentration parameters in water bodies; Silicate concentration parameters in the water column; Chlorophyll pigment concentrations in water bodies; Nitrite concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-11-11"
+  ],
+  "potential_topics": [
+    "water",
+    "development",
+    "research",
+    "concentration",
+    "column",
+    "marine",
+    "institute",
+    "data",
+    "sea",
+    "national",
+    "physical",
+    "monitoring",
+    "coastal"
+  ],
+  "publication_year": [
+    "2008"
+  ],
+  "publisher": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6579/"
+  ],
+  "spatial_coverage": [
+    "Romanian Black Sea"
+  ],
+  "temporal_coverage": [
+    "Since 2008",
+    "2008"
+  ],
+  "title": [
+    "National Integrated Monitoring Programme: nutrients in the water column data set collected in the Black Sea (2008-)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Indeterminate terebellid with large tentacles trailing on the sediment surface"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::Y30ABA6A"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-11"
+  ],
+  "potential_topics": [
+    "surface",
+    "trailing",
+    "indeterminate",
+    "large",
+    "sediment"
+  ],
+  "publication_year": [
+    "2008-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::Y30ABA6A"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/Y30ABA6A/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of Terebellida (ITIS: 555672: WoRMS 900) [Size: maximum length <50cm Morphology: large tentacles trailing on the sediment surface] on the bed by image analysis"
+  ],
+  "version": [
+    "1"
+  ]
+}

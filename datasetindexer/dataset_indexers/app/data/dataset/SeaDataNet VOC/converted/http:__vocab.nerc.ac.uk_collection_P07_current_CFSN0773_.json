@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Baseflow is subsurface runoff which takes place below the level of the water table.  Runoff is the liquid water which drains from land.  \"Amount\" means mass per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0773"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-02-20T10:55"
+  ],
+  "potential_topics": [
+    "liquid",
+    "place",
+    "unit",
+    "water",
+    "mass",
+    "per",
+    "runoff",
+    "subsurface"
+  ],
+  "publication_year": [
+    "2007-02-20T10:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0773"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0773/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "baseflow_amount"
+  ],
+  "version": [
+    "1"
+  ]
+}

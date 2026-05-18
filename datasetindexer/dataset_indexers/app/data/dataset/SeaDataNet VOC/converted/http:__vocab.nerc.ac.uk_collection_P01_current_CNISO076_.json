@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A generic code for the quantity or mass of the specified substance in the aerosols normalised to one unit volume of atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CNISO076"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06"
+  ],
+  "potential_topics": [
+    "unit",
+    "substance",
+    "code",
+    "quantity",
+    "volume",
+    "mass",
+    "generic",
+    "one",
+    "specified"
+  ],
+  "publication_year": [
+    "2017-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNISO076"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNISO076/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Variable analysis methodology - waverider"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GTDTVAD1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-17T15:05:31"
+  ],
+  "potential_topics": [
+    "analysis",
+    "variable",
+    "methodology"
+  ],
+  "publication_year": [
+    "2018-07-17T15:05:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GTDTVAD1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GTDTVAD1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Wave height mean of waves (highest one tenth) on the water body by waverider and down-crossing analysis"
+  ],
+  "version": [
+    "4"
+  ]
+}

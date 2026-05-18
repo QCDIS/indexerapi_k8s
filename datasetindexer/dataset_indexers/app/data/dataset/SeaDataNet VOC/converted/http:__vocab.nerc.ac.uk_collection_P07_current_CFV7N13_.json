@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time. \"Content\" indicates a quantity per unit area. \"Aerosol\" means the suspended liquid or solid particles in air (except cloud droplets). Aerosol takes up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the aerosol. \"Dry aerosol\" means aerosol without water. \"Secondary particulate organic matter \" means particulate organic matter formed within the atmosphere from gaseous precursors. The sum of primary_particulate_organic_matter_dry_aerosol and secondary_particulate_organic_matter_dry_aerosol is particulate_organic_matter_dry_aerosol. \"Net production\" means the net result of all chemical reactions within the atmosphere that produce or destroy a particular species."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::CFV7N13"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07"
+  ],
+  "potential_topics": [
+    "organic",
+    "net",
+    "water",
+    "aerosol",
+    "particulate",
+    "matter",
+    "within",
+    "atmosphere"
+  ],
+  "publication_year": [
+    "2009-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N13"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N13/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_secondary_particulate_organic_matter_dry_aerosol_due_to_net_production"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Depth of CTD record differing by 0.02kg/m^3 from surface potential density"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::MXLMD02Z"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-02-27T15:57:11"
+  ],
+  "potential_topics": [
+    "surface",
+    "record",
+    "density",
+    "potential",
+    "depth",
+    "differing"
+  ],
+  "publication_year": [
+    "2011-02-27T15:57:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MXLMD02Z"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MXLMD02Z/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mixed layer depth (0.02kg/m^3) in the water body by CTD and computation from CTD density profile"
+  ],
+  "version": [
+    "1"
+  ]
+}

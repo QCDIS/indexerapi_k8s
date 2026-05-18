@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Radioactivity\" means the number of radioactive decays of a material per second. \"Radioactivity concentration\" means radioactivity per unit volume of the medium. \"Ru\" means the element \"ruthenium\" and \"106Ru\" is the isotope \"ruthenium-106\" with a half-life of 3.66e+02 days."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::JTCIIH81"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-02"
+  ],
+  "potential_topics": [
+    "radioactivity",
+    "number",
+    "radioactive",
+    "material",
+    "per",
+    "isotope",
+    "element"
+  ],
+  "publication_year": [
+    "2018-02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::JTCIIH81"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/JTCIIH81/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "radioactivity_concentration_of_106Ru_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

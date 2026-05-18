@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Land ice\" means glaciers, ice-caps and ice-sheets resting on bedrock and also includes ice-shelves. Basal drag is a resistive stress opposing ice flow at the ice bedrock boundary."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::9Z75YM9M"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:49"
+  ],
+  "potential_topics": [
+    "resting",
+    "also",
+    "includes",
+    "ice",
+    "flow",
+    "bedrock",
+    "stress",
+    "drag",
+    "opposing"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:49"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::9Z75YM9M"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/9Z75YM9M/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "land_ice_basal_drag"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Scientific & Technical",
+    "Trevor Alcorn"
+  ],
+  "contributor": [
+    "Marine Institute"
+  ],
+  "creator": [
+    "Marine Institute"
+  ],
+  "description": [
+    "This dataset is generated from the original deployed M4 moored buoy, one of the Irish Marine Weather Buoy Network locations. Hourly information is transmitted via the Meteosat system to a base station in Germany and then onto the GTS (Global Telecommunications System) where it is downloaded for use by the UK Met Office, Met Eireann and is uploaded onto the Marine Institute website. Parameters measured include Air Temperature, Atmospheric Pressure at Altitude, Gust Wind Speed, In-situ Relative Humidity, Wind Direction, Wind Speed, Wave Height (Weather Buoy), Wave Period (Weather Buoy) and Sea Temperature (Weather Buoy). Observations for the last 24 hours of recordings can be viewed from the Marine Institute Data Buoy page."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "f0c308a8-4c5c-11df-9879-0800200c9a66"
+  ],
+  "instrument": [
+    "Anemometers; wave recorders; atmospheric radiometers; water body temperature sensor"
+  ],
+  "keywords": [
+    "Date and time; Air pressure; Wind strength and direction; Wave direction; Temperature of the water column; Wave height and period statistics; Air temperature"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04-26"
+  ],
+  "potential_topics": [
+    "water",
+    "air",
+    "temperature",
+    "original",
+    "marine",
+    "weather",
+    "institute",
+    "onto",
+    "wave",
+    "buoy",
+    "wind"
+  ],
+  "publication_year": [
+    "2007",
+    "2003"
+  ],
+  "publisher": [
+    "Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2003/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "2007",
+    "2003",
+    "M4 [Original] Weather Buoy deployment data collection from 2003 until 2007"
+  ],
+  "title": [
+    "Irish Weather Buoy Network: M4 [Original Location]"
+  ],
+  "version": [
+    null
+  ]
+}

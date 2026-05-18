@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The mean of the imposex development stages observed in a population of the specified species."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::VDSINL01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-09"
+  ],
+  "potential_topics": [
+    "mean",
+    "population",
+    "observed",
+    "development",
+    "specified"
+  ],
+  "publication_year": [
+    "2023-09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::VDSINL01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/VDSINL01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Vas Deferens Sequence Index of Nucella lapillus (ITIS: 73297: WoRMS 140403)"
+  ],
+  "version": [
+    "1"
+  ]
+}

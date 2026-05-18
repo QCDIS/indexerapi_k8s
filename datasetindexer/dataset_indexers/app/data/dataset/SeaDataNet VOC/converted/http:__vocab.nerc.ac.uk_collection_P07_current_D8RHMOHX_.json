@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The surface called \"sea surface\" means the upper boundary of the ocean. \"Surface stress\" means the shear stress (force per unit area) exerted at the surface. A downward stress is a downward flux of momentum. Over large bodies of water, surface stress can drive near-surface currents. \"Downward\" indicates a vector component which is positive when directed downward (negative upward). \"Eastward\" indicates a vector component which is positive when directed northward (negative southward). \"Downward eastward\" indicates the ZX component of a tensor. A downward eastward stress is a downward flux of eastward momentum, which accelerates the lower medium eastward and the upper medium westward. The specification of a physical process by the phrase \"due_to_\" process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. The phrase \"dissipation_of_sea_surface_waves\" means the stress associated with sea surface waves dissipation processes such as whitecapping."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::D8RHMOHX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-09"
+  ],
+  "potential_topics": [
+    "surface",
+    "process",
+    "indicates",
+    "eastward",
+    "named",
+    "component",
+    "phrase",
+    "stress",
+    "downward"
+  ],
+  "publication_year": [
+    "2021-09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::D8RHMOHX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/D8RHMOHX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sea_surface_downward_eastward_stress_due_to_dissipation_of_sea_surface_waves"
+  ],
+  "version": [
+    "1"
+  ]
+}

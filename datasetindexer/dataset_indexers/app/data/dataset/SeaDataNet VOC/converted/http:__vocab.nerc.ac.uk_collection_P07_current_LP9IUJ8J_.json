@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity with standard name upward_derivative_of_northward_wind is the derivative of the northward component of wind speed with respect to height. The phrase \"component_derivative_of_X\" means derivative of X with respect to distance in the component direction, which may be \"northward\", \"southward\", \"eastward\", \"westward\", \"upward\", \"downward\", \"x\" or \"y\". The last two indicate derivatives along the axes of the grid, in the case where they are not true longitude and latitude. A positive value indicates that X is increasing with distance along the positive direction of the axis. Wind is defined as a two-dimensional (horizontal) air velocity vector, with no vertical component. (Vertical motion in the atmosphere has the standard name \"upward_air_velocity\")."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::LP9IUJ8J"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-09-14T20:42:12"
+  ],
+  "potential_topics": [
+    "wind",
+    "name",
+    "distance",
+    "vertical",
+    "derivative",
+    "respect",
+    "positive",
+    "northward",
+    "standard",
+    "component",
+    "along",
+    "direction"
+  ],
+  "publication_year": [
+    "2020-09-14T20:42:12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::LP9IUJ8J"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/LP9IUJ8J/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "upward_derivative_of_northward_wind"
+  ],
+  "version": [
+    "1"
+  ]
+}

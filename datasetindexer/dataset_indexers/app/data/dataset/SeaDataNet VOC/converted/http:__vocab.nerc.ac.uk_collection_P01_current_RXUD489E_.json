@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The vertical component of light at the specified wavelength travelling downwards."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::RXUD489E"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-06-14T10:09:4"
+  ],
+  "potential_topics": [
+    "vertical",
+    "light",
+    "wavelength",
+    "component",
+    "specified"
+  ],
+  "publication_year": [
+    "2023-06-14T10:09:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::RXUD489E"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/RXUD489E/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Downwelling vector irradiance as energy of electromagnetic radiation (489nm wavelength) in the water body by cosine-collector radiometer"
+  ],
+  "version": [
+    "3"
+  ]
+}

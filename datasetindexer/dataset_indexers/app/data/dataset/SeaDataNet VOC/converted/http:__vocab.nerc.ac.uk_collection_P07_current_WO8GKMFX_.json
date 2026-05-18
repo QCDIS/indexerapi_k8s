@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "soil_water_salinity is the salt content of soil water, often on the Practical Salinity Scale of 1978. However, the unqualified term 'salinity' is generic and does not necessarily imply any particular method of calculation. The units of salinity are dimensionless and normally given as 1e-3 or 0.001 i.e. parts per thousand."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "sea surface salinity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::WO8GKMFX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-04-24T17:39:19"
+  ],
+  "potential_topics": [
+    "particular",
+    "imply",
+    "scale",
+    "salt",
+    "content",
+    "method",
+    "salinity",
+    "term",
+    "given",
+    "soil",
+    "practical"
+  ],
+  "publication_year": [
+    "2023-04-24T17:39:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::WO8GKMFX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/WO8GKMFX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "soil_water_salinity"
+  ],
+  "version": [
+    "1"
+  ]
+}

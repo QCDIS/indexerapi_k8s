@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Number of items classified as micro-litter counted in a sample of water collected and analysed using the specified method (as used in the Volvo Ocean Race) and reported within EMODnet chemistry micro-litter defined categories."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MLITVOVO"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-01-22T12:23:11"
+  ],
+  "potential_topics": [
+    "collected",
+    "classified",
+    "water",
+    "method",
+    "within",
+    "counted",
+    "ocean",
+    "chemistry",
+    "reported",
+    "sample",
+    "defined",
+    "number",
+    "using",
+    "specified",
+    "used"
+  ],
+  "publication_year": [
+    "2019-01-22T12:23:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITVOVO"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITVOVO/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of micro-litter particles in the water body by filtration, ultrasonication extraction and microfluidic flow capillary raman spectroscopy and holography and categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The logarithmic conditional stability constant of the Cu-binding ligands (log K' CuL) expressed with respect to Cu."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LTM02323"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-04-10T22:41:51"
+  ],
+  "potential_topics": [
+    "conditional",
+    "stability",
+    "logarithmic",
+    "respect",
+    "constant",
+    "expressed"
+  ],
+  "publication_year": [
+    "2019-04-10T22:41:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LTM02323"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LTM02323/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength of copper-complexing organic ligands {Cu_org_ligands} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration, pH adjusted to 7.6 and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "1"
+  ]
+}

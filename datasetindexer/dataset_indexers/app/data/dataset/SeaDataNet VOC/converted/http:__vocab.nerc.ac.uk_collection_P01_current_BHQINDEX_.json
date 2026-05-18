@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Index derived from sediment-water interface images based on biological features observed.  High numbers indicate high quality oxic environments"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::BHQINDEX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04-30T16:46:31"
+  ],
+  "potential_topics": [
+    "interface",
+    "quality",
+    "derived",
+    "based",
+    "biological",
+    "high",
+    "index",
+    "indicate"
+  ],
+  "publication_year": [
+    "2010-04-30T16:46:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BHQINDEX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BHQINDEX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Habitat quality index of the bed by sediment profile imager and analysis following the protocol of Nilsson and Rosenberg (1997)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The raw output expressed in counts from an upward-facing cosine collector radiometer measuring the integrated light over PAR wavelengths."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DWIRRXZZ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-09T11:38:17"
+  ],
+  "potential_topics": [
+    "integrated",
+    "collector",
+    "light",
+    "raw",
+    "measuring",
+    "radiometer",
+    "cosine",
+    "expressed",
+    "output",
+    "par"
+  ],
+  "publication_year": [
+    "2018-07-09T11:38:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DWIRRXZZ"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DWIRRXZZ/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output by cosine-collector downwelling PAR radiometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

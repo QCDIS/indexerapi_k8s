@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Wind strength and direction</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/EWSB/">http://vocab.nerc.ac.uk/collection/P02/current/EWSB/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              WindStrenDir
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Parameters quantifying the extent or direction of atmospheric movement. Obvious examples are wind velocity, windspeed and wind direction, but can also include derived parameters such as force, energy, power and power density.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2014-05-27T12:10:12</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::EWSB</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/EWSB/3/">3</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/P02/current/EWSB/1/">1</a>
+              , 
+            
+              <a href="/collection/P02/current/EWSB/2/">2</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">3</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/">http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/</a></td>
+            </tr>
+          
+            <tr>
+              <th></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/">http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/</a></td>
+            </tr>
+          
+            <tr>
+              <th></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33563/">Mapping: 33563</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/27/">27</a></code></td>
+                <td>Meteorological geographical features</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172808/">Mapping: 172808</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M010/">M010</a></code></td>
+                <td>Meteorology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2001/">Mapping: 2001</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392722/">Mapping: 1392722</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/206425/">Mapping: 206425</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/WIND/">WIND</a></code></td>
+                <td>Wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1760008/">Mapping: 1760008</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G250/">G250</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Winds &gt; Surface Winds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190/">Mapping: 190</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G982/">G982</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Winds &gt; Surface Winds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/875/">Mapping: 875</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P64 Global Change Master Directory Science Keywords V6 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G250/">G250</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Winds &gt; Surface Winds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502197/">Mapping: 502197</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G982/">G982</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Winds &gt; Surface Winds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502470/">Mapping: 502470</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P09 MEDATLAS Parameter Usage Vocabulary - (9)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WBFO/">WBFO</a></code></td>
+                <td>BEAUFORT WIND FORCE</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1590311/">Mapping: 1590311</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/GDIR/">GDIR</a></code></td>
+                <td>GUST WIND DIRECTION</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/171175/">Mapping: 171175</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/GSPD/">GSPD</a></code></td>
+                <td>GUST WIND SPEED</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112025/">Mapping: 112025</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WSPD/">WSPD</a></code></td>
+                <td>HORIZONTAL WIND SPEED</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111809/">Mapping: 111809</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WDIR/">WDIR</a></code></td>
+                <td>WIND DIRECTION REL. TRUE NORTH</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111946/">Mapping: 111946</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WMSP/">WMSP</a></code></td>
+                <td>WIND SPEED - MAX AVER PER 2 MN</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111947/">Mapping: 111947</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WSPE/">WSPE</a></code></td>
+                <td>WIND SPEED EASTWARD COMPONENT</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111844/">Mapping: 111844</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WSPN/">WSPN</a></code></td>
+                <td>WIND SPEED NORTHWARD COMPONENT</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111948/">Mapping: 111948</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/WSPU/">WSPU</a></code></td>
+                <td>WIND SPEED UPWARD COMPONENT</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1747216/">Mapping: 1747216</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (38)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0752/">CFSN0752</a></code></td>
+                <td>atmosphere_horizontal_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32330/">Mapping: 32330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0753/">CFSN0753</a></code></td>
+                <td>atmosphere_horizontal_velocity_potential</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32331/">Mapping: 32331</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N45/">CFV7N45</a></code></td>
+                <td>beaufort_wind_force</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112193/">Mapping: 112193</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0684/">CFSN0684</a></code></td>
+                <td>divergence_of_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32332/">Mapping: 32332</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV9S1/">CFV9S1</a></code></td>
+                <td>eastward_transformed_eulerian_mean_air_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/154822/">Mapping: 154822</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N9/">CFV8N9</a></code></td>
+                <td>eastward_transformed_eulerian_mean_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152002/">Mapping: 152002</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0653/">CFSN0653</a></code></td>
+                <td>eastward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32333/">Mapping: 32333</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0630/">CFSN0630</a></code></td>
+                <td>geostrophic_eastward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32334/">Mapping: 32334</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0631/">CFSN0631</a></code></td>
+                <td>geostrophic_northward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32335/">Mapping: 32335</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSNA021/">CFSNA021</a></code></td>
+                <td>grid_eastward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32336/">Mapping: 32336</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSNA040/">CFSNA040</a></code></td>
+                <td>grid_northward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32435/">Mapping: 32435</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV9S4/">CFV9S4</a></code></td>
+                <td>northward_transformed_eulerian_mean_air_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/154824/">Mapping: 154824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N69/">CFV8N69</a></code></td>
+                <td>northward_transformed_eulerian_mean_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152003/">Mapping: 152003</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0461/">CFSN0461</a></code></td>
+                <td>northward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32337/">Mapping: 32337</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0319/">CFSN0319</a></code></td>
+                <td>square_of_eastward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32339/">Mapping: 32339</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0322/">CFSN0322</a></code></td>
+                <td>square_of_northward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32340/">Mapping: 32340</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0181/">CFSN0181</a></code></td>
+                <td>tendency_of_eastward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32341/">Mapping: 32341</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0182/">CFSN0182</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32342/">Mapping: 32342</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0160/">CFSN0160</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_convection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32343/">Mapping: 32343</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0161/">CFSN0161</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32344/">Mapping: 32344</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N83/">CFV8N83</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_eliassen_palm_flux_divergence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152004/">Mapping: 152004</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0162/">CFSN0162</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_gravity_wave_drag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32345/">Mapping: 32345</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N84/">CFV8N84</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_nonorographic_gravity_wave_drag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152005/">Mapping: 152005</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N85/">CFV8N85</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_numerical_artefacts</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152006/">Mapping: 152006</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N86/">CFV8N86</a></code></td>
+                <td>tendency_of_eastward_wind_due_to_orographic_gravity_wave_drag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152007/">Mapping: 152007</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0144/">CFSN0144</a></code></td>
+                <td>tendency_of_northward_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32436/">Mapping: 32436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0145/">CFSN0145</a></code></td>
+                <td>tendency_of_northward_wind_due_to_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32346/">Mapping: 32346</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0146/">CFSN0146</a></code></td>
+                <td>tendency_of_northward_wind_due_to_convection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32347/">Mapping: 32347</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0147/">CFSN0147</a></code></td>
+                <td>tendency_of_northward_wind_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32388/">Mapping: 32388</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0148/">CFSN0148</a></code></td>
+                <td>tendency_of_northward_wind_due_to_gravity_wave_drag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32348/">Mapping: 32348</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0137/">CFSN0137</a></code></td>
+                <td>tendency_of_wind_speed_due_to_convection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32349/">Mapping: 32349</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0138/">CFSN0138</a></code></td>
+                <td>tendency_of_wind_speed_due_to_gravity_wave_drag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32350/">Mapping: 32350</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0036/">CFSN0036</a></code></td>
+                <td>wind_from_direction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32351/">Mapping: 32351</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0038/">CFSN0038</a></code></td>
+                <td>wind_speed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32352/">Mapping: 32352</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0039/">CFSN0039</a></code></td>
+                <td>wind_speed_of_gust</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32389/">Mapping: 32389</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0041/">CFSN0041</a></code></td>
+                <td>wind_to_direction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32353/">Mapping: 32353</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0042/">CFSN0042</a></code></td>
+                <td>x_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32354/">Mapping: 32354</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0043/">CFSN0043</a></code></td>
+                <td>y_wind</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32355/">Mapping: 32355</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (104)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWD1MX01/">EWD1MX01</a></code></td>
+                <td>Direction (from) 1-minute maximum of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436330/">Mapping: 436330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDONE01/">EWDONE01</a></code></td>
+                <td>Direction (from) 1-minute mean of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436486/">Mapping: 436486</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDMAX01/">EWDMAX01</a></code></td>
+                <td>Direction (from) 10-minute maximum of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436474/">Mapping: 436474</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDTEN01/">EWDTEN01</a></code></td>
+                <td>Direction (from) 10-minute mean of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/432618/">Mapping: 432618</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDTEN02/">EWDTEN02</a></code></td>
+                <td>Direction (from) 10-minute mean of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/480422/">Mapping: 480422</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDALD01/">EWDALD01</a></code></td>
+                <td>Direction (from) 10-minute mean of wind relative to True North {wind direction} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1860714/">Mapping: 1860714</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWD10S01/">EWD10S01</a></code></td>
+                <td>Direction (from) 10-second maximum of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436334/">Mapping: 436334</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDTAV01/">EWDTAV01</a></code></td>
+                <td>Direction (from) 2-minute mean of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436890/">Mapping: 436890</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWDSO02/">ERWDSO02</a></code></td>
+                <td>Direction (from) 20-minute mean of wind relative to moving platform and heading {wind direction} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1693113/">Mapping: 1693113</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDASO02/">EWDASO02</a></code></td>
+                <td>Direction (from) 20-minute mean of wind relative to True North {wind direction} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1693121/">Mapping: 1693121</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWD30S01/">EWD30S01</a></code></td>
+                <td>Direction (from) 30-second maximum of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436522/">Mapping: 436522</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWDMX01/">ERWDMX01</a></code></td>
+                <td>Direction (from) hourly maximum of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435190/">Mapping: 435190</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WIND10DF/">WIND10DF</a></code></td>
+                <td>Direction (from) of wind (at 10 metres) relative to True North {wind direction} in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/465694/">Mapping: 465694</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTDZZ1M/">EGTDZZ1M</a></code></td>
+                <td>Direction (from) of wind (gust &gt;1 minute duration) relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435194/">Mapping: 435194</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTDZZ01/">EGTDZZ01</a></code></td>
+                <td>Direction (from) of wind (gust) relative to True North {wind direction} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358630/">Mapping: 358630</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTDSS01/">EGTDSS01</a></code></td>
+                <td>Direction (from) of wind (gust) relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358626/">Mapping: 358626</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWDZZ01/">ERWDZZ01</a></code></td>
+                <td>Direction (from) of wind relative to moving platform and heading {wind direction} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358646/">Mapping: 358646</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWDSS01/">ERWDSS01</a></code></td>
+                <td>Direction (from) of wind relative to moving platform and heading {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358642/">Mapping: 358642</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWDSO01/">ERWDSO01</a></code></td>
+                <td>Direction (from) of wind relative to moving platform and heading {wind direction} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438870/">Mapping: 438870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RWDSOPIH/">RWDSOPIH</a></code></td>
+                <td>Direction (from) of wind relative to moving platform and heading {wind direction} in the atmosphere by port-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464786/">Mapping: 464786</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RWDSOSIH/">RWDSOSIH</a></code></td>
+                <td>Direction (from) of wind relative to moving platform and heading {wind direction} in the atmosphere by starboard-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464806/">Mapping: 464806</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDAZZ01/">EWDAZZ01</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359042/">Mapping: 359042</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDASS01/">EWDASS01</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359038/">Mapping: 359038</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDASS02/">EWDASS02</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/382862/">Mapping: 382862</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDASO01/">EWDASO01</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438878/">Mapping: 438878</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWSSOPIH/">AWSSOPIH</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by port-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464794/">Mapping: 464794</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWSSOSIH/">AWSSOSIH</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by starboard-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464814/">Mapping: 464814</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WMOCDWXX/">WMOCDWXX</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} in the atmosphere by visual estimation and conversion to WMO code using table 0885/0877</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392130/">Mapping: 392130</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HFRDWFDR/">HFRDWFDR</a></code></td>
+                <td>Direction (from) of wind relative to True North {wind direction} of the water body by high frequency radar and cell averaging</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/483086/">Mapping: 483086</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDRSD01/">EWDRSD01</a></code></td>
+                <td>Direction (from) standard deviation of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442562/">Mapping: 442562</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDRSD02/">EWDRSD02</a></code></td>
+                <td>Direction (from) standard deviation of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/841614/">Mapping: 841614</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WIND10DT/">WIND10DT</a></code></td>
+                <td>Direction (towards) of wind (at 10 metres) relative to True North in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/465698/">Mapping: 465698</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWDATO01/">EWDATO01</a></code></td>
+                <td>Direction (towards) of wind relative to True North in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/390458/">Mapping: 390458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESEWZZXX/">ESEWZZXX</a></code></td>
+                <td>Eastward velocity of wind in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438942/">Mapping: 438942</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWEWSS01/">EWEWSS01</a></code></td>
+                <td>Eastward velocity of wind in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359334/">Mapping: 359334</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESEWMPXX/">ESEWMPXX</a></code></td>
+                <td>Eastward velocity of wind in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1710830/">Mapping: 1710830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESEWZZ01/">ESEWZZ01</a></code></td>
+                <td>Eastward velocity standard deviation of wind in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359594/">Mapping: 359594</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESNSZZXX/">ESNSZZXX</a></code></td>
+                <td>Northward velocity of wind in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438946/">Mapping: 438946</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWNSSS01/">EWNSSS01</a></code></td>
+                <td>Northward velocity of wind in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359338/">Mapping: 359338</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESNSMPXX/">ESNSMPXX</a></code></td>
+                <td>Northward velocity of wind in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1710834/">Mapping: 1710834</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESNSZZ01/">ESNSZZ01</a></code></td>
+                <td>Northward velocity standard deviation of wind in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359330/">Mapping: 359330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWSSOP10/">AWSSOP10</a></code></td>
+                <td>Speed (3D resultant) of wind (at 10 metres) {wind speed} in the atmosphere by port-mounted sonic anemometer and correction for atmospheric stability and to a height of 10m</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464802/">Mapping: 464802</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWSSOS10/">AWSSOS10</a></code></td>
+                <td>Speed (3D resultant) of wind (at 10 metres) {wind speed} in the atmosphere by starboard-mounted sonic anemometer and correction for atmospheric stability and to a height of 10m</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464822/">Mapping: 464822</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWDSOPIH/">AWDSOPIH</a></code></td>
+                <td>Speed (3D resultant) of wind {wind speed} in the atmosphere by port-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464798/">Mapping: 464798</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AWDSOSIH/">AWDSOSIH</a></code></td>
+                <td>Speed (3D resultant) of wind {wind speed} in the atmosphere by starboard-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464818/">Mapping: 464818</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWS1MX01/">EWS1MX01</a></code></td>
+                <td>Speed 1-minute maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436482/">Mapping: 436482</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSONE01/">EWSONE01</a></code></td>
+                <td>Speed 1-minute mean of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436478/">Mapping: 436478</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTEMX1/">EWSTEMX1</a></code></td>
+                <td>Speed 10-minute maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/432622/">Mapping: 432622</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTEMX2/">EWSTEMX2</a></code></td>
+                <td>Speed 10-minute maximum of wind {wind speed} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/480426/">Mapping: 480426</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBLMAX/">EWSBLMAX</a></code></td>
+                <td>Speed 10-minute maximum of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1860722/">Mapping: 1860722</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTEN01/">EWSTEN01</a></code></td>
+                <td>Speed 10-minute mean of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/432626/">Mapping: 432626</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTEN02/">EWSTEN02</a></code></td>
+                <td>Speed 10-minute mean of wind {wind speed} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/480430/">Mapping: 480430</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBLD01/">EWSBLD01</a></code></td>
+                <td>Speed 10-minute mean of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1860730/">Mapping: 1860730</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBLMIN/">EWSBLMIN</a></code></td>
+                <td>Speed 10-minute minimum of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1860726/">Mapping: 1860726</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBLDSD/">EWSBLDSD</a></code></td>
+                <td>Speed 10-minute standard deviation of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1860718/">Mapping: 1860718</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWS10S01/">EWS10S01</a></code></td>
+                <td>Speed 10-second maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436526/">Mapping: 436526</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTMX01/">EWSTMX01</a></code></td>
+                <td>Speed 2-minute maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436894/">Mapping: 436894</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSTAV01/">EWSTAV01</a></code></td>
+                <td>Speed 2-minute mean of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436898/">Mapping: 436898</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSO04/">EWSBSO04</a></code></td>
+                <td>Speed 20-minute mean of wind (at 10 metres) {wind speed} in the atmosphere by in-situ sonic anemometer and computation from true wind speed using the COARE3.5 model (Edson et al. 2013)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1693129/">Mapping: 1693129</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWSSO02/">ERWSSO02</a></code></td>
+                <td>Speed 20-minute mean of wind relative to moving platform and heading {wind speed} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1693117/">Mapping: 1693117</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSO03/">EWSBSO03</a></code></td>
+                <td>Speed 20-minute mean of wind relative to True North {wind speed} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1693125/">Mapping: 1693125</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWS30S01/">EWS30S01</a></code></td>
+                <td>Speed 30-second maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436518/">Mapping: 436518</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESSAMX01/">ESSAMX01</a></code></td>
+                <td>Speed hourly maximum of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435186/">Mapping: 435186</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSO02/">EWSBSO02</a></code></td>
+                <td>Speed of wind (at 10 metres) {wind speed} in the atmosphere by in-situ sonic anemometer and correction for atmospheric stability and to a height of 10m</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438886/">Mapping: 438886</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WIND10SP/">WIND10SP</a></code></td>
+                <td>Speed of wind (at 10 metres) {wind speed} in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/465690/">Mapping: 465690</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSSS1M/">EGTSSS1M</a></code></td>
+                <td>Speed of wind (gust &gt;1 minute duration) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/431670/">Mapping: 431670</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSS15S/">EGTSS15S</a></code></td>
+                <td>Speed of wind (gust &gt;15 second duration) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/383090/">Mapping: 383090</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSSS3S/">EGTSSS3S</a></code></td>
+                <td>Speed of wind (gust &gt;3 second duration) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/431674/">Mapping: 431674</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSS23S/">EGTSS23S</a></code></td>
+                <td>Speed of wind (gust &gt;3 second duration) {wind speed} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/841618/">Mapping: 841618</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSS30S/">EGTSS30S</a></code></td>
+                <td>Speed of wind (gust &gt;30 second duration) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/372198/">Mapping: 372198</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSSS5S/">EGTSSS5S</a></code></td>
+                <td>Speed of wind (gust &gt;5 second duration) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/383086/">Mapping: 383086</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSZZ01/">EGTSZZ01</a></code></td>
+                <td>Speed of wind (gust) {wind speed} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358638/">Mapping: 358638</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGTSSS01/">EGTSSS01</a></code></td>
+                <td>Speed of wind (gust) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358634/">Mapping: 358634</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWSZZ01/">ERWSZZ01</a></code></td>
+                <td>Speed of wind relative to moving platform and heading {wind speed} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358998/">Mapping: 358998</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWSSS01/">ERWSSS01</a></code></td>
+                <td>Speed of wind relative to moving platform and heading {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358650/">Mapping: 358650</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ERWSSO01/">ERWSSO01</a></code></td>
+                <td>Speed of wind relative to moving platform and heading {wind speed} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438874/">Mapping: 438874</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RWSSOPIH/">RWSSOPIH</a></code></td>
+                <td>Speed of wind relative to moving platform and heading {wind speed} in the atmosphere by port-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464790/">Mapping: 464790</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RWSSOSIH/">RWSSOSIH</a></code></td>
+                <td>Speed of wind relative to moving platform and heading {wind speed} in the atmosphere by starboard-mounted sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464810/">Mapping: 464810</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBZZ01/">EWSBZZ01</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359050/">Mapping: 359050</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSKSS01/">EWSKSS01</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/371270/">Mapping: 371270</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSS01/">EWSBSS01</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359046/">Mapping: 359046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSS02/">EWSBSS02</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/382866/">Mapping: 382866</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSO01/">EWSBSO01</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by in-situ sonic anemometer and expressed at measurement altitude</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438882/">Mapping: 438882</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSC01/">EWSBSC01</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by scatterometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391734/">Mapping: 391734</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WINDSSAR/">WINDSSAR</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by synthetic aperture radar</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/460550/">Mapping: 460550</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WMOCWFBF/">WMOCWFBF</a></code></td>
+                <td>Speed of wind {wind speed} in the atmosphere by visual estimation and conversion to Beaufort scale</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392134/">Mapping: 392134</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGSCZZ01/">EGSCZZ01</a></code></td>
+                <td>Speed standard deviation of wind (gust) {wind speed} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358622/">Mapping: 358622</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EGSCSS01/">EGSCSS01</a></code></td>
+                <td>Speed standard deviation of wind (gust) {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358618/">Mapping: 358618</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESSSZZ01/">ESSSZZ01</a></code></td>
+                <td>Speed standard deviation of wind {wind speed} in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359018/">Mapping: 359018</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESSSSS01/">ESSSSS01</a></code></td>
+                <td>Speed standard deviation of wind {wind speed} in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359014/">Mapping: 359014</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSBSD02/">EWSBSD02</a></code></td>
+                <td>Speed standard deviation of wind {wind speed} in the atmosphere by in-situ anemometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/841610/">Mapping: 841610</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSWZZ01/">EWSWZZ01</a></code></td>
+                <td>Upward air velocity in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359062/">Mapping: 359062</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESZAZZ01/">ESZAZZ01</a></code></td>
+                <td>Upward velocity of airflow in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359026/">Mapping: 359026</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESZASS01/">ESZASS01</a></code></td>
+                <td>Upward velocity of airflow in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359022/">Mapping: 359022</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESZKSA01/">ESZKSA01</a></code></td>
+                <td>Upward velocity of airflow in the atmosphere by in-situ sonic anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/389826/">Mapping: 389826</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESZSZZ01/">ESZSZZ01</a></code></td>
+                <td>Upward velocity standard deviation of airflow in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359034/">Mapping: 359034</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESZSSS01/">ESZSSS01</a></code></td>
+                <td>Upward velocity standard deviation of airflow in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359030/">Mapping: 359030</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WINDXMOD/">WINDXMOD</a></code></td>
+                <td>Velocity along x-axis of wind (at 10 metres) in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/462866/">Mapping: 462866</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WINDYMOD/">WINDYMOD</a></code></td>
+                <td>Velocity along y-axis of wind (at 10 metres) in the atmosphere by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/462870/">Mapping: 462870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESSAZZ01/">ESSAZZ01</a></code></td>
+                <td>Wind speed in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358602/">Mapping: 358602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSKZZ01/">EWSKZZ01</a></code></td>
+                <td>Wind speed in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/371274/">Mapping: 371274</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ESSASS01/">ESSASS01</a></code></td>
+                <td>Wind speed in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/358598/">Mapping: 358598</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSCZZ01/">EWSCZZ01</a></code></td>
+                <td>Wind velocity standard deviation in the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359058/">Mapping: 359058</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/EWSCSS01/">EWSCSS01</a></code></td>
+                <td>Wind velocity standard deviation in the atmosphere by in-situ anemometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/359054/">Mapping: 359054</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0406/">CFSN0406</a></code></td>
+                <td>radial_velocity_of_scatterers_away_from_instrument</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32338/">Mapping: 32338</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/EWSB/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

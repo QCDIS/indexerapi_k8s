@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the seabed habitat of marine, coastal or estuarine waters defined using the OSPAR Commission's List of Threatened and/or Declining Species and Habitats."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::OSPARTD1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-06-23T12:42"
+  ],
+  "potential_topics": [
+    "describing",
+    "text",
+    "seabed",
+    "plus",
+    "habitat",
+    "list",
+    "term",
+    "defined",
+    "declining",
+    "using",
+    "coastal"
+  ],
+  "publication_year": [
+    "2021-06-23T12:42"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::OSPARTD1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/OSPARTD1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of habitat by classification to a term from the OSPAR Commission's List of Threatened and/or Declining Species and Habitats (SDN:M22::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

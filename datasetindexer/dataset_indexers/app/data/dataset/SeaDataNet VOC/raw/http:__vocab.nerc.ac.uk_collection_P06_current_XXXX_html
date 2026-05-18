@@ -1,0 +1,2293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Not applicable</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P06/current/XXXX/">http://vocab.nerc.ac.uk/collection/P06/current/XXXX/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P06/current/">BODC-approved data storage units</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              NA
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">The property is a nominal property to which the concept of unit does not apply.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2018-07-05T17:09:42</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P06::XXXX</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P06/current/XXXX/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (20)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV11S1/">CFV11S1</a></code></td>
+                <td>area_type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596876/">Mapping: 1596876</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RLOZLDWA/">RLOZLDWA</a></code></td>
+                <td>atmosphere_optical_thickness_due_to_cloud_liquid_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2092512/">Mapping: 2092512</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UAJVI3KF/">UAJVI3KF</a></code></td>
+                <td>atmosphere_optical_thickness_due_to_frozen_water_in_cloud</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2092578/">Mapping: 2092578</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ND7TN6U4/">ND7TN6U4</a></code></td>
+                <td>automated_tropical_cyclone_forecasting_system_storm_identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596877/">Mapping: 1596877</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YU6AEXR7/">YU6AEXR7</a></code></td>
+                <td>biological_taxon_identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1598727/">Mapping: 1598727</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K78S23CW/">K78S23CW</a></code></td>
+                <td>biological_taxon_lsid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1702908/">Mapping: 1702908</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CVYXQSG3/">CVYXQSG3</a></code></td>
+                <td>biological_taxon_name</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1598738/">Mapping: 1598738</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/13VECVJM/">13VECVJM</a></code></td>
+                <td>institution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596867/">Mapping: 1596867</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAJABJF/">BBAJABJF</a></code></td>
+                <td>land_cover_lccs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596878/">Mapping: 1596878</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DXVM6END/">DXVM6END</a></code></td>
+                <td>mass_fraction_of_water_in_soil_layer_defined_by_root_depth</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2092484/">Mapping: 2092484</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I2NHBPFG/">I2NHBPFG</a></code></td>
+                <td>platform_id</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596879/">Mapping: 1596879</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CH3BBTYJ/">CH3BBTYJ</a></code></td>
+                <td>platform_name</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596880/">Mapping: 1596880</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PLCZ2YQA/">PLCZ2YQA</a></code></td>
+                <td>predominant_precipitation_type_at_surface</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1613833/">Mapping: 1613833</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0412/">CFSN0412</a></code></td>
+                <td>region</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596881/">Mapping: 1596881</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IHCEHCDC/">IHCEHCDC</a></code></td>
+                <td>sea_ice_classification</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1613827/">Mapping: 1613827</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/E3DCGKO4/">E3DCGKO4</a></code></td>
+                <td>sensor_band_identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596882/">Mapping: 1596882</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MELTCMTU/">MELTCMTU</a></code></td>
+                <td>soil_pool</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596883/">Mapping: 1596883</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0357/">CFSN0357</a></code></td>
+                <td>soil_type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1613828/">Mapping: 1613828</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TO330BQW/">TO330BQW</a></code></td>
+                <td>source</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1596870/">Mapping: 1596870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P80D44S1/">P80D44S1</a></code></td>
+                <td>thermodynamic_phase_of_cloud_water_particles_at_cloud_top</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1613826/">Mapping: 1613826</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (107)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SACFOR01/">SACFOR01</a></code></td>
+                <td>Abundance category (SACFOR) of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1526596/">Mapping: 1526596</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SACFORN1/">SACFORN1</a></code></td>
+                <td>Abundance category (SACFORN) of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534468/">Mapping: 1534468</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SDBIOL06/">SDBIOL06</a></code></td>
+                <td>Abundance category of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/527024/">Mapping: 527024</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SDBIOL11/">SDBIOL11</a></code></td>
+                <td>Categorisation (as living or non-living) of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/528936/">Mapping: 528936</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DEACBEXX/">DEACBEXX</a></code></td>
+                <td>Cause of death of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585818/">Mapping: 1585818</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITCOLS/">MLITCOLS</a></code></td>
+                <td>Colour class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393430/">Mapping: 1393430</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITCOLW/">MLITCOLW</a></code></td>
+                <td>Colour class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393434/">Mapping: 1393434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/OBSCOL01/">OBSCOL01</a></code></td>
+                <td>Colour of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2086716/">Mapping: 2086716</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLAA01/">ACFLAA01</a></code></td>
+                <td>Data quality flag (ACCLAIM)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/382844/">Mapping: 382844</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLAG01/">ACFLAG01</a></code></td>
+                <td>Data quality flag (Argo)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391564/">Mapping: 391564</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLCF01/">ACFLCF01</a></code></td>
+                <td>Data quality flag (CEFAS Argos position)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391224/">Mapping: 391224</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/FLAGIODE/">FLAGIODE</a></code></td>
+                <td>Data quality flag (IODE)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/530008/">Mapping: 530008</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/FLAGODVX/">FLAGODVX</a></code></td>
+                <td>Data quality flag (ODV)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/459908/">Mapping: 459908</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLPCO2/">ACFLPCO2</a></code></td>
+                <td>Data quality flag (pCO2 IOCCP)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436080/">Mapping: 436080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLSA01/">ACFLSA01</a></code></td>
+                <td>Data quality flag (satellite radar altimeter)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/436492/">Mapping: 436492</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACFLNK01/">ACFLNK01</a></code></td>
+                <td>Data quality flag of acoustic doppler wave array</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/441720/">Mapping: 441720</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/FOLKADJU/">FOLKADJU</a></code></td>
+                <td>Description of Adjusted Folk Class of sediment by visual estimation and classification to a term from the Geo-Seas Adjusted Folk Class Vocabulary (SDN:GS3::) based on Flemming (2000)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458536/">Mapping: 458536</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DSALMT01/">DSALMT01</a></code></td>
+                <td>Description of analytical method</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2086500/">Mapping: 2086500</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/COLSEDIM/">COLSEDIM</a></code></td>
+                <td>Description of colour of sediment by visual estimation and classification to a term from the Geo-Seas Sediment Colour Vocabulary (SDN:GS4::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458540/">Mapping: 458540</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DEPENVIR/">DEPENVIR</a></code></td>
+                <td>Description of depositional environment type of sediment by classification to a term from CGI Event Environment Vocabulary (urn:cgi:classifier:CGI:EventEnvironment)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458568/">Mapping: 458568</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/KURTVIES/">KURTVIES</a></code></td>
+                <td>Description of grain-size kurtosis of sediment by classification to a term from the Geo-Seas Particle Size Kurtosos Vocabulary (SDN:GS6::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458564/">Mapping: 458564</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SKWNVIES/">SKWNVIES</a></code></td>
+                <td>Description of grain-size skewness of sediment by classification to a term from the Geo-Seas Particle Size Skewness Vocabulary (SDN:GS5::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458560/">Mapping: 458560</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SRTCVIES/">SRTCVIES</a></code></td>
+                <td>Description of grain-size sorting of sediment by visual estimation and classification to a term from the CGI Particle Sorting Vocabulary (urn:classifier:CGI:ParticleSorting)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458556/">Mapping: 458556</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HELCHUB1/">HELCHUB1</a></code></td>
+                <td>Description of habitat by classification to a term from the HELCOM &#x27;HUB&#x27; Underwater Biotope and Habitat Classification System (SDN:M23::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1694279/">Mapping: 1694279</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/UKMH0405/">UKMH0405</a></code></td>
+                <td>Description of habitat by classification to a term from the JNCC&#x27;s Marine Habitat Classification for Britain and Ireland Version 04.05 (SDN:M20::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1527131/">Mapping: 1527131</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/UKMH1503/">UKMH1503</a></code></td>
+                <td>Description of habitat by classification to a term from the JNCC&#x27;s Marine Habitat Classification for Britain and Ireland Version 15.03 (SDN:M21::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1528734/">Mapping: 1528734</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/UKMH9706/">UKMH9706</a></code></td>
+                <td>Description of habitat by classification to a term from the JNCC&#x27;s Marine Habitat Classification for Britain and Ireland Version 97.06 (SDN:M24::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1597624/">Mapping: 1597624</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MSPDHAB1/">MSPDHAB1</a></code></td>
+                <td>Description of habitat by classification to a term from the Marine Strategy Framework Directive broad habitat types (Commission Decision (EU)2017/848)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1614270/">Mapping: 1614270</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/OSPARTD1/">OSPARTD1</a></code></td>
+                <td>Description of habitat by classification to a term from the OSPAR Commission&#x27;s List of Threatened and/or Declining Species and Habitats (SDN:M22::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1694275/">Mapping: 1694275</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ROCKYCAT/">ROCKYCAT</a></code></td>
+                <td>Description of lithology of rock by visual estimation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1365549/">Mapping: 1365549</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SEDTYCAT/">SEDTYCAT</a></code></td>
+                <td>Description of lithology of sediment by visual estimation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529576/">Mapping: 529576</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SIMPLITH/">SIMPLITH</a></code></td>
+                <td>Description of lithology of sediment by visual estimation and classification to a term from CGI Simple Lithology Vocabulary (urn:cgi:classifier:CGI:SimpleLithology)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458532/">Mapping: 458532</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/P27TERMX/">P27TERMX</a></code></td>
+                <td>Description of MOTHY pollution simulation spillet location by classification to a term from the NVS P27 controlled vocabulary (SDN:P27::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469611/">Mapping: 469611</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/P28TERMX/">P28TERMX</a></code></td>
+                <td>Description of operational status of pollution cleanup site by classification to a term from the NVS P28 controlled vocabulary (SDN:P28::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469643/">Mapping: 469643</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/C40TERMX/">C40TERMX</a></code></td>
+                <td>Description of pollution report accuracy by classification to a term from the NVS C40 controlled vocabulary (SDN:C40::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469627/">Mapping: 469627</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/C41TERMX/">C41TERMX</a></code></td>
+                <td>Description of pollution source by classification to a term from the NVS C41 controlled vocabulary (SDN:C41::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469631/">Mapping: 469631</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DSSPXTMT/">DSSPXTMT</a></code></td>
+                <td>Description of sample extraction method</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797152/">Mapping: 1797152</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DSSPPRMT/">DSSPPRMT</a></code></td>
+                <td>Description of sample preservation method</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797144/">Mapping: 1797144</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DSSPMT01/">DSSPMT01</a></code></td>
+                <td>Description of sampling method</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797136/">Mapping: 1797136</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DEPLVCAT/">DEPLVCAT</a></code></td>
+                <td>Description of sampling vertical location in the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1587684/">Mapping: 1587684</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SSSTRATF/">SSSTRATF</a></code></td>
+                <td>Description of sediment bedding and lamination of sediment by visual estimation and classification to a term from CGI FabricType Vocabulary (urn:cgi:classifier:CGI:FabricType)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458576/">Mapping: 458576</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SSBIOTUR/">SSBIOTUR</a></code></td>
+                <td>Description of sediment bioturbation of sediment by visual estimation and classification to a term from CGI FabricType Vocabulary (urn:cgi:classifier:CGI:FabricType</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/458572/">Mapping: 458572</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DSPSSP01/">DSPSSP01</a></code></td>
+                <td>Description of sub-sampling protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797160/">Mapping: 1797160</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/BDDESC01/">BDDESC01</a></code></td>
+                <td>Description of the bed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1429218/">Mapping: 1429218</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/LSTAGE01/">LSTAGE01</a></code></td>
+                <td>Development stage of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492012/">Mapping: 492012</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SAGEGSAX/">SAGEGSAX</a></code></td>
+                <td>Global standard stratigraphic age of the sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1428136/">Mapping: 1428136</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/VISHOR04/">VISHOR04</a></code></td>
+                <td>Horizontal visibility (ESAS code) in the atmosphere by visual estimation and conversion to ESAS code using the visibility table</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1744962/">Mapping: 1744962</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SNANID01/">SNANID01</a></code></td>
+                <td>Identifier (LSID) of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492004/">Mapping: 492004</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDANSIS1/">IDANSIS1</a></code></td>
+                <td>Identifier of analysis</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1743448/">Mapping: 1743448</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDBIRE01/">IDBIRE01</a></code></td>
+                <td>Identifier of biological replicate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1849047/">Mapping: 1849047</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDGLPH01/">IDGLPH01</a></code></td>
+                <td>Identifier of glider phase by classification to a term from the Everyone&#x27;s Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1694417/">Mapping: 1694417</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDSMST01/">IDSMST01</a></code></td>
+                <td>Identifier of sampling station</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1855378/">Mapping: 1855378</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SPIDXX01/">SPIDXX01</a></code></td>
+                <td>Identifier of single particle</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1711488/">Mapping: 1711488</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDSPRE01/">IDSPRE01</a></code></td>
+                <td>Identifier of spatial replicate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1849035/">Mapping: 1849035</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDTCRE01/">IDTCRE01</a></code></td>
+                <td>Identifier of technical replicate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1849039/">Mapping: 1849039</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IDTMRE01/">IDTMRE01</a></code></td>
+                <td>Identifier of temporal replicate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1849043/">Mapping: 1849043</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DBBCBE02/">DBBCBE02</a></code></td>
+                <td>Likelihood category of death from fishing by-catch of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585838/">Mapping: 1585838</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DBNCBE01/">DBNCBE01</a></code></td>
+                <td>Likelihood category of death from natural causes of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585842/">Mapping: 1585842</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DBPDBE04/">DBPDBE04</a></code></td>
+                <td>Likelihood category of death from predation of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585846/">Mapping: 1585846</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DBSSBE03/">DBSSBE03</a></code></td>
+                <td>Likelihood category of death from ship strike of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585850/">Mapping: 1585850</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MSPGLGP1/">MSPGLGP1</a></code></td>
+                <td>Location (geographic coordinates) of geomorphological feature by classification to a term from Nanson et al. (2023)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1749468/">Mapping: 1749468</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MSPGLHA1/">MSPGLHA1</a></code></td>
+                <td>Location (geographic coordinates) of human activity by classification to a term from the EMODnet Human Activities vocabulary (SDN:HA2::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1614260/">Mapping: 1614260</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GLOCCHSG/">GLOCCHSG</a></code></td>
+                <td>Location (geographic coordinates) of spawning grounds of Clupea harengus (ITIS: 161722: WoRMS 126417)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1755308/">Mapping: 1755308</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MAGNMX01/">MAGNMX01</a></code></td>
+                <td>Magnetic flux (x component) relative to instrument frame {MX} by triaxial fluxgate compass and normalisation and correction for pitch and roll</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1863238/">Mapping: 1863238</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MAGNMY01/">MAGNMY01</a></code></td>
+                <td>Magnetic flux (y component) relative to instrument frame {MY} by triaxial fluxgate compass and normalisation and correction for pitch and roll</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1863250/">Mapping: 1863250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/OBSMOR01/">OBSMOR01</a></code></td>
+                <td>Morphology of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2086720/">Mapping: 2086720</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NMANINST/">NMANINST</a></code></td>
+                <td>Name of analytical instrument</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2086536/">Mapping: 2086536</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NMSPINST/">NMSPINST</a></code></td>
+                <td>Name of sampling instrument</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797176/">Mapping: 1797176</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NMSPPF01/">NMSPPF01</a></code></td>
+                <td>Name of sampling platform</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797168/">Mapping: 1797168</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NUSTBEXX/">NUSTBEXX</a></code></td>
+                <td>Nutritional status category of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585854/">Mapping: 1585854</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITPOLS/">MLITPOLS</a></code></td>
+                <td>Polymer type of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393438/">Mapping: 1393438</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITPOLW/">MLITPOLW</a></code></td>
+                <td>Polymer type of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393442/">Mapping: 1393442</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PRESABS2/">PRESABS2</a></code></td>
+                <td>Presence or absence of biological entity specified elsewhere by using P or N binary classification</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534660/">Mapping: 1534660</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/Z510MPCR/">Z510MPCR</a></code></td>
+                <td>Presence or absence of Bivalvia (ITIS: 79118: WoRMS 105) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/466224/">Mapping: 466224</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07155/">PAB07155</a></code></td>
+                <td>Presence or absence of Cerastoderma edule (ITIS: 80901: WoRMS 138998) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529584/">Mapping: 529584</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07154/">PAB07154</a></code></td>
+                <td>Presence or absence of Crassostrea gigas (ITIS: 79868: WoRMS 140656) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529600/">Mapping: 529600</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07150/">PAB07150</a></code></td>
+                <td>Presence or absence of Ensis directus (ITIS: 81022: WoRMS 140732) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529588/">Mapping: 529588</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07152/">PAB07152</a></code></td>
+                <td>Presence or absence of Macoma balthica (ITIS: 567846: WoRMS 141579) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529596/">Mapping: 529596</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07151/">PAB07151</a></code></td>
+                <td>Presence or absence of Mya arenaria (ITIS: 81692: WoRMS 140430) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529592/">Mapping: 529592</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PAB07153/">PAB07153</a></code></td>
+                <td>Presence or absence of Mytilus edulis (ITIS: 79454: WoRMS 140480) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529580/">Mapping: 529580</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PABSSA25/">PABSSA25</a></code></td>
+                <td>Presence or absence of Salmonella (ITIS: 302: WoRMS 571268) in 25g dry weight of sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585278/">Mapping: 1585278</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PABSSA50/">PABSSA50</a></code></td>
+                <td>Presence or absence of Salmonella (ITIS: 302: WoRMS 571268) in 50g dry weight of sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585282/">Mapping: 1585282</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PASR1790/">PASR1790</a></code></td>
+                <td>Presence or absence of startle response following stimulus of Dicentrarchus labrax (ITIS: 170317: WoRMS 126975)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/464548/">Mapping: 464548</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NMCLFL02/">NMCLFL02</a></code></td>
+                <td>Registered name of flow cytometry cluster by classification to a term from the NVS SeaDataCloud Flow Cytometry Standardised Cluster Names Vocabulary (SDN:F02::)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1437602/">Mapping: 1437602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/COVCATUV/">COVCATUV</a></code></td>
+                <td>Relative cover category of Ulva (ITIS: 6559: WoRMS 144296) [Subgroup: stranding] on the Earth by visual estimation of target taxon dominance (100%, &gt;30%, &lt;30%)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746224/">Mapping: 1746224</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SAMPID01/">SAMPID01</a></code></td>
+                <td>Sample identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489848/">Mapping: 489848</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/BOTTFLAG/">BOTTFLAG</a></code></td>
+                <td>Sampling process quality flag (BODC C22)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/461080/">Mapping: 461080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SAMPPROT/">SAMPPROT</a></code></td>
+                <td>Sampling protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/529016/">Mapping: 529016</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SQGLPH01/">SQGLPH01</a></code></td>
+                <td>Sequence number of glider phase by classification to a term from the Everyone&#x27;s Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1694421/">Mapping: 1694421</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SERNUMZZ/">SERNUMZZ</a></code></td>
+                <td>Serial number of instrument</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1592846/">Mapping: 1592846</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ENTSEX01/">ENTSEX01</a></code></td>
+                <td>Sex of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492008/">Mapping: 492008</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITSHPS/">MLITSHPS</a></code></td>
+                <td>Shape class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393446/">Mapping: 1393446</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITSHPW/">MLITSHPW</a></code></td>
+                <td>Shape class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393450/">Mapping: 1393450</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/OBSSIZ01/">OBSSIZ01</a></code></td>
+                <td>Size category of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1856748/">Mapping: 1856748</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SZCLBIO1/">SZCLBIO1</a></code></td>
+                <td>Size class of analysed biological entities</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1797906/">Mapping: 1797906</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITSIZS/">MLITSIZS</a></code></td>
+                <td>Size class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393454/">Mapping: 1393454</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITSIZW/">MLITSIZW</a></code></td>
+                <td>Size class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393458/">Mapping: 1393458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DECSBEXX/">DECSBEXX</a></code></td>
+                <td>Specimen decomposition stage code of biological entity specified elsewhere by classification according to Rowles et al (2001)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1585804/">Mapping: 1585804</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SCBIEN01/">SCBIEN01</a></code></td>
+                <td>Subcomponent of biological entity specified elsewhere {Subcomponent}</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2089602/">Mapping: 2089602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SSAMID01/">SSAMID01</a></code></td>
+                <td>Subsample identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489868/">Mapping: 489868</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SCNAME01/">SCNAME01</a></code></td>
+                <td>Taxon of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492000/">Mapping: 492000</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITROPS/">MLITROPS</a></code></td>
+                <td>Transparency class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626443/">Mapping: 1626443</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITROPW/">MLITROPW</a></code></td>
+                <td>Transparency class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626447/">Mapping: 1626447</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CTROPH01/">CTROPH01</a></code></td>
+                <td>Trophic status of biological entity specified elsewhere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1581172/">Mapping: 1581172</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITTYPS/">MLITTYPS</a></code></td>
+                <td>Type class of micro-litter particles in the sediment by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393462/">Mapping: 1393462</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/MLITTYPW/">MLITTYPW</a></code></td>
+                <td>Type class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393466/">Mapping: 1393466</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/TCSPPF01/">TCSPPF01</a></code></td>
+                <td>Type class of sampling platform</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1859960/">Mapping: 1859960</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						MVB Movebank Attribute Dictionary - (152)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000001/">MVB000001</a></code></td>
+                <td>acceleration axes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742071/">Mapping: 1742071</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000010/">MVB000010</a></code></td>
+                <td>acknowledgements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742074/">Mapping: 1742074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000011/">MVB000011</a></code></td>
+                <td>algorithm marked outlier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742078/">Mapping: 1742078</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000337/">MVB000337</a></code></td>
+                <td>alt index ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759538/">Mapping: 1759538</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000244/">MVB000244</a></code></td>
+                <td>alt project ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742075/">Mapping: 1742075</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000012/">MVB000012</a></code></td>
+                <td>animal comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742190/">Mapping: 1742190</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000013/">MVB000013</a></code></td>
+                <td>animal death comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742042/">Mapping: 1742042</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000340/">MVB000340</a></code></td>
+                <td>animal group ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759489/">Mapping: 1759489</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000016/">MVB000016</a></code></td>
+                <td>animal ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742083/">Mapping: 1742083</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000018/">MVB000018</a></code></td>
+                <td>animal life stage</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742082/">Mapping: 1742082</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000341/">MVB000341</a></code></td>
+                <td>animal marker ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759539/">Mapping: 1759539</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000342/">MVB000342</a></code></td>
+                <td>animal mates</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759540/">Mapping: 1759540</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000020/">MVB000020</a></code></td>
+                <td>animal nickname</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742046/">Mapping: 1742046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000346/">MVB000346</a></code></td>
+                <td>animal offspring</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759502/">Mapping: 1759502</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000347/">MVB000347</a></code></td>
+                <td>animal parents</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759504/">Mapping: 1759504</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000021/">MVB000021</a></code></td>
+                <td>animal reproductive condition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742089/">Mapping: 1742089</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000022/">MVB000022</a></code></td>
+                <td>animal ring ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742044/">Mapping: 1742044</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000348/">MVB000348</a></code></td>
+                <td>animal siblings</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759541/">Mapping: 1759541</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000025/">MVB000025</a></code></td>
+                <td>animal taxon detail</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742196/">Mapping: 1742196</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000031/">MVB000031</a></code></td>
+                <td>Argos IQ</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759482/">Mapping: 1759482</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000034/">MVB000034</a></code></td>
+                <td>Argos LC</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759483/">Mapping: 1759483</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000042/">MVB000042</a></code></td>
+                <td>Argos sat ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742238/">Mapping: 1742238</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000045/">MVB000045</a></code></td>
+                <td>Argos sensor 1</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742241/">Mapping: 1742241</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000046/">MVB000046</a></code></td>
+                <td>Argos sensor 2</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742242/">Mapping: 1742242</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000047/">MVB000047</a></code></td>
+                <td>Argos sensor 3</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742048/">Mapping: 1742048</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000048/">MVB000048</a></code></td>
+                <td>Argos sensor 4</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742243/">Mapping: 1742243</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000050/">MVB000050</a></code></td>
+                <td>Argos valid location algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759496/">Mapping: 1759496</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000051/">MVB000051</a></code></td>
+                <td>Argos valid location manual</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759486/">Mapping: 1759486</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000395/">MVB000395</a></code></td>
+                <td>attachment body part</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759509/">Mapping: 1759509</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000396/">MVB000396</a></code></td>
+                <td>attachment comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759550/">Mapping: 1759550</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000057/">MVB000057</a></code></td>
+                <td>BAS confidence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742101/">Mapping: 1742101</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000066/">MVB000066</a></code></td>
+                <td>behavior according to</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742173/">Mapping: 1742173</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000067/">MVB000067</a></code></td>
+                <td>behavioural classification</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742108/">Mapping: 1742108</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000397/">MVB000397</a></code></td>
+                <td>capture method</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759551/">Mapping: 1759551</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000068/">MVB000068</a></code></td>
+                <td>citation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742205/">Mapping: 1742205</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000069/">MVB000069</a></code></td>
+                <td>comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742107/">Mapping: 1742107</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000072/">MVB000072</a></code></td>
+                <td>contact person</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742112/">Mapping: 1742112</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000214/">MVB000214</a></code></td>
+                <td>data decoding software</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742113/">Mapping: 1742113</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000073/">MVB000073</a></code></td>
+                <td>data processing software</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742178/">Mapping: 1742178</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000353/">MVB000353</a></code></td>
+                <td>DBA comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759507/">Mapping: 1759507</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000076/">MVB000076</a></code></td>
+                <td>deploy off person</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742176/">Mapping: 1742176</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000355/">MVB000355</a></code></td>
+                <td>deploy off sampling</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759545/">Mapping: 1759545</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000080/">MVB000080</a></code></td>
+                <td>deploy on person</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742207/">Mapping: 1742207</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000357/">MVB000357</a></code></td>
+                <td>deploy on sampling</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759547/">Mapping: 1759547</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000082/">MVB000082</a></code></td>
+                <td>deployment comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742118/">Mapping: 1742118</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000083/">MVB000083</a></code></td>
+                <td>deployment end comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742119/">Mapping: 1742119</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000085/">MVB000085</a></code></td>
+                <td>deployment ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742123/">Mapping: 1742123</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000398/">MVB000398</a></code></td>
+                <td>deployment image</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759549/">Mapping: 1759549</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000086/">MVB000086</a></code></td>
+                <td>duty cycle</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742121/">Mapping: 1742121</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000087/">MVB000087</a></code></td>
+                <td>eobs acceleration axes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742052/">Mapping: 1742052</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000095/">MVB000095</a></code></td>
+                <td>eobs key bin checksum</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742132/">Mapping: 1742132</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000358/">MVB000358</a></code></td>
+                <td>event group ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759548/">Mapping: 1759548</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000103/">MVB000103</a></code></td>
+                <td>event ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742220/">Mapping: 1742220</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000106/">MVB000106</a></code></td>
+                <td>geolocator calibration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742137/">Mapping: 1742137</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000107/">MVB000107</a></code></td>
+                <td>geolocator fix type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742138/">Mapping: 1742138</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000215/">MVB000215</a></code></td>
+                <td>geolocator rise</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742142/">Mapping: 1742142</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000109/">MVB000109</a></code></td>
+                <td>geolocator sensor comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742140/">Mapping: 1742140</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000359/">MVB000359</a></code></td>
+                <td>georeference protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759553/">Mapping: 1759553</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000301/">MVB000301</a></code></td>
+                <td>GMatrix alert</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742236/">Mapping: 1742236</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000302/">MVB000302</a></code></td>
+                <td>GMatrix alert message</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742194/">Mapping: 1742194</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000303/">MVB000303</a></code></td>
+                <td>GMatrix device type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742081/">Mapping: 1742081</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000305/">MVB000305</a></code></td>
+                <td>GMatrix firmware version</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742235/">Mapping: 1742235</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000310/">MVB000310</a></code></td>
+                <td>GMatrix hardware version</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742079/">Mapping: 1742079</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000315/">MVB000315</a></code></td>
+                <td>GMatrix mode</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759487/">Mapping: 1759487</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000317/">MVB000317</a></code></td>
+                <td>GMatrix packet type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742191/">Mapping: 1742191</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000117/">MVB000117</a></code></td>
+                <td>GPS fix type raw</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742249/">Mapping: 1742249</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000285/">MVB000285</a></code></td>
+                <td>GPS twilight</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742239/">Mapping: 1742239</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000123/">MVB000123</a></code></td>
+                <td>grants used</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742057/">Mapping: 1742057</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000125/">MVB000125</a></code></td>
+                <td>GSM MCC MNC</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742253/">Mapping: 1742253</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000401/">MVB000401</a></code></td>
+                <td>Gundi URN</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759544/">Mapping: 1759544</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000252/">MVB000252</a></code></td>
+                <td>gyroscope axes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742155/">Mapping: 1742155</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000127/">MVB000127</a></code></td>
+                <td>habitat</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742156/">Mapping: 1742156</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000128/">MVB000128</a></code></td>
+                <td>habitat according to</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742254/">Mapping: 1742254</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000254/">MVB000254</a></code></td>
+                <td>I am collaborator</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742161/">Mapping: 1742161</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000217/">MVB000217</a></code></td>
+                <td>I am owner</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742257/">Mapping: 1742257</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000218/">MVB000218</a></code></td>
+                <td>I can see data</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742037/">Mapping: 1742037</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000255/">MVB000255</a></code></td>
+                <td>I have download access</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742281/">Mapping: 1742281</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000133/">MVB000133</a></code></td>
+                <td>import marked outlier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742038/">Mapping: 1742038</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000134/">MVB000134</a></code></td>
+                <td>individual local identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742258/">Mapping: 1742258</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000289/">MVB000289</a></code></td>
+                <td>is location sensor</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742169/">Mapping: 1742169</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000290/">MVB000290</a></code></td>
+                <td>is test</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742092/">Mapping: 1742092</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000138/">MVB000138</a></code></td>
+                <td>license terms</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742230/">Mapping: 1742230</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000366/">MVB000366</a></code></td>
+                <td>locality</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759515/">Mapping: 1759515</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000367/">MVB000367</a></code></td>
+                <td>locality according to</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759517/">Mapping: 1759517</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000141/">MVB000141</a></code></td>
+                <td>location accuracy comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742229/">Mapping: 1742229</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000291/">MVB000291</a></code></td>
+                <td>Lotek fix status</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742197/">Mapping: 1742197</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000219/">MVB000219</a></code></td>
+                <td>magnetic field axes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742162/">Mapping: 1742162</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000154/">MVB000154</a></code></td>
+                <td>manipulation comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742256/">Mapping: 1742256</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000371/">MVB000371</a></code></td>
+                <td>manipulation status</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759529/">Mapping: 1759529</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000156/">MVB000156</a></code></td>
+                <td>manually marked outlier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742158/">Mapping: 1742158</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000157/">MVB000157</a></code></td>
+                <td>manually marked valid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742227/">Mapping: 1742227</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000160/">MVB000160</a></code></td>
+                <td>migration stage</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742226/">Mapping: 1742226</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000162/">MVB000162</a></code></td>
+                <td>modelled</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742255/">Mapping: 1742255</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000261/">MVB000261</a></code></td>
+                <td>mortality status</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742187/">Mapping: 1742187</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000159/">MVB000159</a></code></td>
+                <td>Mw show in KML</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742224/">Mapping: 1742224</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000372/">MVB000372</a></code></td>
+                <td>observer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759524/">Mapping: 1759524</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000374/">MVB000374</a></code></td>
+                <td>outlier comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759523/">Mapping: 1759523</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000164/">MVB000164</a></code></td>
+                <td>principal investigator</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742250/">Mapping: 1742250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000234/">MVB000234</a></code></td>
+                <td>principal investigator address</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742222/">Mapping: 1742222</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000235/">MVB000235</a></code></td>
+                <td>principal investigator email</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742055/">Mapping: 1742055</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000236/">MVB000236</a></code></td>
+                <td>principal investigator name</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742144/">Mapping: 1742144</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000165/">MVB000165</a></code></td>
+                <td>proofed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742248/">Mapping: 1742248</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000403/">MVB000403</a></code></td>
+                <td>prox ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759493/">Mapping: 1759493</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000292/">MVB000292</a></code></td>
+                <td>receiver deployment ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742168/">Mapping: 1742168</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000293/">MVB000293</a></code></td>
+                <td>receiver detector ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742237/">Mapping: 1742237</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000265/">MVB000265</a></code></td>
+                <td>receiver ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742186/">Mapping: 1742186</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000318/">MVB000318</a></code></td>
+                <td>Savannah alarm type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742234/">Mapping: 1742234</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000406/">MVB000406</a></code></td>
+                <td>sensor type ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759543/">Mapping: 1759543</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000268/">MVB000268</a></code></td>
+                <td>sensor type IDs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742184/">Mapping: 1742184</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000407/">MVB000407</a></code></td>
+                <td>sequence number burst</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759503/">Mapping: 1759503</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000322/">MVB000322</a></code></td>
+                <td>Sigfox computed location source</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759533/">Mapping: 1759533</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000323/">MVB000323</a></code></td>
+                <td>Sigfox computed location status</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759484/">Mapping: 1759484</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000324/">MVB000324</a></code></td>
+                <td>Sigfox country</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742040/">Mapping: 1742040</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000325/">MVB000325</a></code></td>
+                <td>Sigfox device type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742189/">Mapping: 1742189</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000326/">MVB000326</a></code></td>
+                <td>Sigfox duplicates</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742188/">Mapping: 1742188</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000327/">MVB000327</a></code></td>
+                <td>Sigfox link quality</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759555/">Mapping: 1759555</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000329/">MVB000329</a></code></td>
+                <td>Sigfox operator</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742072/">Mapping: 1742072</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000377/">MVB000377</a></code></td>
+                <td>Sigfox payload</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759530/">Mapping: 1759530</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000332/">MVB000332</a></code></td>
+                <td>Sigfox tx interval text</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742070/">Mapping: 1742070</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000172/">MVB000172</a></code></td>
+                <td>study ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742214/">Mapping: 1742214</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000173/">MVB000173</a></code></td>
+                <td>study name</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742134/">Mapping: 1742134</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000175/">MVB000175</a></code></td>
+                <td>study site</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742136/">Mapping: 1742136</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000176/">MVB000176</a></code></td>
+                <td>study summary</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742212/">Mapping: 1742212</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000238/">MVB000238</a></code></td>
+                <td>suspend license terms</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742213/">Mapping: 1742213</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000408/">MVB000408</a></code></td>
+                <td>tag calibration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759505/">Mapping: 1759505</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000179/">MVB000179</a></code></td>
+                <td>tag comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742129/">Mapping: 1742129</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000180/">MVB000180</a></code></td>
+                <td>tag failure comments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742128/">Mapping: 1742128</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000380/">MVB000380</a></code></td>
+                <td>tag firmware</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759532/">Mapping: 1759532</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000181/">MVB000181</a></code></td>
+                <td>tag ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742127/">Mapping: 1742127</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000182/">MVB000182</a></code></td>
+                <td>tag local identifier</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742247/">Mapping: 1742247</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000183/">MVB000183</a></code></td>
+                <td>tag manufacturer name</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742126/">Mapping: 1742126</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000185/">MVB000185</a></code></td>
+                <td>tag model</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742053/">Mapping: 1742053</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000186/">MVB000186</a></code></td>
+                <td>tag processing type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742179/">Mapping: 1742179</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000187/">MVB000187</a></code></td>
+                <td>tag production date</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742209/">Mapping: 1742209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000189/">MVB000189</a></code></td>
+                <td>tag serial no</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742051/">Mapping: 1742051</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000411/">MVB000411</a></code></td>
+                <td>tag settings</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759499/">Mapping: 1759499</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000297/">MVB000297</a></code></td>
+                <td>telemetry run ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742088/">Mapping: 1742088</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000239/">MVB000239</a></code></td>
+                <td>there are data which I cannot see</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742175/">Mapping: 1742175</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000381/">MVB000381</a></code></td>
+                <td>TinyFox last error</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759531/">Mapping: 1759531</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000382/">MVB000382</a></code></td>
+                <td>TinyFox max movement index</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759527/">Mapping: 1759527</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000388/">MVB000388</a></code></td>
+                <td>track segment ID</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759520/">Mapping: 1759520</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000276/">MVB000276</a></code></td>
+                <td>transmission protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742206/">Mapping: 1742206</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000277/">MVB000277</a></code></td>
+                <td>tsn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742062/">Mapping: 1742062</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000113/">MVB000113</a></code></td>
+                <td>twilight</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742203/">Mapping: 1742203</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000242/">MVB000242</a></code></td>
+                <td>twilight excluded</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742105/">Mapping: 1742105</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000243/">MVB000243</a></code></td>
+                <td>twilight inserted</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742171/">Mapping: 1742171</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000412/">MVB000412</a></code></td>
+                <td>Vectronics activity mode</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759537/">Mapping: 1759537</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000209/">MVB000209</a></code></td>
+                <td>visible</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742050/">Mapping: 1742050</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000299/">MVB000299</a></code></td>
+                <td>wet</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742087/">Mapping: 1742087</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000416/">MVB000416</a></code></td>
+                <td>WildFi last error</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759497/">Mapping: 1759497</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000418/">MVB000418</a></code></td>
+                <td>WildFi prox id burst</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759556/">Mapping: 1759556</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/MVB/current/">MVB</a>:<a href="/collection/MVB/current/MVB000420/">MVB000420</a></code></td>
+                <td>WildFi record type</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759494/">Mapping: 1759494</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P06/current/XXXX/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Nenad Domijan"
+  ],
+  "contributor": [
+    "Croatian Hydrographic Institute"
+  ],
+  "creator": [
+    "Croatian Hydrographic Institute"
+  ],
+  "description": [
+    "Goal of project is to supply any potential user with the information about tidal predictions for any location along the Croatian coast of the Adriatic Sea. To provide the real-time information about the measured sea levels at one tide gauge station (port of town of Split), and the scientific analyses of measured data.  At the moment hourly values of data measured during last 15 years period were digitised and stored in database. Older historical data have been stored on original analog sheets. Only minima and maxima values of daily sea level were published in regular annual publication of Croatian Hydrographic Institute. There are plans to digitise all existing data."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "sea surface height"
+  ],
+  "identifier": [
+    "44002001"
+  ],
+  "instrument": [
+    "Sea level recorders"
+  ],
+  "keywords": [
+    "Sea level"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-12-29"
+  ],
+  "potential_topics": [
+    "tide",
+    "level",
+    "measured",
+    "data",
+    "sea",
+    "coast",
+    "information",
+    "stored"
+  ],
+  "publication_year": [
+    "the beginning of 1951"
+  ],
+  "publisher": [
+    "Croatian Hydrographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1078/"
+  ],
+  "spatial_coverage": [
+    "the Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "Fom the beginning of 1951 up to now",
+    "the beginning of 1951"
+  ],
+  "title": [
+    "Sea level data at Eastern coast of the Adriatic Sea"
+  ],
+  "version": [
+    null
+  ]
+}

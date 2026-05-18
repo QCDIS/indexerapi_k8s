@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "creator": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "description": [
+    "Contains data from approx 1981 and until today."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "oxygen",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "17001037"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Silicate concentration parameters in the water column; Phaeopigment concentrations in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-03"
+  ],
+  "potential_topics": [
+    "water",
+    "nitrate",
+    "approx",
+    "oxygen",
+    "phosphate",
+    "column",
+    "chlorophyll",
+    "data",
+    "contains",
+    "concentration"
+  ],
+  "publication_year": [
+    "1975",
+    "the summer once a year"
+  ],
+  "publisher": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1521/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1975",
+    "From 1975, ongoing. Sampling-frequency: Cruise in the summer once a year.",
+    "the summer once a year"
+  ],
+  "title": [
+    "Nutrients-, oxygen- and chlorophyll -data in the Norwegian Sea, 1981-"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The distance below the Spanish national levelling datum (Nivel Medio del Mar en Alicante - NNMA: the Mean Sea Level at Alicante averaged over an unspecified long period)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::MBANAMSL"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "mean",
+    "long",
+    "distance",
+    "datum",
+    "national",
+    "unspecified",
+    "sea",
+    "averaged",
+    "mar",
+    "level"
+  ],
+  "publication_year": [
+    "2024-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MBANAMSL"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MBANAMSL/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Bathymetric depth of seafloor relative to Alicante Mean Sea Level datum {sea-floor depth} in the water body"
+  ],
+  "version": [
+    "2"
+  ]
+}

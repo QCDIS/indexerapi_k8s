@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time. \"Content\" indicates a quantity per unit area. \"Wet deposition\" means deposition by precipitation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV7N63"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-11"
+  ],
+  "potential_topics": [
+    "unit",
+    "respect",
+    "derivative",
+    "quantity",
+    "per",
+    "deposition",
+    "indicates"
+  ],
+  "publication_year": [
+    "2007-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N63"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N63/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_alpha_hexachlorocyclohexane_due_to_wet_deposition"
+  ],
+  "version": [
+    "1"
+  ]
+}

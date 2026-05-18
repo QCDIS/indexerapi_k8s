@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The largest peak to trough height determined by zero crossing analysis of the demeaned wave elevation recording burst"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GZMXZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-18T09:09:21"
+  ],
+  "potential_topics": [
+    "burst",
+    "wave",
+    "peak",
+    "trough",
+    "elevation",
+    "zero",
+    "determined",
+    "demeaned",
+    "recording",
+    "largest",
+    "height",
+    "crossing",
+    "analysis"
+  ],
+  "publication_year": [
+    "2018-07-18T09:09:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GZMXZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GZMXZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Zero-crossing wave height maximum of waves {Hmax} on the water body"
+  ],
+  "version": [
+    "2"
+  ]
+}

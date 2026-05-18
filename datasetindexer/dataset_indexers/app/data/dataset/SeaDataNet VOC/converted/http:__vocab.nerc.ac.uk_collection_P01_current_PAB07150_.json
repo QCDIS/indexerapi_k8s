@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statement of whether the specified taxon is present (boolean true) or absent (boolean false) in a sample based on detection of taxon DNA by PCR"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PAB07150"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-06-27T16:01:02"
+  ],
+  "potential_topics": [
+    "whether",
+    "statement",
+    "based",
+    "taxon",
+    "sample",
+    "detection",
+    "present",
+    "specified",
+    "absent"
+  ],
+  "publication_year": [
+    "2025-06-27T16:01:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PAB07150"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PAB07150/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Presence or absence of Ensis directus (ITIS: 81022: WoRMS 140732) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction"
+  ],
+  "version": [
+    "4"
+  ]
+}

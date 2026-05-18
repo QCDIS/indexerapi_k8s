@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Seafloor pressure measurement minus colacated atmospheric pressure converted to seawater depth"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PPSBAC01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "seawater",
+    "depth",
+    "seafloor",
+    "converted",
+    "atmospheric",
+    "minus",
+    "pressure",
+    "measurement"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PPSBAC01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PPSBAC01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth below surface of the water body by fixed in-situ pressure sensor and subtraction of measured atmospheric pressure and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The proportion by which wave spreading reduces the root-mean-square amplitude of that part of the wave velocity which is in-line with the mean wave direction"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GSPFVA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "mean",
+    "velocity",
+    "wave",
+    "part",
+    "spreading",
+    "direction",
+    "reduces",
+    "proportion",
+    "amplitude"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GSPFVA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GSPFVA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spreading factor of waves on the water body by waverider"
+  ],
+  "version": [
+    "1"
+  ]
+}

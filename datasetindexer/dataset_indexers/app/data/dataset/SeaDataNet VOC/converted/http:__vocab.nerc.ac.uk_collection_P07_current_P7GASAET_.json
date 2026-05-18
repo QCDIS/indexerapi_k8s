@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Amount\" means mass per unit area. Zero change in land ice amount is an arbitrary level. \"Land ice\" means glaciers, ice-caps and ice-sheets resting on bedrock and also includes ice-shelves."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::P7GASAET"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-03-08T15:22:4"
+  ],
+  "potential_topics": [
+    "also",
+    "unit",
+    "includes",
+    "ice",
+    "land",
+    "amount",
+    "mass",
+    "change",
+    "per",
+    "arbitrary"
+  ],
+  "publication_year": [
+    "2016-03-08T15:22:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::P7GASAET"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/P7GASAET/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "change_in_land_ice_amount"
+  ],
+  "version": [
+    "1"
+  ]
+}

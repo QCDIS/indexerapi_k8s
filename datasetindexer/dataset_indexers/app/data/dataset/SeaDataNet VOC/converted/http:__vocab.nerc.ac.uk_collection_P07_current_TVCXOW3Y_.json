@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Turbulent mixing length\" is used in models to describe the average distance over which a fluid parcel can travel while retaining properties that allow the parcel to be distinguished from its immediate environment. \"Turbulent mixing\" means chaotic fluctuations of the fluid flow."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::TVCXOW3Y"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-04T14:52:1"
+  ],
+  "potential_topics": [
+    "distance",
+    "fluid",
+    "travel",
+    "describe",
+    "retaining",
+    "mixing",
+    "chaotic",
+    "parcel"
+  ],
+  "publication_year": [
+    "2019-02-04T14:52:1"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::TVCXOW3Y"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/TVCXOW3Y/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "turbulent_mixing_length_of_sea_water"
+  ],
+  "version": [
+    "2"
+  ]
+}

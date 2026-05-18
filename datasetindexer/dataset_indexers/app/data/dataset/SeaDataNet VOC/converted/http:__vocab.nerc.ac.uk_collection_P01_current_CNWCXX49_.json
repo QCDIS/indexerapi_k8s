@@ -1,0 +1,65 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Unavailable"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CNWCXX49"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-22T12:49:16"
+  ],
+  "potential_topics": [
+    "unavailable"
+  ],
+  "publication_year": [
+    "2010-01-22T12:49:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNWCXX49"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNWCXX49/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mass ratio of carbon/nitrogen in biota {Thysanoessa longicaudata (ITIS: 95575: WoRMS 110709) [Stage: adult]} by mass spectrometry"
+  ],
+  "version": [
+    "1"
+  ]
+}

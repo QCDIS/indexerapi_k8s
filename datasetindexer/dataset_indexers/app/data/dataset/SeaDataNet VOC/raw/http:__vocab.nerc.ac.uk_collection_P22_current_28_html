@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Oceanographic geographical features</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P22/current/28/">http://vocab.nerc.ac.uk/collection/P22/current/28/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P22/current/">GEMET - INSPIRE themes, version 1.0</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Physical conditions of oceans (currents, salinity, wave heights, etc.).</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2009-07-30T13:25:19</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P22::28</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P22/current/28/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#topConceptOf">topConceptOf</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/INSPIRE_THEMES/current/">http://vocab.nerc.ac.uk/scheme/INSPIRE_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/Oceanography/">Oceanography</a></code></td>
+                <td>Oceanography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474493/">Mapping: 474493</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						A04 MIDA Coastal Erosion Thesaurus - (3)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/OceanCharacteristics/">OceanCharacteristics</a></code></td>
+                <td>Ocean Characteristics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474482/">Mapping: 474482</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/SeaLevelPosition/">SeaLevelPosition</a></code></td>
+                <td>Sea Level Position</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474483/">Mapping: 474483</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/WavesAndTides/">WavesAndTides</a></code></td>
+                <td>Waves and Tides</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474484/">Mapping: 474484</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P02 SeaDataNet Parameter Discovery Vocabulary - (150)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ASAM/">ASAM</a></code></td>
+                <td>Acoustic backscatter in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172918/">Mapping: 172918</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NOYS/">NOYS</a></code></td>
+                <td>Acoustic noise in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173151/">Mapping: 173151</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ALKY/">ALKY</a></code></td>
+                <td>Alkalinity, acidity and pH of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173164/">Mapping: 173164</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AMON/">AMON</a></code></td>
+                <td>Ammonium and ammonia concentration parameters in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172914/">Mapping: 172914</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ATDP/">ATDP</a></code></td>
+                <td>Atmospheric deposition rates</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173165/">Mapping: 173165</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/UPTH/">UPTH</a></code></td>
+                <td>Bacterial production in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173285/">Mapping: 173285</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/EXUV/">EXUV</a></code></td>
+                <td>Biological detritus in the water column suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173174/">Mapping: 173174</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/BLUM/">BLUM</a></code></td>
+                <td>Bioluminescence parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173280/">Mapping: 173280</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CBSP/">CBSP</a></code></td>
+                <td>Carbon concentrations in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172942/">Mapping: 172942</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CARO/">CARO</a></code></td>
+                <td>Carotenoid and flavenoid pigment concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172938/">Mapping: 172938</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/FR11/">FR11</a></code></td>
+                <td>Chlorofluorocarbon concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172975/">Mapping: 172975</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CPWC/">CPWC</a></code></td>
+                <td>Chlorophyll pigment concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172955/">Mapping: 172955</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MTWC/">MTWC</a></code></td>
+                <td>Colloidal metal concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173014/">Mapping: 173014</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/COCC/">COCC</a></code></td>
+                <td>Colloidal organic carbon concentration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172951/">Mapping: 172951</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ATPX/">ATPX</a></code></td>
+                <td>Concentration of adenylates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172922/">Mapping: 172922</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AAWC/">AAWC</a></code></td>
+                <td>Concentration of alkanamines (amines) in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172908/">Mapping: 172908</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DALK/">DALK</a></code></td>
+                <td>Concentration of alkanes in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173173/">Mapping: 173173</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AQYN/">AQYN</a></code></td>
+                <td>Concentration of alkenes and alkynes in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172917/">Mapping: 172917</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CAKN/">CAKN</a></code></td>
+                <td>Concentration of alkenones and alkenoates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172937/">Mapping: 172937</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TOCH/">TOCH</a></code></td>
+                <td>Concentration of carbohydrates, phenols, alkanols (alcohols), aldehydes and ketones in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173208/">Mapping: 173208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CLXX/">CLXX</a></code></td>
+                <td>Concentration of inorganic halogens in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172948/">Mapping: 172948</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HLWC/">HLWC</a></code></td>
+                <td>Concentration of inorganic halogens in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172990/">Mapping: 172990</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPHT/">SPHT</a></code></td>
+                <td>Concentration of inorganic sulphur species in sediment pore water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173077/">Mapping: 173077</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SXCN/">SXCN</a></code></td>
+                <td>Concentration of inorganic sulphur species in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173251/">Mapping: 173251</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPWC/">SPWC</a></code></td>
+                <td>Concentration of inorganic sulphur species in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173080/">Mapping: 173080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HMSB/">HMSB</a></code></td>
+                <td>Concentration of organic matter in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172991/">Mapping: 172991</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OHWC/">OHWC</a></code></td>
+                <td>Concentration of other hydrocarbons in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173154/">Mapping: 173154</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PCOC/">PCOC</a></code></td>
+                <td>Concentration of other organic contaminants in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173158/">Mapping: 173158</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WCOC/">WCOC</a></code></td>
+                <td>Concentration of other organic contaminants in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173105/">Mapping: 173105</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PPCB/">PPCB</a></code></td>
+                <td>Concentration of polychlorobiphenyls (PCBs) in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173196/">Mapping: 173196</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PPWC/">PPWC</a></code></td>
+                <td>Concentration of polychlorobiphenyls (PCBs) in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173235/">Mapping: 173235</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PCAH/">PCAH</a></code></td>
+                <td>Concentration of polycyclic aromatic hydrocarbons (PAHs) in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173157/">Mapping: 173157</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PCHW/">PCHW</a></code></td>
+                <td>Concentration of polycyclic aromatic hydrocarbons (PAHs) in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173231/">Mapping: 173231</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WPRO/">WPRO</a></code></td>
+                <td>Concentration of proteins in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173108/">Mapping: 173108</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OPCN/">OPCN</a></code></td>
+                <td>Concentration of silicon species in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173028/">Mapping: 173028</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SIXX/">SIXX</a></code></td>
+                <td>Concentration of silicon species in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173074/">Mapping: 173074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TSED/">TSED</a></code></td>
+                <td>Concentration of suspended particulate material in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173254/">Mapping: 173254</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WDNA/">WDNA</a></code></td>
+                <td>Concentrations of biopolymers in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173107/">Mapping: 173107</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SIGT/">SIGT</a></code></td>
+                <td>Density of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173072/">Mapping: 173072</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TFAA/">TFAA</a></code></td>
+                <td>Dissolved amino acid concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173253/">Mapping: 173253</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SCOX/">SCOX</a></code></td>
+                <td>Dissolved concentration parameters for other gases in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173243/">Mapping: 173243</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TNRP/">TNRP</a></code></td>
+                <td>Dissolved inorganic carbon production and respiration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173094/">Mapping: 173094</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TDIN/">TDIN</a></code></td>
+                <td>Dissolved inorganic nitrogen concentration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173091/">Mapping: 173091</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MTWD/">MTWD</a></code></td>
+                <td>Dissolved metal concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173015/">Mapping: 173015</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HEXC/">HEXC</a></code></td>
+                <td>Dissolved noble gas concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172988/">Mapping: 172988</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DOCC/">DOCC</a></code></td>
+                <td>Dissolved organic carbon concentration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172963/">Mapping: 172963</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DOCU/">DOCU</a></code></td>
+                <td>Dissolved organic carbon uptake and production in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173132/">Mapping: 173132</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DOXY/">DOXY</a></code></td>
+                <td>Dissolved oxygen parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172964/">Mapping: 172964</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TDNT/">TDNT</a></code></td>
+                <td>Dissolved total and organic nitrogen concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173092/">Mapping: 173092</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TDPX/">TDPX</a></code></td>
+                <td>Dissolved total or organic phosphorus concentration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173310/">Mapping: 173310</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MDWD/">MDWD</a></code></td>
+                <td>Dissolved trace metalloid and inorganic selenium concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173187/">Mapping: 173187</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DSCO/">DSCO</a></code></td>
+                <td>Distribution coefficients in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173264/">Mapping: 173264</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CNDC/">CNDC</a></code></td>
+                <td>Electrical conductivity of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173260/">Mapping: 173260</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/EXCR/">EXCR</a></code></td>
+                <td>Excretion rate parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172967/">Mapping: 172967</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/FDMS/">FDMS</a></code></td>
+                <td>Gas fluxes between the water column and the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172972/">Mapping: 172972</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HFLX/">HFLX</a></code></td>
+                <td>Heat fluxes between the water column and the atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173272/">Mapping: 173272</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RFVL/">RFVL</a></code></td>
+                <td>Horizontal velocity of the water column (currents)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173284/">Mapping: 173284</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/IPRX/">IPRX</a></code></td>
+                <td>Inorganic peroxides in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190458/">Mapping: 190458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LGCR/">LGCR</a></code></td>
+                <td>Lagrangian currents and transport rates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173185/">Mapping: 173185</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PPAB/">PPAB</a></code></td>
+                <td>Light absorption in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173044/">Mapping: 173044</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/EXCO/">EXCO</a></code></td>
+                <td>Light extinction and diffusion coefficients</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172966/">Mapping: 172966</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SCDO/">SCDO</a></code></td>
+                <td>Metal fluxes between the bed and the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173066/">Mapping: 173066</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ZNLG/">ZNLG</a></code></td>
+                <td>Metal ligand parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173117/">Mapping: 173117</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CDRU/">CDRU</a></code></td>
+                <td>Metal uptake rates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172943/">Mapping: 172943</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTUP/">NTUP</a></code></td>
+                <td>New production in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173020/">Mapping: 173020</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTRA/">NTRA</a></code></td>
+                <td>Nitrate concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173019/">Mapping: 173019</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AMOX/">AMOX</a></code></td>
+                <td>Nitrification and denitrification rates in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172915/">Mapping: 172915</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTRI/">NTRI</a></code></td>
+                <td>Nitrite concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173152/">Mapping: 173152</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTSP/">NTSP</a></code></td>
+                <td>Nitrogen concentrations in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173227/">Mapping: 173227</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SAMO/">SAMO</a></code></td>
+                <td>Nutrient fluxes between the bed and the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173065/">Mapping: 173065</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/R410/">R410</a></code></td>
+                <td>Ocean colour and earth-leaving visible waveband spectral radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173309/">Mapping: 173309</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OPBS/">OPBS</a></code></td>
+                <td>Optical backscatter</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173027/">Mapping: 173027</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CSDE/">CSDE</a></code></td>
+                <td>Organic sulphur compound dynamics in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172956/">Mapping: 172956</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OMWC/">OMWC</a></code></td>
+                <td>Organometallic and organometalloid species concentration parameters in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173155/">Mapping: 173155</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DMST/">DMST</a></code></td>
+                <td>Organosulphur and organoselenium species concentration parameters in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172962/">Mapping: 172962</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DCMX/">DCMX</a></code></td>
+                <td>Other halocarbon concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173131/">Mapping: 173131</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HLDE/">HLDE</a></code></td>
+                <td>Other halocarbon dynamics in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173739/">Mapping: 173739</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DENS/">DENS</a></code></td>
+                <td>Other physical and chemical properties of suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173263/">Mapping: 173263</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/KRTS/">KRTS</a></code></td>
+                <td>Other wave statistics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172998/">Mapping: 172998</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GOXP/">GOXP</a></code></td>
+                <td>Oxygen production and respiration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173176/">Mapping: 173176</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PCO2/">PCO2</a></code></td>
+                <td>Partial pressure (pCO2) and fugacity (fCO2) of carbon dioxide in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173194/">Mapping: 173194</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DAAW/">DAAW</a></code></td>
+                <td>Particulate amino acid concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172959/">Mapping: 172959</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CING/">CING</a></code></td>
+                <td>Particulate inorganic carbon concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172946/">Mapping: 172946</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MTWP/">MTWP</a></code></td>
+                <td>Particulate metal concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173150/">Mapping: 173150</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CORG/">CORG</a></code></td>
+                <td>Particulate total and organic carbon concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173127/">Mapping: 173127</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTOT/">NTOT</a></code></td>
+                <td>Particulate total and organic nitrogen concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173018/">Mapping: 173018</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TPHS/">TPHS</a></code></td>
+                <td>Particulate total and organic phosphorus concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173095/">Mapping: 173095</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MDWP/">MDWP</a></code></td>
+                <td>Particulate trace metalloid and inorganic selenium concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173144/">Mapping: 173144</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHWC/">PHWC</a></code></td>
+                <td>Phaeopigment concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173041/">Mapping: 173041</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHWB/">PHWB</a></code></td>
+                <td>Pharmaceutical concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173040/">Mapping: 173040</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHOS/">PHOS</a></code></td>
+                <td>Phosphate concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173159/">Mapping: 173159</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PXSP/">PXSP</a></code></td>
+                <td>Phosphorus concentrations in suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173052/">Mapping: 173052</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHYC/">PHYC</a></code></td>
+                <td>Phycobolin pigment concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173042/">Mapping: 173042</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PPRD/">PPRD</a></code></td>
+                <td>Primary production in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173046/">Mapping: 173046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WRAD/">WRAD</a></code></td>
+                <td>Radioactivity in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173210/">Mapping: 173210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LERR/">LERR</a></code></td>
+                <td>Raw current meter output parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172999/">Mapping: 172999</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/FVLT/">FVLT</a></code></td>
+                <td>Raw fluorometer output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173267/">Mapping: 173267</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NUTV/">NUTV</a></code></td>
+                <td>Raw in-situ nutrient analyser output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173153/">Mapping: 173153</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LVLT/">LVLT</a></code></td>
+                <td>Raw light meter output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173141/">Mapping: 173141</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OXYC/">OXYC</a></code></td>
+                <td>Raw oxygen sensor output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173156/">Mapping: 173156</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TVLT/">TVLT</a></code></td>
+                <td>Raw suspended particulate material concentration sensor output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173098/">Mapping: 173098</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TCNT/">TCNT</a></code></td>
+                <td>Raw temperature and/or salinity instrument output</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173207/">Mapping: 173207</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AMUP/">AMUP</a></code></td>
+                <td>Regenerated production in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173215/">Mapping: 173215</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PSAL/">PSAL</a></code></td>
+                <td>Salinity of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173048/">Mapping: 173048</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SECC/">SECC</a></code></td>
+                <td>Secchi disk depth</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173069/">Mapping: 173069</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/BEST/">BEST</a></code></td>
+                <td>Sediment resuspension</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172931/">Mapping: 172931</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/A01X/">A01X</a></code></td>
+                <td>Sedimentation flux of alkenones and alkenoates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173162/">Mapping: 173162</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AAFX/">AAFX</a></code></td>
+                <td>Sedimentation flux of amino acids and associated compounds in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172906/">Mapping: 172906</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/FPFX/">FPFX</a></code></td>
+                <td>Sedimentation flux of biological detritus in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172974/">Mapping: 172974</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CBFX/">CBFX</a></code></td>
+                <td>Sedimentation flux of carbohydates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173257/">Mapping: 173257</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TCFX/">TCFX</a></code></td>
+                <td>Sedimentation flux of carbon, nitrogen or organic matter in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173089/">Mapping: 173089</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PNFX/">PNFX</a></code></td>
+                <td>Sedimentation flux of identified biota in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173161/">Mapping: 173161</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MLFX/">MLFX</a></code></td>
+                <td>Sedimentation flux of metallic and metalloid elements and isotopes in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173011/">Mapping: 173011</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OPFX/">OPFX</a></code></td>
+                <td>Sedimentation flux of non-metallic inorganic species in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173193/">Mapping: 173193</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AXFX/">AXFX</a></code></td>
+                <td>Sedimentation flux of pigments in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172924/">Mapping: 172924</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MSFX/">MSFX</a></code></td>
+                <td>Sedimentation flux quantification in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173013/">Mapping: 173013</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SLCA/">SLCA</a></code></td>
+                <td>Silicate concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173302/">Mapping: 173302</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PSST/">PSST</a></code></td>
+                <td>Skin temperature of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173049/">Mapping: 173049</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SVEL/">SVEL</a></code></td>
+                <td>Sound velocity and travel time in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173087/">Mapping: 173087</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WVSP/">WVSP</a></code></td>
+                <td>Spectral wave data parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173111/">Mapping: 173111</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WSTB/">WSTB</a></code></td>
+                <td>Stable isotopes in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173296/">Mapping: 173296</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MXLM/">MXLM</a></code></td>
+                <td>Structure and stability of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173016/">Mapping: 173016</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SACT/">SACT</a></code></td>
+                <td>Surfactant concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/192436/">Mapping: 192436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ABAG/">ABAG</a></code></td>
+                <td>Suspended particulate material aggregates</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172909/">Mapping: 172909</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPGS/">SPGS</a></code></td>
+                <td>Suspended particulate material grain size parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173247/">Mapping: 173247</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MDSV/">MDSV</a></code></td>
+                <td>Suspended particulate material setting velocity parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173221/">Mapping: 173221</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TEMP/">TEMP</a></code></td>
+                <td>Temperature of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173093/">Mapping: 173093</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PTDZ/">PTDZ</a></code></td>
+                <td>Temperature variation in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173236/">Mapping: 173236</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TD00/">TD00</a></code></td>
+                <td>Terrestrial detritus in the water column suspended particulate material</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173252/">Mapping: 173252</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TCO2/">TCO2</a></code></td>
+                <td>Total dissolved inorganic carbon (TCO2) concentration in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173090/">Mapping: 173090</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MTWT/">MTWT</a></code></td>
+                <td>Total metal concentrations in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173225/">Mapping: 173225</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ATTN/">ATTN</a></code></td>
+                <td>Transmittance and attenuance of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172923/">Mapping: 172923</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/VDFC/">VDFC</a></code></td>
+                <td>Transport in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173102/">Mapping: 173102</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/EPSI/">EPSI</a></code></td>
+                <td>Turbulence in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172965/">Mapping: 172965</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/UVRD/">UVRD</a></code></td>
+                <td>Ultra-violet (UV) radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173303/">Mapping: 173303</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OPWC/">OPWC</a></code></td>
+                <td>Unclassified pigment concentrations in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173029/">Mapping: 173029</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHUP/">PHUP</a></code></td>
+                <td>Uptake of other nutrients in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173233/">Mapping: 173233</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/UREA/">UREA</a></code></td>
+                <td>Urea concentration parameters in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173099/">Mapping: 173099</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CMFL/">CMFL</a></code></td>
+                <td>Variable fluorescence parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172949/">Mapping: 172949</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LRZA/">LRZA</a></code></td>
+                <td>Vertical velocity of the water column (currents)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173278/">Mapping: 173278</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/VSRW/">VSRW</a></code></td>
+                <td>Visible waveband radiance and irradiance measurements in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173104/">Mapping: 173104</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/F001/">F001</a></code></td>
+                <td>Water body lipid concentrations</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172968/">Mapping: 172968</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WBRX/">WBRX</a></code></td>
+                <td>Water body redox potential</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/346718/">Mapping: 346718</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WCTR/">WCTR</a></code></td>
+                <td>Water body released tracers</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/182740/">Mapping: 182740</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WCPH/">WCPH</a></code></td>
+                <td>Water column photography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173106/">Mapping: 173106</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GWDR/">GWDR</a></code></td>
+                <td>Wave direction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173307/">Mapping: 173307</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WVST/">WVST</a></code></td>
+                <td>Wave height and period statistics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173112/">Mapping: 173112</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HEAV/">HEAV</a></code></td>
+                <td>Wave height estimates</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172987/">Mapping: 172987</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/FPRT/">FPRT</a></code></td>
+                <td>Zooplankton defecation rates in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173138/">Mapping: 173138</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GPIG/">GPIG</a></code></td>
+                <td>Zooplankton gut pigments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172982/">Mapping: 172982</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P22/current/28/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

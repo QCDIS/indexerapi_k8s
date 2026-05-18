@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. \"tendency_of_X\" means derivative of X with respect to time. This tendency encompasses all processes that impact on the time changes for the salt content within a grid cell."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::Z007WQ0Z"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-03"
+  ],
+  "potential_topics": [
+    "unit",
+    "content",
+    "impact",
+    "respect",
+    "derivative",
+    "quantity",
+    "within",
+    "time",
+    "grid",
+    "encompasses",
+    "indicates"
+  ],
+  "publication_year": [
+    "2025-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::Z007WQ0Z"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/Z007WQ0Z/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_sea_water_salinity_expressed_as_salt_content"
+  ],
+  "version": [
+    "2"
+  ]
+}

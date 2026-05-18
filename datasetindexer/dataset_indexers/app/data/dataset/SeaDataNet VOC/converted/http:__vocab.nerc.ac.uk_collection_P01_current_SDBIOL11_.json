@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Specification on whether the cells of an identified biological object described elsewhere in the metadata were living or nonliving. Coding convention is 1=yes and 0=no."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SDBIOL11"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-01-21T13:55:16"
+  ],
+  "potential_topics": [
+    "whether",
+    "object",
+    "described",
+    "identified",
+    "metadata",
+    "biological",
+    "convention",
+    "elsewhere",
+    "coding",
+    "specification"
+  ],
+  "publication_year": [
+    "2016-01-21T13:55:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SDBIOL11"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SDBIOL11/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Categorisation (as living or non-living) of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

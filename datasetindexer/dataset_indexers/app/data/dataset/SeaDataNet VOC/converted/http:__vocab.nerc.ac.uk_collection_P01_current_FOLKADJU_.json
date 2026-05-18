@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the Adjusted Folk Class by visual comparisons with definitions in the Geo-Seas Adjusted Folk Class controlled vocabulary based on updates of Folk (1954) by BGS and Flemming (2000)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::FOLKADJU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-08-20T11:10:46"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "adjusted",
+    "describing",
+    "text",
+    "based",
+    "plus",
+    "term",
+    "visual",
+    "folk",
+    "class"
+  ],
+  "publication_year": [
+    "2018-08-20T11:10:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FOLKADJU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FOLKADJU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of Adjusted Folk Class of sediment by visual estimation and classification to a term from the Geo-Seas Adjusted Folk Class Vocabulary (SDN:GS3::) based on Flemming (2000)"
+  ],
+  "version": [
+    "2"
+  ]
+}

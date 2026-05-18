@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "CTD measurement of salinity that is known not to have been calibrated against independent salinity measurements such as salinometer determinations on bottle samples."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "SDN:P01::PSALCU01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-08-19T16:35:5"
+  ],
+  "potential_topics": [
+    "independent",
+    "calibrated",
+    "salinity",
+    "known",
+    "bottle",
+    "measurement"
+  ],
+  "publication_year": [
+    "2024-08-19T16:35:5"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSALCU01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSALCU01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity of the water body by CTD and computation using UNESCO 1983 algorithm and no calibration against independent measurements"
+  ],
+  "version": [
+    "2"
+  ]
+}

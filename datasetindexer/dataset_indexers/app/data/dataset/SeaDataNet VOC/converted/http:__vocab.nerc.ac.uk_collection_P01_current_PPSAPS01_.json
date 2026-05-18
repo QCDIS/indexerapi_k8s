@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In-situ measurement of total (sea+atmospheric) pressure converted to seawater depth"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PPSAPS01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-06-25T16:36:41"
+  ],
+  "potential_topics": [
+    "seawater",
+    "converted",
+    "measurement",
+    "total",
+    "pressure",
+    "depth"
+  ],
+  "publication_year": [
+    "2014-06-25T16:36:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PPSAPS01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PPSAPS01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth below surface of the water body by semi-fixed in-situ pressure sensor and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "2"
+  ]
+}

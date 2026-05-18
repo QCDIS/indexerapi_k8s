@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mass fraction is used in the construction \"mass_fraction_of_X_in_Y\", where X is a material constituent of Y. It means the ratio of the mass of X to the mass of Y (including X). A chemical species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". \"Aerosol\" means the system of suspended liquid or solid particles in air (except cloud droplets) and their carrier gas, the air itself. Aerosol particles take up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the particles. \"Dry aerosol particles\" means aerosol particles without any water uptake. The chemical formula for methanesulfonic acid is CH3SO3H."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::TGN7JAU8"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T16:23:38"
+  ],
+  "potential_topics": [
+    "liquid",
+    "air",
+    "water",
+    "chemical",
+    "composition",
+    "aerosol",
+    "mass"
+  ],
+  "publication_year": [
+    "2015-01-07T16:23:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::TGN7JAU8"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/TGN7JAU8/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_methanesulfonic_acid_dry_aerosol_particles_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

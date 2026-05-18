@@ -1,0 +1,65 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Unavailable"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ACTNCO01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-03-22T10:27:1"
+  ],
+  "potential_topics": [
+    "unavailable"
+  ],
+  "publication_year": [
+    "2016-03-22T10:27:1"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ACTNCO01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ACTNCO01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol <1um phase] by filtration and high temperature Pt catalytic oxidation"
+  ],
+  "version": [
+    "2"
+  ]
+}

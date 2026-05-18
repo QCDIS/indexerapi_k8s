@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Estimate of suspended sediment concentration based on the proportion of a light transmission in the water column that is reflected back to a co-located receiver"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::TUR5"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-06T20:23:52"
+  ],
+  "potential_topics": [
+    "reflected",
+    "water",
+    "back",
+    "light",
+    "column",
+    "estimate",
+    "receiver",
+    "transmission",
+    "based",
+    "suspended",
+    "sediment",
+    "proportion",
+    "concentration"
+  ],
+  "publication_year": [
+    "2009-04-06T20:23:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::TUR5"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/TUR5/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "TURBIDITY"
+  ],
+  "version": [
+    "3"
+  ]
+}

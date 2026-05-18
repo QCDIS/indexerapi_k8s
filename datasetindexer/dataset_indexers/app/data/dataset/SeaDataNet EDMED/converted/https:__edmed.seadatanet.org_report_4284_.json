@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "GEBCO Data",
+    "Pauline Weatherall"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "The General Bathymetric Chart of the Oceans (GEBCO) One Minute Grid is a global terrain model for land and sea at one arc-minute intervals. The grid is largely based on the bathymetric contours contained in the Centenary Edition of the GEBCO Digital Atlas, existing grids are used in some areas.  The land areas are based on the  Global Land One-km Base Elevation (GLOBE) Project data set.  The grid was originally released in 2003 and updated in 2008 to include data from the International Bathymetric Chart of the Arctic Ocean (IBCAO), for the region north of 64N and also updates for shallower water regions off India, the Korean Peninsula and around South Afriaca, using data extracted from Electronic Navigation Charts (ENCs).  The grid is available to download, in netCDF format, for free from the internet. Free software is available for viewing and accessing data from the grid in netCDF and ASCII. This includes an option to export the grid in an ASCII form suitable for conversion to an ESRI raster.  The grid is also included in the GEBCO Digital Atlas DVD.  It is not intended to make any further updates to this data set.  In 2009, GEBCO released a new bathymetric grid, the GEBCO_08 Grid. This is a global terrain model at 30 arc-second intervals. It is largely based on a database of ship-track soundings with interpolation between soundings guided by satellite derived-gravity data."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "ocean sound",
+    "ocean colour"
+  ],
+  "identifier": [
+    "1048GEBCO_ONEMIN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Bathymetry and Elevation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-01-30"
+  ],
+  "potential_topics": [
+    "grid",
+    "global",
+    "elevation",
+    "released",
+    "land",
+    "based",
+    "data",
+    "chart",
+    "general",
+    "one",
+    "minute",
+    "updated",
+    "ocean"
+  ],
+  "publication_year": [
+    "March 2003",
+    "November 2008"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4284/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "March 2003",
+    "The data set was first released in March 2003. An updated version was released in November 2008",
+    "November 2008"
+  ],
+  "title": [
+    "General Bathymetric Chart of the Oceans (GEBCO) One Minute Grid"
+  ],
+  "version": [
+    null
+  ]
+}

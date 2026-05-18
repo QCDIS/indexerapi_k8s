@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "CTD measurement of salinity that is known to have been calibrated against independent salinity measurements such as salinometer determinations on bottle samples. This is the alternative term for this definition.  Only use to cover cases where there are two sensors of the same type contributing to the data set and referential integrity considerations prevent a usage of a single code."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "sea surface salinity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::PSALCC02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-01T17:31:46"
+  ],
+  "potential_topics": [
+    "prevent",
+    "integrity",
+    "salinity",
+    "contributing",
+    "alternative",
+    "usage",
+    "data",
+    "term",
+    "bottle",
+    "two",
+    "set",
+    "measurement"
+  ],
+  "publication_year": [
+    "2016-05-01T17:31:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSALCC02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSALCC02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity of the water body by CTD (second sensor) and computation using UNESCO 1983 algorithm and calibration against independent measurements"
+  ],
+  "version": [
+    "3"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity with standard name magnitude_of_derivative_of_position_wrt_model_level_number (known in differential geometry as a \"scale factor\") is | (dr/dk)ij|, where r(i,j,k) is the vector 3D position of the point with coordinate indices (i,j,k). It is a measure of the gridblock spacing in the z-direction."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV10N16"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-10"
+  ],
+  "potential_topics": [
+    "name",
+    "point",
+    "vector",
+    "standard",
+    "spacing",
+    "quantity",
+    "geometry",
+    "position",
+    "measure",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2008-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV10N16"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV10N16/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "magnitude_of_derivative_of_position_wrt_model_level_number"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Andrew Manning",
+    "Grant Forster"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nForster, G., Manning, A. (2024). ICOS ATC CH4 Release, Weybourne (10.0 m), 2021-07-01\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/SLJtI3yj0TeWEsnVYQ3kcDKr"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/SLJtI3yj0TeWEsnVYQ3kcDKr"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-28T12:09:47Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-28"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/SLJtI3yj0TeWEsnVYQ3kcDKr"
+  ],
+  "spatial_coverage": [
+    "United Kingdom"
+  ],
+  "temporal_coverage": [
+    "2021-07-01T00:00:00Z/2024-03-31T23:00:00Z",
+    "2021-07"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Weybourne (10.0 m), 2021-07-01\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

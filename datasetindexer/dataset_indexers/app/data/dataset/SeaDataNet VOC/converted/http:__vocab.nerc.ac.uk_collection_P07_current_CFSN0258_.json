@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The surface called 'surface' means the lower boundary of the atmosphere. 'Water' means water in all phases, including frozen i.e. ice and snow. Downwelling radiation is radiation from above. It does not mean 'net downward'. 'spectral' means per unit wavelength or as a function of wavelength; spectral quantities are sometimes called 'monochromatic'. Radiation wavelength has standard name radiation_wavelength. Radiance is the radiative flux in a particular direction, per unit of solid angle. The direction from which it is coming must be specified, for instance with a coordinate of zenith_angle. If the radiation does not depend on direction, a standard name of isotropic radiance should be chosen instead."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0258"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-06"
+  ],
+  "potential_topics": [
+    "surface",
+    "mean",
+    "name",
+    "called",
+    "water",
+    "wavelength",
+    "unit",
+    "standard",
+    "spectral",
+    "direction",
+    "radiation"
+  ],
+  "publication_year": [
+    "2013-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0258"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0258/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "surface_downwelling_spectral_radiance_in_sea_water"
+  ],
+  "version": [
+    "2"
+  ]
+}

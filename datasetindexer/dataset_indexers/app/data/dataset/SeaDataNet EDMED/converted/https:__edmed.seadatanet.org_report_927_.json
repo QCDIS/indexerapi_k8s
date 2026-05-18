@@ -1,0 +1,81 @@
+{
+  "contact": [
+    "J.G. Ewart"
+  ],
+  "contributor": [
+    "Peterhead Bay Authority"
+  ],
+  "creator": [
+    "Peterhead Bay Authority"
+  ],
+  "description": [
+    "Marine meteorological report every 3 hours, transmitted to the Met. Office, Bracknell via a direct computer link."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1119001"
+  ],
+  "instrument": [
+    "Anemometers; meteorological packages; precipitation samplers"
+  ],
+  "keywords": [
+    "Air pressure; Air temperature; Cloud cover height and extent; Atmospheric humidity; Cloud type; Precipitation and evaporation; Wind strength and direction; Solar Radiation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-15"
+  ],
+  "potential_topics": [
+    "direct",
+    "air",
+    "solar",
+    "precipitation",
+    "transmitted",
+    "strength",
+    "radiation",
+    "marine",
+    "cloud",
+    "meteorological",
+    "report",
+    "every"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Peterhead Bay Authority"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/927/"
+  ],
+  "spatial_coverage": [
+    "Scotland"
+  ],
+  "temporal_coverage": [
+    "Not provided"
+  ],
+  "title": [
+    "Marine meteorological data from Peterhead Bay, Scotland"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum speed of the wind (distance moved per unit time by a parcel of air) parallel to the ground at a given place and time within a continuous period of 10 minutes, measured by LIDAR."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::EWSBLMAX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "place",
+    "unit",
+    "measured",
+    "speed",
+    "moved",
+    "parallel",
+    "given",
+    "within",
+    "maximum",
+    "continuous",
+    "period",
+    "time",
+    "per"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EWSBLMAX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EWSBLMAX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed 10-minute maximum of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)"
+  ],
+  "version": [
+    "1"
+  ]
+}

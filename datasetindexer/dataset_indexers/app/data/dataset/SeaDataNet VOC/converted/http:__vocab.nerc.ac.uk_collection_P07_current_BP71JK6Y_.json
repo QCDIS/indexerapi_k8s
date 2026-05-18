@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Amount\" means mass per unit area. Zero change in land ice amount is an arbitrary level. \"Land ice\" means glaciers, ice-caps and ice-sheets resting on bedrock and also includes ice-shelves. \"tendency_of_X\" means derivative of X with respect to time."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::BP71JK6Y"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-04-05T15:08:52"
+  ],
+  "potential_topics": [
+    "resting",
+    "also",
+    "respect",
+    "includes",
+    "ice",
+    "land",
+    "zero",
+    "amount",
+    "mass",
+    "change",
+    "bedrock"
+  ],
+  "publication_year": [
+    "2016-04-05T15:08:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::BP71JK6Y"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/BP71JK6Y/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_change_in_land_ice_amount"
+  ],
+  "version": [
+    "1"
+  ]
+}

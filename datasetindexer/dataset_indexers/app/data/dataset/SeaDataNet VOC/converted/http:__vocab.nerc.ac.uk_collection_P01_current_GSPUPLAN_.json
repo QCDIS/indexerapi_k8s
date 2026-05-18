@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Count of grey seal pups hauled out onto any type of dry substrate, including sea ice"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::GSPUPLAN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-02-08T16:51:46"
+  ],
+  "potential_topics": [
+    "including",
+    "ice",
+    "dry",
+    "hauled",
+    "sea",
+    "count",
+    "seal",
+    "onto",
+    "type"
+  ],
+  "publication_year": [
+    "2011-02-08T16:51:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GSPUPLAN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GSPUPLAN/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of Halichoerus grypus (ITIS: 180653: WoRMS 137080) [Stage: pup] out of the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

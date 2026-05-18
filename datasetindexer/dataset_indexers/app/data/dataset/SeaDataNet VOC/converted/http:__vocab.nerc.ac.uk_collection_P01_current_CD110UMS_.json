@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Ratio uncertainty between the the 110Cd and 112Cd isotopes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CD110UMS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-08-23T14:39:13"
+  ],
+  "potential_topics": [
+    "uncertainty",
+    "ratio"
+  ],
+  "publication_year": [
+    "2012-08-23T14:39:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CD110UMS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CD110UMS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Ratio uncertainty of cadmium-110/cadmium-112 {110Cd/112Cd} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration and thermal ionization mass spectrometry"
+  ],
+  "version": [
+    "1"
+  ]
+}

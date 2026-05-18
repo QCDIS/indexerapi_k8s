@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Radioactivity\" means the number of radioactive decays of a material per second. \"Radioactivity concentration\" means radioactivity per unit volume of the medium. \"Sm\" means the element \"samarium\" and \"151Sm\" is the isotope \"samarium-151\" with a half-life of 3.40e+04 days."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::VO8C85F9"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-02"
+  ],
+  "potential_topics": [
+    "unit",
+    "radioactivity",
+    "radioactive",
+    "per",
+    "isotope",
+    "element"
+  ],
+  "publication_year": [
+    "2018-02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::VO8C85F9"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/VO8C85F9/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "radioactivity_concentration_of_151Sm_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

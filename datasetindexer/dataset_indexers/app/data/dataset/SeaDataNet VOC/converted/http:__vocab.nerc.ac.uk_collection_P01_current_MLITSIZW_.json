@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation of the size class of micro-litter particles observed in a water sample within categories defined in the EMODnet chemistry micro-litter reporting protocol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MLITSIZW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-11-25T22:39:3"
+  ],
+  "potential_topics": [
+    "size",
+    "water",
+    "text",
+    "reporting",
+    "within",
+    "observed",
+    "sample",
+    "chemistry",
+    "defined",
+    "class"
+  ],
+  "publication_year": [
+    "2017-11-25T22:39:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITSIZW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITSIZW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Size class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "1"
+  ]
+}

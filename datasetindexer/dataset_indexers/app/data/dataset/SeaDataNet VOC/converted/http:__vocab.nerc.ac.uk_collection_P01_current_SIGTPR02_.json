@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This is the alternative term for this definition.  Only use to cover cases where there are two sensors of the same type contributing to the data set and referential integrity considerations prevent a usage of a single code."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SIGTPR02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-01T17:31:46"
+  ],
+  "potential_topics": [
+    "prevent",
+    "cover",
+    "integrity",
+    "single",
+    "alternative",
+    "contributing",
+    "usage",
+    "data",
+    "referential",
+    "set",
+    "type"
+  ],
+  "publication_year": [
+    "2016-05-01T17:31:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SIGTPR02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SIGTPR02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sigma-theta of the water body by CTD (second sensor) and computation from salinity and potential temperature using UNESCO algorithm"
+  ],
+  "version": [
+    "3"
+  ]
+}

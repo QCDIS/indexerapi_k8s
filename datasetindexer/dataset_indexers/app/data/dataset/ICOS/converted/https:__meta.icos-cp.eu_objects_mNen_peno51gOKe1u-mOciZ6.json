@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Moln\u00e1r",
+    "Laszlo Haszpra"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nHaszpra, L., Moln\u00e1r, M. (2024). ICOS ATC CH4 Release, Hegyh\u00e1ts\u00e1l h\u00e1tt\u00e9rszennyetts\u00e9g-m\u00e9r\u0151 \u00e1llom\u00e1s (10.0 m), 2023-07-03\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/mNen_peno51gOKe1u-mOciZ6"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/mNen_peno51gOKe1u-mOciZ6"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/mNen_peno51gOKe1u-mOciZ6"
+  ],
+  "spatial_coverage": [
+    "Hungary"
+  ],
+  "temporal_coverage": [
+    "2023-07-03T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Hegyh\u00e1ts\u00e1l h\u00e1tt\u00e9rszennyetts\u00e9g-m\u00e9r\u0151 \u00e1llom\u00e1s (10.0 m), 2023-07-03\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

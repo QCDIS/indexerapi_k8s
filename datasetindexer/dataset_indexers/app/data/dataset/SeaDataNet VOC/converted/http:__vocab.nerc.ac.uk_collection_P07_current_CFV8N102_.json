@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time.  \"moles_of_X_in_troposphere\" means the total number of moles of X contained in the troposphere, i.e, summed over that part of the atmospheric column and over the entire globe.  The chemical formula of HCC140a is CH3CCl3.  The IUPAC name for HCC 140a is 1,1,1-trichloroethane."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV8N102"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07"
+  ],
+  "potential_topics": [
+    "contained",
+    "name",
+    "summed",
+    "chemical",
+    "respect",
+    "derivative",
+    "atmospheric",
+    "part",
+    "entire",
+    "formula",
+    "total",
+    "column",
+    "number"
+  ],
+  "publication_year": [
+    "2009-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N102"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N102/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_moles_of_hcc140a_in_troposphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

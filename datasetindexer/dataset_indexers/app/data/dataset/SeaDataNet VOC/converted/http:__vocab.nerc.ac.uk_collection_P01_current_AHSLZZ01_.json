@@ -1,0 +1,91 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The vertical distance of an observation or a sample collection above a datum defined by the elevation of the surface of the sea averaged over a period of time long enough to eliminate all tidal signals."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::AHSLZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-04T18:51:59"
+  ],
+  "potential_topics": [
+    "surface",
+    "eliminate",
+    "long",
+    "vertical",
+    "distance",
+    "observation",
+    "elevation",
+    "collection",
+    "sea",
+    "averaged",
+    "period",
+    "sample",
+    "defined",
+    "time",
+    "tidal"
+  ],
+  "publication_year": [
+    "2019-02-04T18:51:59"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::AHSLZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/AHSLZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Height (spatial coordinate) relative to sea level"
+  ],
+  "version": [
+    "7"
+  ]
+}

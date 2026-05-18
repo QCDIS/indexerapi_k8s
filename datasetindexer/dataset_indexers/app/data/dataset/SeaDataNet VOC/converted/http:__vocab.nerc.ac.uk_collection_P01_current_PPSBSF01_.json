@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Seafloor pressure measurement corrected to zero at sea surface and converted to seawater depth"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::PPSBSF01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "surface",
+    "seawater",
+    "depth",
+    "seafloor",
+    "converted",
+    "corrected",
+    "zero",
+    "sea",
+    "pressure",
+    "measurement"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PPSBSF01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PPSBSF01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth below surface of the water body by fixed in-situ pressure sensor and correction to zero at sea level and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

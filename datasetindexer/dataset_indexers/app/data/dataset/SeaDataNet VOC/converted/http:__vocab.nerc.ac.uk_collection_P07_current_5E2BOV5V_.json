@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Upward\" indicates a vector component which is positive when directed upward (negative downward). In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. The specification of a physical process by the phrase \"due_to_\" process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. Transpiration is the process by which liquid water in plant stomata is transferred as water vapor into the atmosphere. The latent heat flux due to transpiration is the release of latent heat from plant surfaces to the air due to the release of water vapor."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P07::5E2BOV5V"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-06T17:17:13"
+  ],
+  "potential_topics": [
+    "release",
+    "upward",
+    "water",
+    "process",
+    "flux",
+    "latent",
+    "named",
+    "plant",
+    "transpiration",
+    "quantity",
+    "term",
+    "phrase",
+    "heat",
+    "due"
+  ],
+  "publication_year": [
+    "2023-02-06T17:17:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::5E2BOV5V"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/5E2BOV5V/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "upward_latent_heat_flux_into_air_due_to_transpiration"
+  ],
+  "version": [
+    "1"
+  ]
+}

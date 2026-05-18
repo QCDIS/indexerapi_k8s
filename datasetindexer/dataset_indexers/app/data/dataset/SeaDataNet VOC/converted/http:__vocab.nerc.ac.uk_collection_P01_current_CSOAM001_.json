@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount (mass or moles) of the specified ion which is incorporated into compounds readily dissolved in water and present in the aerosol phase within the specified size fraction in a unit volume of atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CSOAM001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07"
+  ],
+  "potential_topics": [
+    "size",
+    "unit",
+    "water",
+    "fraction",
+    "aerosol",
+    "readily",
+    "phase",
+    "dissolved",
+    "volume",
+    "incorporated",
+    "amount",
+    "present",
+    "specified"
+  ],
+  "publication_year": [
+    "2017-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CSOAM001"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CSOAM001/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol <1um phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

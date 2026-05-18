@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Moored instrument depth",
+    "Temperature of the water column",
+    "Salinity of the water column"
+  ],
+  "discipline": [
+    "Physical oceanography",
+    "Administration and dimensions"
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    null
+  ],
+  "instrument": [
+    "discrete water samplers"
+  ],
+  "keywords": [
+    "Administration and dimensions",
+    "Water column temperature and salinity"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-10"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "temperature",
+    "column",
+    "depth",
+    "instrument",
+    "administration",
+    "moored"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    "Creative Commons Attribution 4.0 International"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://cdi.seadatanet.org/report/295/json"
+  ],
+  "spatial_coverage": [
+    "northwest atlantic ocean",
+    "north atlantic ocean"
+  ],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "RNODC_Bottle_14828"
+  ],
+  "version": [
+    null
+  ]
+}

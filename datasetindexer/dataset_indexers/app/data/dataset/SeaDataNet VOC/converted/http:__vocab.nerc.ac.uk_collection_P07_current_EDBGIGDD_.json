@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::EDBGIGDD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-09-19T14:08:4"
+  ],
+  "potential_topics": [
+    "name",
+    "ether",
+    "emission",
+    "process",
+    "source",
+    "term",
+    "standard",
+    "quantity",
+    "used",
+    "group"
+  ],
+  "publication_year": [
+    "2012-09-19T14:08:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::EDBGIGDD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/EDBGIGDD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_ethers_due_to_emission_from_solvent_production_and_use"
+  ],
+  "version": [
+    "1"
+  ]
+}

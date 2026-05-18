@@ -1,0 +1,90 @@
+{
+  "contact": [
+    "A. Iona"
+  ],
+  "contributor": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "creator": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "description": [
+    "The major objective of INTERPOL is to study and integrate, for the first time, the effects of natural and anthropogenically induced resuspension on the transport, cycling and impact of pollutants, key elements and nutrients in the shelf ecosystem of the Mediterranean. The data set consists of profiles in 57 stations in September 2001, October 2001 and February 2002"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "nutrients"
+  ],
+  "identifier": [
+    "6012009"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Variable fluorescence parameters; Dissolved oxygen parameters in the water column; Salinity of the water column; Temperature of the water column; Transmittance and attenuance of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07-21"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "major",
+    "natural",
+    "temperature",
+    "study",
+    "cycling",
+    "february",
+    "column",
+    "data",
+    "induced",
+    "objective",
+    "impact"
+  ],
+  "publication_year": [
+    "September 2001",
+    "February 2002"
+  ],
+  "publisher": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1287/"
+  ],
+  "spatial_coverage": [
+    "N.W. Aegean"
+  ],
+  "temporal_coverage": [
+    "September 2001",
+    "February 2002",
+    "September 2001 to February 2002"
+  ],
+  "title": [
+    "INTERPOL CTD data 2001-2002 (N.W. Aegean)"
+  ],
+  "version": [
+    null
+  ]
+}

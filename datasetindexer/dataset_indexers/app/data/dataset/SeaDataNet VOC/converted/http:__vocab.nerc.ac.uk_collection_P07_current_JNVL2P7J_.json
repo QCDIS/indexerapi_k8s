@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The abbreviation \"toa\" means top of atmosphere. The term \"shortwave\" means shortwave radiation. The TOA outgoing shortwave flux is the reflected and scattered solar radiative flux i.e. the \"upwelling\" TOA shortwave flux, sometimes called the \"outgoing shortwave radiation\" or \"OSR\". In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. A phrase \"assuming_condition\" indicates that the named quantity is the value which would obtain if all aspects of the system were unaltered except for the assumption of the circumstances specified by the condition. \"Clear sky\" means in the absence of clouds."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::JNVL2P7J"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-05-30T12:41:1"
+  ],
+  "potential_topics": [
+    "called",
+    "outgoing",
+    "shortwave",
+    "flux",
+    "term",
+    "indicates"
+  ],
+  "publication_year": [
+    "2018-05-30T12:41:1"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::JNVL2P7J"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/JNVL2P7J/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "toa_outgoing_shortwave_flux_assuming_clear_sky_and_no_aerosol"
+  ],
+  "version": [
+    "1"
+  ]
+}

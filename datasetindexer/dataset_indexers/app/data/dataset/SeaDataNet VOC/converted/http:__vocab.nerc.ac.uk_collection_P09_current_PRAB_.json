@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statement of whether a biological entity (identified elsewhere in the data or metadata) is present (1) or absent (0)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::PRAB"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-02-07T11:37:33"
+  ],
+  "potential_topics": [
+    "whether",
+    "statement",
+    "entity",
+    "data",
+    "biological",
+    "present",
+    "elsewhere",
+    "absent"
+  ],
+  "publication_year": [
+    "2017-02-07T11:37:33"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::PRAB"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/PRAB/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "PRESENCE OR ABSENCE OF ENTITY"
+  ],
+  "version": [
+    "1"
+  ]
+}

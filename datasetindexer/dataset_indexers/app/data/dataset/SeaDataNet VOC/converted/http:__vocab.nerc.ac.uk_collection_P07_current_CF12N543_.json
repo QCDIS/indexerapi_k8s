@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"y\" indicates a vector component along the grid y-axis, positive with increasing y."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CF12N543"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-01-11T16:56:43"
+  ],
+  "potential_topics": [
+    "increasing",
+    "vector",
+    "positive",
+    "component",
+    "grid",
+    "along",
+    "indicates"
+  ],
+  "publication_year": [
+    "2013-01-11T16:56:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N543"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N543/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ocean_heat_y_transport"
+  ],
+  "version": [
+    "2"
+  ]
+}

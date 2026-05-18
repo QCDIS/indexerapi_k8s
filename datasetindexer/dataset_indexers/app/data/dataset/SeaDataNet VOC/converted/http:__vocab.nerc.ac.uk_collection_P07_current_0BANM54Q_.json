@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction \"mole_fraction_of_X_in_Y\", where X is a material constituent of Y. A chemical species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". Acetone is an organic molecule with the chemical formula CH3CH3CO. The IUPAC name for acetone is propan-2-one. Acetone is a member of the group of organic compounds known as ketones. There are standard names for the ketone group as well as for some of the individual species."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::0BANM54Q"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T16:23:38"
+  ],
+  "potential_topics": [
+    "name",
+    "organic",
+    "chemical",
+    "single",
+    "standard",
+    "ketone",
+    "denoted",
+    "acetone",
+    "construction",
+    "group"
+  ],
+  "publication_year": [
+    "2015-01-07T16:23:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::0BANM54Q"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/0BANM54Q/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_acetone_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area.  \"Miscellaneous living matter\" means all those parts of living vegetation that are not leaf, wood, root or other separately named components."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV16A20"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:51"
+  ],
+  "potential_topics": [
+    "root",
+    "unit",
+    "living",
+    "named",
+    "separately",
+    "vegetation",
+    "quantity",
+    "per",
+    "indicates"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A20"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A20/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "miscellaneous_living_matter_carbon_content"
+  ],
+  "version": [
+    "2"
+  ]
+}

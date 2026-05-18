@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the seabed habitat of marine, coastal or estuarine waters using the JNCC's Marine Habitat Classification for Britain and Ireland Version 04.05."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::UKMH0405"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-06-14T16:10:29"
+  ],
+  "potential_topics": [
+    "describing",
+    "version",
+    "seabed",
+    "text",
+    "marine",
+    "plus",
+    "habitat",
+    "term",
+    "using",
+    "classification",
+    "coastal"
+  ],
+  "publication_year": [
+    "2018-06-14T16:10:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::UKMH0405"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/UKMH0405/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of habitat by classification to a term from the JNCC's Marine Habitat Classification for Britain and Ireland Version 04.05 (SDN:M20::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

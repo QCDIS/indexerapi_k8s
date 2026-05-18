@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Manual or computer analysis of data collected by unspecified instrument. Estimated by the Tucker-Draper method (Draper L (1963) Proc. Inst. Civil Eng. 26 291-304)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HSTKDP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07"
+  ],
+  "potential_topics": [
+    "collected",
+    "method",
+    "unspecified",
+    "manual",
+    "data",
+    "civil",
+    "estimated",
+    "computer",
+    "analysis"
+  ],
+  "publication_year": [
+    "2018-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HSTKDP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HSTKDP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant wave height of waves {Hs} on the water body by Tucker-Draper method"
+  ],
+  "version": [
+    "1"
+  ]
+}

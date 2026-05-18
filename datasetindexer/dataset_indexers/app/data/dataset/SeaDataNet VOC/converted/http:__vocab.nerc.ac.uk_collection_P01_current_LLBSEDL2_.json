@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The lower uncertainty value of multiple determinations of the specified phenomenon."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LLBSEDL2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-02-27T16:10:29"
+  ],
+  "potential_topics": [
+    "value",
+    "multiple",
+    "lower",
+    "specified",
+    "uncertainty"
+  ],
+  "publication_year": [
+    "2017-02-27T16:10:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LLBSEDL2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LLBSEDL2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength lower uncertainty of iron-complexing organic ligands (of the weaker dissolved iron-binding ligand (L2)) in the water body [dissolved plus reactive particulate <0.2um phase] by filtration and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "2"
+  ]
+}

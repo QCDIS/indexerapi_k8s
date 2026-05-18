@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Measurement determined from an in-situ pressure sensor at the end of a sampling event"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DEPHPREN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-27T13:49:56"
+  ],
+  "potential_topics": [
+    "event",
+    "end",
+    "determined",
+    "sensor",
+    "pressure",
+    "measurement",
+    "sampling"
+  ],
+  "publication_year": [
+    "2018-09-27T13:49:56"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPHPREN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPHPREN/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth (spatial coordinate) of sampling event end relative to water surface in the water body by profiling pressure sensor and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "2"
+  ]
+}

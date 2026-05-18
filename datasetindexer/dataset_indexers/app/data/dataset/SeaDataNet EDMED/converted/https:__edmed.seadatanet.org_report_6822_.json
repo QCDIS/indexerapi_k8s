@@ -1,0 +1,100 @@
+{
+  "contact": [
+    "Arwen Bargery"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "Data collected by the Coastal Processes Research Group, Plymouth University as part of Work Package 1 (WP1); The British Geological Survey as part of Work Package 2 (WP2); and The National Oceanography Centre, University of Southampton School of Ocean and Earth Science, and University of Cambridge Department of Geography as part of Work Package 3 (WP3) of BLUEcoast, a NERC funded project (NE/N015525/1) running from 2016 to 2022. These data comprise submissions of data collected between 2016 and 2020. Surveys for WP1 were conducted at Perranporth Beach, Cornwall and Start Bay, Devon, UK at different times and durations throughout 2016 and 2020.  The data include: (1) quarterly single-beam echosounder bathymetric surveys, positioned using real-time kinematic (RTK) GPS; (2) annual Multi Beam Echo Sounder (MBES) bathymetric surveys; (3) monthly Real Time Kinematic (RTK) GPS/GNSS topographic surveys; (4) six-monthly (Spring, Autumn) unmanned aerial vehicle (UAV) topographic surveys; (5) hourly observations from a weather station at Perranporth Beach; and (6) data from two Acoustic Doppler Current Profilers (ADCPs) deployed at two locations (-18 m and -26 m Ordnance Datum Newlyn) from Jul-Aug 2016 off the northern headland of Perranporth Beach. WP2 data include (1) Alongshore sediment transport data collected by DIST deployments on a mixed beach at Minsmere Cliffs, located between Dunwich and Sizewell, UK in January 2018; and (2) Beach thickness from seismic surveys at Perranporth Beach, Cornwall, UK in August 2017. For WP3, instruments were deployed at Morecambe Bay, Flookburgh sand flats and sub-tidal sites, Tillingham Marshes, Essex, and Perranporth, UK during winter/spring and summer fieldwork between January 2017 and February 2019. The data include Acoustic Doppler Current Profiler (ADCP), Suspended sediment transport (ABS, LISST), 3D Acoustic Ripple Profiler (3D-ARP), Optical backscatter sensor (OBS), SBE39 temperature and pressure (TP), SBE37 MicroCAT, EcoTriplet (CDOM/FDOM, Chlorophyll-a and Phycoerythrin fluorescence), ADV (Acoustic Doppler Velocimeter) and Phytoplankton Sampler (PPS) data. The WP3 data also includes Cross-shore transect evolution models (CMFT), and FVCOM (Finite Volume Community Ocean Model) outputs, as well as lab-based annular flume experimental data and investigation of flow dissipation and modification through biogenic structures over a range of scales (burrows, organisms, vegetated beds)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "ocean colour",
+    "sea surface salinity",
+    "ocean sound",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1048BLUEcoast"
+  ],
+  "instrument": [
+    "Current profilers; optical backscatter sensors; multi-beam echosounders; sound velocity sensors; particulates samplers; salinity sensor; ADVs and turbulence probes; unconsolidated sediment corers; Ocean models; Kinematic Global Positioning System receivers; water pressure sensors; CTD; current meters; water temperature sensor; single-beam echosounders; sediment settling tubes; meteorological packages"
+  ],
+  "keywords": [
+    "Vertical spatial coordinates; Sediment resuspension; Raw current meter output parameters; Bathymetry and Elevation; Sediment grain size parameters; Other meteorological measurements; Optical backscatter; Temperature variation in the water column; Salinity of the water column; Temperature of the water column; Sound velocity and travel time in the water column; Electrical conductivity of the water column; Density of the water column; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-02-03"
+  ],
+  "potential_topics": [
+    "sediment",
+    "survey",
+    "salinity",
+    "sensor",
+    "coastal",
+    "water",
+    "column",
+    "beach",
+    "data",
+    "work",
+    "include",
+    "geological",
+    "velocity",
+    "temperature",
+    "optical",
+    "package",
+    "ocean",
+    "current",
+    "acoustic"
+  ],
+  "publication_year": [
+    "2016 to 2020"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6822/"
+  ],
+  "spatial_coverage": [
+    "Flookburgh",
+    "Perranporth Beach",
+    "Morecambe Bay",
+    "Devon",
+    "Cornwall"
+  ],
+  "temporal_coverage": [
+    "2016 to 2020",
+    "From 2016 to 2020"
+  ],
+  "title": [
+    "Physical and biological dynamic coastal processes and their role in coastal recovery BLUE-coast datasets from 2016 to 2020"
+  ],
+  "version": [
+    null
+  ]
+}

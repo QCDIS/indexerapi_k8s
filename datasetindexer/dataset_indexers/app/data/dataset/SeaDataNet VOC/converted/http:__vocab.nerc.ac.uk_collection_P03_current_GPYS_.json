@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In-situ measurements of physical phenomena designed to elucidate the composition and structure of underlying geological units"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P03::GPYS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10-22T13:04"
+  ],
+  "potential_topics": [
+    "underlying",
+    "elucidate",
+    "composition",
+    "geological",
+    "physical",
+    "designed",
+    "structure"
+  ],
+  "publication_year": [
+    "2010-10-22T13:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P03::GPYS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P03/current/GPYS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Field geophysics"
+  ],
+  "version": [
+    "1"
+  ]
+}

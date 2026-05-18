@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Heave is a displacement along the local vertical axis. Heave is relative to the \"at rest\" position of the platform with respect to the axis of displacement. The \"at rest\" position of the platform may change over time. The standard name platform_heave should be chosen only if the sign convention of the data is unknown. For cases where the sign convention of the heave is known, a standard name of platform_heave_down or platform_heave_up should be chosen, as appropriate. A \"platform\" is a structure or vehicle that serves as a base for mounting sensors. Platforms include, but are not limited to, satellites, aeroplanes, ships, buoys, instruments, ground stations, and masts."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::PBL8WDD1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-10"
+  ],
+  "potential_topics": [
+    "displacement",
+    "name",
+    "heave",
+    "chosen",
+    "platform",
+    "axis",
+    "standard",
+    "convention",
+    "sign",
+    "position"
+  ],
+  "publication_year": [
+    "2018-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::PBL8WDD1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/PBL8WDD1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "platform_heave"
+  ],
+  "version": [
+    "2"
+  ]
+}

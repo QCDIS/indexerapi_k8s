@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Coulter particle counter using geometric statistics computation option"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LDGSGCXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-12-10T10:02:55"
+  ],
+  "potential_topics": [
+    "counter",
+    "computation",
+    "geometric",
+    "option",
+    "using",
+    "particle"
+  ],
+  "publication_year": [
+    "2004-12-10T10:02:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LDGSGCXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LDGSGCXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Grain-size logarithmic standard deviation in suspended particulate material by Coulter particle counter and geometric statistics computation"
+  ],
+  "version": [
+    "1"
+  ]
+}

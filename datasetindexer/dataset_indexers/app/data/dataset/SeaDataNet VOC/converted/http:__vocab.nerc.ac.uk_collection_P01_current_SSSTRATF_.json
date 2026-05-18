@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing bedding and lamination in the sediment by visual comparisons with definitions in the CGI Fabric Type controlled vocabulary"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SSSTRATF"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "describing",
+    "text",
+    "plus",
+    "lamination",
+    "term",
+    "visual",
+    "bedding",
+    "fabric",
+    "sediment",
+    "type"
+  ],
+  "publication_year": [
+    "2010-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SSSTRATF"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SSSTRATF/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of sediment bedding and lamination of sediment by visual estimation and classification to a term from CGI FabricType Vocabulary (urn:cgi:classifier:CGI:FabricType)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Depth is the vertical distance below the surface.   'Undersaturation' means that a solution is unsaturated with respect to a solute. Aragonite is a mineral that is a polymorph of calcium carbonate. The chemical formula of aragonite is CaCO3. Standard names also exist for calcite, another polymorph of calcium carbonate. The \"minimum depth of undersaturation\", sometimes called the \"saturation horizon\", is the shallowest depth at which a body of water is an undersaturated solution of a named solute."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CF14N15"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-05-12T12:47:52"
+  ],
+  "potential_topics": [
+    "mineral",
+    "standard",
+    "formula",
+    "calcium",
+    "depth",
+    "solution"
+  ],
+  "publication_year": [
+    "2010-05-12T12:47:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N15"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N15/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "minimum_depth_of_aragonite_undersaturation_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

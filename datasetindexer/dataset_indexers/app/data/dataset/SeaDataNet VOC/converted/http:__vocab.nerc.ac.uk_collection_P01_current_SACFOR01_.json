@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Encoded scale used to classify the abundance of marine benthic flora and fauna into 6 categories (Superabundant, Abundant, Common, Frequent, Occasional, Rare) based on the percent cover or density of organisms on the bed."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "seagrass cover and composition",
+    "marine habitat properties",
+    "mangrove cover and composition",
+    "phytoplankton biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SACFOR01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-11"
+  ],
+  "potential_topics": [
+    "fauna",
+    "cover",
+    "scale",
+    "marine",
+    "classify",
+    "abundance",
+    "flora",
+    "percent",
+    "encoded",
+    "used"
+  ],
+  "publication_year": [
+    "2018-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SACFOR01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SACFOR01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Abundance category (SACFOR) of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "The data set contains the levels of OCPs in sediments collected in the coast of Galicia and Cantabrian Sea and analysed by GC/MS following the Coordinated Environment Monitoring Programme of OSPAR."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "8036212"
+  ],
+  "instrument": [
+    "Sediment traps"
+  ],
+  "keywords": [
+    "Concentration of other organic contaminants in sediment samples"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-08"
+  ],
+  "potential_topics": [
+    "sediment",
+    "environment",
+    "coordinated",
+    "collected",
+    "set",
+    "data",
+    "organic",
+    "contains",
+    "sea",
+    "coast",
+    "following",
+    "concentration",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1990"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2859/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1990",
+    "1990 onwards"
+  ],
+  "title": [
+    "Organochlorine Pesticides in sediments around Spain"
+  ],
+  "version": [
+    null
+  ]
+}

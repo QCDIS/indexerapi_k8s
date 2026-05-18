@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Northward\" indicates a vector component which is positive when directed northward (negative southward).  \"Downward\" indicates a vector component which is positive when directed downward (negative upward).  \"Downward northward\" indicates the ZY component of a tensor.  Momentum flux is dimensionally equivalent to stress and pressure. It is a tensor quantity.  In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics.  The specification of a physical process by the phrase due_to_process means that the quantity named is a  single term in a sum of terms which together compose the general quantity  named by omitting the phrase."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CF14N3"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-05-12T12:47:52"
+  ],
+  "potential_topics": [
+    "vector",
+    "downward",
+    "positive",
+    "flux",
+    "northward",
+    "named",
+    "term",
+    "quantity",
+    "component",
+    "phrase",
+    "indicates"
+  ],
+  "publication_year": [
+    "2010-05-12T12:47:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N3"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N3/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "downward_northward_momentum_flux_in_air_due_to_diffusion"
+  ],
+  "version": [
+    "1"
+  ]
+}

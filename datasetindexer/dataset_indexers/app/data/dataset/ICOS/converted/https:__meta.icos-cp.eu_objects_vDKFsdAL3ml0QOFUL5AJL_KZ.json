@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Lise Lotte S\u00f8rensen"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nS\u00f8rensen, L. (2024). ICOS ATC CH4 Release, Station Nord (85.0 m), 2021-05-01\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/vDKFsdAL3ml0QOFUL5AJL_KZ"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/vDKFsdAL3ml0QOFUL5AJL_KZ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:39:35Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "station",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/vDKFsdAL3ml0QOFUL5AJL_KZ"
+  ],
+  "spatial_coverage": [
+    "Denmark"
+  ],
+  "temporal_coverage": [
+    "2021-05-01T00:00:00Z/2024-03-31T23:00:00Z",
+    "2021-05"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Station Nord (85.0 m), 2021-05-01\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

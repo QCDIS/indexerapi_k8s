@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A term indicating the probability (examples: not/impossible, possible, probable, likely, definitely, unknown) that a biological organism identified elsewhere in the data or metadata died of natural causes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DBNCBE01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-27T09:03:02"
+  ],
+  "potential_topics": [
+    "probability",
+    "organism",
+    "died",
+    "data",
+    "identified",
+    "natural",
+    "metadata",
+    "biological",
+    "term",
+    "indicating",
+    "elsewhere"
+  ],
+  "publication_year": [
+    "2022-04-27T09:03:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DBNCBE01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DBNCBE01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Likelihood category of death from natural causes of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

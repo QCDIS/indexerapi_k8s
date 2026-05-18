@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The linear distance along which a sample was collected or an observation was made, such as a beach transect length, the track of a sampling net through water, or the track of a benthic sampler along the seafloor."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LENTRACK"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-05-14T16:44:16"
+  ],
+  "potential_topics": [
+    "collected",
+    "net",
+    "distance",
+    "linear",
+    "beach",
+    "sampler",
+    "observation",
+    "along",
+    "track",
+    "sampling"
+  ],
+  "publication_year": [
+    "2020-05-14T16:44:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LENTRACK"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LENTRACK/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Length of sampling track"
+  ],
+  "version": [
+    "2"
+  ]
+}

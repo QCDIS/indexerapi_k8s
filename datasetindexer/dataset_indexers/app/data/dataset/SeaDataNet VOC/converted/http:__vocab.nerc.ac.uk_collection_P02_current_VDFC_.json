@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters describing the transport of material, heat or energy in the water column"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P02::VDFC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-08"
+  ],
+  "potential_topics": [
+    "describing",
+    "water",
+    "transport",
+    "energy",
+    "heat",
+    "column"
+  ],
+  "publication_year": [
+    "2004-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P02::VDFC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P02/current/VDFC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Transport in the water column"
+  ],
+  "version": [
+    "1"
+  ]
+}

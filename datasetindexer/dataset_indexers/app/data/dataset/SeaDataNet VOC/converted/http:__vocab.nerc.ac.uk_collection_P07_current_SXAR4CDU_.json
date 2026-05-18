@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The phrase \"proportion_of_acceptable_signal_returns\" means the fraction of a collection (ensemble) of returned signal transmissions that have passed a set of automatic quality control criteria. For an ADCP (acoustic doppler current profiler) the rejection criteria include low correlation, large error velocity and fish detection. The dimensionless proportion is often but not exclusively expressed as a percentage, when it is referred to as \"percent good\"."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "fish abundace"
+  ],
+  "identifier": [
+    "SDN:P07::SXAR4CDU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-08"
+  ],
+  "potential_topics": [
+    "current",
+    "velocity",
+    "passed",
+    "quality",
+    "often",
+    "automatic",
+    "returned",
+    "phrase",
+    "signal",
+    "fish",
+    "include",
+    "low",
+    "referred"
+  ],
+  "publication_year": [
+    "2020-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::SXAR4CDU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/SXAR4CDU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "proportion_of_acceptable_signal_returns_from_acoustic_instrument_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

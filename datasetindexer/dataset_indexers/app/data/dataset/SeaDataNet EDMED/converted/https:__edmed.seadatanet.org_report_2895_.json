@@ -1,0 +1,84 @@
+{
+  "contact": [
+    "Service Desk Data"
+  ],
+  "contributor": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "creator": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "description": [
+    "MON*FYSICA is a part of the Monitoring programme of the National Water Systems (in Dutch : Monitoring Waterstaatkundige Toestand des Lands; MWTL) The primary goal of the MWTL programme is to provide physical, chemical and biological information in relation to long term developments. So the focal point for the monitoring programme is based on trend detection. The Dutch marine and brackish waters are divided into areas. In field GEOGRAPHIC COVERAGE the area is mentioned.  The starting date mentioned is not necessarily the same for every location within the set. The given date is the first year data is available of one or more locations. During the given period more or less locations can be sampled due to changes in the national monitoring programme.  Water temperature is at 13 locations: 7 along the coast and 6 offshore platforms and buoys. Since 200 all temperatures are automatically process. Temperature is also measured in the National Chemical Monitoring Programme as a co-variable. Those locations are not included in this overview.  For actual planning: www.waterplan.nl"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "20001029"
+  ],
+  "instrument": [
+    "Water temperature sensor"
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-09-21"
+  ],
+  "potential_topics": [
+    "water",
+    "temperature",
+    "area",
+    "location",
+    "data",
+    "dutch",
+    "information",
+    "national",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1993"
+  ],
+  "publisher": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2895/"
+  ],
+  "spatial_coverage": [
+    "Central North Sea",
+    "North of"
+  ],
+  "temporal_coverage": [
+    "1993-present",
+    "1993"
+  ],
+  "title": [
+    "Netherlands National Monitoring of the Water Temperature in the Central North Sea Region (1993-)"
+  ],
+  "version": [
+    null
+  ]
+}

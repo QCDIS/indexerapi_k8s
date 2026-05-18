@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A \"nudging increment\" refers to an amount added to parts of a model system. The phrase \"nudging_increment_in_X\" refers to an increment in quantity X over a time period which should be defined in the bounds of the time coordinate. \"Amount\" means mass per unit area. \"Snow and ice on land\" means ice in glaciers, ice caps, ice sheets & shelves, river and lake ice, any other ice on a land surface, such as frozen flood water, and snow lying on such ice or on the land surface."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::094KJB4R"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07"
+  ],
+  "potential_topics": [
+    "refers",
+    "snow",
+    "ice",
+    "land",
+    "increment",
+    "amount",
+    "time",
+    "defined"
+  ],
+  "publication_year": [
+    "2018-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::094KJB4R"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/094KJB4R/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "nudging_increment_in_snow_and_ice_amount_on_land"
+  ],
+  "version": [
+    "2"
+  ]
+}

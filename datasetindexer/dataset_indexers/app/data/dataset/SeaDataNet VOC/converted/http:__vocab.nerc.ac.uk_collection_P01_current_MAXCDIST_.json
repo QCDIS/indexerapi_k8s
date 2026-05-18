@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The distance between the base of a core sample and the seabed. For an unsegmented core with its top coincident with the bed this is equivalent to the core length."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MAXCDIST"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09"
+  ],
+  "potential_topics": [
+    "coincident",
+    "distance",
+    "core",
+    "equivalent",
+    "base",
+    "unsegmented",
+    "sample",
+    "bed",
+    "top"
+  ],
+  "publication_year": [
+    "2018-09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MAXCDIST"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MAXCDIST/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth (spatial coordinate) maximum relative to bed surface in the bed"
+  ],
+  "version": [
+    "3"
+  ]
+}

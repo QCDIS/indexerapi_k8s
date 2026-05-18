@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "creator": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "description": [
+    "A compilation by Marsden square of all high resolution CTD data held in the ICES database for the area 40-70N, 20W-40E. Data are available in ODV spreadsheet format."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "7001018"
+  ],
+  "instrument": [
+    "Salinity sensor"
+  ],
+  "keywords": [
+    "Structure and stability of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "water",
+    "area",
+    "database",
+    "column",
+    "stability",
+    "high",
+    "available",
+    "data",
+    "resolution",
+    "compilation",
+    "held",
+    "structure"
+  ],
+  "publication_year": [
+    "1972"
+  ],
+  "publisher": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1437/"
+  ],
+  "spatial_coverage": [
+    "North Atlantic"
+  ],
+  "temporal_coverage": [
+    "1972",
+    "1972 onwards."
+  ],
+  "title": [
+    "High resolution CTD On-line dataset from the North Atlantic Ocean and Baltic Sea"
+  ],
+  "version": [
+    null
+  ]
+}

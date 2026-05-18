@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::HZYUQOJU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-04T17:29:46"
+  ],
+  "potential_topics": [
+    "name",
+    "chemical",
+    "process",
+    "radical",
+    "term",
+    "rate",
+    "standard",
+    "quantity",
+    "phrase",
+    "reaction"
+  ],
+  "publication_year": [
+    "2019-03-04T17:29:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::HZYUQOJU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/HZYUQOJU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "rate_of_hydroxyl_radical_destruction_due_to_reaction_with_nmvoc"
+  ],
+  "version": [
+    "2"
+  ]
+}

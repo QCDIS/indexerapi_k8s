@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Circle of <5cm long tentacles patterned in 3 concentric circles protruding from a 1cm wide hole in the seafloor"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::Y8546B4B"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-19T18:05:38"
+  ],
+  "potential_topics": [
+    "wide",
+    "long",
+    "seafloor",
+    "protruding",
+    "concentric",
+    "patterned",
+    "hole",
+    "circle"
+  ],
+  "publication_year": [
+    "2017-06-19T18:05:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::Y8546B4B"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/Y8546B4B/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of Polychaeta (ITIS: 914166: WoRMS 883) [Morphology: tentacles (length <5cm) in 3 concentric circles] on the bed by image analysis"
+  ],
+  "version": [
+    "2"
+  ]
+}

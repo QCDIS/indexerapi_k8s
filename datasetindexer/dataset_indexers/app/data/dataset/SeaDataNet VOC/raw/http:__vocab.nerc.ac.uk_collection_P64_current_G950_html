@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Photosynthetically Active Radiation</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P64/current/G950/">http://vocab.nerc.ac.uk/collection/P64/current/G950/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P64/current/">Global Change Master Directory Science Keywords V6</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2"></td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2007-03-23T00:00:</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P64::G950</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P64/current/G950/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G950/">G950</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Photosynthetically Active Radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/506438/">Mapping: 506438</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+						
+						    <tr>
+							<td >
+						
+							<td>
+								GCMD 
+							</td>
+							<td colspan="1"><a href="https://gcmd.earthdata.nasa.gov/kms/concept/b7410899-350a-4443-9430-c7fe1fa3a499">https://gcmd.earthdata.nasa.gov/kms/concept/b7410899-350a-4443-9430-c7fe1fa3a499</a></td><td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/E/294813/">Mapping: 294813</a></td>
+						
+							</td>
+							</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/VSRW/">VSRW</a></code></td>
+                <td>Visible waveband radiance and irradiance measurements in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505254/">Mapping: 505254</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (15)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0676/">CFSN0676</a></code></td>
+                <td>downwelling_photosynthetic_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503554/">Mapping: 503554</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0677/">CFSN0677</a></code></td>
+                <td>downwelling_photosynthetic_photon_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505683/">Mapping: 505683</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0678/">CFSN0678</a></code></td>
+                <td>downwelling_photosynthetic_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505684/">Mapping: 505684</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0679/">CFSN0679</a></code></td>
+                <td>downwelling_photosynthetic_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505685/">Mapping: 505685</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0680/">CFSN0680</a></code></td>
+                <td>downwelling_photosynthetic_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505686/">Mapping: 505686</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0681/">CFSN0681</a></code></td>
+                <td>downwelling_photosynthetic_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505687/">Mapping: 505687</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N194/">CF12N194</a></code></td>
+                <td>downwelling_shortwave_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502960/">Mapping: 502960</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0476/">CFSN0476</a></code></td>
+                <td>omnidirectional_photosynthetic_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505688/">Mapping: 505688</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0477/">CFSN0477</a></code></td>
+                <td>omnidirectional_spectral_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505689/">Mapping: 505689</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0285/">CFSN0285</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505690/">Mapping: 505690</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0286/">CFSN0286</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505691/">Mapping: 505691</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0287/">CFSN0287</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503555/">Mapping: 503555</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0288/">CFSN0288</a></code></td>
+                <td>surface_downwelling_photosynthetic_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505692/">Mapping: 505692</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0271/">CFSN0271</a></code></td>
+                <td>surface_downwelling_photosynthetic_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505693/">Mapping: 505693</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0272/">CFSN0272</a></code></td>
+                <td>surface_downwelling_photosynthetic_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505694/">Mapping: 505694</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/R410/">R410</a></code></td>
+                <td>Ocean colour and earth-leaving visible waveband spectral radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505253/">Mapping: 505253</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (23)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0662/">CFSN0662</a></code></td>
+                <td>downwelling_spectral_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505695/">Mapping: 505695</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0663/">CFSN0663</a></code></td>
+                <td>downwelling_spectral_photon_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505696/">Mapping: 505696</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0664/">CFSN0664</a></code></td>
+                <td>downwelling_spectral_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505697/">Mapping: 505697</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0666/">CFSN0666</a></code></td>
+                <td>downwelling_spectral_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505698/">Mapping: 505698</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0668/">CFSN0668</a></code></td>
+                <td>downwelling_spectral_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505699/">Mapping: 505699</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0669/">CFSN0669</a></code></td>
+                <td>downwelling_spectral_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505700/">Mapping: 505700</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N574/">CF12N574</a></code></td>
+                <td>radiation_frequency</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502933/">Mapping: 502933</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0281/">CFSN0281</a></code></td>
+                <td>surface_downwelling_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505701/">Mapping: 505701</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0282/">CFSN0282</a></code></td>
+                <td>surface_downwelling_photon_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503556/">Mapping: 503556</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0283/">CFSN0283</a></code></td>
+                <td>surface_downwelling_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503482/">Mapping: 503482</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0273/">CFSN0273</a></code></td>
+                <td>surface_downwelling_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505702/">Mapping: 505702</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0274/">CFSN0274</a></code></td>
+                <td>surface_downwelling_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505703/">Mapping: 505703</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0277/">CFSN0277</a></code></td>
+                <td>surface_downwelling_spectral_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505704/">Mapping: 505704</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0278/">CFSN0278</a></code></td>
+                <td>surface_downwelling_spectral_photon_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505705/">Mapping: 505705</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0257/">CFSN0257</a></code></td>
+                <td>surface_downwelling_spectral_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505706/">Mapping: 505706</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0258/">CFSN0258</a></code></td>
+                <td>surface_downwelling_spectral_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505707/">Mapping: 505707</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0260/">CFSN0260</a></code></td>
+                <td>surface_downwelling_spectral_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505708/">Mapping: 505708</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0261/">CFSN0261</a></code></td>
+                <td>surface_downwelling_spectral_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503557/">Mapping: 503557</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0262/">CFSN0262</a></code></td>
+                <td>surface_downwelling_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/501979/">Mapping: 501979</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0215/">CFSN0215</a></code></td>
+                <td>surface_upwelling_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/505709/">Mapping: 505709</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0195/">CFSN0195</a></code></td>
+                <td>surface_upwelling_spectral_radiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/503548/">Mapping: 503548</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0197/">CFSN0197</a></code></td>
+                <td>surface_upwelling_spectral_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/501921/">Mapping: 501921</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0089/">CFSN0089</a></code></td>
+                <td>upwelling_spectral_radiative_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/501483/">Mapping: 501483</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P64/current/G950/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

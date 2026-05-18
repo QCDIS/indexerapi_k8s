@@ -1,0 +1,99 @@
+{
+  "contact": [
+    "Tamara Zalewska"
+  ],
+  "contributor": [
+    "Institute of Meteorology and Water Management National Research Institute"
+  ],
+  "creator": [
+    "Institute of Meteorology and Water Management National Research Institute"
+  ],
+  "description": [
+    "The data collection was coordinated by the Polish Central Laboratory for Radiological Protection in 1975-1981, within the IAEA project in 1981-1984 and within HELCOM BMP in 1985-1997. In 1998-2013 data has been collected in the frame of the Polish MORS programme as a part of the HELCOM COMBINE program under supervision of the Chief Inspectorate for Environmet Protection (CIEP).  Since 2014 data are collected in the frame of the Polish MSFD monitoring programme in the frame of the contract with CIEP. The data set includes the values of the concentrations of radionuclides in the surface layer and near bottom layer of the sea and Vistula river water, as well as atmospheric fall-out.  Samples were taken once a year at 10-20 stations within the Polish exclusive zone of the Baltic Sea and, on one occasion, whilst the ship was on passage to the Arctic. Activity concentrations of the samples were determined by radiochemical methods and spectroscopy. Raw data are stored as a handwritten archive consisting of separate tabulated reports of all the data for each cruise and as Excel files on a PC. Every year the data are reported to the HELCOM data bank. Quality control of the data has been coordinated by the Marine Environment Laboratory of IAEA Monaco."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "marine habitat properties",
+    "sea surface height"
+  ],
+  "identifier": [
+    "21003008"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Radioactivity in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-11-09"
+  ],
+  "potential_topics": [
+    "water",
+    "combine",
+    "archive",
+    "polish",
+    "layer",
+    "laboratory",
+    "radioactivity",
+    "data",
+    "protection",
+    "marine",
+    "sea",
+    "within",
+    "frame",
+    "collected",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1975",
+    "2007"
+  ],
+  "publisher": [
+    "Institute of Meteorology and Water Management National Research Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1627/"
+  ],
+  "spatial_coverage": [
+    "Barents Sea",
+    "Baltic Sea",
+    "North Sea",
+    "Danish Straits"
+  ],
+  "temporal_coverage": [
+    "1975",
+    "2007",
+    "From 1975 onwards, (latest data from 2007)"
+  ],
+  "title": [
+    "IMWM archive of Marine Radioactivity Monitoring data (1975-onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

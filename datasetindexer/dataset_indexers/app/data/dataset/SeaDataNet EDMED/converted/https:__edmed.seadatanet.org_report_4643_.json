@@ -1,0 +1,80 @@
+{
+  "contact": [
+    "M. Le Chef du DP/SERV/FDP"
+  ],
+  "contributor": [
+    "DP/SERV/FDP",
+    "Meteo France"
+  ],
+  "creator": [
+    "DP/SERV/FDP",
+    "Meteo France"
+  ],
+  "description": [
+    "Archive containing the analysis of french wave models"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface height"
+  ],
+  "identifier": [
+    "METVAG"
+  ],
+  "instrument": [
+    "Wave recorders"
+  ],
+  "keywords": [
+    "Wave direction; Spectral wave data parameters; Wave height estimates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-02-27"
+  ],
+  "potential_topics": [
+    "height",
+    "archive",
+    "analysis",
+    "containing",
+    "data",
+    "spectral",
+    "wave",
+    "french"
+  ],
+  "publication_year": [
+    "1987"
+  ],
+  "publisher": [
+    "DP/SERV/FDP",
+    "Meteo France"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4643/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1987 -->",
+    "1987"
+  ],
+  "title": [
+    "ANALYSES OF SWELL MODELS (METEO-FRANCE)"
+  ],
+  "version": [
+    null
+  ]
+}

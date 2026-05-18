@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Single byte data value qualifier encoded as specified in the Ocean Data View format specifications."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour"
+  ],
+  "identifier": [
+    "SDN:P01::FLAGODVX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-01-05T13:32:13"
+  ],
+  "potential_topics": [
+    "value",
+    "format",
+    "qualifier",
+    "single",
+    "data",
+    "view",
+    "ocean",
+    "byte",
+    "specified",
+    "encoded"
+  ],
+  "publication_year": [
+    "2011-01-05T13:32:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FLAGODVX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FLAGODVX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Data quality flag (ODV)"
+  ],
+  "version": [
+    "1"
+  ]
+}

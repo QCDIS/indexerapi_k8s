@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity with standard name solid_earth_subsurface_temperature is the temperature at any depth (or in a layer) of the \"solid\" earth, excluding surficial snow and ice (but not permafrost or soil). For temperatures in surface lying snow and ice, the more specific standard names temperature_in_surface_snow and land_ice_temperature should be used. For temperatures measured or modelled specifically in the soil layer (the near-surface layer where plants sink their roots) the standard name soil_temperature should be used."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea ice"
+  ],
+  "identifier": [
+    "CFSN2201"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "name",
+    "snow",
+    "temperature",
+    "ice",
+    "none",
+    "lying",
+    "standard",
+    "soil",
+    "layer"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "CFSN2201"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN2201/1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "solid_earth_subsurface_temperature"
+  ],
+  "version": [
+    null
+  ]
+}

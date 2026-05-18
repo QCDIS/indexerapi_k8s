@@ -1,0 +1,75 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22R_bCrzpRSrCGhU_OpWRtDo-110zAZjz9r7GzOCLPOow%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Marc Delmotte",
+    "Michel Ramonet",
+    "Morgan Lopez"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric N2O\nRamonet, M., Delmotte, M., Lopez, M. (2024). ICOS ATC N2O Release, Saclay (60.0 m), 2020-03-02\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/R_bCrzpRSrCGhU_OpWRtDo-1"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/R_bCrzpRSrCGhU_OpWRtDo-1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "ICOS",
+    "N2O"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:38:35Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/R_bCrzpRSrCGhU_OpWRtDo-1"
+  ],
+  "spatial_coverage": [
+    "France"
+  ],
+  "temporal_coverage": [
+    "2020-03-02T00:00:00Z/2024-03-31T23:00:00Z",
+    "2020-03"
+  ],
+  "title": [
+    "ICOS ATC N2O Release, Saclay (60.0 m), 2020-03-02\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

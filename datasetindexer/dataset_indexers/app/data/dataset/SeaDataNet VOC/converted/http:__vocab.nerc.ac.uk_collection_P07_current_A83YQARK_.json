@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "X-component of the unit vector describing the direction from the sensor to a point of interest, relative to the sensor. \"x\" indicates a vector component along the grid x-axis, positive with increasing x."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::A83YQARK"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-05-13T08:28:41"
+  ],
+  "potential_topics": [
+    "point",
+    "vector",
+    "unit",
+    "describing",
+    "positive",
+    "component",
+    "grid",
+    "sensor",
+    "direction",
+    "along",
+    "indicates"
+  ],
+  "publication_year": [
+    "2025-05-13T08:28:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::A83YQARK"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/A83YQARK/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "x_component_of_unit_vector_away_from_instrument"
+  ],
+  "version": [
+    "1"
+  ]
+}

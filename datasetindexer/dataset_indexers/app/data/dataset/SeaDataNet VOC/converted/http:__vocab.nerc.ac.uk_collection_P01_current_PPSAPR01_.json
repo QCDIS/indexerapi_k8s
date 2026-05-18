@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mid-water measurement of total (sea+atmospheric) pressure converted to seawater depth. Measurement obtained from sensor used to determine location of instrument in the water column, mounted on a semi-rigid structure, e.g. mooring."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PPSAPR01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-11"
+  ],
+  "potential_topics": [
+    "location",
+    "seawater",
+    "water",
+    "mounted",
+    "converted",
+    "obtained",
+    "total",
+    "sensor",
+    "pressure",
+    "measurement",
+    "used"
+  ],
+  "publication_year": [
+    "2023-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PPSAPR01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PPSAPR01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth below surface of the water body by semi-fixed in-situ pressure sensor and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "2"
+  ]
+}

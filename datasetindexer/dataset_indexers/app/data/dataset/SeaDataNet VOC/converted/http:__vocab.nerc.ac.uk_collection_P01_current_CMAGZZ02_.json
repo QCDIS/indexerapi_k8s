@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The magnitude of the normalised echo autocorrelation from beam 2 of an ADCP, after range gating of the data into individual depth cells, at the lag used for estimating the Doppler phase shift. Used in determining confidence in the data, beam by beam and cell by cell. Values are represented on a linear 8-bit scale between 0 and 255, where 255 is a perfect correlation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CMAGZZ02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-11T17:55:08"
+  ],
+  "potential_topics": [
+    "magnitude",
+    "linear",
+    "cell",
+    "perfect",
+    "data",
+    "beam",
+    "phase",
+    "used"
+  ],
+  "publication_year": [
+    "2018-09-11T17:55:08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CMAGZZ02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CMAGZZ02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Correlation magnitude of acoustic signal returns from the water body by moored acoustic doppler current profiler (ADCP) beam 2"
+  ],
+  "version": [
+    "1"
+  ]
+}

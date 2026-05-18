@@ -1,0 +1,90 @@
+{
+  "contact": [
+    "Scientific and Technical Officer",
+    "Jennifer Doyle"
+  ],
+  "contributor": [
+    "Marine Institute"
+  ],
+  "creator": [
+    "Marine Institute"
+  ],
+  "description": [
+    "Sediment stations represent the locations where sediment samples have been collected during Nephrops Underwater Television (UWTV) surveys. The prawn (Nephrops norvegicus) are common around the Irish coast occurring in geographically distinct sandy/muddy areas were the sediment is suitable for them to construct their burrows. Nephrops spend a great deal of time in their burrows and their emergence from these is related to time of year, light intensity and tidal strength. Areas surveyed for sediment samples include the Aran Grounds, the Irish Sea, Celtic Sea and Porcupine Bank. Nephrops surveys occur annually since 2002. Sediments are sampled using a standard grab sampler deployed from the RV Celtic Voyager research vessel. Sediments are sampled to support the ecosystem based approach to fisheries science. Nephrops sediment stations deployed by the fisheries science survey team of the Marine Institute (Ireland). Sediment stations are not completed for all UWTV stations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "marine habitat properties",
+    "sea surface height"
+  ],
+  "identifier": [
+    "f0c32fdb-4c5c-11df-9879-0800200c9a66"
+  ],
+  "instrument": [
+    "Sediment grabs"
+  ],
+  "keywords": [
+    "Date and time; Sediment age; Sedimentary structure"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12-04"
+  ],
+  "potential_topics": [
+    "sediment",
+    "survey",
+    "time",
+    "sampled",
+    "grab",
+    "deployed",
+    "marine",
+    "institute",
+    "sea",
+    "underwater"
+  ],
+  "publication_year": [
+    "2002"
+  ],
+  "publisher": [
+    "Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2016/"
+  ],
+  "spatial_coverage": [
+    "Celtic Seas"
+  ],
+  "temporal_coverage": [
+    "From 2002 onwards",
+    "2002"
+  ],
+  "title": [
+    "Nephrops Underwater Television (UWTV) Survey Sediment Stations Celtic Seas and North Atlantic Ocean"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cloud ice mixing ratio of a parcel of air is the ratio of the mass of ice to the mass of dry air."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::CFV11N1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-11"
+  ],
+  "potential_topics": [
+    "air",
+    "ratio",
+    "ice",
+    "dry",
+    "mixing",
+    "cloud",
+    "mass",
+    "parcel"
+  ],
+  "publication_year": [
+    "2008-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV11N1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV11N1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "cloud_ice_mixing_ratio"
+  ],
+  "version": [
+    "1"
+  ]
+}

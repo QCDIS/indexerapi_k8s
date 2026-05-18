@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "National Oceanography Centre"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This data set was collected on RRS Charles Darwin cruise 62 (CONVEX 91) as a contribution to WOCE core Project 3. The data set comprises high quality CTD, nutrient, dissolved oxygen, and CFC data between the UK and Cape Farewell, Greenland. These data were collected to investigate the distribution of water masses and to derive full depth circulation. Two approximately meridional sections were completed with linking sections on 20\u00b0 W and 30\u00b0 W. Two drifting buoys were deployed during the cruise."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "plankton",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1017013"
+  ],
+  "instrument": [
+    "Meteorological packages; bathythermographs; thermosalinographs; single-beam echosounders; plankton nets; discrete water samplers; transmissometers; CTD; current profilers; multi-beam echosounders"
+  ],
+  "keywords": [
+    "Air pressure; Air temperature; Atmospheric humidity; Precipitation and evaporation; Dissolved oxygen parameters in the water column; Wind strength and direction; Chlorofluorocarbon concentrations in the water column; Vertical velocity of the water column (currents); Nitrate concentration parameters in the water column; Salinity of the water column; Plankton abundance per unit volume of the water column; Horizontal velocity of the water column (currents); Stable isotopes in water bodies; Solar Radiation; Transmittance and attenuance of the water column; Silicate concentration parameters in the water column; Bathymetry and Elevation; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-15"
+  ],
+  "potential_topics": [
+    "plankton",
+    "water",
+    "set",
+    "column",
+    "cruise",
+    "data",
+    "cape",
+    "collected",
+    "concentration",
+    "two"
+  ],
+  "publication_year": [
+    "01 August 1991"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/269/"
+  ],
+  "spatial_coverage": [
+    "UK",
+    "Greenland",
+    "North Atlantic"
+  ],
+  "temporal_coverage": [
+    "From 01 August 1991 onwards",
+    "01 August 1991"
+  ],
+  "title": [
+    "Control Volume Experiment (CONVEX) North Atlantic (1991-)"
+  ],
+  "version": [
+    null
+  ]
+}

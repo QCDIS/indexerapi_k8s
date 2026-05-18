@@ -1,0 +1,93 @@
+{
+  "contact": [],
+  "contributor": [
+    "School of Ocean Sciences",
+    "University of Wales"
+  ],
+  "creator": [
+    "School of Ocean Sciences",
+    "University of Wales"
+  ],
+  "description": [
+    "The data set was gathered onboard R.V. Prince Madog to provide background water quality information in support of remotely sensed observations made by helicopter and aircraft. As the aim was to investigate bottom topography influences, particular emphasis was placed on the measurement of current in the water column by the hull-mounted ADCP. The best data were considered to be those collected on 24 and 25 April, when the ship was allowed to drift over the sandwave bed features under the tidal current and when hydro-meteorological conditions were favourable. The data collected are stored as time series with generally 27.5s intervals for the ISIS data and various intervals for the ADCP data (but highest resolution for 60s sampling time). The upward looking sonar data may reflect slope tilts rather than backscatter from surface roughness as the sonar sledge was towed on bed. As far as is known, data should be reliable and internally consistent."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "1021001"
+  ],
+  "instrument": [
+    "Fluorometers; salinity sensor; acoustic backscatter sensors; transmissometers; CTD; water body temperature sensor; current profilers"
+  ],
+  "keywords": [
+    "Raw fluorometer output; Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column; Acoustic backscatter in the water column; Transmittance and attenuance of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-19"
+  ],
+  "potential_topics": [
+    "water",
+    "bed",
+    "time",
+    "column",
+    "bottom",
+    "sonar",
+    "data",
+    "topography",
+    "collected",
+    "current"
+  ],
+  "publication_year": [
+    "19 to 26 April 1991"
+  ],
+  "publisher": [
+    "School of Ocean Sciences",
+    "University of Wales"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/553/"
+  ],
+  "spatial_coverage": [
+    "Netherlands",
+    "North Sea"
+  ],
+  "temporal_coverage": [
+    "19 to 26 April 1991",
+    "From 19 to 26 April 1991"
+  ],
+  "title": [
+    "Sea Bottom Topography: Ancillary Water Column Observations, North Sea (April 1991)"
+  ],
+  "version": [
+    null
+  ]
+}

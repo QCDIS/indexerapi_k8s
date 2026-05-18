@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "Astraldi Mario"
+  ],
+  "contributor": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "creator": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "description": [
+    "Current and hydrographic measurements were performed in the Archipelago of La Maddalena (Sardinia Island, Italy), as part of an environmental survey. An area with a radius of 10 Km around S. Stefano Island was chosen for the study. Measurements were taken by the former SO in cooperation with the Comitato Nazionale Energia Nucleare (CNEN, the forerunner of ENEA). CTD measurements were taken from the CNR oceanographic vessel MARSILI by means of an automatic probe, designed and constructed in the laboratories of SO and CNEN. The probe consisted of an underwater unit connected to a receiver at the surface. The salinity was calibrated by comparison with discrete samples collected using NIO bottles and analysed by means of a GUILDLINE AUTOSAL salinometer.  The raw data were treated to eliminate measurement errors, to calibrate the measured values, to correct temperature and conductivity for the time constant of the sensors and finally, to produce vertical profiles of temperature, salinity and density at 1 meter depth intervals.  Station coordinates are given in latitude and longitude and time is in GMT. The number of hydrographic stations was 85 in August 1976, 39 in September 1976 and 76 in February 1977."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "OGS-EDMED-123"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2003-05-16"
+  ],
+  "potential_topics": [
+    "water",
+    "taken",
+    "salinity",
+    "august",
+    "station",
+    "measurement",
+    "temperature",
+    "time",
+    "column",
+    "island",
+    "probe",
+    "archipelago"
+  ],
+  "publication_year": [
+    "September 1976",
+    "August 1976",
+    "February 1977"
+  ],
+  "publisher": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3860/"
+  ],
+  "spatial_coverage": [
+    "Archipelago of La Maddalena",
+    "08N",
+    "Sardinia"
+  ],
+  "temporal_coverage": [
+    "September 1976",
+    "August 1976",
+    "August 1976, September 1976 and February 1977",
+    "February 1977"
+  ],
+  "title": [
+    "CTD measurements in La Maddalena Archipelago (Sardinia, Italy), 1976-77"
+  ],
+  "version": [
+    null
+  ]
+}

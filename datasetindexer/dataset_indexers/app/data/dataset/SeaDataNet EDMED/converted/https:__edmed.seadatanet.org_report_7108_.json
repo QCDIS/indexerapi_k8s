@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "This dataset contains 18 velocity microstructure datasets collected between 1995 and 2013, as well as output from the Atlantic Margin Model 1/60 (AMM60) numerical model using NEMO software. Model data include: temperature and salinity output, model bathymetry, tidal velocity data, and tidal conversion term details. Velocity microstructure datasets contain the parameters: turbulent kinetic energy dissipation rate, temperature, water depth, and time. The model was generated as part of Natural Environment Research Council (NERC) Discovery Science project \"Pycnocline Mixing in Shelf Seas (PycnMix)\" lead grant reference NE/L003325/1 with child grants NE/L0036001/ and NE/L003287/1, by scientists at Scottish Association for Marine Science (SAMS), National Oceanography Centre (NOC), and Bangor University School of Ocean Sciences."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "ocean colour",
+    "sea surface salinity",
+    "marine habitat properties",
+    "ocean sound",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1048_PycnMix_AMM60_model"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Date and time; Vertical velocity of the water column (currents); Bathymetry and Elevation; Salinity of the water column; Temperature of the water column; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-08"
+  ],
+  "potential_topics": [
+    "water",
+    "grant",
+    "velocity",
+    "temperature",
+    "output",
+    "column",
+    "marine",
+    "university",
+    "oceanography",
+    "association",
+    "data",
+    "tidal",
+    "shelf",
+    "school",
+    "science",
+    "model",
+    "datasets",
+    "ocean"
+  ],
+  "publication_year": [
+    "August 1995 to July 2013"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/7108/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "August 1995 to July 2013"
+  ],
+  "title": [
+    "European shelf velocity microstructure measurements and AMM60 model output (1995 - 2013)"
+  ],
+  "version": [
+    null
+  ]
+}

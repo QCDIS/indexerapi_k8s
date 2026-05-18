@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric integer term describing the phase of glider operation defined using the Everyone's Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IDGLPH01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-07-06T16:15:41"
+  ],
+  "potential_topics": [
+    "format",
+    "describing",
+    "operation",
+    "glider",
+    "reference",
+    "list",
+    "term",
+    "numeric",
+    "phase",
+    "defined",
+    "using",
+    "gliding"
+  ],
+  "publication_year": [
+    "2021-07-06T16:15:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IDGLPH01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IDGLPH01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Identifier of glider phase by classification to a term from the Everyone's Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980)"
+  ],
+  "version": [
+    "1"
+  ]
+}

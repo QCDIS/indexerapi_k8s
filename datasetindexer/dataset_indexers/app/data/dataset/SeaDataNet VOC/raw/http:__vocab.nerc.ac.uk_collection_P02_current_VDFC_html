@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Transport in the water column</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/VDFC/">http://vocab.nerc.ac.uk/collection/P02/current/VDFC/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              WC_Transport
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Parameters describing the transport of material, heat or energy in the water column</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2004-08-16T11:57:26</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::VDFC</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/VDFC/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/28/">28</a></code></td>
+                <td>Oceanographic geographical features</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172767/">Mapping: 172767</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/014/">014</a></code></td>
+                <td>oceans</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33125/">Mapping: 33125</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392702/">Mapping: 1392702</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/207086/">Mapping: 207086</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (6)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/VDFCCV02/">VDFCCV02</a></code></td>
+                <td>Log10 vertical diffusion coefficient in the water body by turbulence profiler (second sensor) and computation from turbulent kinetic energy and density</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/381594/">Mapping: 381594</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/VDFCCV01/">VDFCCV01</a></code></td>
+                <td>Log10 vertical diffusion coefficient in the water body by turbulence profiler and computation from turbulent kinetic energy and density</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/374794/">Mapping: 374794</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/POCTHP07/">POCTHP07</a></code></td>
+                <td>POC/Th-234 ratio of particles in the water body [particulate &gt;0.7um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742552/">Mapping: 1742552</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/POCTHP50/">POCTHP50</a></code></td>
+                <td>POC/Th-234 ratio of particles in the water body [particulate &gt;50um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742556/">Mapping: 1742556</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/POCTHU07/">POCTHU07</a></code></td>
+                <td>POC/Th-234 ratio uncertainty of particles in the water body [particulate &gt;0.7um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742626/">Mapping: 1742626</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/POCTHU50/">POCTHU50</a></code></td>
+                <td>POC/Th-234 ratio uncertainty of particles in the water body [particulate &gt;50um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1742630/">Mapping: 1742630</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (39)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0507/">CFSN0507</a></code></td>
+                <td>northward_ocean_freshwater_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32234/">Mapping: 32234</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0508/">CFSN0508</a></code></td>
+                <td>northward_ocean_freshwater_transport_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32235/">Mapping: 32235</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0509/">CFSN0509</a></code></td>
+                <td>northward_ocean_freshwater_transport_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32236/">Mapping: 32236</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0510/">CFSN0510</a></code></td>
+                <td>northward_ocean_freshwater_transport_due_to_gyre</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32237/">Mapping: 32237</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0482/">CFSN0482</a></code></td>
+                <td>northward_ocean_freshwater_transport_due_to_overturning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32238/">Mapping: 32238</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0483/">CFSN0483</a></code></td>
+                <td>northward_ocean_heat_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32239/">Mapping: 32239</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0484/">CFSN0484</a></code></td>
+                <td>northward_ocean_heat_transport_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32240/">Mapping: 32240</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0485/">CFSN0485</a></code></td>
+                <td>northward_ocean_heat_transport_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32241/">Mapping: 32241</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0486/">CFSN0486</a></code></td>
+                <td>northward_ocean_heat_transport_due_to_gyre</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32242/">Mapping: 32242</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0487/">CFSN0487</a></code></td>
+                <td>northward_ocean_heat_transport_due_to_overturning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32243/">Mapping: 32243</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0488/">CFSN0488</a></code></td>
+                <td>northward_ocean_salt_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32244/">Mapping: 32244</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0489/">CFSN0489</a></code></td>
+                <td>northward_ocean_salt_transport_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32245/">Mapping: 32245</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0490/">CFSN0490</a></code></td>
+                <td>northward_ocean_salt_transport_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32427/">Mapping: 32427</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0491/">CFSN0491</a></code></td>
+                <td>northward_ocean_salt_transport_due_to_gyre</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32246/">Mapping: 32246</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0492/">CFSN0492</a></code></td>
+                <td>northward_ocean_salt_transport_due_to_overturning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32247/">Mapping: 32247</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N539/">CF12N539</a></code></td>
+                <td>ocean_barotropic_mass_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167502/">Mapping: 167502</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0463/">CFSN0463</a></code></td>
+                <td>ocean_barotropic_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32249/">Mapping: 32249</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N540/">CF12N540</a></code></td>
+                <td>ocean_heat_x_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166478/">Mapping: 166478</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N541/">CF12N541</a></code></td>
+                <td>ocean_heat_x_transport_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166479/">Mapping: 166479</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N542/">CF12N542</a></code></td>
+                <td>ocean_heat_x_transport_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166480/">Mapping: 166480</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N543/">CF12N543</a></code></td>
+                <td>ocean_heat_y_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166481/">Mapping: 166481</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N544/">CF12N544</a></code></td>
+                <td>ocean_heat_y_transport_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166482/">Mapping: 166482</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N545/">CF12N545</a></code></td>
+                <td>ocean_heat_y_transport_due_to_diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166483/">Mapping: 166483</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N548/">CF12N548</a></code></td>
+                <td>ocean_mass_x_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166484/">Mapping: 166484</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N549/">CF12N549</a></code></td>
+                <td>ocean_mass_x_transport_due_to_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166485/">Mapping: 166485</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N550/">CF12N550</a></code></td>
+                <td>ocean_mass_x_transport_due_to_advection_and_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166486/">Mapping: 166486</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N551/">CF12N551</a></code></td>
+                <td>ocean_mass_y_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166487/">Mapping: 166487</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N552/">CF12N552</a></code></td>
+                <td>ocean_mass_y_transport_due_to_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166488/">Mapping: 166488</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N553/">CF12N553</a></code></td>
+                <td>ocean_mass_y_transport_due_to_advection_and_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166489/">Mapping: 166489</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N554/">CF12N554</a></code></td>
+                <td>ocean_meridional_overturning_mass_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167503/">Mapping: 167503</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N555/">CF12N555</a></code></td>
+                <td>ocean_meridional_overturning_mass_streamfunction_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167504/">Mapping: 167504</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0466/">CFSN0466</a></code></td>
+                <td>ocean_meridional_overturning_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32250/">Mapping: 32250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N559/">CF12N559</a></code></td>
+                <td>ocean_salt_x_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166671/">Mapping: 166671</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N560/">CF12N560</a></code></td>
+                <td>ocean_salt_y_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166490/">Mapping: 166490</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N572/">CF12N572</a></code></td>
+                <td>ocean_y_overturning_mass_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167505/">Mapping: 167505</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N573/">CF12N573</a></code></td>
+                <td>ocean_y_overturning_mass_streamfunction_due_to_bolus_advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167506/">Mapping: 167506</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N589/">CF12N589</a></code></td>
+                <td>square_of_upward_ocean_mass_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167872/">Mapping: 167872</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0149/">CFSN0149</a></code></td>
+                <td>tendency_of_ocean_barotropic_streamfunction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32251/">Mapping: 32251</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N793/">CF12N793</a></code></td>
+                <td>upward_ocean_mass_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166477/">Mapping: 166477</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/D030/">D030</a></code></td>
+                <td>Currents</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2076/">Mapping: 2076</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (7)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N546/">CF12N546</a></code></td>
+                <td>ocean_kinetic_energy_dissipation_per_unit_area_due_to_vertical_friction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167891/">Mapping: 167891</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N547/">CF12N547</a></code></td>
+                <td>ocean_kinetic_energy_dissipation_per_unit_area_due_to_xy_friction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167892/">Mapping: 167892</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N578/">CF12N578</a></code></td>
+                <td>salt_flux_into_sea_water_from_rivers</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167890/">Mapping: 167890</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N783/">CF12N783</a></code></td>
+                <td>tendency_of_ocean_eddy_kinetic_energy_content_due_to_bolus_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167880/">Mapping: 167880</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N794/">CF12N794</a></code></td>
+                <td>virtual_salt_flux_correction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167893/">Mapping: 167893</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N798/">CF12N798</a></code></td>
+                <td>virtual_salt_flux_into_sea_water_from_rivers</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167896/">Mapping: 167896</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N804/">CF12N804</a></code></td>
+                <td>water_flux_into_sea_water_from_rivers_and_surface_downward_water_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167889/">Mapping: 167889</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (11)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G912/">G912</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/814/">Mapping: 814</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G913/">G913</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Buoy Position</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/817/">Mapping: 817</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G914/">G914</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Convection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/819/">Mapping: 819</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G915/">G915</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/821/">Mapping: 821</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G917/">G917</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Fresh Water Flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/824/">Mapping: 824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G920/">G920</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Ocean Currents</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/830/">Mapping: 830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G922/">G922</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Thermohaline Circulation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/833/">Mapping: 833</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G923/">G923</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Turbulence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/835/">Mapping: 835</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G924/">G924</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Upwelling/Downwelling</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/838/">Mapping: 838</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G925/">G925</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Vorticity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/840/">Mapping: 840</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G927/">G927</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Wind-driven Circulation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/842/">Mapping: 842</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P64 Global Change Master Directory Science Keywords V6 - (11)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G912/">G912</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Advection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502429/">Mapping: 502429</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G913/">G913</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Buoy Position</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502430/">Mapping: 502430</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G914/">G914</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Convection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502432/">Mapping: 502432</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G915/">G915</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502434/">Mapping: 502434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G917/">G917</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Fresh Water Flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502436/">Mapping: 502436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G920/">G920</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Ocean Currents</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502441/">Mapping: 502441</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G922/">G922</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Thermohaline Circulation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502444/">Mapping: 502444</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G923/">G923</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Turbulence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502162/">Mapping: 502162</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G924/">G924</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Upwelling/Downwelling</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502447/">Mapping: 502447</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G925/">G925</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Vorticity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502449/">Mapping: 502449</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G927/">G927</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Circulation &gt; Wind-driven Circulation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502450/">Mapping: 502450</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/VDFC/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

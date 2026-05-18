@@ -1,0 +1,76 @@
+{
+  "contact": [
+    "Fredrik Wald",
+    "Data"
+  ],
+  "contributor": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "creator": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "description": [
+    "Initially, the measurements were started to estimate the energy content in the waves. At present the measurements are used for comparison with and validation of the wave model HYPNE, (Nested HYPAS-model - different gridsizes). The wave program is part of the Baltic cooperation of waves; Baltic Operational Oceanographic System (BOOS). Swedish Wave Energy Programme (1978-1985)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "18001036"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Wave direction; Spectral wave data parameters; Wave height and period statistics; Wave height estimates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-09-26"
+  ],
+  "potential_topics": [
+    "height",
+    "estimate",
+    "data",
+    "present",
+    "wave",
+    "energy"
+  ],
+  "publication_year": [
+    "1978"
+  ],
+  "publisher": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/45/"
+  ],
+  "spatial_coverage": [
+    "Oskarsgrundet"
+  ],
+  "temporal_coverage": [
+    "1978",
+    "1978 - ongoing"
+  ],
+  "title": [
+    "Data from the Swedish Wave Programme, 1978 - present"
+  ],
+  "version": [
+    null
+  ]
+}

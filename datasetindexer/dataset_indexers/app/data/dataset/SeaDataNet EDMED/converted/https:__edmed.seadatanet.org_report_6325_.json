@@ -1,0 +1,94 @@
+{
+  "contact": [
+    "N. Simboura"
+  ],
+  "contributor": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "creator": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "description": [
+    "Data from 50 surveillance coastal stations visited during one year of the River Basin Districts and from 30 operational coastal stations visited yearly. Seasonal frequencies 1-4 times a year for physicochemical parameters,  2 for phytoplankton, once a year for benthic macroinvertebrates and macroalgae. The project is the implementation of the WFD 2000/60 EC Directive in coastal waters of Greece."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "oxygen",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "6010040"
+  ],
+  "instrument": [
+    "Sediment grabs; CTD; discrete water samplers"
+  ],
+  "keywords": [
+    "Particulate total and organic carbon concentrations in the water column; Macroalgae generic abundance in water bodies; Dissolved inorganic nitrogen concentration in the water column; Zoobenthos taxonomic abundance; Salinity of the water column; Temperature of the water column; Particulate total and organic phosphorus concentrations in the water column; Ammonium and ammonia concentration parameters in water bodies; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Phytoplankton generic biomass in water bodies; Dissolved total or organic phosphorus concentration in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08-21"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "directive",
+    "phytoplankton",
+    "visited",
+    "river",
+    "column",
+    "data",
+    "organic",
+    "concentration",
+    "year",
+    "coastal"
+  ],
+  "publication_year": [
+    "2012-2015"
+  ],
+  "publisher": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6325/"
+  ],
+  "spatial_coverage": [
+    "Mediterranean",
+    "Ionian Seas",
+    "Greece"
+  ],
+  "temporal_coverage": [
+    "2012-2015"
+  ],
+  "title": [
+    "Water Framework Directive (WFD) Greece (2012-2015)"
+  ],
+  "version": [
+    null
+  ]
+}

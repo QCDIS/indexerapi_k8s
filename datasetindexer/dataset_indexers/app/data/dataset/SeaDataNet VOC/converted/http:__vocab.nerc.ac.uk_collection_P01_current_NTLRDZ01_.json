@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The difference between the downwelling and upwelling radiant fluxes of solar (short-wave) and terrestrial (long-wave) radiations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::NTLRDZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-05-16T15:56:54"
+  ],
+  "potential_topics": [
+    "solar",
+    "terrestrial",
+    "radiant",
+    "difference"
+  ],
+  "publication_year": [
+    "2023-05-16T15:56:54"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NTLRDZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NTLRDZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Net vector irradiance as energy of electromagnetic radiation (longwave + shortwave) {net total radiation} in the atmosphere"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "ocean sound",
+    "ocean colour",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::WQ6K7R8J"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-26T15:24:29"
+  ],
+  "potential_topics": [
+    "surface",
+    "name",
+    "chemical",
+    "respect",
+    "term",
+    "standard",
+    "quantity",
+    "ocean",
+    "phrase",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2017-06-26T15:24:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::WQ6K7R8J"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/WQ6K7R8J/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_ocean_mole_content_of_reduced_nitrogen_compounds_expressed_as_nitrogen_due_to_dry_deposition"
+  ],
+  "version": [
+    "1"
+  ]
+}

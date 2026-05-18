@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "The data set comprises wave height and period statistics, and sea level measurements collected near Acajutla, El Salvador. Accurate positions are not known and the location of both instruments is approximated as 13 \u00b0 32.0 N, 89 \u00b0 57.0 W. There is no other information available regarding these sites. The data were collected between 1 December 1974 and 30 November 1975 using an Institute of Oceanographic Sciences (IOS) frequency modulated (FM) pressure recorder deployed in the harbour at Acajutla and a waverider buoy deployed offshore from the harbour. The IOS FM pressure recorder uses a pressure sensitive diaphragm to vary the gap of a parallel plate capacitor, resulting in a frequency modulation of a nominal 100 KHz carrier signal. This signal is recorded on a shore-based magnetic tape data logger linked to the pressure unit by armoured cable. Data were recorded for ten minutes every three hours and analysed later as described by Hardcastle (1978). Some uncertainty surrounds the ability of the pressure recorder to respond accurately to the surface waves since the transfer function from pressure to surface wave height is incompletely understood. Draper (1957) has derived a factor to correct for the hydrodynamic attenuation of the pressure signal. This factor varies with mean zero up-crossing period and may increase wave heights by up to 15 percent compared with classical wave theory (Fortnum and Hardcastle, 1979). This data set has not been corrected. The waverider buoy generates a heave signal via an internal accelerometer to an accuracy of better than five percent. This signal is used to amplitude modulate a 27-30 MHz radio signal which is transmitted continuously and can be received by the recording device at a range of up to 50 km depending on local conditions (Driver, 1980). The data were collected by Livesey and Henderson (now incorporated with Binnie and Partners, 65 London Rd., Redhill, Surrey, RH1 1LG, UK) and are stored at the British Oceanographic Data Centre."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1048ACAJUTLA"
+  ],
+  "instrument": [
+    "Wave recorders; sea level recorders"
+  ],
+  "keywords": [
+    "Sea level; Wave height and period statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-21"
+  ],
+  "potential_topics": [
+    "height",
+    "recorder",
+    "pressure",
+    "november",
+    "oceanographic",
+    "institute",
+    "data",
+    "sea",
+    "el",
+    "wave",
+    "signal",
+    "acajutla",
+    "december",
+    "henderson"
+  ],
+  "publication_year": [
+    "30 November 1975",
+    "December 1974"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4290/"
+  ],
+  "spatial_coverage": [
+    "El Salvador"
+  ],
+  "temporal_coverage": [
+    "1 December 1974 to 30 November 1975",
+    "30 November 1975",
+    "December 1974"
+  ],
+  "title": [
+    "Wave statistics from Acajutla, El Salvador"
+  ],
+  "version": [
+    null
+  ]
+}

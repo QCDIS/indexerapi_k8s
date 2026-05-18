@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The raw output expressed in counts from an upward-facing cosine collector radiometer at 380 nm wavelength."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::RDWIR380"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02"
+  ],
+  "potential_topics": [
+    "collector",
+    "raw",
+    "radiometer",
+    "cosine",
+    "expressed",
+    "output"
+  ],
+  "publication_year": [
+    "2019-02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::RDWIR380"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/RDWIR380/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output (380nm wavelength) by cosine-collector downwelling spectral radiometer"
+  ],
+  "version": [
+    "1"
+  ]
+}

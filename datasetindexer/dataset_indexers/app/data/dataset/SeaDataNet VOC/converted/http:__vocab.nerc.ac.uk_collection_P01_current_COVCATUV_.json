@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Type of seaweed stranding of Ulva macroalgae based on visual estimation of the relative contribution of Ulva to the total stranded algal biomass using three categories: 100%, >30%, <30%."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::COVCATUV"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-24T09:01:07"
+  ],
+  "potential_topics": [
+    "algal",
+    "biomass",
+    "stranding",
+    "based",
+    "seaweed",
+    "contribution",
+    "stranded",
+    "estimation",
+    "three",
+    "visual",
+    "total",
+    "using",
+    "relative",
+    "type"
+  ],
+  "publication_year": [
+    "2023-02-24T09:01:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::COVCATUV"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/COVCATUV/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Relative cover category of Ulva (ITIS: 6559: WoRMS 144296) [Subgroup: stranding] on the Earth by visual estimation of target taxon dominance (100%, >30%, <30%)"
+  ],
+  "version": [
+    "2"
+  ]
+}

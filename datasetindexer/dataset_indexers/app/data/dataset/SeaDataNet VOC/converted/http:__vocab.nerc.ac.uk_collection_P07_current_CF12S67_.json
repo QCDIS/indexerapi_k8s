@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time.  The construction \"troposphere_moles_of_X\" means the total number of moles of X in the troposphere, i.e. summed over that part of the atmospheric column and over the entire globe. The chemical formula for molecular hydrogen is H2."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CF12S67"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T16:21:17"
+  ],
+  "potential_topics": [
+    "hydrogen",
+    "chemical",
+    "respect",
+    "derivative",
+    "column",
+    "atmospheric",
+    "part",
+    "molecular",
+    "entire",
+    "formula",
+    "total",
+    "summed",
+    "number"
+  ],
+  "publication_year": [
+    "2009-07-06T16:21:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12S67"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12S67/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_troposphere_moles_of_molecular_hydrogen"
+  ],
+  "version": [
+    "1"
+  ]
+}

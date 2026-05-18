@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Mole fraction\" is used in the construction \"mole_fraction_of_X_in_Y\", where X is a material constituent of Y. A chemical or biological species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". The chemical formula for hfc245fa is C3H3F5. The IUPAC name for hfc245fa is 1,1,1,3,3-pentafluoropropane."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::IBLOP51J"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-04-08T18:14:12"
+  ],
+  "potential_topics": [
+    "name",
+    "chemical",
+    "single",
+    "term",
+    "biological",
+    "denoted",
+    "phrase",
+    "formula",
+    "may",
+    "used"
+  ],
+  "publication_year": [
+    "2019-04-08T18:14:12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::IBLOP51J"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/IBLOP51J/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_hfc245fa_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

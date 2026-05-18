@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Tobias Biermann",
+    "Michal Heliasz"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nHeliasz, M., Biermann, T. (2024). ICOS ATC CH4 Release, Hyltemossa (30.0 m), 2017-04-17\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/JmokG42I5Kt_2_pqJXPhs5eN"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/JmokG42I5Kt_2_pqJXPhs5eN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:26:16Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/JmokG42I5Kt_2_pqJXPhs5eN"
+  ],
+  "spatial_coverage": [
+    "Sweden"
+  ],
+  "temporal_coverage": [
+    "2017-04",
+    "2017-04-17T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Hyltemossa (30.0 m), 2017-04-17\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The abbreviation \"toa\" means top of atmosphere. Cloud radiative effect is also commonly known as \"cloud radiative forcing\". It is the sum of the quantities with standard names toa_shortwave_cloud_radiative_effect and toa_longwave_cloud_radiative_effect. A positive radiative forcing or radiative effect is equivalent to a downward radiative flux and contributes to a warming of the earth system."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV8N130"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-14T17:27:19"
+  ],
+  "potential_topics": [
+    "sum",
+    "positive",
+    "forcing",
+    "commonly",
+    "equivalent",
+    "standard",
+    "cloud",
+    "known",
+    "earth",
+    "top",
+    "effect"
+  ],
+  "publication_year": [
+    "2019-05-14T17:27:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N130"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N130/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "toa_cloud_radiative_effect"
+  ],
+  "version": [
+    "2"
+  ]
+}

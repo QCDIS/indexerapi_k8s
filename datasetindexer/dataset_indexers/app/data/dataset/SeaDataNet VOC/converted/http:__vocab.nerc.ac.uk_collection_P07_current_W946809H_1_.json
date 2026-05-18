@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Transport \"across_line\" means that which crosses a particular line on the Earth's surface; formally this means the integral along the line of the normal component of the transport."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "W946809H"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "particular",
+    "transport",
+    "none",
+    "component",
+    "integral",
+    "along",
+    "normal",
+    "line"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "W946809H"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/W946809H/1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ocean_volume_transport_across_line"
+  ],
+  "version": [
+    null
+  ]
+}

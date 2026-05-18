@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Bathymetric height (depths are negative values) derived from the 15 arc-second grid published by the GEBCO community in 2019"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MBHTGB19"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "published",
+    "negative",
+    "derived",
+    "community",
+    "grid",
+    "height"
+  ],
+  "publication_year": [
+    "2024-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MBHTGB19"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MBHTGB19/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Topographic height of seafloor relative to Mean Sea Level datum {sea-floor height} in the water body by derivation from GEBCO_19 15 arc-second global grid"
+  ],
+  "version": [
+    "2"
+  ]
+}

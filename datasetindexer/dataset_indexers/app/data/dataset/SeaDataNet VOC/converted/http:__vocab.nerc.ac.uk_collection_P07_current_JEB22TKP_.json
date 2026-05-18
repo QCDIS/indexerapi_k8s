@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction \"mole_fraction_of_X_in_Y\", where X is a material constituent of Y. A chemical species denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". The chemical formula of carbonyl fluoride is COF2. The IUPAC name for carbonyl fluoride is carbonyl difluoride."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::JEB22TKP"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07"
+  ],
+  "potential_topics": [
+    "name",
+    "chemical",
+    "fraction",
+    "mole",
+    "term",
+    "fluoride",
+    "denoted",
+    "construction",
+    "formula",
+    "phrase",
+    "may",
+    "used"
+  ],
+  "publication_year": [
+    "2017-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::JEB22TKP"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/JEB22TKP/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_carbonyl_fluoride_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

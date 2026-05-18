@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This APG contains parameters pertaining to the optical properties of seawater. Assigning parameters to this group encounters two areas of difficulty.  Optical techniques, such as transmissometers and nephelometers, are used to quantify SPM concentration. The 'usual' parameter for transmissometer measurements is optical attenuance (or its natural log), which is clearly an optical property. Consequently, attenuance, percentage transmission and their precursor voltages have been included in this APG. However, the usual calibrated parameter from a nephelometer is turbidity, which is clearly more closely related to the suspended load of the water column. Consequently, nephelometer parameters, including raw voltages, have been included in the Suspended Particulate Matter APG.  Light intensity, such as downwelling irradiance, may be measured by sensors placed either above or below the surface of the water. It might be argued that the latter belonged in the Meteorology APG. However, some irradiance records include measurements both above and below the sea surface to quantify light loss across the air-sea interface. Consequently, both surface and subsurface irradiance have been placed in the Optical Properties APG."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface temperature",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P03::D015"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2003-06-10T15:23:21"
+  ],
+  "potential_topics": [
+    "surface",
+    "clearly",
+    "parameter",
+    "light",
+    "optical",
+    "quantify",
+    "suspended",
+    "group",
+    "included"
+  ],
+  "publication_year": [
+    "2003-06-10T15:23:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P03::D015"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P03/current/D015/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Optical properties"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Gross primary productivity is the rate of synthesis of biomass per unit area from inorganic precursors by autotrophs, especially by photosynthesising plants using sunlight for energy. The producers also respire some of this biomass and the difference is net_primary_productivity.  \"Productivity of carbon\" refers to the production of biomass expressed as the mass of carbon which it contains. \"Productivity\" means production per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "stable carbon isotopes",
+    "inorganic carbon",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0636"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-11"
+  ],
+  "potential_topics": [
+    "productivity",
+    "respire",
+    "biomass",
+    "unit",
+    "using",
+    "production",
+    "carbon",
+    "mass",
+    "gross",
+    "per",
+    "area"
+  ],
+  "publication_year": [
+    "2013-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0636"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0636/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "gross_primary_productivity_of_carbon"
+  ],
+  "version": [
+    "4"
+  ]
+}

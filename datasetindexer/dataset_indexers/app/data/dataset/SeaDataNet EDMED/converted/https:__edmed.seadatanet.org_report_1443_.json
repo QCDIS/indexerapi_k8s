@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "creator": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "description": [
+    "The biological community data holdings at the ICES Data Centre include abundance and biomass data for phytoplankton, zooplankton, zoobenthos and phytobenthos data. The ICES Data Centre is HELCOM's Thematic Data Centre (TDC) where data are compiled for the Cooperative Monitoring of the Baltic Marine Environment (COMBINE) for use in the HELCOM assessment process and also supports the needs of the Joint Assessment and Monitoring Programme (JAMP) of the Oslo and Paris Commissions (OSPAR)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "7001026"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Microzooplankton taxonomy-related biosurface area per unit volume of the water column; Macroalgae and seagrass taxonomy-related counts; Zooplankton and zoobenthos morphological parameters; Plankton abundance per unit volume of the water column; Microzooplankton taxonomy-related biovolume per unit volume of the water column; Zoobenthos dry weight biomass; Zoobenthos taxonomic abundance; Zoobenthos taxonomy-related counts; Zoobenthos taxonomy-related wet weight biomass per unit area of the bed; Plankton biomass expressed as carbon per unit volume of the water column; Zooplankton and zoobenthos development stage parameters; Microzooplankton taxonomy-related biomass expressed as carbon per unit volume of the water column; Microzooplankton taxonomic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "water",
+    "biological",
+    "also",
+    "assessment",
+    "data",
+    "volume",
+    "biomass",
+    "unit",
+    "monitoring",
+    "abundance",
+    "per",
+    "community"
+  ],
+  "publication_year": [
+    "1979"
+  ],
+  "publisher": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1443/"
+  ],
+  "spatial_coverage": [
+    "Baltic",
+    "Northeast Atlantic"
+  ],
+  "temporal_coverage": [
+    "1979",
+    "From 1979 onwards"
+  ],
+  "title": [
+    "Biological community data for the Baltic and Northeast Atlantic"
+  ],
+  "version": [
+    null
+  ]
+}

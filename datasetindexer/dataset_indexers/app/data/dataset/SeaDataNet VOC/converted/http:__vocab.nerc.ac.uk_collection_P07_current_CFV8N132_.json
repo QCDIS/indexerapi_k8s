@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The abbreviation \"toa\" means top of atmosphere. The term \"shortwave\" means shortwave radiation. Cloud radiative effect is also commonly known as \"cloud radiative forcing\". It is the difference in radiative flux resulting from the presence of clouds. A positive radiative forcing or radiative effect is equivalent to a downward radiative flux and contributes to a warming of the earth system. The quantity with standard name toa_shortwave_cloud_radiative_effect is the difference between those with standard names toa_net_downward_shortwave_flux and toa_net_downward_shortwave_flux_assuming_clear_sky."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV8N132"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-14T17:27:19"
+  ],
+  "potential_topics": [
+    "name",
+    "shortwave",
+    "flux",
+    "standard",
+    "cloud",
+    "difference",
+    "forcing",
+    "effect"
+  ],
+  "publication_year": [
+    "2019-05-14T17:27:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N132"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N132/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "toa_shortwave_cloud_radiative_effect"
+  ],
+  "version": [
+    "2"
+  ]
+}

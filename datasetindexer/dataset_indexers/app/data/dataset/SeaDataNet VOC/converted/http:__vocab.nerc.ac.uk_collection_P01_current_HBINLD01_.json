@@ -1,0 +1,67 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The vertical distance of a LIDAR bin height above the water surface."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface height"
+  ],
+  "identifier": [
+    "SDN:P01::HBINLD01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "water",
+    "distance",
+    "vertical",
+    "height",
+    "bin"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HBINLD01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HBINLD01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Height (spatial coordinate) of LIDAR bin relative to water surface in the atmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

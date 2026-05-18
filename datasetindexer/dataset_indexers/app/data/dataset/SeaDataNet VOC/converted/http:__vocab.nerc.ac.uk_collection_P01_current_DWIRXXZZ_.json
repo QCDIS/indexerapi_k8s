@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The raw output expressed in counts from an upward-facing cosine collector radiometer for one particular wavelength from the measured spectrum."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DWIRXXZZ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-09T11:38:17"
+  ],
+  "potential_topics": [
+    "particular",
+    "raw",
+    "collector",
+    "wavelength",
+    "measured",
+    "radiometer",
+    "cosine",
+    "expressed",
+    "one",
+    "output"
+  ],
+  "publication_year": [
+    "2018-07-09T11:38:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DWIRXXZZ"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DWIRXXZZ/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output (single unspecified wavelength) by cosine-collector downwelling spectral radiometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

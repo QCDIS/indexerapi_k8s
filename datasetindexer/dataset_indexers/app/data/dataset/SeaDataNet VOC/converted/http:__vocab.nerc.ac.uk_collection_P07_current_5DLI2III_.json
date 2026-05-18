@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The maximum force applied as axial strain to an unconfined soil sample before failure."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::5DLI2III"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-04-24T17:39:19"
+  ],
+  "potential_topics": [
+    "axial",
+    "unconfined",
+    "strain",
+    "force",
+    "soil",
+    "maximum",
+    "sample",
+    "applied"
+  ],
+  "publication_year": [
+    "2023-04-24T17:39:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::5DLI2III"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/5DLI2III/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "compressive_strength_of_unconfined_soil"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Integer code used in GEBCO bathymetric data grids to identify the source data type used in the development of the grid for an individual grid cell. The codes are defined in the collection vocab.nerc.ac.uk/collection/GGT/. A value of 0 is used for cells that are land."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GEBCOTID"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-11"
+  ],
+  "potential_topics": [
+    "value",
+    "integer",
+    "data",
+    "code",
+    "individual",
+    "grid",
+    "defined",
+    "development",
+    "used"
+  ],
+  "publication_year": [
+    "2019-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GEBCOTID"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GEBCOTID/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Source identifier of GEBCO grid cell data by classification using GEBCO Grid Source Data Type Identifier (SDN:GGT::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

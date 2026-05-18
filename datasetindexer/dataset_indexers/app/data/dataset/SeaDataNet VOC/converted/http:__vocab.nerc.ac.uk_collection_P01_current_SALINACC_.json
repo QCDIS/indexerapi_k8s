@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Estimate of the deviation of salinity measurements from the true value"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "SDN:P01::SALINACC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "value",
+    "salinity",
+    "estimate",
+    "true",
+    "deviation"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SALINACC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SALINACC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Accuracy of salinity in the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

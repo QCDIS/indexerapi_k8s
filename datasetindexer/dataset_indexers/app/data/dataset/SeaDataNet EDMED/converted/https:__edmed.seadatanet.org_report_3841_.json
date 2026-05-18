@@ -1,0 +1,107 @@
+{
+  "contact": [
+    "Astraldi Mario"
+  ],
+  "contributor": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "creator": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "description": [
+    "Current measurements were collected by a mooring system specifically designed to sample the major features of the investigated area, as well as to provide information about some of the properties of the mesoscale field. The measurements were carried out in the Central Tyrrhenian Sea (42.07\u00b0 N, 10.45\u00b0 E; 41.23\u00b0 N, 10.93\u00b0 E) and East of the Strait of Bonifacio (41.55\u00b0 N, 10.05\u00b0 E) from September 1989 to July 1990, by 3 instrument chains deployed at the vertices of a triangle.  Since October 1990 to 1992 two current meters chains we working in the Sardinia Channel (39.13\u00b0 N, 9.80\u00b0 E; 39.32\u00b0 N, 12.32\u00b0 E).  Each chain was equipped with 3 current meters, adjusted to record a full string of data (instrument depth, current speed and direction, temperature and conductivity) with a sampling rate of 30 minutes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "OGS-EDMED-137"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Horizontal velocity of the water column (currents); Temperature of the water column; Electrical conductivity of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-08-31"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "electrical",
+    "strait",
+    "horizontal",
+    "velocity",
+    "temperature",
+    "east",
+    "central",
+    "column",
+    "channel",
+    "chain",
+    "instrument",
+    "data",
+    "sea",
+    "mooring",
+    "current",
+    "two"
+  ],
+  "publication_year": [
+    "September 1989 to 1992"
+  ],
+  "publisher": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3841/"
+  ],
+  "spatial_coverage": [
+    "East of the Strait of Bonifacio",
+    "the Central Tyrrhenian Sea"
+  ],
+  "temporal_coverage": [
+    "From September 1989 to 1992",
+    "September 1989 to 1992"
+  ],
+  "title": [
+    "Current meter data in Tyrrhenian Sea during project TEMPO (1989-1992)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    ",Computed from wet and dry bulb thermometer data"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CDEWCVWD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-11-15T10:42:35"
+  ],
+  "potential_topics": [
+    "thermometer",
+    "dry",
+    "data",
+    "wet",
+    "bulb"
+  ],
+  "publication_year": [
+    "2004-11-15T10:42:35"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CDEWCVWD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CDEWCVWD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Dew point temperature of the atmosphere by computation from wet and dry bulb thermometer data"
+  ],
+  "version": [
+    "1"
+  ]
+}

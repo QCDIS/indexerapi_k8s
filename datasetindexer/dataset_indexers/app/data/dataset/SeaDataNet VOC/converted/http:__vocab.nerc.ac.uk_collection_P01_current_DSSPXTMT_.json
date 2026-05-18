@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text describing the method used to extract the biological material from its surrounding matrix."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DSSPXTMT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-03-14T15:38:47"
+  ],
+  "potential_topics": [
+    "describing",
+    "text",
+    "method",
+    "surrounding",
+    "biological",
+    "material",
+    "extract",
+    "used"
+  ],
+  "publication_year": [
+    "2024-03-14T15:38:47"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DSSPXTMT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DSSPXTMT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of sample extraction method"
+  ],
+  "version": [
+    "1"
+  ]
+}

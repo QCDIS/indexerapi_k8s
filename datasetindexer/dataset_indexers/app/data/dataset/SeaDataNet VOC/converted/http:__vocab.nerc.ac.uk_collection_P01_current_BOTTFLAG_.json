@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric value specifying qualifying information relating to the sample collection process as defined in vocabulary SDN:C22::"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::BOTTFLAG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-04-24T14:26:53"
+  ],
+  "potential_topics": [
+    "value",
+    "vocabulary",
+    "qualifying",
+    "process",
+    "collection",
+    "numeric",
+    "information",
+    "relating",
+    "specifying",
+    "sample",
+    "defined"
+  ],
+  "publication_year": [
+    "2012-04-24T14:26:53"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BOTTFLAG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BOTTFLAG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sampling process quality flag (BODC C22)"
+  ],
+  "version": [
+    "1"
+  ]
+}

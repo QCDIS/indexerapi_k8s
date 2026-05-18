@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Isotope activity ratio of radium-228 over radium-226 in an unfiltered sample from any body of fresh or salt water."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::RA226228"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-01T13:45:53"
+  ],
+  "potential_topics": [
+    "ratio",
+    "salt",
+    "activity",
+    "unfiltered",
+    "fresh",
+    "sample",
+    "body",
+    "isotope"
+  ],
+  "publication_year": [
+    "2019-06-01T13:45:53"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::RA226228"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/RA226228/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Activity ratio of radium-228/radium-226 {228Ra/226Ra} in the water body [dissolved plus reactive particulate phase]"
+  ],
+  "version": [
+    "2"
+  ]
+}

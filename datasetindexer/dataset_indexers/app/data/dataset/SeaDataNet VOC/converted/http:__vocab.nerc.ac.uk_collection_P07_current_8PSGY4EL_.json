@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. Examples of \"forestry and agricultural products\" are paper, cardboard, furniture, timber for construction, biofuels and food for both humans and livestock. Models that simulate land use changes have one or more pools of carbon that represent these products in order to conserve carbon and allow its eventual release into the atmosphere, for example, when the products decompose in landfill sites."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::8PSGY4EL"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:49"
+  ],
+  "potential_topics": [
+    "conserve",
+    "eventual",
+    "land",
+    "carbon",
+    "quantity",
+    "one",
+    "use"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:49"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::8PSGY4EL"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/8PSGY4EL/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "carbon_mass_content_of_forestry_and_agricultural_products"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The ratio of particulate organic carbon (POC) concentration to thorium-234 activity in particles collected on a 50um pore filter."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter",
+    "inorganic carbon",
+    "stable carbon isotopes"
+  ],
+  "identifier": [
+    "SDN:P01::POCTHP50"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-10"
+  ],
+  "potential_topics": [
+    "collected",
+    "organic",
+    "ratio",
+    "activity",
+    "pore",
+    "particulate",
+    "carbon",
+    "concentration"
+  ],
+  "publication_year": [
+    "2022-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::POCTHP50"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/POCTHP50/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "POC/Th-234 ratio of particles in the water body [particulate >50um phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

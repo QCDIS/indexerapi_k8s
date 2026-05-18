@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A coded label published in Rowles et al (2001) indicating the stage of decomposition (condition code) of one or more specimens of a marine mammal (identified elsewhere in the data or metadata) in the sample or observation. This may refer to a single individual if the sample count is one. Possible values are code 1 = live stranding, code 2 = fresh dead stranding, code 3 = moderate decomposition, code 4 = advanced decomposition, and code 5 = mummified carcass or skeleton. Rowles, T.K., Van Dolah, F.M., Hohn, A.A. (2001) Gross necropsy and specimen collection protocols. In T.K. Rowles, F.M. Van Dolah and A.A. Hohn (Eds), CRC handbook of marine mammal medicine (pp. 449-470). Boca Raton, U.S.A.: CRC Press."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "seagrass cover and composition",
+    "marine habitat properties",
+    "mangrove cover and composition",
+    "invertebrate abundance and distribution",
+    "macroalgal canopy cover and composition"
+  ],
+  "identifier": [
+    "SDN:P01::DECSBEXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03"
+  ],
+  "potential_topics": [
+    "van",
+    "decomposition",
+    "marine",
+    "code",
+    "sample",
+    "one",
+    "specimen",
+    "carcass",
+    "mammal"
+  ],
+  "publication_year": [
+    "2019-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DECSBEXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DECSBEXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Specimen decomposition stage code of biological entity specified elsewhere by classification according to Rowles et al (2001)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MSPDHAB1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-10-21T10:13:3"
+  ],
+  "potential_topics": [
+    "decision",
+    "version",
+    "directive",
+    "broad",
+    "based",
+    "marine",
+    "habitat",
+    "released",
+    "strategy",
+    "accessible",
+    "description",
+    "framework",
+    "classification"
+  ],
+  "publication_year": [
+    "2020-10-21T10:13:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MSPDHAB1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MSPDHAB1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of habitat by classification to a term from the Marine Strategy Framework Directive broad habitat types (Commission Decision (EU)2017/848)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Giovanni Manca",
+    "Peter Bergamaschi"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nBergamaschi, P., Manca, G. (2024). ICOS ATC CH4 Release, Ispra (60.0 m), 2017-12-15\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/Di_XpTEPEqmc2DcSVHVpmGim"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/Di_XpTEPEqmc2DcSVHVpmGim"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:27:41Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/Di_XpTEPEqmc2DcSVHVpmGim"
+  ],
+  "spatial_coverage": [
+    "Italy"
+  ],
+  "temporal_coverage": [
+    "2017-12-15T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Ispra (60.0 m), 2017-12-15\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

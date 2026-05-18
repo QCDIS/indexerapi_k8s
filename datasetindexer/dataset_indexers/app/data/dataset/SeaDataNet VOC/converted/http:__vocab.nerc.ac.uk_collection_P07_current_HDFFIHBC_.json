@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction mole_fraction_of_X_in_Y, whereX is a material constituent of Y. A chemical species denoted by X may be described by a single term such as &amp;apos;nitrogen&amp;apos; or a phrase such as &amp;apos;nox_expressed_as_nitrogen&amp;apos;. Methylglyoxal is an organic molecule with the chemical formula CH3COCHO. It is also called pyruvaldehyde or 2-oxopropanal."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::HDFFIHBC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-04T17:29:46"
+  ],
+  "potential_topics": [
+    "also",
+    "called",
+    "organic",
+    "chemical",
+    "described",
+    "constituent",
+    "single",
+    "fraction",
+    "mole",
+    "term",
+    "denoted",
+    "formula",
+    "material",
+    "construction",
+    "phrase",
+    "may"
+  ],
+  "publication_year": [
+    "2019-03-04T17:29:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::HDFFIHBC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/HDFFIHBC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_methlyglyoxal_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

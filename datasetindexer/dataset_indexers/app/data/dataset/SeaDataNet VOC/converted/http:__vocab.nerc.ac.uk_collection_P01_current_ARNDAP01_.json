@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Isotope ratio of the specified elements in atmospheric aerosol particles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ARNDAP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-01T13:57:11"
+  ],
+  "potential_topics": [
+    "ratio",
+    "aerosol",
+    "atmospheric",
+    "isotope",
+    "specified"
+  ],
+  "publication_year": [
+    "2019-06-01T13:57:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARNDAP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARNDAP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atomic ratio of neodymium-143/neodymium-144 {143Nd/144Nd} in the atmosphere [aerosol phase]"
+  ],
+  "version": [
+    "3"
+  ]
+}

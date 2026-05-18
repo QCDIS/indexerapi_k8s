@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Computed from moments from Fourier analysis of waverider data using the formula (1-(m2**2/m0m4)))**1/2"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GSWDFA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-04-05T15:23:13"
+  ],
+  "potential_topics": [
+    "data",
+    "computed",
+    "formula",
+    "analysis",
+    "using"
+  ],
+  "publication_year": [
+    "2017-04-05T15:23:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GSWDFA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GSWDFA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral width (EPS4) of waves on the water body by waverider and computation from moments as defined by Cartwright and Longuet-Higgins (1956)"
+  ],
+  "version": [
+    "2"
+  ]
+}

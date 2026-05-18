@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A generic code for the quantity or mass of the specified substance in the aerosols normalised to one unit volume of atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CNI88121"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-04-21T13:25:56"
+  ],
+  "potential_topics": [
+    "unit",
+    "substance",
+    "code",
+    "quantity",
+    "volume",
+    "mass",
+    "generic",
+    "one",
+    "specified"
+  ],
+  "publication_year": [
+    "2017-04-21T13:25:56"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNI88121"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNI88121/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol <1um phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

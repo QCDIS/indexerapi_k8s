@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The magnitude of the normalised echo autocorrelation from the vertical beam (sometimes known as the 5th beam) of a 5-beam ADCP, after range gating of the data into individual depth cells, at the lag used for estimating the Doppler phase shift. Used in determining confidence in the data, beam by beam and cell by cell. Values are represented on a linear 8-bit scale between 0 and 255, where 255 is a perfect correlation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CMAGZZ05"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-06"
+  ],
+  "potential_topics": [
+    "scale",
+    "vertical",
+    "gating",
+    "cell",
+    "determining",
+    "data",
+    "confidence",
+    "phase",
+    "known",
+    "beam",
+    "used",
+    "range"
+  ],
+  "publication_year": [
+    "2020-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CMAGZZ05"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CMAGZZ05/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Correlation magnitude of acoustic signal returns from the water body by acoustic doppler current profiler (ADCP) vertical beam"
+  ],
+  "version": [
+    "1"
+  ]
+}

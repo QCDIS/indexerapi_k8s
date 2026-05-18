@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The square root of the average of the squares of deviations about the mean of a set of values of the specified measurement."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::EWDRSD02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:32:45"
+  ],
+  "potential_topics": [
+    "mean",
+    "root",
+    "average",
+    "set",
+    "specified",
+    "square"
+  ],
+  "publication_year": [
+    "2019-06-04T17:32:45"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EWDRSD02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EWDRSD02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Direction (from) standard deviation of wind relative to True North {wind direction} in the atmosphere by in-situ anemometer (second sensor)"
+  ],
+  "version": [
+    "6"
+  ]
+}

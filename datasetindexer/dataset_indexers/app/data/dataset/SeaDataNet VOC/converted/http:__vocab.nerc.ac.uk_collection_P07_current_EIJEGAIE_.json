@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::EIJEGAIE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-09-19T14:08:4"
+  ],
+  "potential_topics": [
+    "name",
+    "emission",
+    "agricultural",
+    "process",
+    "source",
+    "term",
+    "standard",
+    "ketone",
+    "quantity",
+    "used",
+    "group"
+  ],
+  "publication_year": [
+    "2012-09-19T14:08:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::EIJEGAIE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/EIJEGAIE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_ketones_due_to_emission_from_agricultural_production"
+  ],
+  "version": [
+    "1"
+  ]
+}

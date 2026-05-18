@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The sum in numbers of a given species based on monthly counts in the survey area throughout the season (year from July to June), divided by 12."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SOVO0002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-01-21T13:55:16"
+  ],
+  "potential_topics": [
+    "survey",
+    "throughout",
+    "sum",
+    "based",
+    "given",
+    "divided",
+    "season",
+    "area",
+    "monthly"
+  ],
+  "publication_year": [
+    "2016-01-21T13:55:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SOVO0002"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SOVO0002/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mean count (seasonal) of biological entity specified elsewhere"
+  ],
+  "version": [
+    "3"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Indication of the presence (1) or absence (0) of a reaction by observed specimens of seabass to a stimulaus designed to provoke alarm."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PASR1790"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-02-29T11:36:25"
+  ],
+  "potential_topics": [
+    "indication",
+    "provoke",
+    "absence",
+    "observed",
+    "presence",
+    "designed",
+    "reaction"
+  ],
+  "publication_year": [
+    "2012-02-29T11:36:25"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PASR1790"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PASR1790/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Presence or absence of startle response following stimulus of Dicentrarchus labrax (ITIS: 170317: WoRMS 126975)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::BDDESC01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-01-10T16:46:03"
+  ],
+  "potential_topics": [
+    "aspect",
+    "water",
+    "salt",
+    "textual",
+    "fresh",
+    "code",
+    "kind",
+    "related",
+    "description",
+    "bed",
+    "used",
+    "generic"
+  ],
+  "publication_year": [
+    "2018-01-10T16:46:03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BDDESC01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BDDESC01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of the bed"
+  ],
+  "version": [
+    "1"
+  ]
+}

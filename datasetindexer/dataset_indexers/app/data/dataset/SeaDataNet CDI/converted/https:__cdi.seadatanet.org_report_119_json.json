@@ -1,0 +1,82 @@
+{
+  "contact": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Temperature of the water column",
+    "Vertical spatial coordinates",
+    "Salinity of the water column"
+  ],
+  "discipline": [
+    "Physical oceanography",
+    "Administration and dimensions"
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    null
+  ],
+  "instrument": [
+    "discrete water samplers"
+  ],
+  "keywords": [
+    "Administration and dimensions",
+    "Water column temperature and salinity"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-11-20 22:05:28.517"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "temperature",
+    "column",
+    "administration",
+    "vertical",
+    "spatial"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    "Creative Commons Attribution 4.0 International"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://cdi.seadatanet.org/report/119/json"
+  ],
+  "spatial_coverage": [
+    "mediterranean sea",
+    "mediterranean"
+  ],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "A011185h.baz"
+  ],
+  "version": [
+    null
+  ]
+}

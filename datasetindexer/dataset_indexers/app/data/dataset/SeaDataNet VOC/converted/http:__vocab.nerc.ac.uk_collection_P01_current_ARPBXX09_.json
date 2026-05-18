@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Isotope ratio of lead-208 over lead-204 in an unfiltered sample from any body of fresh or salt water."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ARPBXX09"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-01T13:57:11"
+  ],
+  "potential_topics": [
+    "ratio",
+    "salt",
+    "unfiltered",
+    "fresh",
+    "sample",
+    "body",
+    "isotope"
+  ],
+  "publication_year": [
+    "2019-06-01T13:57:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARPBXX09"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARPBXX09/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atomic ratio of lead-208/lead-204 {208Pb/204Pb} in the water body [dissolved plus reactive particulate phase]"
+  ],
+  "version": [
+    "4"
+  ]
+}

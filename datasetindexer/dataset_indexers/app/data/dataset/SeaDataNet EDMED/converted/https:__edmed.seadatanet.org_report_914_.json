@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "Environmental Strategy Co-ordinator",
+    "Belinda Miller"
+  ],
+  "contributor": [
+    "Aberdeen City Council"
+  ],
+  "creator": [
+    "Aberdeen City Council"
+  ],
+  "description": [
+    "Halcrow were appointed in 1999 by Aberdeen City Council, Scottish Natural Heritage and Grampian Enterprise Ltd to undertake a coastal protection study of Aberdeen Bay. The study provides accurate predictions of beach and dune evolution in Aberdeen Bay for the next 25 years, identifying particular problem areas with respect to these changes and current land use. A range of management options were also provided:  * Used existing wave and water level data and other coastal data * Meeting held with client parties and other relevant organisations to obtain further background and information * DAWN modelling to investigate potential sediment movement * Wave transformation modelling of offshore waves approaching shore * Beach plan shape modelling * Beach profile modelling * Modelling of options for future coastal protection"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1108001"
+  ],
+  "instrument": [
+    "Wave recorders; sea level recorders"
+  ],
+  "keywords": [
+    "Sea level; Palaeoclimatic indicators and parameters; Wave height and period statistics; Coastal geomorphology"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-19"
+  ],
+  "potential_topics": [
+    "height",
+    "water",
+    "level",
+    "bay",
+    "study",
+    "beach",
+    "period",
+    "data",
+    "protection",
+    "sea",
+    "wave",
+    "city",
+    "coastal"
+  ],
+  "publication_year": [
+    "1999"
+  ],
+  "publisher": [
+    "Aberdeen City Council"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/914/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1999"
+  ],
+  "title": [
+    "Aberdeen Bay Coastal Processes (1999)"
+  ],
+  "version": [
+    null
+  ]
+}

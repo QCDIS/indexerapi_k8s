@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "SI unit of quantity of matter per SI unit area per SI unit of time"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter"
+  ],
+  "identifier": [
+    "M2MS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "unit",
+    "none",
+    "matter",
+    "quantity",
+    "time",
+    "per",
+    "area"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "M2MS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P06/current/M2MS/2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Moles per square metre per second"
+  ],
+  "version": [
+    null
+  ]
+}

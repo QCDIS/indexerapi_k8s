@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "DOP/UA"
+  ],
+  "contributor": [
+    "University of Azores",
+    "Department of Oceanography and Fisheries",
+    "IMAR"
+  ],
+  "creator": [
+    "University of Azores",
+    "Department of Oceanography and Fisheries",
+    "IMAR"
+  ],
+  "description": [
+    "Tunas represent the main fishery in the Azores, with annual catches from 12000 to 15000 metric tonnes. Biological sampling started in 1980 and are regularly collected."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "fish abundace",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "15037003"
+  ],
+  "instrument": [
+    "Pelagic trawl nets"
+  ],
+  "keywords": [
+    "Fish morphology, age and physiology; Fish abundance in water bodies; Fish taxonomy-related abundance per unit area of the bed; Fish taxonomy-related counts; Fish non taxonomy-related morphology; Fish non taxonomy-related abundance per unit volume of the water column; Fish behaviour; Fishery characterisation; Fish and shellfish catch statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-03"
+  ],
+  "potential_topics": [
+    "main",
+    "water",
+    "biological",
+    "started",
+    "fish",
+    "metric",
+    "catch",
+    "non",
+    "fishery",
+    "unit",
+    "represent",
+    "abundance",
+    "per"
+  ],
+  "publication_year": [
+    "1979",
+    "1950",
+    "2009"
+  ],
+  "publisher": [
+    "University of Azores",
+    "Department of Oceanography and Fisheries",
+    "IMAR"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2285/"
+  ],
+  "spatial_coverage": [
+    "Azores"
+  ],
+  "temporal_coverage": [
+    "From 1950  (catch) or 1979 (biological) to 2009",
+    "1979",
+    "1950",
+    "2009"
+  ],
+  "title": [
+    "Azorean tuna fishery statistics (1950 - 2009)"
+  ],
+  "version": [
+    null
+  ]
+}

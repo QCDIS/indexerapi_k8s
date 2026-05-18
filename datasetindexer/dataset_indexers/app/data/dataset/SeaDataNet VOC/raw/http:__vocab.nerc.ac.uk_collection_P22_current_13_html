@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Geology</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P22/current/13/">http://vocab.nerc.ac.uk/collection/P22/current/13/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P22/current/">GEMET - INSPIRE themes, version 1.0</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Geology characterised according to composition and structure. Includes bedrock, aquifers and geomorphology.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2009-07-30T13:25:19</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P22::13</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P22/current/13/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#topConceptOf">topConceptOf</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/INSPIRE_THEMES/current/">http://vocab.nerc.ac.uk/scheme/INSPIRE_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/Geology/">Geology</a></code></td>
+                <td>Geology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474489/">Mapping: 474489</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/A04/current/">A04</a>:<a href="/collection/A04/current/Geology/">Geology</a></code></td>
+                <td>Geology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/474475/">Mapping: 474475</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P02 SeaDataNet Parameter Discovery Vocabulary - (87)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ACSR/">ACSR</a></code></td>
+                <td>Active seismic refraction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172910/">Mapping: 172910</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HAAC/">HAAC</a></code></td>
+                <td>Amino acids in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173181/">Mapping: 173181</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CBSD/">CBSD</a></code></td>
+                <td>Carbon concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173169/">Mapping: 173169</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CCPW/">CCPW</a></code></td>
+                <td>Carbonate chemistry in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173305/">Mapping: 173305</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CARS/">CARS</a></code></td>
+                <td>Carotenoid pigment concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172939/">Mapping: 172939</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CPSD/">CPSD</a></code></td>
+                <td>Chlorophyll pigment concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172954/">Mapping: 172954</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/COGE/">COGE</a></code></td>
+                <td>Coastal geomorphology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172952/">Mapping: 172952</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TADN/">TADN</a></code></td>
+                <td>Concentration of adenylates in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173088/">Mapping: 173088</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SALK/">SALK</a></code></td>
+                <td>Concentration of aliphatic hydrocarbons in sediment samples</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173241/">Mapping: 173241</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CA11/">CA11</a></code></td>
+                <td>Concentration of alkanols (alcohols), phenols and ethers in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884046/">Mapping: 884046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/AASD/">AASD</a></code></td>
+                <td>Concentration of alkenones and alkenoates in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/347057/">Mapping: 347057</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CASD/">CASD</a></code></td>
+                <td>Concentration of carbohydrates, phenols, alkanols (alcohols), ethers, aldehydes and ketones in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173256/">Mapping: 173256</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CLCN/">CLCN</a></code></td>
+                <td>Concentration of inorganic halogens in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884047/">Mapping: 884047</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/TRIS/">TRIS</a></code></td>
+                <td>Concentration of inorganic sulphur species in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173097/">Mapping: 173097</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/STOM/">STOM</a></code></td>
+                <td>Concentration of organic matter in sediments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173086/">Mapping: 173086</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SCOC/">SCOC</a></code></td>
+                <td>Concentration of other organic contaminants in sediment samples</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173068/">Mapping: 173068</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPCB/">SPCB</a></code></td>
+                <td>Concentration of polychlorobiphenyls (PCBs) in sediment samples</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173075/">Mapping: 173075</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SCAH/">SCAH</a></code></td>
+                <td>Concentration of polycyclic aromatic hydrocarbons (PAHs) in sediment samples</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173301/">Mapping: 173301</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPRO/">SPRO</a></code></td>
+                <td>Concentration of proteins in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173079/">Mapping: 173079</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SICN/">SICN</a></code></td>
+                <td>Concentration of silicon species in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884066/">Mapping: 884066</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SDNA/">SDNA</a></code></td>
+                <td>Concentrations of biopolymers in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173203/">Mapping: 173203</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DPEV/">DPEV</a></code></td>
+                <td>Depositional environment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/182737/">Mapping: 182737</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OGPW/">OGPW</a></code></td>
+                <td>Dissolved concentration parameters for other gases in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173023/">Mapping: 173023</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OCPW/">OCPW</a></code></td>
+                <td>Dissolved organic carbon concentrations in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173022/">Mapping: 173022</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DGPW/">DGPW</a></code></td>
+                <td>Dissolved oxygen parameters for sediments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172961/">Mapping: 172961</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RSIS/">RSIS</a></code></td>
+                <td>Field resistivity,  electromagnetics  and polarisation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190463/">Mapping: 190463</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/DBDX/">DBDX</a></code></td>
+                <td>Geological sample density</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172960/">Mapping: 172960</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/XMGS/">XMGS</a></code></td>
+                <td>Geological sample magnetic, electrical and acoustic properties</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173297/">Mapping: 173297</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RMAJ/">RMAJ</a></code></td>
+                <td>Geological sample major element chemistry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884064/">Mapping: 884064</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SRAD/">SRAD</a></code></td>
+                <td>Geological sample radioactivity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173081/">Mapping: 173081</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GTCH/">GTCH</a></code></td>
+                <td>Geotechnics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173743/">Mapping: 173743</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/HFLW/">HFLW</a></code></td>
+                <td>Geothermal heat flow</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190461/">Mapping: 190461</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GRAV/">GRAV</a></code></td>
+                <td>Gravity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173286/">Mapping: 173286</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GWAM/">GWAM</a></code></td>
+                <td>Groundwater amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173180/">Mapping: 173180</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GWCH/">GWCH</a></code></td>
+                <td>Groundwater chemistry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172985/">Mapping: 172985</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SHTA/">SHTA</a></code></td>
+                <td>Hydrolytic activity in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173244/">Mapping: 173244</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RMIN/">RMIN</a></code></td>
+                <td>Inorganic chemical composition of sediment or rocks</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173143/">Mapping: 173143</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LITH/">LITH</a></code></td>
+                <td>Lithology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173000/">Mapping: 173000</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MMAN/">MMAN</a></code></td>
+                <td>Magnetics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173146/">Mapping: 173146</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MTPW/">MTPW</a></code></td>
+                <td>Metal concentrations in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173289/">Mapping: 173289</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SCDO/">SCDO</a></code></td>
+                <td>Metal fluxes between the bed and the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173067/">Mapping: 173067</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MINC/">MINC</a></code></td>
+                <td>Mineral chemistry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173222/">Mapping: 173222</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CLAY/">CLAY</a></code></td>
+                <td>Mineralogical composition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173259/">Mapping: 173259</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTSD/">NTSD</a></code></td>
+                <td>Nitrogen concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173308/">Mapping: 173308</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/NTPW/">NTPW</a></code></td>
+                <td>Nutrient concentrations in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173226/">Mapping: 173226</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SAMO/">SAMO</a></code></td>
+                <td>Nutrient fluxes between the bed and the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173064/">Mapping: 173064</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/OMPW/">OMPW</a></code></td>
+                <td>Organometallic and organometalloid species concentration parameters in sediments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173192/">Mapping: 173192</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SICO/">SICO</a></code></td>
+                <td>Other fluxes between the bed and the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173245/">Mapping: 173245</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PCLM/">PCLM</a></code></td>
+                <td>Palaeoclimatic indicators and parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173034/">Mapping: 173034</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PASR/">PASR</a></code></td>
+                <td>Passive seismic refraction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173031/">Mapping: 173031</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHSD/">PHSD</a></code></td>
+                <td>Phaeopigment concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173038/">Mapping: 173038</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PHSE/">PHSE</a></code></td>
+                <td>Pharmaceutical concentrations in sediments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173039/">Mapping: 173039</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PXSD/">PXSD</a></code></td>
+                <td>Phosphorus concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884063/">Mapping: 884063</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GERA/">GERA</a></code></td>
+                <td>Radiation geophysics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190462/">Mapping: 190462</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/XRFC/">XRFC</a></code></td>
+                <td>Raw X-Ray fluorometer (XRF) output from sediment samples</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884068/">Mapping: 884068</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RPOT/">RPOT</a></code></td>
+                <td>Redox potential in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173060/">Mapping: 173060</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/IS4R/">IS4R</a></code></td>
+                <td>Reduction rates in bed sediments</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172996/">Mapping: 172996</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RAGE/">RAGE</a></code></td>
+                <td>Rock age</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173055/">Mapping: 173055</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RALT/">RALT</a></code></td>
+                <td>Rock alteration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173056/">Mapping: 173056</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/ROGS/">ROGS</a></code></td>
+                <td>Rock grain size</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173059/">Mapping: 173059</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RPER/">RPER</a></code></td>
+                <td>Rock porosity and permeability</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173201/">Mapping: 173201</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RTMP/">RTMP</a></code></td>
+                <td>Rock temperature</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/884065/">Mapping: 884065</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RTCO/">RTCO</a></code></td>
+                <td>Rock thermal conductivity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173061/">Mapping: 173061</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/RACC/">RACC</a></code></td>
+                <td>Sediment accumulation rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173199/">Mapping: 173199</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SDAC/">SDAC</a></code></td>
+                <td>Sediment acoustics</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173290/">Mapping: 173290</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SAGE/">SAGE</a></code></td>
+                <td>Sediment age</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173202/">Mapping: 173202</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MNGS/">MNGS</a></code></td>
+                <td>Sediment grain size parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173188/">Mapping: 173188</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CD10/">CD10</a></code></td>
+                <td>Sediment lipid concentrations</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173288/">Mapping: 173288</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/GHDX/">GHDX</a></code></td>
+                <td>Sediment microfossil morphology parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173281/">Mapping: 173281</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPOL/">SPOL</a></code></td>
+                <td>Sediment pollen content</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173078/">Mapping: 173078</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/REFF/">REFF</a></code></td>
+                <td>Sediment resistivity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173200/">Mapping: 173200</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/STCO/">STCO</a></code></td>
+                <td>Sediment thermal conductivity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173085/">Mapping: 173085</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/WCWT/">WCWT</a></code></td>
+                <td>Sediment water content, porosity and surface area</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173295/">Mapping: 173295</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SSTR/">SSTR</a></code></td>
+                <td>Sedimentary structure</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/182735/">Mapping: 182735</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/LIFX/">LIFX</a></code></td>
+                <td>Sedimentation flux of terrestrially derived material in the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173277/">Mapping: 173277</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SRFL/">SRFL</a></code></td>
+                <td>Seismic reflection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173082/">Mapping: 173082</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SRFR/">SRFR</a></code></td>
+                <td>Seismic refraction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173249/">Mapping: 173249</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SSCN/">SSCN</a></code></td>
+                <td>Side-scan sonar</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173083/">Mapping: 173083</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SPAG/">SPAG</a></code></td>
+                <td>Speleothem age</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173246/">Mapping: 173246</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SSTB/">SSTB</a></code></td>
+                <td>Stable isotopes in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173084/">Mapping: 173084</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SIPW/">SIPW</a></code></td>
+                <td>Stable isotopes in sediment pore waters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173073/">Mapping: 173073</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/IRSP/">IRSP</a></code></td>
+                <td>Stable isotopes in speleothems</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173275/">Mapping: 173275</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/STMP/">STMP</a></code></td>
+                <td>Temperature of geological units</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173250/">Mapping: 173250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SR3D/">SR3D</a></code></td>
+                <td>Three-dimensional seismic reflection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173248/">Mapping: 173248</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/MDPW/">MDPW</a></code></td>
+                <td>Trace metalloid and inorganic selenium concentrations in sediment pore water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173007/">Mapping: 173007</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/SR2D/">SR2D</a></code></td>
+                <td>Two-dimensional seismic reflection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/173205/">Mapping: 173205</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/CPCN/">CPCN</a></code></td>
+                <td>Unclassified pigment concentrations in sediment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172953/">Mapping: 172953</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P22/current/13/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

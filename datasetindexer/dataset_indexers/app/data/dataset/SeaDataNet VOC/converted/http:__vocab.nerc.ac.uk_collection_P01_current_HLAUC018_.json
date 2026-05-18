@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The combined uncertainty associated with the specified measurement. The method used to estimate uncertainty should be described in the usage metadata."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HLAUC018"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:35:11"
+  ],
+  "potential_topics": [
+    "associated",
+    "method",
+    "combined",
+    "described",
+    "estimate",
+    "usage",
+    "specified",
+    "used",
+    "uncertainty"
+  ],
+  "publication_year": [
+    "2019-06-04T17:35:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HLAUC018"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HLAUC018/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration combined uncertainty of limonene {CAS 138-86-3} per unit volume of the atmosphere [gaseous phase] by gas chromatography-mass spectrometry"
+  ],
+  "version": [
+    "2"
+  ]
+}

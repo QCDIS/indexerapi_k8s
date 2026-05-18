@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The vertical dimension or thickness of the surface layer of any kind of water body that has been homogenised by atmospheric processes and turbulence (also known as Surface Mixed Layer Depth or MLD), and determined by any method."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::MLDEPX01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-03-26T05:45:07"
+  ],
+  "potential_topics": [
+    "surface",
+    "mixed",
+    "turbulence",
+    "determined",
+    "atmospheric",
+    "known",
+    "kind",
+    "layer",
+    "body",
+    "dimension",
+    "depth"
+  ],
+  "publication_year": [
+    "2025-03-26T05:45:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLDEPX01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLDEPX01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth of mixed layer in the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

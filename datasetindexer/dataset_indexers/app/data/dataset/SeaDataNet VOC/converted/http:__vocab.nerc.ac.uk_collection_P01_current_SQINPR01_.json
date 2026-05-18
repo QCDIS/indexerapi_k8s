@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric value indicating the relative position of an instrument's profile through any kind of matrix in a sampling event consisting of multiple successive profiles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SQINPR01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-11-23T17:05:36"
+  ],
+  "potential_topics": [
+    "value",
+    "consisting",
+    "multiple",
+    "profile",
+    "matrix",
+    "numeric",
+    "position",
+    "successive",
+    "kind",
+    "indicating",
+    "event",
+    "relative",
+    "sampling"
+  ],
+  "publication_year": [
+    "2022-11-23T17:05:36"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SQINPR01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SQINPR01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sequence number of instrument's profile"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Armando Fiuza",
+    "Isabel Ambar"
+  ],
+  "contributor": [
+    "University of Lisbon, Department of Physics, Group of Oceanography"
+  ],
+  "creator": [
+    "University of Lisbon, Department of Physics, Group of Oceanography"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "15013017"
+  ],
+  "instrument": [
+    "Salinity sensor"
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-30"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "temperature",
+    "collecting",
+    "holding",
+    "group",
+    "description",
+    "column",
+    "refer",
+    "university",
+    "data",
+    "oceanography",
+    "underlying"
+  ],
+  "publication_year": [
+    "November to December 1983"
+  ],
+  "publisher": [
+    "University of Lisbon, Department of Physics, Group of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2206/"
+  ],
+  "spatial_coverage": [
+    "Portugal"
+  ],
+  "temporal_coverage": [
+    "November to December 1983",
+    "From November to December 1983"
+  ],
+  "title": [
+    "MEDPOR2; Hydrography of continental slope off southern Portugal (1983)"
+  ],
+  "version": [
+    null
+  ]
+}

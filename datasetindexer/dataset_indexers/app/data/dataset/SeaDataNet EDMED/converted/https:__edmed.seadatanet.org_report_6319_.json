@@ -1,0 +1,93 @@
+{
+  "contact": [
+    "Carmen"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Santander Oceanographic Centre"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Santander Oceanographic Centre"
+  ],
+  "description": [
+    "CTD, nutrients and biological data from cruises carried out in the frame of a monitoringproject  along three transects on the N/NW Iberian Peninsula. This monitoring includes time series of current meters. The data were collected between 2003 and 2011."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "oxygen",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "macroalgal canopy cover and composition",
+    "subsurface salinity",
+    "nutrients",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1401_Raprof_1"
+  ],
+  "instrument": [
+    "CTD; discrete water samplers; current meters"
+  ],
+  "keywords": [
+    "Phosphate concentration parameters in the water column; Plankton abundance per unit volume of the water column; Salinity of the water column; Temperature of the water column; Nitrate concentration parameters in the water column; Silicate concentration parameters in the water column; Dissolved oxygen parameters in the water column; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-01"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "biological",
+    "velocity",
+    "oxygen",
+    "column",
+    "data",
+    "volume",
+    "transects",
+    "three",
+    "along",
+    "concentration",
+    "current",
+    "per"
+  ],
+  "publication_year": [
+    "2003 to 2011"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Santander Oceanographic Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6319/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "From 2003 to 2011",
+    "2003 to 2011"
+  ],
+  "title": [
+    "CTD, nutrients and biological data along three transects in the north of Spain (2003-2011)"
+  ],
+  "version": [
+    null
+  ]
+}

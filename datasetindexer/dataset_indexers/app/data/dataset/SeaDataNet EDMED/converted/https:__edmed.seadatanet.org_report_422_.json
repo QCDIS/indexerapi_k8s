@@ -1,0 +1,106 @@
+{
+  "contact": [
+    "Contracts Office",
+    "CEFAS"
+  ],
+  "contributor": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "creator": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "description": [
+    "The Joint Nutrient Study (JONUS) coordinated by CEFAS, aims to identify and quantify the fate of river-borne nutrients entering the Wash and the Humber estuary, examining nutrient distributions and critical processes from the river inputs to the North Sea in intertidal and subtidal sediments and in the water column.  Twenty cruises have been made to collect data since 1990 for the JONUS project. Data were collected using CTDs, water bottles and sediment cores and grab samples. The parameters measured were temperature, salinity, ammonia, suspended load, phosphate, nitrite and total oxidised nitrogen. Over 6000 samples have been collected in support of the study."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "nutrients",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1029042"
+  ],
+  "instrument": [
+    "Discrete water samplers; sediment grabs; unconsolidated sediment corers; CTD"
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Particulate total and organic nitrogen concentrations in the water column; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Dissolved total and organic nitrogen concentrations in the water column; Temperature of the water column; Concentration of suspended particulate material in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-28"
+  ],
+  "potential_topics": [
+    "sediment",
+    "water",
+    "total",
+    "study",
+    "concentration",
+    "grab",
+    "phosphate",
+    "column",
+    "nutrient",
+    "organic",
+    "data",
+    "north",
+    "sea",
+    "nitrogen",
+    "wash",
+    "ammonia",
+    "particulate"
+  ],
+  "publication_year": [
+    "May 1990 to December 1993"
+  ],
+  "publisher": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/422/"
+  ],
+  "spatial_coverage": [
+    "Humber",
+    "North Sea"
+  ],
+  "temporal_coverage": [
+    "From May 1990 to December 1993",
+    "May 1990 to December 1993"
+  ],
+  "title": [
+    "Joint Nutrient Study (JONUS) hydrographic and nutrient data in the North Sea (1990-1993)"
+  ],
+  "version": [
+    null
+  ]
+}

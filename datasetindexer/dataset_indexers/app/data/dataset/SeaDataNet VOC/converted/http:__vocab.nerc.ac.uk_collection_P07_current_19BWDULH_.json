@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. \"Upward\" indicates a vector component which is positive when directed upward (negative downward). \"Grounded ice sheet\" indicates where the ice sheet rests over bedrock and is thus grounded. It excludes ice-caps, glaciers and floating ice shelves. The quantity with standard name upward_heat_flux_at_base_of_grounded_ice_sheet is the upward heat flux at the interface between the ice and bedrock. It does not include any heat flux from the ocean into an ice shelf."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::19BWDULH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-09"
+  ],
+  "potential_topics": [
+    "upward",
+    "name",
+    "ice",
+    "flux",
+    "sheet",
+    "standard",
+    "bedrock",
+    "heat",
+    "indicates"
+  ],
+  "publication_year": [
+    "2024-09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::19BWDULH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/19BWDULH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "upward_heat_flux_at_base_of_grounded_ice_sheet"
+  ],
+  "version": [
+    "1"
+  ]
+}

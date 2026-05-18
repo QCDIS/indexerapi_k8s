@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "integral_of_Y_wrt_X means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. \"wrt\" means with respect to. \"toa\" means top of atmosphere. \"Downward\" indicates a vector component which is positive when directed downward (negative upward). Net downward radiation is the difference between radiation from above (downwelling) and radiation from below (upwelling). \"Shortwave\" means shortwave radiation. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFSN0834"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-11-28T06:51:06"
+  ],
+  "potential_topics": [
+    "net",
+    "downward",
+    "respect",
+    "shortwave",
+    "axis",
+    "difference",
+    "geophysical",
+    "radiation",
+    "indicates"
+  ],
+  "publication_year": [
+    "2017-11-28T06:51:06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0834"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0834/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "integral_of_toa_net_downward_shortwave_flux_wrt_time"
+  ],
+  "version": [
+    "2"
+  ]
+}

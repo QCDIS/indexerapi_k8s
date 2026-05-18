@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "Marine) Ltd",
+    "BT"
+  ],
+  "creator": [
+    "Marine) Ltd",
+    "BT"
+  ],
+  "description": [
+    "The data set comprises Burial Assessments Charts, each consisting of four boxes containing, for a 1km wide corridor:  i)   detailed bathymetry ii)  results of sidescan sonar showing seabed sediments iii) a section showing the sub-bottom profile along the proposed route iv)  an indication of the sediment thicknesses within the corridor, not always available v)   tensions experienced by the Burial Assessment Tool vi)  penetration achieved by the Burial Assessment Tool vii) any other relevant data (such as steep seabed slopes, bedforms seen during the survey, etc.)  This survey was carried out during 1993 along the United Kingdom to Channel Islands 8 Cable Route from Kennack Sands, Cornwall, UK to St. Ouens Bay, Jersey."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "invertebrate abundance and distribution",
+    "surface currents"
+  ],
+  "identifier": [
+    "1062008"
+  ],
+  "instrument": [
+    "Sidescan sonars; single-beam echosounders"
+  ],
+  "keywords": [
+    "Mineralogical composition; Sediment grain size parameters; Sediment acoustics; Side-scan sonar; Sediment water content, porosity and surface area; Geological sample density; Bathymetry and Elevation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "sediment",
+    "survey",
+    "burial",
+    "assessment",
+    "channel",
+    "sonar",
+    "data",
+    "kingdom",
+    "route",
+    "cable",
+    "united"
+  ],
+  "publication_year": [
+    "1993"
+  ],
+  "publisher": [
+    "Marine) Ltd",
+    "BT"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/781/"
+  ],
+  "spatial_coverage": [
+    "St. Ouens Bay",
+    "Cornwall",
+    "Jersey"
+  ],
+  "temporal_coverage": [
+    "1993"
+  ],
+  "title": [
+    "Burial Assessment Survey: United Kingdom to Channel Islands 8 Cable Route (1993)"
+  ],
+  "version": [
+    null
+  ]
+}

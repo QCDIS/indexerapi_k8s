@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters that either quantify the water content of moist air or are specifically used in its determination (eg wet bulb air temperature)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P02::CHUM"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-08-18T09:51:46"
+  ],
+  "potential_topics": [
+    "air",
+    "water",
+    "content",
+    "used",
+    "determination",
+    "wet",
+    "quantify",
+    "moist",
+    "specifically",
+    "bulb",
+    "either"
+  ],
+  "publication_year": [
+    "2004-08-18T09:51:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P02::CHUM"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P02/current/CHUM/1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atmospheric humidity"
+  ],
+  "version": [
+    null
+  ]
+}

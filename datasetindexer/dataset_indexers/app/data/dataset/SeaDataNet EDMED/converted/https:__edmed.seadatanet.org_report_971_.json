@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Scory Serge"
+  ],
+  "contributor": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "creator": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "description": [
+    "Five cruises in 1981 and four in 1982. Fives areas respectively off Nieuwpoort, Middelkerke, Oostende, Blankenberge and Zeebrugge were sampled on each cruise. Each area comprised 7 sampling stations. Moreover, samplings were simultaneously made in the rivers and channels concerned."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "oxygen",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "11009002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Bacteria generic abundance in water bodies; Particulate total and organic carbon concentrations in the water column; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Phaeopigment concentrations in the water column; Concentration of inorganic sulphur species in the water column; Raw temperature and/or salinity instrument output; Oxygen production and respiration in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-08-21"
+  ],
+  "potential_topics": [
+    "water",
+    "area",
+    "sampling",
+    "oxygen",
+    "column",
+    "five",
+    "concentration"
+  ],
+  "publication_year": [
+    "1981"
+  ],
+  "publisher": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/971/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1981",
+    "From 1981 to 1982"
+  ],
+  "title": [
+    "KL(kustwaterlozingen) - Influence of river and channel inputs to Belgian coastal waters"
+  ],
+  "version": [
+    null
+  ]
+}

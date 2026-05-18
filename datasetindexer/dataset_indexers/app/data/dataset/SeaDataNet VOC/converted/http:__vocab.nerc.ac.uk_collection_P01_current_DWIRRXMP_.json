@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The downward vertical component of photosynthetically active radiation (PAR) defined as electromagnetic radiation of wavelengths between 400 and 700 nanometres per unit area of the bed, as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::DWIRRXMP"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04"
+  ],
+  "potential_topics": [
+    "unit",
+    "vertical",
+    "electromagnetic",
+    "active",
+    "component",
+    "numerical",
+    "predicted",
+    "defined",
+    "per",
+    "area",
+    "radiation"
+  ],
+  "publication_year": [
+    "2022-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DWIRRXMP"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DWIRRXMP/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Downwelling vector irradiance as energy of electromagnetic radiation (PAR wavelengths) per unit area of the bed by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

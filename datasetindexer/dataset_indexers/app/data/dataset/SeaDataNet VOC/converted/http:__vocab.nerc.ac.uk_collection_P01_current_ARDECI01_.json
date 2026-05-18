@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Ice draft as measured by an ADCP sensor."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P01::ARDECI01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-01-27T13:23:44"
+  ],
+  "potential_topics": [
+    "ice",
+    "draft",
+    "measured"
+  ],
+  "publication_year": [
+    "2017-01-27T13:23:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARDECI01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARDECI01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Ice draft on the water body by acoustic doppler current profiler (ADCP)"
+  ],
+  "version": [
+    "1"
+  ]
+}

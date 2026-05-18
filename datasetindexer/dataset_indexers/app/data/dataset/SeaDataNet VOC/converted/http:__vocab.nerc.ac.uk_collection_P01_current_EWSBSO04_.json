@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The 20-minute averaged wind speed measured at 10m by sonic anemometer and computed to neutral conditions using the COARE3.5 model (Edson et al. 2013)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::EWSBSO04"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-05-25T13:16:36"
+  ],
+  "potential_topics": [
+    "wind",
+    "neutral",
+    "measured",
+    "speed",
+    "computed",
+    "averaged",
+    "model",
+    "sonic",
+    "using",
+    "anemometer"
+  ],
+  "publication_year": [
+    "2021-05-25T13:16:36"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EWSBSO04"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EWSBSO04/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed 20-minute mean of wind (at 10 metres) {wind speed} in the atmosphere by in-situ sonic anemometer and computation from true wind speed using the COARE3.5 model (Edson et al. 2013)"
+  ],
+  "version": [
+    "1"
+  ]
+}

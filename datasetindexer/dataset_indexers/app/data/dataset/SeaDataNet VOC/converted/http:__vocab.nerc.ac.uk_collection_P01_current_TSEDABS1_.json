@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Betteridge K.F.E.; Thorne P.D. and Cooke R.D. (2008) Calibrating multi-frequency acoustic backscatter systems for studying near-bed suspended sediment transport processes. Continental Shelf Research 28:227-235. Calibration by measuring the backscatter response of suspensions with known scattering characteristics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::TSEDABS1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-27T16:36:46"
+  ],
+  "potential_topics": [
+    "continental",
+    "studying",
+    "transport",
+    "measuring",
+    "shelf",
+    "research",
+    "calibration",
+    "known",
+    "acoustic",
+    "response",
+    "calibrating",
+    "sediment",
+    "scattering"
+  ],
+  "publication_year": [
+    "2022-04-27T16:36:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::TSEDABS1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/TSEDABS1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of suspended particulate material {SPM} per unit volume of the water body by in-situ acoustic backscatter measurement and calibration using protocols of Betteridge et al. (2008)"
+  ],
+  "version": [
+    "5"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'Amount' means mass per unit area. The construction thickness_of_[X_]rainfall_amount means the accumulated 'depth' of rainfall i.e. the thickness of a layer of liquid water having the same mass per unit area as the rainfall amount."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFSN0141"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-07-26T09:53:35"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "mass",
+    "layer",
+    "rainfall",
+    "per",
+    "area",
+    "accumulated"
+  ],
+  "publication_year": [
+    "2010-07-26T09:53:35"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0141"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0141/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "thickness_of_large_scale_rainfall_amount"
+  ],
+  "version": [
+    "1"
+  ]
+}

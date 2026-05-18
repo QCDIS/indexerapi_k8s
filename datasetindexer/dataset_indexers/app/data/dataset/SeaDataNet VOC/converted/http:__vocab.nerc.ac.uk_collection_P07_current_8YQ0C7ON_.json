@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The linear extent of the cell in the x-direction of the horizontal grid. For a rectangular cell whose sides are parallel to the Cartesian axes of a plane, the cell_x_length is the distance between the two sides in the x-direction. For the usual case of horizontal grids in geoscience, where the grid cells are not planar or rectangular, the cell_x_length is a distance which is representative of the extent of the cell in the x-direction. For a model dataset it should be a distance which is consistent with the model's own computation of extensive quantities e.g. fluxes or areas. In some cases, the cell lengths are equal to the spacing of the grid points, but this is not generally so."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::8YQ0C7ON"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-05"
+  ],
+  "potential_topics": [
+    "extent",
+    "distance",
+    "cell",
+    "case",
+    "horizontal",
+    "model",
+    "grid",
+    "rectangular"
+  ],
+  "publication_year": [
+    "2025-05"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::8YQ0C7ON"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/8YQ0C7ON/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "cell_x_length"
+  ],
+  "version": [
+    "1"
+  ]
+}

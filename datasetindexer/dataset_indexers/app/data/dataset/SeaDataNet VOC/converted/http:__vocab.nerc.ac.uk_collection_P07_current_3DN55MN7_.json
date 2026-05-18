@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The height in the atmosphere, L, that buoyant production or destruction of turbulent energy balances the shear production of turbulent kinetic energy: L = -u*3 / (kB0), where u* is the wind frictional velocity, k is the von Karman constant, and B0 is the atmospheric surface buoyancy flux. If the buoyancy flux is destabilizing, L is negative."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::3DN55MN7"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-01-18T09:01:44"
+  ],
+  "potential_topics": [
+    "wind",
+    "frictional",
+    "surface",
+    "buoyancy",
+    "flux",
+    "energy",
+    "height",
+    "turbulent",
+    "production"
+  ],
+  "publication_year": [
+    "2024-01-18T09:01:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::3DN55MN7"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/3DN55MN7/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_obukhov_length"
+  ],
+  "version": [
+    "1"
+  ]
+}

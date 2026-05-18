@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Moles per square metre per second</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P06/current/M2MS/">http://vocab.nerc.ac.uk/collection/P06/current/M2MS/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P06/current/">BODC-approved data storage units</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              mol/m^2/s
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">SI unit of quantity of matter per SI unit area per SI unit of time.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2014-02-04T12:49:44</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P06::M2MS</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P06/current/M2MS/3/">3</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/P06/current/M2MS/1/">1</a>
+              , 
+            
+              <a href="/collection/P06/current/M2MS/2/">2</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">3</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+						
+							<td>
+								QUDT concepts 
+							</td>
+							<td colspan="1"><a href="http://qudt.org/vocab/unit/MOL-PER-M2-SEC">http://qudt.org/vocab/unit/MOL-PER-M2-SEC</a></td><td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/E/396180/">Mapping: 396180</a></td>
+						
+							</td>
+						
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P24/current/">P24</a>:<a href="/collection/P24/current/MOLPAREAPTIME/">MOLPAREAPTIME</a></code></td>
+                <td>[amount of substance]/[length*length]/[time]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1580988/">Mapping: 1580988</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (83)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0673/">CFSN0673</a></code></td>
+                <td>downwelling_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163104/">Mapping: 163104</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0675/">CFSN0675</a></code></td>
+                <td>downwelling_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163420/">Mapping: 163420</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0676/">CFSN0676</a></code></td>
+                <td>downwelling_photosynthetic_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163018/">Mapping: 163018</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0678/">CFSN0678</a></code></td>
+                <td>downwelling_photosynthetic_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163421/">Mapping: 163421</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N4/">CF14N4</a></code></td>
+                <td>integral_wrt_depth_of_tendency_of_sea_water_alkalinity_expressed_as_mole_equivalent</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172105/">Mapping: 172105</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N5/">CF14N5</a></code></td>
+                <td>integral_wrt_depth_of_tendency_of_sea_water_alkalinity_expressed_as_mole_equivalent_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172106/">Mapping: 172106</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6X89MC13/">6X89MC13</a></code></td>
+                <td>integral_wrt_time_of_mole_stomatal_uptake_of_ozone</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1481223/">Mapping: 1481223</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AX19RNVR/">AX19RNVR</a></code></td>
+                <td>minus_tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_denitrification_and_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534538/">Mapping: 1534538</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HM86O1KK/">HM86O1KK</a></code></td>
+                <td>minus_tendency_of_ocean_mole_content_of_inorganic_carbon_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534537/">Mapping: 1534537</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FOEDM9I6/">FOEDM9I6</a></code></td>
+                <td>minus_tendency_of_ocean_mole_content_of_iron_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534535/">Mapping: 1534535</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AR2DPOUK/">AR2DPOUK</a></code></td>
+                <td>minus_tendency_of_ocean_mole_content_of_organic_carbon_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1534536/">Mapping: 1534536</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z2DYHW05/">Z2DYHW05</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_calcareous_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492143/">Mapping: 492143</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/W4FET6KJ/">W4FET6KJ</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_coccolithophores</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1890760/">Mapping: 1890760</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RMOQBF66/">RMOQBF66</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_diatoms</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492145/">Mapping: 492145</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RANNNNUF/">RANNNNUF</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_diazotrophic_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1601452/">Mapping: 1601452</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6ZGAK5Q0/">6ZGAK5Q0</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_diazotrophs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492144/">Mapping: 492144</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R5C60WOO/">R5C60WOO</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_miscellaneous_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492146/">Mapping: 492146</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0ODOMBS3/">0ODOMBS3</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_nanophytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1890770/">Mapping: 1890770</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/W7YFSHUY/">W7YFSHUY</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492141/">Mapping: 492141</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2313HZTW/">2313HZTW</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_picophytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492142/">Mapping: 492142</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZWN04FAY/">ZWN04FAY</a></code></td>
+                <td>net_primary_mole_productivity_of_biomass_expressed_as_carbon_due_to_nitrate_utilization</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/492147/">Mapping: 492147</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N47/">CF14N47</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_calcareous_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172142/">Mapping: 172142</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N48/">CF14N48</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_diatoms</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172143/">Mapping: 172143</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N49/">CF14N49</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_diazotrophs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172144/">Mapping: 172144</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N50/">CF14N50</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_miscellaneous_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172145/">Mapping: 172145</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N51/">CF14N51</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_phytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172146/">Mapping: 172146</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N52/">CF14N52</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_by_picophytoplankton</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172223/">Mapping: 172223</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N53/">CF14N53</a></code></td>
+                <td>net_primary_mole_productivity_of_carbon_due_to_nitrate_utilization</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172147/">Mapping: 172147</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N57/">CF14N57</a></code></td>
+                <td>sinking_mole_flux_of_aragonite_expressed_as_carbon_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172150/">Mapping: 172150</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N58/">CF14N58</a></code></td>
+                <td>sinking_mole_flux_of_calcite_expressed_as_carbon_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172206/">Mapping: 172206</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N59/">CF14N59</a></code></td>
+                <td>sinking_mole_flux_of_particulate_iron_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172151/">Mapping: 172151</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N60/">CF14N60</a></code></td>
+                <td>sinking_mole_flux_of_particulate_organic_matter_expressed_as_carbon_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172152/">Mapping: 172152</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N61/">CF14N61</a></code></td>
+                <td>sinking_mole_flux_of_particulate_organic_nitrogen_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172153/">Mapping: 172153</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N62/">CF14N62</a></code></td>
+                <td>sinking_mole_flux_of_particulate_organic_phosphorus_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172203/">Mapping: 172203</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N63/">CF14N63</a></code></td>
+                <td>sinking_mole_flux_of_particulate_silicon_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172154/">Mapping: 172154</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0292/">CFSN0292</a></code></td>
+                <td>surface_carbon_dioxide_mole_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163097/">Mapping: 163097</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A21/">CFV15A21</a></code></td>
+                <td>surface_downward_mole_flux_of_carbon_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174094/">Mapping: 174094</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PSJE7HM9/">PSJE7HM9</a></code></td>
+                <td>surface_downward_mole_flux_of_cfc11</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/875179/">Mapping: 875179</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7E0WRMJ2/">7E0WRMJ2</a></code></td>
+                <td>surface_downward_mole_flux_of_cfc12</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/875197/">Mapping: 875197</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N66/">CF14N66</a></code></td>
+                <td>surface_downward_mole_flux_of_molecular_oxygen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172157/">Mapping: 172157</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PC1T5W86/">PC1T5W86</a></code></td>
+                <td>surface_downward_mole_flux_of_sulfur_hexafluoride</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/875198/">Mapping: 875198</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0281/">CFSN0281</a></code></td>
+                <td>surface_downwelling_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163143/">Mapping: 163143</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0283/">CFSN0283</a></code></td>
+                <td>surface_downwelling_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163259/">Mapping: 163259</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0284/">CFSN0284</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/162633/">Mapping: 162633</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0285/">CFSN0285</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_flux_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/162918/">Mapping: 162918</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0287/">CFSN0287</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_spherical_irradiance_in_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/162635/">Mapping: 162635</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A22/">CFV15A22</a></code></td>
+                <td>surface_upward_mole_flux_of_carbon_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174093/">Mapping: 174093</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N68/">CF14N68</a></code></td>
+                <td>surface_upward_mole_flux_of_dimethyl_sulfide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172159/">Mapping: 172159</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0211/">CFSN0211</a></code></td>
+                <td>surface_upwelling_photosynthetic_photon_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/162998/">Mapping: 162998</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N101/">CF14N101</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_aragonite_expressed_as_carbon_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172209/">Mapping: 172209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N102/">CF14N102</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_calcite_expressed_as_carbon_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172187/">Mapping: 172187</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N103/">CF14N103</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_carbon_due_to_runoff_and_sediment_dissolution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172188/">Mapping: 172188</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N104/">CF14N104</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_carbon_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172189/">Mapping: 172189</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N105/">CF14N105</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_carbon</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172210/">Mapping: 172210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N106/">CF14N106</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_carbon_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172190/">Mapping: 172190</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N107/">CF14N107</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_iron</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172221/">Mapping: 172221</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N108/">CF14N108</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_iron_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172211/">Mapping: 172211</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N109/">CF14N109</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172191/">Mapping: 172191</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N110/">CF14N110</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_nitrogen_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172192/">Mapping: 172192</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N111/">CF14N111</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_phosphorus</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172212/">Mapping: 172212</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N112/">CF14N112</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_phosphorus_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172193/">Mapping: 172193</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N113/">CF14N113</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_silicon</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172194/">Mapping: 172194</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N114/">CF14N114</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_dissolved_inorganic_silicon_due_to_biological_processes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172195/">Mapping: 172195</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N115/">CF14N115</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_denitrification_and_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172213/">Mapping: 172213</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N116/">CF14N116</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_deposition_and_fixation_and_runoff</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172196/">Mapping: 172196</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N117/">CF14N117</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_fixation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172197/">Mapping: 172197</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2XXHRQ6K/">2XXHRQ6K</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_inorganic_carbon</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/886271/">Mapping: 886271</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RC6GMP96/">RC6GMP96</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_inorganic_carbon_due_to_runoff_and_sediment_dissolution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/886287/">Mapping: 886287</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EN0OQ3F0/">EN0OQ3F0</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_inorganic_carbon_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/886286/">Mapping: 886286</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N118/">CF14N118</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_iron_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172214/">Mapping: 172214</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N119/">CF14N119</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_iron_due_to_deposition_and_runoff_and_sediment_dissolution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172198/">Mapping: 172198</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N120/">CF14N120</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_iron_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172199/">Mapping: 172199</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RX78V0HA/">RX78V0HA</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_nitrogen_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/892683/">Mapping: 892683</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OTMMR1LR/">OTMMR1LR</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_organic_carbon_due_to_runoff_and_sediment_dissolution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/886284/">Mapping: 886284</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X2LMWDLH/">X2LMWDLH</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_organic_carbon_due_to_sedimentation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/886283/">Mapping: 886283</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V89TYK08/">V89TYK08</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_oxidized_nitrogen_compounds_expressed_as_nitrogen_due_to_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266419/">Mapping: 1266419</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IU71U84R/">IU71U84R</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_oxidized_nitrogen_compounds_expressed_as_nitrogen_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266420/">Mapping: 1266420</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2XMAA1D7/">2XMAA1D7</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_oxidized_nitrogen_compounds_expressed_as_nitrogen_due_to_wet_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266421/">Mapping: 1266421</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ORS2IBGX/">ORS2IBGX</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_phosphorus_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/875171/">Mapping: 875171</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/26N8RSR1/">26N8RSR1</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_reduced_nitrogen_compounds_expressed_as_nitrogen_due_to_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266422/">Mapping: 1266422</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WQ6K7R8J/">WQ6K7R8J</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_reduced_nitrogen_compounds_expressed_as_nitrogen_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266423/">Mapping: 1266423</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AGDXAJND/">AGDXAJND</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_reduced_nitrogen_compounds_expressed_as_nitrogen_due_to_wet_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1266424/">Mapping: 1266424</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF14N121/">CF14N121</a></code></td>
+                <td>tendency_of_ocean_mole_content_of_silicon_due_to_biological_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172200/">Mapping: 172200</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+						
+						    <tr>
+							<td >
+						
+							<td>
+								DBpedia 
+							</td>
+							<td colspan="1"><a href="http://dbpedia.org/resource/Second">http://dbpedia.org/resource/Second</a></td><td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/E/477320/">Mapping: 477320</a></td>
+						
+							</td>
+							</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P06/current/M2MS/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

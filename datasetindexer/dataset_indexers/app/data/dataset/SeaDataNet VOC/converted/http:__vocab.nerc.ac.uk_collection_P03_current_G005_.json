@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters related to the strength and characteristics of the Earth's magnetic and gravity fields and the spatial variation in water body depth."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition"
+  ],
+  "identifier": [
+    "SDN:P03::G005"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10"
+  ],
+  "potential_topics": [
+    "water",
+    "strength",
+    "variation",
+    "magnetic",
+    "spatial",
+    "related",
+    "body",
+    "gravity"
+  ],
+  "publication_year": [
+    "2010-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P03::G005"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P03/current/G005/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Gravity, magnetics and bathymetry"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Practical salinity of the water body</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P01/current/PSLTZZ01/">http://vocab.nerc.ac.uk/collection/P01/current/PSLTZZ01/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P01/current/">BODC Parameter Usage Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              P_sal
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">The quantity of dissolved ions (predominantly salt in seawater) expressed on a scale (PSS-78) based on the conductivity ratio of a seawater sample to a standard KCl solution.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2009-11-03T16:19:38</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P01::PSLTZZ01</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P01/current/PSLTZZ01/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/">http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/</a></td>
+            </tr>
+          
+            <tr>
+              <th></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/">http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/PSAL/">PSAL</a></code></td>
+                <td>PRACTICAL SALINITY</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/158057/">Mapping: 158057</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S06/current/">S06</a>:<a href="/collection/S06/current/S0600083/">S0600083</a></code></td>
+                <td>Practical salinity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1367127/">Mapping: 1367127</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/A05/current/">A05</a>:<a href="/collection/A05/current/EV_SALIN/">EV_SALIN</a></code></td>
+                <td>Salinity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391886/">Mapping: 1391886</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/PSAL/">PSAL</a></code></td>
+                <td>Salinity of the water column</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360801/">Mapping: 360801</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S26/current/">S26</a>:<a href="/collection/S26/current/MAT00640/">MAT00640</a></code></td>
+                <td>water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1367129/">Mapping: 1367129</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P35/current/">P35</a>:<a href="/collection/P35/current/EPC00001/">EPC00001</a></code></td>
+                <td>Water body salinity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/523322/">Mapping: 523322</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P25/current/">P25</a>:<a href="/collection/P25/current/SALIN/">SALIN</a></code></td>
+                <td>Water salinity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/341788/">Mapping: 341788</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (24)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALBSTX/">PSALBSTX</a></code></td>
+                <td>Practical salinity of the water body by bench salinometer and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530585/">Mapping: 1530585</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALZZXX/">PSALZZXX</a></code></td>
+                <td>Practical salinity of the water body by computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530606/">Mapping: 1530606</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALPR02/">PSALPR02</a></code></td>
+                <td>Practical salinity of the water body by conductivity cell (second sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530593/">Mapping: 1530593</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALPR01/">PSALPR01</a></code></td>
+                <td>Practical salinity of the water body by conductivity cell and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530592/">Mapping: 1530592</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALST02/">PSALST02</a></code></td>
+                <td>Practical salinity of the water body by CTD (second sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530597/">Mapping: 1530597</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALCC02/">PSALCC02</a></code></td>
+                <td>Practical salinity of the water body by CTD (second sensor) and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530587/">Mapping: 1530587</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALCU02/">PSALCU02</a></code></td>
+                <td>Practical salinity of the water body by CTD (second sensor) and computation using UNESCO 1983 algorithm and no calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530589/">Mapping: 1530589</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALST01/">PSALST01</a></code></td>
+                <td>Practical salinity of the water body by CTD and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530596/">Mapping: 1530596</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALCC01/">PSALCC01</a></code></td>
+                <td>Practical salinity of the water body by CTD and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530586/">Mapping: 1530586</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALCU01/">PSALCU01</a></code></td>
+                <td>Practical salinity of the water body by CTD and computation using UNESCO 1983 algorithm and no calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530588/">Mapping: 1530588</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC05/">PSALTC05</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell (fifth sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530604/">Mapping: 1530604</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC04/">PSALTC04</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell (fourth sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530603/">Mapping: 1530603</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC02/">PSALTC02</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell (second sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530601/">Mapping: 1530601</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC06/">PSALTC06</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell (sixth sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530605/">Mapping: 1530605</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC03/">PSALTC03</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell (third sensor) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530602/">Mapping: 1530602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALTC01/">PSALTC01</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530600/">Mapping: 1530600</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSCLCCI1/">PSCLCCI1</a></code></td>
+                <td>Practical salinity of the water body by in-situ conductivity cell and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530607/">Mapping: 1530607</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALMV01/">PSALMV01</a></code></td>
+                <td>Practical salinity of the water body by moving vessel profiler (MVP) and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530591/">Mapping: 1530591</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALMC01/">PSALMC01</a></code></td>
+                <td>Practical salinity of the water body by moving vessel profiler (MVP) and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530590/">Mapping: 1530590</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALBRBR/">PSALBRBR</a></code></td>
+                <td>Practical salinity of the water body by RBR MS-310 micro-salinometer and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530584/">Mapping: 1530584</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALSG02/">PSALSG02</a></code></td>
+                <td>Practical salinity of the water body by thermosalinograph (second sensor) and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530595/">Mapping: 1530595</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALSZ01/">PSALSZ01</a></code></td>
+                <td>Practical salinity of the water body by thermosalinograph and computation using UNESCO 1983 algorithm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530599/">Mapping: 1530599</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALSG01/">PSALSG01</a></code></td>
+                <td>Practical salinity of the water body by thermosalinograph and computation using UNESCO 1983 algorithm and calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530594/">Mapping: 1530594</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PSALSU01/">PSALSU01</a></code></td>
+                <td>Practical salinity of the water body by thermosalinograph and computation using UNESCO 1983 algorithm and no calibration against independent measurements</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1530598/">Mapping: 1530598</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/UUUU/">UUUU</a></code></td>
+                <td>Dimensionless</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360803/">Mapping: 360803</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S02/current/">S02</a>:<a href="/collection/S02/current/S032/">S032</a></code></td>
+                <td>of the</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1367125/">Mapping: 1367125</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P01/current/PSLTZZ01/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+              
+                
+                <p>
+                  <a  
+                    class=format-button 
+                    style="width:200px;" href="?_profile=iop&_mediatype=text/html">I-ADOPT html view</a>
+                  <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">I-ADOPT html view.</span></span>
+                </p>
+              
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This is an alternative term for this definition.  Only use to cover cases where there are three sensors of the same type contributing to the data set and referential integrity considerations prevent a usage of a single code."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CLDBAS03"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-03-07T16:43:18"
+  ],
+  "potential_topics": [
+    "prevent",
+    "cover",
+    "single",
+    "contributing",
+    "alternative",
+    "usage",
+    "term",
+    "three",
+    "referential",
+    "set",
+    "use",
+    "type"
+  ],
+  "publication_year": [
+    "2013-03-07T16:43:18"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CLDBAS03"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CLDBAS03/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Cloud base altitude (third sensor) in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)"
+  ],
+  "version": [
+    "1"
+  ]
+}

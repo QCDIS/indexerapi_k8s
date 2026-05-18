@@ -1,0 +1,2569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Concentration of nitrogen species in the atmosphere</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/AAMN/">http://vocab.nerc.ac.uk/collection/P02/current/AAMN/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Atm_Nspecies
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Concentrations of both organic (eg amines) and inorganic (eg ammonia and oxides of nitrogen) nitrogen species in all phases of the atmosphere</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2004-08-18T09:12:08</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::AAMN</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/AAMN/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/H323/">H323</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/157/">Mapping: 157</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M005/">M005</a></code></td>
+                <td>Atmospheric chemistry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2135/">Mapping: 2135</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/26/">26</a></code></td>
+                <td>Atmospheric conditions</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172464/">Mapping: 172464</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33545/">Mapping: 33545</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392714/">Mapping: 1392714</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/206321/">Mapping: 206321</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P64 Global Change Master Directory Science Keywords V6 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G108/">G108</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Aerosols &gt; Nitrate Particles</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/504520/">Mapping: 504520</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G115/">G115</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Air Quality &gt; Nitrogen Oxides</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/504521/">Mapping: 504521</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (10)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G108/">G108</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Aerosols &gt; Nitrate Particles</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/129/">Mapping: 129</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G115/">G115</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Air Quality &gt; Nitrogen Oxides</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/132/">Mapping: 132</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G155/">G155</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Ammonia</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/158/">Mapping: 158</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G156/">G156</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Dinitrogen Pentoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/159/">Mapping: 159</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G157/">G157</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitric Acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/160/">Mapping: 160</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G158/">G158</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitric Oxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/161/">Mapping: 161</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G159/">G159</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/162/">Mapping: 162</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G160/">G160</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitrogen Dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/163/">Mapping: 163</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G161/">G161</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitrogen Oxides</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/164/">Mapping: 164</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G162/">G162</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Nitrogen Compounds &gt; Nitrous Oxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/165/">Mapping: 165</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (106)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ANH3FIGI/">ANH3FIGI</a></code></td>
+                <td>Concentration of ammonia {NH3 CAS 7664-41-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370098/">Mapping: 370098</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ATNH3C97/">ATNH3C97</a></code></td>
+                <td>Concentration of ammonia {NH3 CAS 7664-41-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and nanomolar ammonium system after Holmes et al (1999)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392514/">Mapping: 392514</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ATNH3C91/">ATNH3C91</a></code></td>
+                <td>Concentration of ammonia {NH3 CAS 7664-41-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and nanomolar ammonium system after Jones (1991)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392346/">Mapping: 392346</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI1NH4X/">CCI1NH4X</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol 0.16-1um phase] by cascade impaction and spectrophotometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370466/">Mapping: 370466</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI2NH4X/">CCI2NH4X</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol 1-5um phase] by cascade impaction and spectrophotometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/367058/">Mapping: 367058</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI3NH4X/">CCI3NH4X</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol 5-10um phase] by cascade impaction and spectrophotometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370130/">Mapping: 370130</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CAM88119/">CAM88119</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/887796/">Mapping: 887796</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AMSNH401/">AMSNH401</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by aerosol mass spectrometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/444990/">Mapping: 444990</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACAMAE01/">ACAMAE01</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/437846/">Mapping: 437846</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI4NH4X/">CCI4NH4X</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;10um phase] by cascade impaction and spectrophotometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/369926/">Mapping: 369926</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CAM88199/">CAM88199</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/887804/">Mapping: 887804</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACAMAE02/">ACAMAE02</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/437854/">Mapping: 437854</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNH4X01/">ACNH4X01</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/434474/">Mapping: 434474</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ANH3FIPT/">ANH3FIPT</a></code></td>
+                <td>Concentration of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370106/">Mapping: 370106</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ADMAFIPT/">ADMAFIPT</a></code></td>
+                <td>Concentration of dimethylamine {CAS 124-40-3} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370330/">Mapping: 370330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ADMAFIGI/">ADMAFIGI</a></code></td>
+                <td>Concentration of dimethylamine {CAS 124-40-3} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370306/">Mapping: 370306</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEAXFIPT/">AEAXFIPT</a></code></td>
+                <td>Concentration of ethylamine {ethanamine CAS 75-04-7} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370326/">Mapping: 370326</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEAXFIGI/">AEAXFIGI</a></code></td>
+                <td>Concentration of ethylamine {ethanamine CAS 75-04-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370302/">Mapping: 370302</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AMMAFIPT/">AMMAFIPT</a></code></td>
+                <td>Concentration of monomethylamine {CAS 74-89-5} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370122/">Mapping: 370122</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AMMAFIGI/">AMMAFIGI</a></code></td>
+                <td>Concentration of monomethylamine {CAS 74-89-5} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370114/">Mapping: 370114</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/N1O3RDAS/">N1O3RDAS</a></code></td>
+                <td>Concentration of nitrate radical {NO3 radical} per unit volume of the atmosphere [gaseous phase] by broadband cavity-enhanced absorption spectroscopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/410994/">Mapping: 410994</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI1NO3X/">CCI1NO3X</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol 0.16-1um phase] by cascade impaction and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/369698/">Mapping: 369698</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI2NO3X/">CCI2NO3X</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol 1-5um phase] by cascade impaction and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/369058/">Mapping: 369058</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI3NO3X/">CCI3NO3X</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol 5-10um phase] by cascade impaction and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368642/">Mapping: 368642</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88121/">CNI88121</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888256/">Mapping: 888256</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AMSNO301/">AMSNO301</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by aerosol mass spectrometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/444770/">Mapping: 444770</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNITA01/">ACNITA01</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438030/">Mapping: 438030</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CCI4NO3X/">CCI4NO3X</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;10um phase] by cascade impaction and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368470/">Mapping: 368470</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88201/">CNI88201</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888268/">Mapping: 888268</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNITA02/">ACNITA02</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438046/">Mapping: 438046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88076/">CNI88076</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888248/">Mapping: 888248</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNO3X01/">ACNO3X01</a></code></td>
+                <td>Concentration of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/434478/">Mapping: 434478</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/N1O1CLM1/">N1O1CLM1</a></code></td>
+                <td>Concentration of nitric oxide {NO CAS 10102-43-9} per unit volume of the atmosphere [gaseous phase] by chemiluminescence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/445410/">Mapping: 445410</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/N1O2CLM1/">N1O2CLM1</a></code></td>
+                <td>Concentration of nitrogen dioxide {NO2 CAS 10102-44-0} per unit volume of the atmosphere [gaseous phase] by photolytic conversion to NO and chemiluminescence</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442010/">Mapping: 442010</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AN2OZZ01/">AN2OZZ01</a></code></td>
+                <td>Concentration of nitrous oxide {N2O CAS 10024-97-2} per unit volume of the atmosphere [gaseous phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/820612/">Mapping: 820612</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AN2OGCXX/">AN2OGCXX</a></code></td>
+                <td>Concentration of nitrous oxide {N2O CAS 10024-97-2} per unit volume of the atmosphere by gas chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370094/">Mapping: 370094</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSOAM001/">CSOAM001</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353662/">Mapping: 1353662</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC019CC/">AEC019CC</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576172/">Mapping: 1576172</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC021CC/">AEC021CC</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576188/">Mapping: 1576188</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSOAM003/">CSOAM003</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353670/">Mapping: 1353670</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC020CC/">AEC020CC</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576180/">Mapping: 1576180</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC022CC/">AEC022CC</a></code></td>
+                <td>Concentration of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576196/">Mapping: 1576196</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSONI001/">CSONI001</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353694/">Mapping: 1353694</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC007CC/">AEC007CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576072/">Mapping: 1576072</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC010CC/">AEC010CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576096/">Mapping: 1576096</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSONI003/">CSONI003</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353702/">Mapping: 1353702</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC008CC/">AEC008CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576080/">Mapping: 1576080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC011CC/">AEC011CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576104/">Mapping: 1576104</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNISO076/">CNISO076</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1265451/">Mapping: 1265451</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC009CC/">AEC009CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576088/">Mapping: 1576088</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC012CC/">AEC012CC</a></code></td>
+                <td>Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1576112/">Mapping: 1576112</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACTNAE01/">ACTNAE01</a></code></td>
+                <td>Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and elemental analysis</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438202/">Mapping: 438202</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACTNCO01/">ACTNCO01</a></code></td>
+                <td>Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439010/">Mapping: 439010</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACTNAE02/">ACTNAE02</a></code></td>
+                <td>Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and elemental analysis</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438206/">Mapping: 438206</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACTNCO02/">ACTNCO02</a></code></td>
+                <td>Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439014/">Mapping: 439014</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNTCX01/">ACNTCX01</a></code></td>
+                <td>Concentration of total nitrogen {total_N} per unit volume of the atmosphere [aerosol phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439006/">Mapping: 439006</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ATMAFIPT/">ATMAFIPT</a></code></td>
+                <td>Concentration of trimethylamine {CAS 75-50-3} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370334/">Mapping: 370334</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ATMAFIGI/">ATMAFIGI</a></code></td>
+                <td>Concentration of trimethylamine {CAS 75-50-3} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370310/">Mapping: 370310</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DNH3FIGI/">DNH3FIGI</a></code></td>
+                <td>Concentration standard deviation of ammonia {NH3 CAS 7664-41-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370102/">Mapping: 370102</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CAM88179/">CAM88179</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/887800/">Mapping: 887800</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDAMA01/">ASDAMA01</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438210/">Mapping: 438210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CAM88218/">CAM88218</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/887808/">Mapping: 887808</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDAMA02/">ASDAMA02</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/438214/">Mapping: 438214</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDAMX01/">ASDAMX01</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439018/">Mapping: 439018</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DNH3FIPT/">DNH3FIPT</a></code></td>
+                <td>Concentration standard deviation of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370110/">Mapping: 370110</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DDMAFIPT/">DDMAFIPT</a></code></td>
+                <td>Concentration standard deviation of dimethylamine {CAS 124-40-3} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370342/">Mapping: 370342</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DDMAFIGI/">DDMAFIGI</a></code></td>
+                <td>Concentration standard deviation of dimethylamine {CAS 124-40-3} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370318/">Mapping: 370318</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DEAXFIPT/">DEAXFIPT</a></code></td>
+                <td>Concentration standard deviation of ethylamine {ethanamine CAS 75-04-7} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370338/">Mapping: 370338</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DEAXFIGI/">DEAXFIGI</a></code></td>
+                <td>Concentration standard deviation of ethylamine {ethanamine CAS 75-04-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370314/">Mapping: 370314</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DMMAFIPT/">DMMAFIPT</a></code></td>
+                <td>Concentration standard deviation of monomethylamine {CAS 74-89-5} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370126/">Mapping: 370126</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DMMAFIGI/">DMMAFIGI</a></code></td>
+                <td>Concentration standard deviation of monomethylamine {CAS 74-89-5} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370118/">Mapping: 370118</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88181/">CNI88181</a></code></td>
+                <td>Concentration standard deviation of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888264/">Mapping: 888264</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDNIT01/">ASDNIT01</a></code></td>
+                <td>Concentration standard deviation of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435606/">Mapping: 435606</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88138/">CNI88138</a></code></td>
+                <td>Concentration standard deviation of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888260/">Mapping: 888260</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDNIT02/">ASDNIT02</a></code></td>
+                <td>Concentration standard deviation of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435610/">Mapping: 435610</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDNIX01/">ASDNIX01</a></code></td>
+                <td>Concentration standard deviation of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439022/">Mapping: 439022</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSOAM002/">CSOAM002</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353666/">Mapping: 1353666</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC057SD/">AEC057SD</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575516/">Mapping: 1575516</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC059SD/">AEC059SD</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575532/">Mapping: 1575532</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSOAM004/">CSOAM004</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353674/">Mapping: 1353674</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC058SD/">AEC058SD</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575524/">Mapping: 1575524</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC060SD/">AEC060SD</a></code></td>
+                <td>Concentration standard deviation of soluble ammonium {soluble_NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575540/">Mapping: 1575540</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSONI002/">CSONI002</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353698/">Mapping: 1353698</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC045SD/">AEC045SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575420/">Mapping: 1575420</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC048SD/">AEC048SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575444/">Mapping: 1575444</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSONI004/">CSONI004</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1353706/">Mapping: 1353706</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC046SD/">AEC046SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575428/">Mapping: 1575428</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC049SD/">AEC049SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575452/">Mapping: 1575452</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNISO079/">CNISO079</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1265499/">Mapping: 1265499</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC047SD/">AEC047SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration, leaching with pH 4.7 ammonium acetate buffer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575436/">Mapping: 1575436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/AEC050SD/">AEC050SD</a></code></td>
+                <td>Concentration standard deviation of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration, water leaching</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1575460/">Mapping: 1575460</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDTNE01/">ASDTNE01</a></code></td>
+                <td>Concentration standard deviation of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and elemental analysis</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435638/">Mapping: 435638</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDTNC01/">ASDTNC01</a></code></td>
+                <td>Concentration standard deviation of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439026/">Mapping: 439026</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDTNE02/">ASDTNE02</a></code></td>
+                <td>Concentration standard deviation of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and elemental analysis</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/435642/">Mapping: 435642</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDTNC02/">ASDTNC02</a></code></td>
+                <td>Concentration standard deviation of total nitrogen {total_N} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439030/">Mapping: 439030</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ASDTNX01/">ASDTNX01</a></code></td>
+                <td>Concentration standard deviation of total nitrogen {total_N} per unit volume of the atmosphere [aerosol phase] by filtration and high temperature Pt catalytic oxidation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439034/">Mapping: 439034</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DTMAFIPT/">DTMAFIPT</a></code></td>
+                <td>Concentration standard deviation of trimethylamine {CAS 75-50-3} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370518/">Mapping: 370518</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DTMAFIGI/">DTMAFIGI</a></code></td>
+                <td>Concentration standard deviation of trimethylamine {CAS 75-50-3} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and flow-injection gas diffusion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370322/">Mapping: 370322</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ATNH3S91/">ATNH3S91</a></code></td>
+                <td>Concentration standard error of ammonia {NH3 CAS 7664-41-7} per unit volume of the atmosphere [gaseous phase] by filtration with acid impregnated filter and nanomolar ammonium system after Jones (1991)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392350/">Mapping: 392350</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNH4SE1/">ACNH4SE1</a></code></td>
+                <td>Concentration standard error of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442626/">Mapping: 442626</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNH4SE2/">ACNH4SE2</a></code></td>
+                <td>Concentration standard error of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442630/">Mapping: 442630</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ECNH4X01/">ECNH4X01</a></code></td>
+                <td>Concentration standard error of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/434658/">Mapping: 434658</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNITSE1/">ACNITSE1</a></code></td>
+                <td>Concentration standard error of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &lt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/447214/">Mapping: 447214</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ACNITSE2/">ACNITSE2</a></code></td>
+                <td>Concentration standard error of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol &gt;1um phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/447210/">Mapping: 447210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/ECNO3X01/">ECNO3X01</a></code></td>
+                <td>Concentration standard error of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase] by filtration and ion chromatography</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/434662/">Mapping: 434662</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CNI88077/">CNI88077</a></code></td>
+                <td>Concentration uncertainty of nitrate {NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol phase]</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/888252/">Mapping: 888252</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (171)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N2/">CF12N2</a></code></td>
+                <td>atmosphere_mass_content_of_aceto_nitrile</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166318/">Mapping: 166318</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N7/">CF12N7</a></code></td>
+                <td>atmosphere_mass_content_of_ammonia</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166319/">Mapping: 166319</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N8/">CF12N8</a></code></td>
+                <td>atmosphere_mass_content_of_ammonium_dry_aerosol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166320/">Mapping: 166320</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N13/">CF12N13</a></code></td>
+                <td>atmosphere_mass_content_of_atomic_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166321/">Mapping: 166321</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N20/">CF12N20</a></code></td>
+                <td>atmosphere_mass_content_of_bromine_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166322/">Mapping: 166322</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N38/">CF12N38</a></code></td>
+                <td>atmosphere_mass_content_of_dinitrogen_pentoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166323/">Mapping: 166323</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N78/">CF12N78</a></code></td>
+                <td>atmosphere_mass_content_of_nitrate_dry_aerosol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166324/">Mapping: 166324</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N79/">CF12N79</a></code></td>
+                <td>atmosphere_mass_content_of_nitrate_radical</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166325/">Mapping: 166325</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N80/">CF12N80</a></code></td>
+                <td>atmosphere_mass_content_of_nitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166326/">Mapping: 166326</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N81/">CF12N81</a></code></td>
+                <td>atmosphere_mass_content_of_nitric_acid_trihydrate_ambient_aerosol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166327/">Mapping: 166327</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N82/">CF12N82</a></code></td>
+                <td>atmosphere_mass_content_of_nitrogen_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166328/">Mapping: 166328</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N83/">CF12N83</a></code></td>
+                <td>atmosphere_mass_content_of_nitrogen_monoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166664/">Mapping: 166664</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N84/">CF12N84</a></code></td>
+                <td>atmosphere_mass_content_of_nitrous_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166329/">Mapping: 166329</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N85/">CF12N85</a></code></td>
+                <td>atmosphere_mass_content_of_nitrous_oxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166330/">Mapping: 166330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N87/">CF12N87</a></code></td>
+                <td>atmosphere_mass_content_of_nox_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166331/">Mapping: 166331</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N88/">CF12N88</a></code></td>
+                <td>atmosphere_mass_content_of_noy_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166332/">Mapping: 166332</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N93/">CF12N93</a></code></td>
+                <td>atmosphere_mass_content_of_peroxyacetyl_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166339/">Mapping: 166339</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N94/">CF12N94</a></code></td>
+                <td>atmosphere_mass_content_of_peroxynitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166333/">Mapping: 166333</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N110/">CF12N110</a></code></td>
+                <td>atmosphere_moles_of_aceto_nitrile</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166334/">Mapping: 166334</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N113/">CF12N113</a></code></td>
+                <td>atmosphere_moles_of_ammonia</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166335/">Mapping: 166335</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N117/">CF12N117</a></code></td>
+                <td>atmosphere_moles_of_atomic_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166336/">Mapping: 166336</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N130/">CF12N130</a></code></td>
+                <td>atmosphere_moles_of_chlorine_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166337/">Mapping: 166337</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N134/">CF12N134</a></code></td>
+                <td>atmosphere_moles_of_dinitrogen_pentoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166338/">Mapping: 166338</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N162/">CF12N162</a></code></td>
+                <td>atmosphere_moles_of_nitrate_radical</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166340/">Mapping: 166340</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N163/">CF12N163</a></code></td>
+                <td>atmosphere_moles_of_nitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166341/">Mapping: 166341</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N164/">CF12N164</a></code></td>
+                <td>atmosphere_moles_of_nitric_acid_trihydrate_ambient_aerosol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166342/">Mapping: 166342</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N165/">CF12N165</a></code></td>
+                <td>atmosphere_moles_of_nitrogen_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166343/">Mapping: 166343</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N166/">CF12N166</a></code></td>
+                <td>atmosphere_moles_of_nitrogen_monoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166344/">Mapping: 166344</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N167/">CF12N167</a></code></td>
+                <td>atmosphere_moles_of_nitrous_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166345/">Mapping: 166345</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12S20/">CF12S20</a></code></td>
+                <td>atmosphere_moles_of_nitrous_oxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/164093/">Mapping: 164093</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N169/">CF12N169</a></code></td>
+                <td>atmosphere_moles_of_nox_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166346/">Mapping: 166346</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N170/">CF12N170</a></code></td>
+                <td>atmosphere_moles_of_noy_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166347/">Mapping: 166347</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N172/">CF12N172</a></code></td>
+                <td>atmosphere_moles_of_peroxyacetyl_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166348/">Mapping: 166348</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N173/">CF12N173</a></code></td>
+                <td>atmosphere_moles_of_peroxynitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166349/">Mapping: 166349</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N213/">CF12N213</a></code></td>
+                <td>mass_concentration_of_aceto_nitrile_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166511/">Mapping: 166511</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N218/">CF12N218</a></code></td>
+                <td>mass_concentration_of_ammonia_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166673/">Mapping: 166673</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N219/">CF12N219</a></code></td>
+                <td>mass_concentration_of_ammonium_dry_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166512/">Mapping: 166512</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N224/">CF12N224</a></code></td>
+                <td>mass_concentration_of_atomic_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166513/">Mapping: 166513</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N251/">CF12N251</a></code></td>
+                <td>mass_concentration_of_dinitrogen_pentoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166514/">Mapping: 166514</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N291/">CF12N291</a></code></td>
+                <td>mass_concentration_of_nitrate_dry_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166515/">Mapping: 166515</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N292/">CF12N292</a></code></td>
+                <td>mass_concentration_of_nitrate_radical_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166516/">Mapping: 166516</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N293/">CF12N293</a></code></td>
+                <td>mass_concentration_of_nitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166517/">Mapping: 166517</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N294/">CF12N294</a></code></td>
+                <td>mass_concentration_of_nitric_acid_trihydrate_ambient_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166518/">Mapping: 166518</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N295/">CF12N295</a></code></td>
+                <td>mass_concentration_of_nitrogen_dioxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166519/">Mapping: 166519</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N296/">CF12N296</a></code></td>
+                <td>mass_concentration_of_nitrogen_monoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166520/">Mapping: 166520</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N297/">CF12N297</a></code></td>
+                <td>mass_concentration_of_nitrous_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166521/">Mapping: 166521</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N298/">CF12N298</a></code></td>
+                <td>mass_concentration_of_nitrous_oxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166522/">Mapping: 166522</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N300/">CF12N300</a></code></td>
+                <td>mass_concentration_of_nox_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166523/">Mapping: 166523</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N301/">CF12N301</a></code></td>
+                <td>mass_concentration_of_noy_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166524/">Mapping: 166524</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N308/">CF12N308</a></code></td>
+                <td>mass_concentration_of_peroxyacetyl_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166525/">Mapping: 166525</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N309/">CF12N309</a></code></td>
+                <td>mass_concentration_of_peroxynitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166674/">Mapping: 166674</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N327/">CF12N327</a></code></td>
+                <td>mass_fraction_of_aceto_nitrile_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166526/">Mapping: 166526</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N332/">CF12N332</a></code></td>
+                <td>mass_fraction_of_ammonia_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167387/">Mapping: 167387</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0788/">CFSN0788</a></code></td>
+                <td>mass_fraction_of_ammonium_dry_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/31932/">Mapping: 31932</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N337/">CF12N337</a></code></td>
+                <td>mass_fraction_of_atomic_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167388/">Mapping: 167388</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N357/">CF12N357</a></code></td>
+                <td>mass_fraction_of_chlorine_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166527/">Mapping: 166527</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N360/">CF12N360</a></code></td>
+                <td>mass_fraction_of_dinitrogen_pentoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166528/">Mapping: 166528</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0792/">CFSN0792</a></code></td>
+                <td>mass_fraction_of_nitrate_dry_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/31933/">Mapping: 31933</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N398/">CF12N398</a></code></td>
+                <td>mass_fraction_of_nitrate_radical_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166529/">Mapping: 166529</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N399/">CF12N399</a></code></td>
+                <td>mass_fraction_of_nitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166530/">Mapping: 166530</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N400/">CF12N400</a></code></td>
+                <td>mass_fraction_of_nitric_acid_trihydrate_ambient_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166531/">Mapping: 166531</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N401/">CF12N401</a></code></td>
+                <td>mass_fraction_of_nitrogen_dioxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166532/">Mapping: 166532</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N402/">CF12N402</a></code></td>
+                <td>mass_fraction_of_nitrogen_monoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166533/">Mapping: 166533</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N403/">CF12N403</a></code></td>
+                <td>mass_fraction_of_nitrous_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166534/">Mapping: 166534</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N404/">CF12N404</a></code></td>
+                <td>mass_fraction_of_nitrous_oxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166535/">Mapping: 166535</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N406/">CF12N406</a></code></td>
+                <td>mass_fraction_of_nox_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166536/">Mapping: 166536</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N407/">CF12N407</a></code></td>
+                <td>mass_fraction_of_noy_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166537/">Mapping: 166537</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N408/">CF12N408</a></code></td>
+                <td>mass_fraction_of_oxygenated_hydrocarbons_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166538/">Mapping: 166538</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N410/">CF12N410</a></code></td>
+                <td>mass_fraction_of_peroxyacetyl_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166539/">Mapping: 166539</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N411/">CF12N411</a></code></td>
+                <td>mass_fraction_of_peroxynitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166540/">Mapping: 166540</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N420/">CF12N420</a></code></td>
+                <td>mole_concentration_of_aceto_nitrile_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166541/">Mapping: 166541</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N423/">CF12N423</a></code></td>
+                <td>mole_concentration_of_ammonia_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166542/">Mapping: 166542</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N427/">CF12N427</a></code></td>
+                <td>mole_concentration_of_atomic_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166543/">Mapping: 166543</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N433/">CF12N433</a></code></td>
+                <td>mole_concentration_of_bromine_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167389/">Mapping: 167389</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N447/">CF12N447</a></code></td>
+                <td>mole_concentration_of_chlorine_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166544/">Mapping: 166544</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N451/">CF12N451</a></code></td>
+                <td>mole_concentration_of_dinitrogen_pentoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166545/">Mapping: 166545</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N489/">CF12N489</a></code></td>
+                <td>mole_concentration_of_nitrate_radical_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166546/">Mapping: 166546</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N490/">CF12N490</a></code></td>
+                <td>mole_concentration_of_nitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166547/">Mapping: 166547</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N491/">CF12N491</a></code></td>
+                <td>mole_concentration_of_nitric_acid_trihydrate_ambient_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166548/">Mapping: 166548</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N492/">CF12N492</a></code></td>
+                <td>mole_concentration_of_nitrogen_dioxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166549/">Mapping: 166549</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N493/">CF12N493</a></code></td>
+                <td>mole_concentration_of_nitrogen_monoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166550/">Mapping: 166550</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N494/">CF12N494</a></code></td>
+                <td>mole_concentration_of_nitrous_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166551/">Mapping: 166551</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N495/">CF12N495</a></code></td>
+                <td>mole_concentration_of_nitrous_oxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166552/">Mapping: 166552</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N497/">CF12N497</a></code></td>
+                <td>mole_concentration_of_nox_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166553/">Mapping: 166553</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N498/">CF12N498</a></code></td>
+                <td>mole_concentration_of_noy_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166554/">Mapping: 166554</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N500/">CF12N500</a></code></td>
+                <td>mole_concentration_of_peroxyacetyl_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167390/">Mapping: 167390</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N501/">CF12N501</a></code></td>
+                <td>mole_concentration_of_peroxynitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166555/">Mapping: 166555</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N511/">CF12N511</a></code></td>
+                <td>mole_fraction_of_aceto_nitrile_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167391/">Mapping: 167391</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N513/">CF12N513</a></code></td>
+                <td>mole_fraction_of_ammonia_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166556/">Mapping: 166556</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N12/">CFV8N12</a></code></td>
+                <td>mole_fraction_of_atomic_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152074/">Mapping: 152074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N15/">CFV8N15</a></code></td>
+                <td>mole_fraction_of_bromine_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152075/">Mapping: 152075</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N27/">CFV8N27</a></code></td>
+                <td>mole_fraction_of_dinitrogen_pentoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152076/">Mapping: 152076</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N34/">CFV8N34</a></code></td>
+                <td>mole_fraction_of_hydrogen_cyanide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152077/">Mapping: 152077</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N530/">CF12N530</a></code></td>
+                <td>mole_fraction_of_nitrate_radical_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166557/">Mapping: 166557</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0816/">CFSN0816</a></code></td>
+                <td>mole_fraction_of_nitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/31934/">Mapping: 31934</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N531/">CF12N531</a></code></td>
+                <td>mole_fraction_of_nitric_acid_trihydrate_ambient_aerosol_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166558/">Mapping: 166558</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0817/">CFSN0817</a></code></td>
+                <td>mole_fraction_of_nitrogen_dioxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32402/">Mapping: 32402</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0818/">CFSN0818</a></code></td>
+                <td>mole_fraction_of_nitrogen_monoxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/31935/">Mapping: 31935</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N532/">CF12N532</a></code></td>
+                <td>mole_fraction_of_nitrous_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166559/">Mapping: 166559</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N44/">CFV8N44</a></code></td>
+                <td>mole_fraction_of_nitrous_oxide_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152078/">Mapping: 152078</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N534/">CF12N534</a></code></td>
+                <td>mole_fraction_of_nox_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166560/">Mapping: 166560</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N535/">CF12N535</a></code></td>
+                <td>mole_fraction_of_noy_expressed_as_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/164032/">Mapping: 164032</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0820/">CFSN0820</a></code></td>
+                <td>mole_fraction_of_peroxyacetyl_nitrate_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/31936/">Mapping: 31936</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N45/">CFV8N45</a></code></td>
+                <td>mole_fraction_of_peroxynitric_acid_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152079/">Mapping: 152079</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N47/">CFV8N47</a></code></td>
+                <td>mole_fraction_of_total_reactive_nitrogen_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152080/">Mapping: 152080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N66/">CFV8N66</a></code></td>
+                <td>moles_of_nitrous_oxide_in_atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152081/">Mapping: 152081</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/95FD7XQJ/">95FD7XQJ</a></code></td>
+                <td>stratosphere_mole_content_of_nitrogen_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481705/">Mapping: 481705</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N601/">CF12N601</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_aceto_nitrile_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167480/">Mapping: 167480</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCJDADCF/">CCJDADCF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481759/">Mapping: 481759</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JHJHGGIA/">JHJHGGIA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481893/">Mapping: 481893</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AGIIGJAA/">AGIIGJAA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481718/">Mapping: 481718</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HHABHHAB/">HHABHHAB</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481843/">Mapping: 481843</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EAFHGFGC/">EAFHGFGC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481791/">Mapping: 481791</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JAAGHGHH/">JAAGHGHH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481875/">Mapping: 481875</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EJGIBBAG/">EJGIBBAG</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481806/">Mapping: 481806</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCIIJHAI/">CCIIJHAI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481758/">Mapping: 481758</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N603/">CF12N603</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167392/">Mapping: 167392</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N604/">CF12N604</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonium_dry_aerosol_due_to_wet_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167425/">Mapping: 167425</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N648/">CF12N648</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrate_dry_aerosol_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167426/">Mapping: 167426</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N649/">CF12N649</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_dioxide_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167427/">Mapping: 167427</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HGJBHGJJ/">HGJBHGJJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_dioxide_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481842/">Mapping: 481842</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DCAEGAAH/">DCAEGAAH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_dioxide_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481776/">Mapping: 481776</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N650/">CF12N650</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167428/">Mapping: 167428</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AAJAJIAB/">AAJAJIAB</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481713/">Mapping: 481713</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HHHHBBFH/">HHHHBBFH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481846/">Mapping: 481846</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IIFEACAI/">IIFEACAI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481870/">Mapping: 481870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AFAGAAED/">AFAGAAED</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481716/">Mapping: 481716</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AAGGDGJH/">AAGGDGJH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481710/">Mapping: 481710</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JFFAIHFA/">JFFAIHFA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481888/">Mapping: 481888</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CACADJAA/">CACADJAA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_maritime_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481749/">Mapping: 481749</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GBJJBCCH/">GBJJBCCH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481818/">Mapping: 481818</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BAGAHHAH/">BAGAHHAH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481726/">Mapping: 481726</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JHIHGHAJ/">JHIHGHAJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_monoxide_due_to_emission_from_waste_treatment_and_disposal</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481892/">Mapping: 481892</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N651/">CF12N651</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrous_acid_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167429/">Mapping: 167429</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N652/">CF12N652</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrous_acid_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167430/">Mapping: 167430</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N653/">CF12N653</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrous_oxide_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167431/">Mapping: 167431</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N654/">CF12N654</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrous_oxide_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167432/">Mapping: 167432</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DCCCCADJ/">DCCCCADJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481777/">Mapping: 481777</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EJBEBBBF/">EJBEBBBF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481805/">Mapping: 481805</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HABAHAEA/">HABAHAEA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481830/">Mapping: 481830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IBBCEBBA/">IBBCEBBA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481849/">Mapping: 481849</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BGIBDCIB/">BGIBDCIB</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481742/">Mapping: 481742</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JAABAAJF/">JAABAAJF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481874/">Mapping: 481874</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EIIEAAGD/">EIIEAAGD</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_maritime_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481804/">Mapping: 481804</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HEHHCAHC/">HEHHCAHC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481840/">Mapping: 481840</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HBBBJCFF/">HBBBJCFF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481833/">Mapping: 481833</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GHHHDGJE/">GHHHDGJE</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_monoxide_due_to_emission_from_waste_treatment_and_disposal</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481824/">Mapping: 481824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N657/">CF12N657</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_peroxyacetyl_nitrate_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167433/">Mapping: 167433</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N658/">CF12N658</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_peroxynitric_acid_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167434/">Mapping: 167434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N674/">CF12N674</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_aceto_nitrile</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167435/">Mapping: 167435</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N677/">CF12N677</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_ammonia</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167436/">Mapping: 167436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N681/">CF12N681</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_atomic_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167311/">Mapping: 167311</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N687/">CF12N687</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_bromine_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167312/">Mapping: 167312</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N694/">CF12N694</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_chlorine_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167313/">Mapping: 167313</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N698/">CF12N698</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_dinitrogen_pentoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167314/">Mapping: 167314</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N726/">CF12N726</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitrate_radical</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167315/">Mapping: 167315</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N727/">CF12N727</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167437/">Mapping: 167437</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N728/">CF12N728</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitric_acid_trihydrate_ambient_aerosol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167438/">Mapping: 167438</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N729/">CF12N729</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitrogen_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167439/">Mapping: 167439</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N730/">CF12N730</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitrogen_monoxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167440/">Mapping: 167440</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N731/">CF12N731</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitrous_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167441/">Mapping: 167441</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12S54/">CF12S54</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nitrous_oxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/164033/">Mapping: 164033</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N733/">CF12N733</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_nox_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167442/">Mapping: 167442</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N734/">CF12N734</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_noy_expressed_as_nitrogen</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167443/">Mapping: 167443</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N736/">CF12N736</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_peroxyacetyl_nitrate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167444/">Mapping: 167444</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N737/">CF12N737</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_peroxynitric_acid</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167445/">Mapping: 167445</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DBAJGJDG/">DBAJGJDG</a></code></td>
+                <td>tendency_of_mass_concentration_of_nitrogen_dioxide_in_air_due_to_emission_from_aviation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481774/">Mapping: 481774</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JJJHDEJD/">JJJHDEJD</a></code></td>
+                <td>tendency_of_mass_concentration_of_nitrogen_monoxide_in_air_due_to_emission_from_aviation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481897/">Mapping: 481897</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CBBCDBCC/">CBBCDBCC</a></code></td>
+                <td>tendency_of_mass_concentration_of_nox_expressed_as_nitrogen_monoxide_in_air_due_to_emission_from_aviation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481752/">Mapping: 481752</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N117/">CFV8N117</a></code></td>
+                <td>tendency_of_moles_of_nitrous_oxide_in_atmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152082/">Mapping: 152082</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NVBBWGZJ/">NVBBWGZJ</a></code></td>
+                <td>troposphere_mole_content_of_nitrogen_dioxide</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481898/">Mapping: 481898</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (7)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N64/">CFV7N64</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112207/">Mapping: 112207</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N65/">CFV7N65</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112208/">Mapping: 112208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N66/">CFV7N66</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ammonia_due_to_wet_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112209/">Mapping: 112209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N21/">CFV7N21</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitric_acid_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112151/">Mapping: 112151</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N22/">CFV7N22</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitric_acid_due_to_wet_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112152/">Mapping: 112152</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N23/">CFV7N23</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nitrogen_dioxide_due_to_dry_deposition</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112153/">Mapping: 112153</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N24/">CFV7N24</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112154/">Mapping: 112154</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/AAMN/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

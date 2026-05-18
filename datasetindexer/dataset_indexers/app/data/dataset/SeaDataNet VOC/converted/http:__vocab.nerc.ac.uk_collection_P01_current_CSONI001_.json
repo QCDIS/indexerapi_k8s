@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount (mass or moles) of the specified ion which is incorporated into compounds readily dissolved in water and present in the aerosol phase within the specified size fraction in a unit volume of atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CSONI001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "fraction",
+    "aerosol",
+    "phase",
+    "volume",
+    "within",
+    "amount",
+    "present",
+    "specified"
+  ],
+  "publication_year": [
+    "2017-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CSONI001"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CSONI001/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol <1um phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

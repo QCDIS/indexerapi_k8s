@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::N76A27B8"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-19T18:05:38"
+  ],
+  "potential_topics": [
+    "entity",
+    "orange",
+    "biological",
+    "errant",
+    "description",
+    "originator"
+  ],
+  "publication_year": [
+    "2017-06-19T18:05:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::N76A27B8"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/N76A27B8/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of Polychaeta (ITIS: 914166: WoRMS 883) [Size: length 5-10cm Colour: orange Subgroup: errant] on the bed by image analysis"
+  ],
+  "version": [
+    "2"
+  ]
+}

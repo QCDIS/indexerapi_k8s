@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Contracts Office",
+    "CEFAS"
+  ],
+  "contributor": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "creator": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "description": [
+    "Activity measurements are made in sea water, sediments, seaweeds and seafood. Dose rate measurements are made over intertidal areas and on fishing nets and pots. Data are for checking waste disposal from the nuclear industry and the effects of accidents. Research data are also included and used for understanding marine processes. Most data have been summarised in published papers and reports."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1029034"
+  ],
+  "instrument": [
+    "Radiometers; atmospheric radiometers; liquid scintillation counters; gamma-ray spectrometers"
+  ],
+  "keywords": [
+    "Radioactivity in biota; Quantity of material dumped; Radioactivity in water bodies; Geological sample radioactivity"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "quantity",
+    "also",
+    "material",
+    "made",
+    "radioactivity",
+    "data"
+  ],
+  "publication_year": [
+    "1959"
+  ],
+  "publisher": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/416/"
+  ],
+  "spatial_coverage": [
+    "Barents Sea",
+    "UK",
+    "the NE Atlantic"
+  ],
+  "temporal_coverage": [
+    "From 1959 onwards",
+    "1959"
+  ],
+  "title": [
+    "Radionuclide measurements around the UK (RADBASE) (1959-)"
+  ],
+  "version": [
+    null
+  ]
+}

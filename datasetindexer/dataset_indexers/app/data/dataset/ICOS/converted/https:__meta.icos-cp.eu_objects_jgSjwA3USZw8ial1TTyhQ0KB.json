@@ -1,0 +1,62 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Ingunn Skjelvan"
+  ],
+  "description": [
+    "This dataset is raw data of CO2 partial pressure and auxiliary observations in ocean water that has not undergone any QC. Please consult ICOS OTC and station PI before using this data\nSkjelvan, I. (2024). ICOS OTC Raw Data, G.O. Sars, 2024-10-03, ICOS RI, https://hdl.handle.net/11676/jgSjwA3USZw8ial1TTyhQ0KB"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/jgSjwA3USZw8ial1TTyhQ0KB"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "icos",
+    "raw",
+    "data"
+  ],
+  "publication_year": [],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/jgSjwA3USZw8ial1TTyhQ0KB"
+  ],
+  "spatial_coverage": [
+    "Norway"
+  ],
+  "temporal_coverage": [
+    "2024-10-03T09:11:33Z/2024-10-03T23:59:17Z"
+  ],
+  "title": [
+    "ICOS OTC Raw Data, G.O. Sars, 2024-10-03"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "Southern Sector Environmental Group"
+  ],
+  "creator": [
+    "Southern Sector Environmental Group"
+  ],
+  "description": [
+    "The data set comprises current meter data from the southern North Sea. Simultaneous data collection was carried out at 6 sites for the period 16 January to 21 February 1986. Data gathering was carried out by Wimpol on behalf of Southern Sector Environmental Group. Data were collected at the following sites:        Site              Latitude        Longitude   Water depth                           (\u00b0 min)      (\u00b0 min)       (m)         Rough Field    53 49.73N   000 28.65E      37    West Sole C   53 45.4N      001 04.88E      28    Amethyst        53 36.37N    000 43.38E      30    Viking H         53 36.08N    002 19.53E      32    Leman C        53 6.1N         002 09.8E       36    Leman F        53 2.53N       002 19.42E      19"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "sea surface temperature",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "1085001"
+  ],
+  "instrument": [
+    "Sea level recorders; current meters; salinity sensor"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "water",
+    "southern",
+    "salinity",
+    "sector",
+    "environmental",
+    "site",
+    "february",
+    "column",
+    "data",
+    "north",
+    "meter",
+    "current",
+    "january"
+  ],
+  "publication_year": [
+    "January to February 1986"
+  ],
+  "publisher": [
+    "Southern Sector Environmental Group"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/847/"
+  ],
+  "spatial_coverage": [
+    "Southern North Sea"
+  ],
+  "temporal_coverage": [
+    "From January to February 1986",
+    "January to February 1986"
+  ],
+  "title": [
+    "Current meter data from six sites in the southern North Sea (January-February 1986)"
+  ],
+  "version": [
+    null
+  ]
+}

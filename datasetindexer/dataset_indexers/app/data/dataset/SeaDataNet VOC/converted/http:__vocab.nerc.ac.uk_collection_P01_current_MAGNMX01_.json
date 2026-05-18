@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The normalised x component of the measure of the total magnetic field relative to the instrument frame, corrected for instrument pitch and roll. These values can be used to determine instrument heading and correct directional measurements relative to magnetic north."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MAGNMX01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "directional",
+    "field",
+    "corrected",
+    "pitch",
+    "magnetic",
+    "relative",
+    "correct",
+    "instrument",
+    "determine",
+    "used",
+    "heading"
+  ],
+  "publication_year": [
+    "2024-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MAGNMX01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MAGNMX01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Magnetic flux (x component) relative to instrument frame {MX} by triaxial fluxgate compass and normalisation and correction for pitch and roll"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The raw analogue-to-digital converter output from a temperature sensor mounted on a CPU that is a component part of an instrument or sensor."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::TCNTICPU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-31T17:23:21"
+  ],
+  "potential_topics": [
+    "raw",
+    "mounted",
+    "temperature",
+    "output",
+    "part",
+    "component",
+    "converter",
+    "sensor",
+    "instrument"
+  ],
+  "publication_year": [
+    "2019-05-31T17:23:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::TCNTICPU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/TCNTICPU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of CPU temperature determination"
+  ],
+  "version": [
+    "2"
+  ]
+}

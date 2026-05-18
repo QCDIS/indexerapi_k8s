@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Carbonate system parameter calculated from two of pCO2, DIC, TA and pH, as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::ARGTMOD1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-08T10:25:53"
+  ],
+  "potential_topics": [
+    "parameter",
+    "system",
+    "calculated",
+    "numerical",
+    "predicted",
+    "two",
+    "carbonate"
+  ],
+  "publication_year": [
+    "2022-04-08T10:25:53"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARGTMOD1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARGTMOD1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Saturation state of aragonite {CAS 14791-73-2} in the water body by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric integer term assigned to specific data cycles associated with the phase of glider operation, defined using the Everyone's Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980). The first sequence number is 0 and it is increased at each phase change."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SQGLPH01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-07-06T16:15:41"
+  ],
+  "potential_topics": [
+    "associated",
+    "integer",
+    "reference",
+    "glider",
+    "data",
+    "list",
+    "term",
+    "numeric",
+    "phase",
+    "assigned",
+    "defined",
+    "using",
+    "number",
+    "gliding"
+  ],
+  "publication_year": [
+    "2021-07-06T16:15:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SQGLPH01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SQGLPH01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sequence number of glider phase by classification to a term from the Everyone's Gliding Observatories (EGO) format reference list (https://doi.org/10.13155/34980)"
+  ],
+  "version": [
+    "1"
+  ]
+}

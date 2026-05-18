@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The value defining the uncertainty interval below the reported measurement when the statistical distribution of the measured phenomena is asymmetrical."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SDLFCLE6"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-02-27T15:56:55"
+  ],
+  "potential_topics": [
+    "value",
+    "defining",
+    "measured",
+    "distribution",
+    "interval",
+    "statistical",
+    "reported",
+    "measurement",
+    "uncertainty"
+  ],
+  "publication_year": [
+    "2017-02-27T15:56:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SDLFCLE6"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SDLFCLE6/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength lower uncertainty of iron-complexing organic ligands {Fe_org_ligands} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "1"
+  ]
+}

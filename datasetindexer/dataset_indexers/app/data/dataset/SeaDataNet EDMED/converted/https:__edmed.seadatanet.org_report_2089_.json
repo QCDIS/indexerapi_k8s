@@ -1,0 +1,101 @@
+{
+  "contact": [
+    "Aldona Jasinskaite"
+  ],
+  "contributor": [
+    "Department of Marine Research of",
+    "the Environmental Protection Agency"
+  ],
+  "creator": [
+    "Department of Marine Research of",
+    "the Environmental Protection Agency"
+  ],
+  "description": [
+    "The aim of the researches is to evaluate oxygen conditions in different regions of the Baltic Sea. \nIn accordance with the national and international Baltic Sea monitoring (HELCOM) programme monitoring cruises have been fulfilled with Lithuanian research vessels 'Okeanografas', 'Vetra', 'Vejas'.\nSince 1972 investigations have been carried out in a wide net of stations in national and international waters (including Baltic Proper, Gdansk Basin, Bornholm Basin, Arkona Sea, Gotland Basin, Landsort Deep and Faro Deep), later the net of stations became more narrow and since 2000 research in the Baltic Sea has been defined more exactly and has been carried out only in the exclusive economic zone of Lithuania. Oxygen investigations are carried out during every season at a constant network of stations in standard sea water horizons. \nIn 1972-1992 research was performed at 35 stations, 1993-1999 - 14 stations and since 2000 - 5 stations.\nThe data are fully quality controlled. Systematic certification of laboratories, participation in an international intercalibrations, internal control, introduced managing system for researches' quality, use of high quality reagents determine quality of data.\nAll data is stored in archive (in table forms on paper) and is saved on hard disk."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "oxygen",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "33001007"
+  ],
+  "instrument": [
+    "CTD; discrete water samplers"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-07"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "international",
+    "research",
+    "quality",
+    "oxygen",
+    "faro",
+    "column",
+    "deep",
+    "carried",
+    "data",
+    "sea",
+    "since"
+  ],
+  "publication_year": [
+    "1972-"
+  ],
+  "publisher": [
+    "Department of Marine Research of",
+    "the Environmental Protection Agency"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2089/"
+  ],
+  "spatial_coverage": [
+    "Gdansk Basin",
+    "Gotland Basin",
+    "Arkona Sea",
+    "Landsort Deep",
+    "Faro Deep",
+    "Bornholm Basin"
+  ],
+  "temporal_coverage": [
+    "1972-"
+  ],
+  "title": [
+    "Oxygen dataset of the open Baltic Sea"
+  ],
+  "version": [
+    null
+  ]
+}

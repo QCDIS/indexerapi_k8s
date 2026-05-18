@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Jenny Cremer"
+  ],
+  "contributor": [
+    "Wageningen Marine Research"
+  ],
+  "creator": [
+    "Wageningen Marine Research"
+  ],
+  "description": [
+    "Species abundance data of surface layer (0-2m) zooplankton and nekton caught under ice and in open water. For this research a special net has been developed: SUIT(Surface and Under Ice Trawl)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea ice",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "invertebrate abundance and distribution",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "IMARES_5720005"
+  ],
+  "instrument": [
+    "Plankton nets"
+  ],
+  "keywords": [
+    "Zooplankton taxonomy-related abundance per unit volume of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-02-24"
+  ],
+  "potential_topics": [
+    "water",
+    "surface",
+    "ice",
+    "zooplankton",
+    "special",
+    "research",
+    "column",
+    "data",
+    "net",
+    "unit",
+    "abundance",
+    "per"
+  ],
+  "publication_year": [
+    "1988"
+  ],
+  "publisher": [
+    "Wageningen Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4811/"
+  ],
+  "spatial_coverage": [
+    "Southern Ocean"
+  ],
+  "temporal_coverage": [
+    "1988 onwards",
+    "1988"
+  ],
+  "title": [
+    "IMARES, Abundance of krill in Antarctica (1988 - )"
+  ],
+  "version": [
+    null
+  ]
+}

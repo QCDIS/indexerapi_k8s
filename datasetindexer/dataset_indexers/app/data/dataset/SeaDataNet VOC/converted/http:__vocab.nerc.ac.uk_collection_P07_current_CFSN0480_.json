@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'Respiration carbon' refers to the rate at which biomass is respired expressed as the mass of carbon which it contains. Plant respiration is the sum of respiration by parts of plants both above and below the soil. Plants which photosynthesise are autotrophs i.e. 'producers' of the biomass which they respire from inorganic precursors using sunlight for energy. In accordance with common usage in geophysical disciplines, 'flux' implies per unit area, called 'flux density' in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0480"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:51"
+  ],
+  "potential_topics": [
+    "biomass",
+    "inorganic",
+    "usage",
+    "respiration",
+    "plant",
+    "carbon",
+    "sunlight"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0480"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0480/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "plant_respiration_carbon_flux"
+  ],
+  "version": [
+    "2"
+  ]
+}

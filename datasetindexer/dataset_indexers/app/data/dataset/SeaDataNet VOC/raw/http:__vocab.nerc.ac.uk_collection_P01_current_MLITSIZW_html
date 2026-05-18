@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Size class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P01/current/MLITSIZW/">http://vocab.nerc.ac.uk/collection/P01/current/MLITSIZW/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P01/current/">BODC Parameter Usage Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Microlitter_size_class_water
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Text categorisation of the size class of micro-litter particles observed in a water sample within categories defined in the EMODnet chemistry micro-litter reporting protocol.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2017-11-25T22:39:3</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P01::MLITSIZW</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P01/current/MLITSIZW/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P02/current/">P02</a>:<a href="/collection/P02/current/UMLW/">UMLW</a></code></td>
+                <td>Micro-litter in water bodies</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393455/">Mapping: 1393455</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S29/current/">S29</a>:<a href="/collection/S29/current/PE001235/">PE001235</a></code></td>
+                <td>micro-litter particles</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626404/">Mapping: 1626404</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S06/current/">S06</a>:<a href="/collection/S06/current/S0600089/">S0600089</a></code></td>
+                <td>Size class</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626400/">Mapping: 1626400</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S26/current/">S26</a>:<a href="/collection/S26/current/MAT00640/">MAT00640</a></code></td>
+                <td>water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626402/">Mapping: 1626402</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S05/current/">S05</a>:<a href="/collection/S05/current/S050187/">S050187</a></code></td>
+                <td>categorisation using EMODnet chemistry reporting protocol</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626398/">Mapping: 1626398</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/S02/current/">S02</a>:<a href="/collection/S02/current/S028/">S028</a></code></td>
+                <td>in the</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1626396/">Mapping: 1626396</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/XXXX/">XXXX</a></code></td>
+                <td>Not applicable</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1393457/">Mapping: 1393457</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						H03 EMODnet micro-litter size classes - (19)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300012/">H0300012</a></code></td>
+                <td>0.5 to 1.5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746687/">Mapping: 1746687</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300006/">H0300006</a></code></td>
+                <td>1 to 2 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435737/">Mapping: 1435737</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300008/">H0300008</a></code></td>
+                <td>1 to 5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435739/">Mapping: 1435739</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300013/">H0300013</a></code></td>
+                <td>1.5 to 5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746683/">Mapping: 1746683</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300018/">H0300018</a></code></td>
+                <td>100 to 299 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746682/">Mapping: 1746682</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300011/">H0300011</a></code></td>
+                <td>100 to 500 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746684/">Mapping: 1746684</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300015/">H0300015</a></code></td>
+                <td>15 to 50 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746681/">Mapping: 1746681</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300007/">H0300007</a></code></td>
+                <td>2 to 5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435738/">Mapping: 1435738</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300002/">H0300002</a></code></td>
+                <td>20 to 200 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435733/">Mapping: 1435733</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300016/">H0300016</a></code></td>
+                <td>20 to 49 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746685/">Mapping: 1746685</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300004/">H0300004</a></code></td>
+                <td>200 to 300 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435735/">Mapping: 1435735</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300005/">H0300005</a></code></td>
+                <td>300 micrometres to 1 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435736/">Mapping: 1435736</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300010/">H0300010</a></code></td>
+                <td>300 micrometres to 5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746686/">Mapping: 1746686</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300014/">H0300014</a></code></td>
+                <td>5 to 15 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746689/">Mapping: 1746689</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300009/">H0300009</a></code></td>
+                <td>5 to 25 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435740/">Mapping: 1435740</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300017/">H0300017</a></code></td>
+                <td>50 to 99 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1746688/">Mapping: 1746688</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300019/">H0300019</a></code></td>
+                <td>63 micrometres to 5 millimetres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2090698/">Mapping: 2090698</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300001/">H0300001</a></code></td>
+                <td>less than 20 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435732/">Mapping: 1435732</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/H03/current/">H03</a>:<a href="/collection/H03/current/H0300003/">H0300003</a></code></td>
+                <td>less than 200 micrometres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1435734/">Mapping: 1435734</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P01/current/MLITSIZW/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+              
+                
+                <p>
+                  <a  
+                    class=format-button 
+                    style="width:200px;" href="?_profile=iop&_mediatype=text/html">I-ADOPT html view</a>
+                  <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">I-ADOPT html view.</span></span>
+                </p>
+              
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The radius of a tropical cyclone eye is defined to be the great circle distance measured from the cyclone center to the eye wall."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::1FKFI8Q2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07"
+  ],
+  "potential_topics": [
+    "distance",
+    "cyclone",
+    "measured",
+    "center",
+    "great",
+    "defined",
+    "radius",
+    "tropical",
+    "eye",
+    "circle"
+  ],
+  "publication_year": [
+    "2015-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::1FKFI8Q2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/1FKFI8Q2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "radius_of_tropical_cyclone_eye"
+  ],
+  "version": [
+    "1"
+  ]
+}

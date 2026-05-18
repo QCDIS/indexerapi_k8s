@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Runoff is the liquid water which drains from land. \"Runoff_excluding_baseflow\" is the sum of surface runoff and subsurface runoff excluding baseflow. Baseflow is subsurface runoff which takes place below the level of the water table. \"Amount\" means mass per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface temperature",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "subsurface salinity",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0776"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-02-20T10:55"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "excluding",
+    "mass",
+    "per",
+    "runoff",
+    "level",
+    "subsurface"
+  ],
+  "publication_year": [
+    "2007-02-20T10:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0776"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0776/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "runoff_amount_excluding_baseflow"
+  ],
+  "version": [
+    "1"
+  ]
+}

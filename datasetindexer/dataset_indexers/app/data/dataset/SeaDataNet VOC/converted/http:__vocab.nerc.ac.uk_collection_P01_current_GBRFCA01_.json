@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Computed from wave periods computed from waverider measurements using the formula (1-(Tc/Tz)**2)**1/2"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GBRFCA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-04-05T15:23:29"
+  ],
+  "potential_topics": [
+    "using",
+    "wave",
+    "formula",
+    "computed"
+  ],
+  "publication_year": [
+    "2017-04-05T15:23:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GBRFCA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GBRFCA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral width (EPS4) of waves on the water body by waverider and automated record analysis"
+  ],
+  "version": [
+    "2"
+  ]
+}

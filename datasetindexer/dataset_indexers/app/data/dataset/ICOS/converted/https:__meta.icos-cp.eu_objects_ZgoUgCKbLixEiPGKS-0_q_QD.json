@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Michal V. Marek",
+    "Kate\u0159ina Kom\u00ednkov\u00e1",
+    "Gabriela V\u00edtkov\u00e1"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nMarek, M., V\u00edtkov\u00e1, G., Kom\u00ednkov\u00e1, K. (2024). ICOS ATC CH4 Release, K\u0159e\u0161\u00edn u Pacova (125.0 m), 2017-04-12\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/ZgoUgCKbLixEiPGKS-0_q_QD"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/ZgoUgCKbLixEiPGKS-0_q_QD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:30:53Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/ZgoUgCKbLixEiPGKS-0_q_QD"
+  ],
+  "spatial_coverage": [
+    "Czechia"
+  ],
+  "temporal_coverage": [
+    "2017-04-12T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, K\u0159e\u0161\u00edn u Pacova (125.0 m), 2017-04-12\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

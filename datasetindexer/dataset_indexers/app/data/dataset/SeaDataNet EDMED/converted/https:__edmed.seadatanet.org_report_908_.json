@@ -1,0 +1,94 @@
+{
+  "contact": [
+    "Matt Service"
+  ],
+  "contributor": [
+    "Queens University Belfast",
+    "Department of Agriculture and Environmental Science"
+  ],
+  "creator": [
+    "Queens University Belfast",
+    "Department of Agriculture and Environmental Science"
+  ],
+  "description": [
+    "A spatial survey of Carlingford Lough at 17 stations on 36 occasions between Jan 1997  - July 1998 was completed to determine the trophic status of Carlingford Lough. In addition nutrient inputs to the lough were calculated and mathematical modelling used to evaluate the effectiveness of management options."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "oxygen",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "1105005"
+  ],
+  "instrument": [
+    "CTD; discrete water samplers; inapplicable"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Secchi disk depth; Silicate concentration parameters in the water column; Temperature of the water column; Nitrite concentration parameters in the water column; Phytoplankton taxonomic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "survey",
+    "salinity",
+    "taxonomic",
+    "evaluate",
+    "nitrate",
+    "addition",
+    "chlorophyll",
+    "status",
+    "lough",
+    "nutrient",
+    "jan",
+    "concentration",
+    "determine"
+  ],
+  "publication_year": [
+    "Jan 1997 - June 1998"
+  ],
+  "publisher": [
+    "Queens University Belfast",
+    "Department of Agriculture and Environmental Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/908/"
+  ],
+  "spatial_coverage": [
+    "Northern Ireland"
+  ],
+  "temporal_coverage": [
+    "Jan 1997 - June 1998"
+  ],
+  "title": [
+    "Carlingford Lough Trophic Status"
+  ],
+  "version": [
+    null
+  ]
+}

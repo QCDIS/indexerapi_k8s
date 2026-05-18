@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "This project aims to provide an estimate of the extent to which microplastic concentrations are underestimated with traditional sampling. Sampling events focus on coastal waters, where microplastics are predicted to have the greatest influence on marine life, on both sides of the North Atlantic Ocean. Samples were collected in the Gulf of Maine (USA) in July 2013 and the western English Channel off the coast of Plymouth (UK) between July and September 2015. Microplastic debris was collected via surface trawls using 100, 333 and 500 micrometer nets. Data collection was funded by the Natural Environment Research Council (NERC Grant NE/L003988/1 and NE/L007010/1); University of Exeter and Plymouth Marine Laboratory collaboration fund; in-kind contributions from the \u00e2\u0080\u0098Rozalia Project\u00e2\u0080\u0099; March Limited of Bermuda philanthropic support."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea surface currents",
+    "marine habitat properties"
+  ],
+  "identifier": [
+    "1048NE_L007010_1_microplastics"
+  ],
+  "instrument": [
+    "Neuston net"
+  ],
+  "keywords": [
+    "Litter abundance and type; Micro-litter in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-07-21"
+  ],
+  "potential_topics": [
+    "water",
+    "western",
+    "sampling",
+    "debris",
+    "gulf",
+    "estimate",
+    "channel",
+    "data",
+    "marine",
+    "july",
+    "collected"
+  ],
+  "publication_year": [
+    "July 2013",
+    "July-September 2015"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/7114/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "July 2013",
+    "July 2013 and July-September 2015",
+    "July-September 2015"
+  ],
+  "title": [
+    "Bioavailability and biological effects of microscopic plastic debris in the ocean, in the Gulf of Maine (2013) and the Western English Channel (2015)"
+  ],
+  "version": [
+    null
+  ]
+}

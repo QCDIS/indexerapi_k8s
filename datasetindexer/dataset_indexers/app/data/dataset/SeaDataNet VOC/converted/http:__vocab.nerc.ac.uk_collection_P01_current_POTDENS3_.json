@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Computed by UNESCO SVAN function using potential temperature"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::POTDENS3"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-16T15:47:15"
+  ],
+  "potential_topics": [
+    "function",
+    "potential",
+    "temperature",
+    "computed",
+    "using"
+  ],
+  "publication_year": [
+    "2016-05-16T15:47:15"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::POTDENS3"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/POTDENS3/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Density (potential) of the water body by computation from salinity and potential temperature using UNESCO algorithm with 3000 decibar reference pressure"
+  ],
+  "version": [
+    "1"
+  ]
+}

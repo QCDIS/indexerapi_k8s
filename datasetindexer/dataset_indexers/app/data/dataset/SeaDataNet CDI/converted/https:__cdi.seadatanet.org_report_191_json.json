@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Temperature of the water column",
+    "Dissolved oxygen parameters in the water column",
+    "Vertical spatial coordinates",
+    "Salinity of the water column"
+  ],
+  "discipline": [
+    "Physical oceanography",
+    "Administration and dimensions",
+    "Chemical oceanography"
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "oxygen",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    null
+  ],
+  "instrument": [
+    "discrete water samplers"
+  ],
+  "keywords": [
+    "Administration and dimensions",
+    "Dissolved gases",
+    "Water column temperature and salinity"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-09"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "salinity",
+    "temperature",
+    "oxygen",
+    "column",
+    "administration",
+    "vertical",
+    "spatial"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    "Creative Commons Attribution 4.0 International"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://cdi.seadatanet.org/report/191/json"
+  ],
+  "spatial_coverage": [
+    "mediterranean sea",
+    "mediterranean"
+  ],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "A011185h.baz"
+  ],
+  "version": [
+    null
+  ]
+}

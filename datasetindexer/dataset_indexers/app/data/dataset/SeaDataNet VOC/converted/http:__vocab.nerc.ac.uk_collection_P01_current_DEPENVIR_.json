@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the depositional environment type of the sediment by visual comparisons with definitions in the CGI Event Environment controlled vocabulary"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DEPENVIR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "describing",
+    "text",
+    "plus",
+    "term",
+    "visual",
+    "event",
+    "sediment",
+    "environment",
+    "type"
+  ],
+  "publication_year": [
+    "2010-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPENVIR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPENVIR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of depositional environment type of sediment by classification to a term from CGI Event Environment Vocabulary (urn:cgi:classifier:CGI:EventEnvironment)"
+  ],
+  "version": [
+    "1"
+  ]
+}

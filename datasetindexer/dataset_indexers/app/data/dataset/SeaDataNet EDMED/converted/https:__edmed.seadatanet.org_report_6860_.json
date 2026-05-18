@@ -1,0 +1,90 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "This dataset consists of model outputs from ensemble simulations of an idealised Southern Ocean using a quasi-geotrophic model called Q-GCM. As such, there are no calendar dates associated with it. Two models were generated: Initial Condition Perturbation Ensemble (ICPE) experiments model output covers years 162-168 of the simulation; Boundary Condition Perturbation Ensemble (BCPE) experiments model output covers years 150-180 of the simulation. The models created form the practical element of the NERC project 'The structure and stability of transport and fixing barriers within the Antarctic Circumpolar Current'. The project aims to quantify the relationship between Southern Ocean winds, the eddy saturation mechanism and the branch-like structure of the Antarctic Circumpolar Current. The work was funded by means of Natural Environment Research Council (NERC) Discovery Science New Investigators Grant NE/I001794/1. The grant ran from 02 August 2010 to 21 September 2012 and was led by Dr. Chris Wilson at the UK National Oceanography Centre (NOC). The model simulation data were submitted to the British Oceanographic Data Centre (BODC) for archive and are stored in the originator format."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1048_ACC_model_Q-GCM_Wilson"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-12-08"
+  ],
+  "potential_topics": [
+    "antarctic",
+    "water",
+    "august",
+    "ensemble",
+    "horizontal",
+    "southern",
+    "velocity",
+    "circumpolar",
+    "simulation",
+    "oceanographic",
+    "column",
+    "vertical",
+    "data",
+    "model",
+    "ocean"
+  ],
+  "publication_year": [
+    "21 September 2012",
+    "02 August 2010"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6860/"
+  ],
+  "spatial_coverage": [
+    "Southern Ocean"
+  ],
+  "temporal_coverage": [
+    "21 September 2012",
+    "02 August 2010",
+    "02 August 2010 to 21 September 2012"
+  ],
+  "title": [
+    "Ensemble simulations of the Antarctic Circumpolar Current (ACC) obtained from a quasi-geostrophic model, Q-GCM."
+  ],
+  "version": [
+    null
+  ]
+}

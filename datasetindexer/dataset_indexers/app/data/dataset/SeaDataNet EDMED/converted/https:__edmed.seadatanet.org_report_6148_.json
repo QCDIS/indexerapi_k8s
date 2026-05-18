@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Bruno Manca"
+  ],
+  "contributor": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "creator": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "description": [
+    "The CTD data were collected in the framework of an international scientific co-operation aimed to evaluate the status of the transient flow in the Eastern Mediterranean, which affects the deep and intermediate circulation, and its impact on the marine ecosystem.  The CTD stations were occupied in 1999 during a synoptic experiment carried out with R/V Meteor (M44/2 cruise, 10/04/1999-16/05/1999) and R/V Urania, internationally coordinated and covering the whole above mentioned area, and in 2001 during a R/V Meteor cruise (M51/2, 18/10/2001-11/11/2001) with the following distribution:  M44: grid of 59 CTD casts performed at 35 different station positions in the Eastern Mediterranean Sea;  Urania: 31 station positions in the Ionian Sea;  M51: grid of 61 CTD casts performed at 44 different station positions in the Eastern, Central and Western Mediterranean Sea."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "transient traces",
+    "sea surface temperature",
+    "sea surface salinity",
+    "transient tracers",
+    "subsurface salinity"
+  ],
+  "identifier": [
+    "1406"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column; Dissolved oxygen parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-23"
+  ],
+  "potential_topics": [
+    "experiment",
+    "water",
+    "grid",
+    "station",
+    "salinity",
+    "different",
+    "transient",
+    "performed",
+    "column",
+    "cruise",
+    "ctd",
+    "eastern"
+  ],
+  "publication_year": [
+    "2001",
+    "1999"
+  ],
+  "publisher": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6148/"
+  ],
+  "spatial_coverage": [
+    "the Mediterranean Sea"
+  ],
+  "temporal_coverage": [
+    "1999 and 2001 experiment",
+    "2001",
+    "1999"
+  ],
+  "title": [
+    "Dataset of CTD data collected in the Mediterranean Sea during the EMTEC Experiment (1999-2001)"
+  ],
+  "version": [
+    null
+  ]
+}

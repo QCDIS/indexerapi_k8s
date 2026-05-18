@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time. \"Content\" indicates a quantity per unit area. \"Aerosol\" means the suspended liquid or solid particles in air (except cloud droplets). Aerosol takes up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the aerosol. \"Dry aerosol\" means aerosol without water. located anywhere within the atmosphere, including at the lower boundary (i.e. earth's surface). \"Emission\" is a process entirely distinct from \"re-emission\" which is used in some standard names."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::CFV7N10"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T15:23:08"
+  ],
+  "potential_topics": [
+    "air",
+    "water",
+    "process",
+    "composition",
+    "aerosol",
+    "standard",
+    "ambient",
+    "indicates"
+  ],
+  "publication_year": [
+    "2015-01-07T15:23:08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N10"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N10/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_seasalt_dry_aerosol_due_to_emission"
+  ],
+  "version": [
+    "2"
+  ]
+}

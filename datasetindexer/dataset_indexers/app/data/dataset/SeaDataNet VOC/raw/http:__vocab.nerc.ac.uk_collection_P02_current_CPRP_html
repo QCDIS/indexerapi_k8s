@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Precipitation and evaporation</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/CPRP/">http://vocab.nerc.ac.uk/collection/P02/current/CPRP/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Precip+Evap
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Parameters relating to all kinds of precipitation (rain, snow, etc.) and water loss from the surface of the Earth</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2006-06-13T14:28:34</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::CPRP</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/CPRP/2/">2</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/P02/current/CPRP/1/">1</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">2</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/RAIN/">RAIN</a></code></td>
+                <td>Rain</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1855240/">Mapping: 1855240</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33555/">Mapping: 33555</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/27/">27</a></code></td>
+                <td>Meteorological geographical features</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172531/">Mapping: 172531</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M010/">M010</a></code></td>
+                <td>Meteorology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2004/">Mapping: 2004</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392628/">Mapping: 1392628</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/242527/">Mapping: 242527</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (3)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/POTEVAPT/">POTEVAPT</a></code></td>
+                <td>Potential evapotranspiration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442426/">Mapping: 442426</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CPRRRG01/">CPRRRG01</a></code></td>
+                <td>Precipitation rate (liquid water equivalent) in the atmosphere by in-situ rain gauge</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391742/">Mapping: 391742</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CPRPRG01/">CPRPRG01</a></code></td>
+                <td>Thickness of precipitation amount (liquid water equivalent) in the atmosphere by in-situ rain gauge</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391738/">Mapping: 391738</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P09 MEDATLAS Parameter Usage Vocabulary - (3)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/PETD/">PETD</a></code></td>
+                <td>POTENTIAL EVAPOTRANSPIRATION</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112053/">Mapping: 112053</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/PRRD/">PRRD</a></code></td>
+                <td>PRECIPITATION RATE</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111823/">Mapping: 111823</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/PRRT/">PRRT</a></code></td>
+                <td>PRECIPITATION RATE</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112058/">Mapping: 112058</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (10)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G237/">G237</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Evaporation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/187/">Mapping: 187</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G238/">G238</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Evapotranspiration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/188/">Mapping: 188</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G280/">G280</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Droplet Size</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/203/">Mapping: 203</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G282/">G282</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Hail</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/204/">Mapping: 204</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G284/">G284</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Liquid Water Equivalent</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/205/">Mapping: 205</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G285/">G285</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Precipitation Amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/207/">Mapping: 207</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G287/">G287</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Precipitation Rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/208/">Mapping: 208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G288/">G288</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Rain</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/209/">Mapping: 209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G289/">G289</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Sleet</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/210/">Mapping: 210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G290/">G290</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Snow</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/211/">Mapping: 211</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P64 Global Change Master Directory Science Keywords V6 - (10)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G237/">G237</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Evaporation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502194/">Mapping: 502194</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G238/">G238</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Water Vapor &gt; Evapotranspiration</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502195/">Mapping: 502195</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G280/">G280</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Droplet Size</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502205/">Mapping: 502205</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G282/">G282</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Hail</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502206/">Mapping: 502206</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G284/">G284</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Liquid Water Equivalent</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/504523/">Mapping: 504523</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G285/">G285</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Precipitation Amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502208/">Mapping: 502208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G287/">G287</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Precipitation Rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502119/">Mapping: 502119</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G288/">G288</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Rain</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502209/">Mapping: 502209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G289/">G289</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Sleet</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502210/">Mapping: 502210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G290/">G290</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Precipitation &gt; Snow</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502211/">Mapping: 502211</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (93)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0005/">CFSN0005</a></code></td>
+                <td>atmosphere_cloud_condensed_water_content</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32056/">Mapping: 32056</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0006/">CFSN0006</a></code></td>
+                <td>atmosphere_cloud_ice_content</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32057/">Mapping: 32057</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0007/">CFSN0007</a></code></td>
+                <td>atmosphere_cloud_liquid_water_content</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32058/">Mapping: 32058</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2149/">BBAD2149</a></code></td>
+                <td>atmosphere_mass_content_of_cloud_condensed_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/188752/">Mapping: 188752</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2158/">BBAD2158</a></code></td>
+                <td>atmosphere_mass_content_of_cloud_ice</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/188753/">Mapping: 188753</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2159/">BBAD2159</a></code></td>
+                <td>atmosphere_mass_content_of_cloud_liquid_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/188756/">Mapping: 188756</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N7/">CFV8N7</a></code></td>
+                <td>canopy_throughfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/152052/">Mapping: 152052</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0713/">CFSN0713</a></code></td>
+                <td>convective_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32059/">Mapping: 32059</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0714/">CFSN0714</a></code></td>
+                <td>convective_precipitation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32410/">Mapping: 32410</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV11N3/">CFV11N3</a></code></td>
+                <td>convective_precipitation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/157060/">Mapping: 157060</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0715/">CFSN0715</a></code></td>
+                <td>convective_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32060/">Mapping: 32060</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0716/">CFSN0716</a></code></td>
+                <td>convective_rainfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32061/">Mapping: 32061</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0717/">CFSN0717</a></code></td>
+                <td>convective_rainfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32062/">Mapping: 32062</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0718/">CFSN0718</a></code></td>
+                <td>convective_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32063/">Mapping: 32063</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0719/">CFSN0719</a></code></td>
+                <td>convective_snowfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32064/">Mapping: 32064</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N211/">CF12N211</a></code></td>
+                <td>large_scale_graupel_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167494/">Mapping: 167494</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0593/">CFSN0593</a></code></td>
+                <td>large_scale_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32065/">Mapping: 32065</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0594/">CFSN0594</a></code></td>
+                <td>large_scale_precipitation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32066/">Mapping: 32066</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0595/">CFSN0595</a></code></td>
+                <td>large_scale_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32067/">Mapping: 32067</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0596/">CFSN0596</a></code></td>
+                <td>large_scale_rainfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32068/">Mapping: 32068</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0597/">CFSN0597</a></code></td>
+                <td>large_scale_rainfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32375/">Mapping: 32375</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0598/">CFSN0598</a></code></td>
+                <td>large_scale_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32069/">Mapping: 32069</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0599/">CFSN0599</a></code></td>
+                <td>large_scale_snowfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32070/">Mapping: 32070</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0555/">CFSN0555</a></code></td>
+                <td>lwe_convective_precipitation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32411/">Mapping: 32411</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0556/">CFSN0556</a></code></td>
+                <td>lwe_convective_snowfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32071/">Mapping: 32071</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0557/">CFSN0557</a></code></td>
+                <td>lwe_large_scale_precipitation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32072/">Mapping: 32072</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0558/">CFSN0558</a></code></td>
+                <td>lwe_large_scale_snowfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32376/">Mapping: 32376</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0559/">CFSN0559</a></code></td>
+                <td>lwe_precipitation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32073/">Mapping: 32073</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0560/">CFSN0560</a></code></td>
+                <td>lwe_snowfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32074/">Mapping: 32074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A5/">CFV15A5</a></code></td>
+                <td>lwe_stratiform_precipitation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174075/">Mapping: 174075</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A6/">CFV15A6</a></code></td>
+                <td>lwe_stratiform_snowfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174027/">Mapping: 174027</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0563/">CFSN0563</a></code></td>
+                <td>lwe_thickness_of_convective_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32075/">Mapping: 32075</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0564/">CFSN0564</a></code></td>
+                <td>lwe_thickness_of_convective_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32076/">Mapping: 32076</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0566/">CFSN0566</a></code></td>
+                <td>lwe_thickness_of_large_scale_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32077/">Mapping: 32077</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0567/">CFSN0567</a></code></td>
+                <td>lwe_thickness_of_large_scale_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32078/">Mapping: 32078</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0569/">CFSN0569</a></code></td>
+                <td>lwe_thickness_of_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32377/">Mapping: 32377</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0570/">CFSN0570</a></code></td>
+                <td>lwe_thickness_of_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32079/">Mapping: 32079</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A7/">CFV15A7</a></code></td>
+                <td>lwe_thickness_of_stratiform_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174026/">Mapping: 174026</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A8/">CFV15A8</a></code></td>
+                <td>lwe_thickness_of_stratiform_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174076/">Mapping: 174076</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0573/">CFSN0573</a></code></td>
+                <td>lwe_thickness_of_water_evaporation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32080/">Mapping: 32080</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0527/">CFSN0527</a></code></td>
+                <td>lwe_water_evaporation_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32081/">Mapping: 32081</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2112/">BBAD2112</a></code></td>
+                <td>mass_concentration_of_cloud_liquid_water_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190249/">Mapping: 190249</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2117/">BBAD2117</a></code></td>
+                <td>mass_concentration_of_drizzle_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190250/">Mapping: 190250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2114/">BBAD2114</a></code></td>
+                <td>mass_concentration_of_liquid_water_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190251/">Mapping: 190251</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BBAD2111/">BBAD2111</a></code></td>
+                <td>mass_concentration_of_rain_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/190252/">Mapping: 190252</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0539/">CFSN0539</a></code></td>
+                <td>mass_fraction_of_graupel_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32412/">Mapping: 32412</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0541/">CFSN0541</a></code></td>
+                <td>mass_fraction_of_precipitation_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32082/">Mapping: 32082</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0542/">CFSN0542</a></code></td>
+                <td>mass_fraction_of_rain_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32378/">Mapping: 32378</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0543/">CFSN0543</a></code></td>
+                <td>mass_fraction_of_snow_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32083/">Mapping: 32083</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N13/">CFV13N13</a></code></td>
+                <td>number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/845929/">Mapping: 845929</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0452/">CFSN0452</a></code></td>
+                <td>precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32084/">Mapping: 32084</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0453/">CFSN0453</a></code></td>
+                <td>precipitation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32085/">Mapping: 32085</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV11S6/">CFV11S6</a></code></td>
+                <td>precipitation_flux_onto_canopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/157053/">Mapping: 157053</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0454/">CFSN0454</a></code></td>
+                <td>precipitation_flux_onto_canopy_where_land</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32086/">Mapping: 32086</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0408/">CFSN0408</a></code></td>
+                <td>rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32087/">Mapping: 32087</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0409/">CFSN0409</a></code></td>
+                <td>rainfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32088/">Mapping: 32088</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0410/">CFSN0410</a></code></td>
+                <td>rainfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32413/">Mapping: 32413</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0343/">CFSN0343</a></code></td>
+                <td>snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32089/">Mapping: 32089</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0344/">CFSN0344</a></code></td>
+                <td>snowfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32090/">Mapping: 32090</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N24/">CFV13N24</a></code></td>
+                <td>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/841715/">Mapping: 841715</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N25/">CFV13N25</a></code></td>
+                <td>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_below_threshold</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/841717/">Mapping: 841717</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A13/">CFV15A13</a></code></td>
+                <td>stratiform_graupel_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174059/">Mapping: 174059</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A14/">CFV15A14</a></code></td>
+                <td>stratiform_precipitation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174070/">Mapping: 174070</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A15/">CFV15A15</a></code></td>
+                <td>stratiform_precipitation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174071/">Mapping: 174071</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A16/">CFV15A16</a></code></td>
+                <td>stratiform_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174072/">Mapping: 174072</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A17/">CFV15A17</a></code></td>
+                <td>stratiform_rainfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174073/">Mapping: 174073</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A18/">CFV15A18</a></code></td>
+                <td>stratiform_rainfall_rate</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174082/">Mapping: 174082</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A19/">CFV15A19</a></code></td>
+                <td>stratiform_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174074/">Mapping: 174074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A20/">CFV15A20</a></code></td>
+                <td>stratiform_snowfall_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174017/">Mapping: 174017</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0302/">CFSN0302</a></code></td>
+                <td>surface_downward_water_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32091/">Mapping: 32091</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0234/">CFSN0234</a></code></td>
+                <td>surface_upward_water_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32092/">Mapping: 32092</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0825/">CFSN0825</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_large_scale_precipitation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32093/">Mapping: 32093</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13A10/">CFV13A10</a></code></td>
+                <td>tendency_of_specific_humidity_due_to_stratiform_precipitation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/170959/">Mapping: 170959</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0139/">CFSN0139</a></code></td>
+                <td>thickness_of_convective_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32094/">Mapping: 32094</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0140/">CFSN0140</a></code></td>
+                <td>thickness_of_convective_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32095/">Mapping: 32095</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0141/">CFSN0141</a></code></td>
+                <td>thickness_of_large_scale_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32096/">Mapping: 32096</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0142/">CFSN0142</a></code></td>
+                <td>thickness_of_large_scale_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32097/">Mapping: 32097</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0143/">CFSN0143</a></code></td>
+                <td>thickness_of_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32414/">Mapping: 32414</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0113/">CFSN0113</a></code></td>
+                <td>thickness_of_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32098/">Mapping: 32098</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A31/">CFV15A31</a></code></td>
+                <td>thickness_of_stratiform_rainfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174077/">Mapping: 174077</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV15A32/">CFV15A32</a></code></td>
+                <td>thickness_of_stratiform_snowfall_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/174078/">Mapping: 174078</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0094/">CFSN0094</a></code></td>
+                <td>transpiration_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32099/">Mapping: 32099</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0095/">CFSN0095</a></code></td>
+                <td>transpiration_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32100/">Mapping: 32100</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0048/">CFSN0048</a></code></td>
+                <td>water_evaporation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32101/">Mapping: 32101</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0049/">CFSN0049</a></code></td>
+                <td>water_evaporation_amount_from_canopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32102/">Mapping: 32102</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSNA020/">CFSNA020</a></code></td>
+                <td>water_evaporation_amount_from_canopy_where_land</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32103/">Mapping: 32103</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0050/">CFSN0050</a></code></td>
+                <td>water_evaporation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32104/">Mapping: 32104</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0051/">CFSN0051</a></code></td>
+                <td>water_evaporation_flux_from_canopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32105/">Mapping: 32105</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0052/">CFSN0052</a></code></td>
+                <td>water_evaporation_flux_from_canopy_where_land</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32106/">Mapping: 32106</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0053/">CFSN0053</a></code></td>
+                <td>water_evaporation_flux_from_soil</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32107/">Mapping: 32107</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0054/">CFSN0054</a></code></td>
+                <td>water_evaporation_flux_where_sea_ice</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32415/">Mapping: 32415</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0058/">CFSN0058</a></code></td>
+                <td>water_potential_evaporation_amount</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32108/">Mapping: 32108</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0059/">CFSN0059</a></code></td>
+                <td>water_potential_evaporation_flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32109/">Mapping: 32109</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G934/">G934</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Heat Budget &gt; Evaporation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/843/">Mapping: 843</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G934/">G934</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Heat Budget &gt; Evaporation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502451/">Mapping: 502451</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N795/">CF12N795</a></code></td>
+                <td>virtual_salt_flux_into_sea_water_due_to_evaporation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167897/">Mapping: 167897</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N796/">CF12N796</a></code></td>
+                <td>virtual_salt_flux_into_sea_water_due_to_rainfall</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167894/">Mapping: 167894</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/CPRP/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

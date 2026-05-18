@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Service Desk Data"
+  ],
+  "contributor": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "creator": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "description": [
+    "MON*CHEMIE is a part of the Monitoring programme of the National Water Systems (in Dutch : Monitoring Waterstaatkundige Toestand des Lands; MWTL). The primary goal of the MWTL programme is to provide physical, chemical and biological information in relation to long term developments. So the focal point for the monitoring programme is based on trend detection. Another aim is to check the compliance to national and international assessment criteria. The Dutch marine and brackish waters are dived into areas. In field GEOGRAPHIC COVERAGE the area is mentioned. In MON*CHEMIE chemical parameters are determined in surface water, suspended matter, sediment and biota. The starting date mentioned is not necessarily the same for every parameter or location, this can differ from one parameter or location to another. Depending on the parameter and the location most samples are collected on a weekly, monthly or 3 monthly base. The given date is the first year data is available of one or more locations. During the given period more or less locations can be sampled due to changes in the national monitoring programme. Sampling and analysing the samples are carried out by Standard Operating Procedures (SOP's).  - Surface Water: Field observations are carried out with sensors and samples are taken to be analysed in the laboratories. The parameters oxygen concentration, oxygen percentage, pH, salinity, suspended matter, dissolved organic carbon, bound organic carbon, total organic carbon, mineral oil are analysed.  - Suspend Matter: This part of the programme started in 1989. Samples are taken by centrifuge. The parameters grain size, percentage organic carbon are analysed.   \u00e2\u0080\u0093 Sediment: The parameters grain size, percentage organic carbon are analysed. Samples are taken by boxcorer.   \u00e2\u0080\u0093 Biota: No programme running.  For actual planning: www.waterplan.nl"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "surface currents"
+  ],
+  "identifier": [
+    "20001008"
+  ],
+  "instrument": [
+    "Particulates samplers; unconsolidated sediment corers; centrifuges; sieves and filters; elemental analysers; bench particle sizers; dissolved gas sensors; expendable CTDs"
+  ],
+  "keywords": [
+    "Carbon concentrations in suspended particulate material; Particulate total and organic carbon concentrations in the water column; Dissolved oxygen parameters in the water column; Concentration of polycyclic aromatic hydrocarbons (PAHs) in biota; Alkalinity, acidity and pH of the water column; Colloidal organic carbon concentration in the water column; Carbon concentrations in sediment"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-09-21"
+  ],
+  "potential_topics": [
+    "water",
+    "sediment",
+    "carbon",
+    "area",
+    "concentration",
+    "location",
+    "national",
+    "organic",
+    "data",
+    "information",
+    "parameter",
+    "monitoring",
+    "particulate"
+  ],
+  "publication_year": [
+    "1975"
+  ],
+  "publisher": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2876/"
+  ],
+  "spatial_coverage": [
+    "Southern North Sea",
+    "South"
+  ],
+  "temporal_coverage": [
+    "1975",
+    "1975-present"
+  ],
+  "title": [
+    "Netherlands National Monitoring of General Water Quality in Southern North Sea Region (1975-)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This is an alternative term for this definition. Only use in cases where there are multiple identical sensors in a data set handled as a series of 1-D arrays"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PSALTC02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-01T17:31:46"
+  ],
+  "potential_topics": [
+    "multiple",
+    "handled",
+    "alternative",
+    "data",
+    "term",
+    "identical",
+    "series",
+    "set",
+    "use"
+  ],
+  "publication_year": [
+    "2016-05-01T17:31:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSALTC02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSALTC02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity of the water body by in-situ conductivity cell (second sensor) and computation using UNESCO 1983 algorithm"
+  ],
+  "version": [
+    "3"
+  ]
+}

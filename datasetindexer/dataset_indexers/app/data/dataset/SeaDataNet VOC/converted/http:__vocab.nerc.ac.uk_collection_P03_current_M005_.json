@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters quantifying and characterising the solid, liquid and gaseous materials that make up the Earth's atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P03::M005"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04-20T16:37:41"
+  ],
+  "potential_topics": [
+    "liquid",
+    "gaseous",
+    "make",
+    "atmosphere",
+    "quantifying"
+  ],
+  "publication_year": [
+    "2010-04-20T16:37:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P03::M005"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P03/current/M005/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atmospheric chemistry"
+  ],
+  "version": [
+    "2"
+  ]
+}

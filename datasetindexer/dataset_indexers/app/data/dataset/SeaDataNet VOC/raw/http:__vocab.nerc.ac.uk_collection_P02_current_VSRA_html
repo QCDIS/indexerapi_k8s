@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Visible waveband radiance and irradiance measurements in the atmosphere</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/VSRA/">http://vocab.nerc.ac.uk/collection/P02/current/VSRA/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Atm_VisRad
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Includes visible waveband measurements at discrete wavelengths and PAR integrated values as photon and energy fluxes. Does not include satellite radiometer and associated calibration parameters (e.g. water-leaving radiance and reflectance)</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2006-06-05T14:02:32</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::VSRA</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/VSRA/2/">2</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/P02/current/VSRA/1/">1</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">2</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G214/">G214</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Radiation &gt; Shortwave Radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/182/">Mapping: 182</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G214/">G214</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Radiation &gt; Shortwave Radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502190/">Mapping: 502190</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/26/">26</a></code></td>
+                <td>Atmospheric conditions</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172769/">Mapping: 172769</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33562/">Mapping: 33562</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392663/">Mapping: 1392663</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/207088/">Mapping: 207088</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P03 SeaDataNet Agreed Parameter Groups - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M010/">M010</a></code></td>
+                <td>Meteorology</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2009/">Mapping: 2009</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/D015/">D015</a></code></td>
+                <td>Optical properties</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2034/">Mapping: 2034</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/RADFLX/">RADFLX</a></code></td>
+                <td>Radiative flux</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1855232/">Mapping: 1855232</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P09 MEDATLAS Parameter Usage Vocabulary - (3)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/LGH4/">LGH4</a></code></td>
+                <td>LIGHT IRRADIANCE SURFACE PAR</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111730/">Mapping: 111730</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/NETR/">NETR</a></code></td>
+                <td>NET RADIATION</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112046/">Mapping: 112046</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P09/current/">P09</a>:<a href="/collection/P09/current/RDIN/">RDIN</a></code></td>
+                <td>TOTAL INCIDENT RADIATION</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/111775/">Mapping: 111775</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (14)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HLKZ2VSL/">HLKZ2VSL</a></code></td>
+                <td>downwelling_radiance_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489738/">Mapping: 489738</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YI375G77/">YI375G77</a></code></td>
+                <td>downwelling_radiative_flux_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489755/">Mapping: 489755</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N8/">CFV13N8</a></code></td>
+                <td>downwelling_shortwave_flux_in_air_assuming_clear_sky</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/171412/">Mapping: 171412</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WPA7Z3EX/">WPA7Z3EX</a></code></td>
+                <td>isotropic_radiance_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489752/">Mapping: 489752</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0295/">CFSN0295</a></code></td>
+                <td>surface_diffuse_downwelling_photosynthetic_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32279/">Mapping: 32279</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0284/">CFSN0284</a></code></td>
+                <td>surface_downwelling_photosynthetic_photon_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32280/">Mapping: 32280</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0270/">CFSN0270</a></code></td>
+                <td>surface_downwelling_photosynthetic_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32281/">Mapping: 32281</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N26/">CFV13N26</a></code></td>
+                <td>surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/845937/">Mapping: 845937</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0211/">CFSN0211</a></code></td>
+                <td>surface_upwelling_photosynthetic_photon_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32282/">Mapping: 32282</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J0VGRYWY/">J0VGRYWY</a></code></td>
+                <td>surface_upwelling_radiative_flux_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489741/">Mapping: 489741</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0PVCZPS1/">0PVCZPS1</a></code></td>
+                <td>toa_outgoing_radiance_per_unit_wavelength</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489726/">Mapping: 489726</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0F95XPEG/">0F95XPEG</a></code></td>
+                <td>upwelling_radiance_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489725/">Mapping: 489725</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3LRQADLT/">3LRQADLT</a></code></td>
+                <td>upwelling_radiative_flux_per_unit_wavelength_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489730/">Mapping: 489730</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N36/">CFV13N36</a></code></td>
+                <td>upwelling_shortwave_flux_in_air_assuming_clear_sky</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/171429/">Mapping: 171429</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (63)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DWIRSXSD/">DWIRSXSD</a></code></td>
+                <td>Downwelling 2-pi scalar irradiance as energy of electromagnetic radiation (PAR wavelengths) in the atmosphere by 2-pi scalar radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/389822/">Mapping: 389822</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSS01/">IRRDSS01</a></code></td>
+                <td>Downwelling 2-pi scalar irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by 2-pi scalar radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/392454/">Mapping: 392454</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSS02/">IRRDSS02</a></code></td>
+                <td>Downwelling 2-pi scalar irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by 2-pi scalar radiometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/391610/">Mapping: 391610</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSSMS/">IRRDSSMS</a></code></td>
+                <td>Downwelling 2-pi scalar irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by 2-pi scalar radiometer and taking the average value from two or more sensors</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/397834/">Mapping: 397834</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSSXS/">IRRDSSXS</a></code></td>
+                <td>Downwelling 2-pi scalar irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by 2-pi scalar radiometer and taking the maximum value from two or more sensors</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/397838/">Mapping: 397838</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/408ERXSD/">408ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (408nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/373166/">Mapping: 373166</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/412ERXSD/">412ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (412nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368598/">Mapping: 368598</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/412ERSSD/">412ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (412nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368486/">Mapping: 368486</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/437ERXSD/">437ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (437nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/373466/">Mapping: 373466</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/443ERXSD/">443ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (443nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368602/">Mapping: 368602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/443ERSSD/">443ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (443nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368490/">Mapping: 368490</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/490ERXSD/">490ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (490nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368606/">Mapping: 368606</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/490ERSSD/">490ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (490nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368494/">Mapping: 368494</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/510ERXSD/">510ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (510nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368610/">Mapping: 368610</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/510ERSSD/">510ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (510nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368498/">Mapping: 368498</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/549ERXSD/">549ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (549nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/373470/">Mapping: 373470</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/555ERXSD/">555ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (555nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368614/">Mapping: 368614</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/555ERSSD/">555ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (555nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368502/">Mapping: 368502</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/665ERXSD/">665ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (665nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368630/">Mapping: 368630</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/665ERSSD/">665ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (665nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368522/">Mapping: 368522</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/670ERXSD/">670ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (670nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368618/">Mapping: 368618</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/670ERSSD/">670ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (670nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368506/">Mapping: 368506</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/683ERXSD/">683ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (683nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368622/">Mapping: 368622</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/683ERSSD/">683ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (683nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368514/">Mapping: 368514</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/700ERXSD/">700ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (700nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368626/">Mapping: 368626</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/700ERSSD/">700ERSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (700nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368518/">Mapping: 368518</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/727ERXSD/">727ERXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy (727nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/373474/">Mapping: 373474</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD408E/">RXSD408E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (408nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423442/">Mapping: 423442</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD412E/">RXSD412E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (412nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423450/">Mapping: 423450</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD412E/">RSSD412E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (412nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423446/">Mapping: 423446</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD437E/">RXSD437E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (437nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423466/">Mapping: 423466</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD443E/">RXSD443E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (443nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423478/">Mapping: 423478</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD443E/">RSSD443E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (443nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423474/">Mapping: 423474</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD490E/">RXSD490E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (490nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423662/">Mapping: 423662</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD490E/">RSSD490E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (490nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423658/">Mapping: 423658</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD510E/">RXSD510E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (510nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423842/">Mapping: 423842</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD510E/">RSSD510E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (510nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423838/">Mapping: 423838</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD549E/">RXSD549E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (549nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423858/">Mapping: 423858</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD555E/">RXSD555E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (555nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423874/">Mapping: 423874</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD555E/">RSSD555E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (555nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423870/">Mapping: 423870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD560E/">RXSD560E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (560nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442458/">Mapping: 442458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD665E/">RXSD665E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (665nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424222/">Mapping: 424222</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD665E/">RSSD665E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (665nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424074/">Mapping: 424074</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD670E/">RXSD670E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (670nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424238/">Mapping: 424238</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD670E/">RSSD670E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (670nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424234/">Mapping: 424234</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD683E/">RXSD683E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (683nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424262/">Mapping: 424262</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD683E/">RSSD683E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (683nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424258/">Mapping: 424258</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD700E/">RXSD700E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (700nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424438/">Mapping: 424438</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RSSD700E/">RSSD700E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (700nm wavelength) in the atmosphere by cosine-collector radiometer and smoothed</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424434/">Mapping: 424434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD705E/">RXSD705E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (705nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/442462/">Mapping: 442462</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXSD727E/">RXSD727E</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (727nm wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424458/">Mapping: 424458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DWIRRXSD/">DWIRRXSD</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/389830/">Mapping: 389830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DWIRRXMX/">DWIRRXMX</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer and taking the maximum value from two or more sensors</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/428874/">Mapping: 428874</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DWIRRPSD/">DWIRRPSD</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (PAR wavelengths) in the atmosphere by port-mounted cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/397446/">Mapping: 397446</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/DWIRRSSD/">DWIRRSSD</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (PAR wavelengths) in the atmosphere by starboard-mounted cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/397606/">Mapping: 397606</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/VSRAUVAW/">VSRAUVAW</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (ultra-violet A wavelengths) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/475084/">Mapping: 475084</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/VSRAUVBW/">VSRAUVBW</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (ultra-violet B wavelengths) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/475088/">Mapping: 475088</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CSLRCCR1/">CSLRCCR1</a></code></td>
+                <td>Downwelling vector irradiance as energy of electromagnetic radiation (unspecified single wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/433314/">Mapping: 433314</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSV01/">IRRDSV01</a></code></td>
+                <td>Downwelling vector irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/380366/">Mapping: 380366</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/PARERXSD/">PARERXSD</a></code></td>
+                <td>Downwelling vector irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer (second sensor)</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368634/">Mapping: 368634</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSVMS/">IRRDSVMS</a></code></td>
+                <td>Downwelling vector irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer and taking the average value from two or more sensors</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/480406/">Mapping: 480406</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSVXS/">IRRDSVXS</a></code></td>
+                <td>Downwelling vector irradiance as photons of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer and taking the maximum value from two or more sensors</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/480410/">Mapping: 480410</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/IRRDSV11/">IRRDSV11</a></code></td>
+                <td>Downwelling vector irradiance as photons standard deviation of electromagnetic radiation (PAR wavelengths) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1601320/">Mapping: 1601320</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (8)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0665/">CFSN0665</a></code></td>
+                <td>downwelling_spectral_radiance_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32276/">Mapping: 32276</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0667/">CFSN0667</a></code></td>
+                <td>downwelling_spectral_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32277/">Mapping: 32277</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0614/">CFSN0614</a></code></td>
+                <td>isotropic_spectral_radiance_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32278/">Mapping: 32278</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSNA007/">CFSNA007</a></code></td>
+                <td>spectral_radiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32430/">Mapping: 32430</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0218/">CFSN0218</a></code></td>
+                <td>surface_upwelling_spectral_radiance_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32283/">Mapping: 32283</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0196/">CFSN0196</a></code></td>
+                <td>surface_upwelling_spectral_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32286/">Mapping: 32286</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0087/">CFSN0087</a></code></td>
+                <td>upwelling_spectral_radiance_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32287/">Mapping: 32287</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0088/">CFSN0088</a></code></td>
+                <td>upwelling_spectral_radiative_flux_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32288/">Mapping: 32288</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/VSRA/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

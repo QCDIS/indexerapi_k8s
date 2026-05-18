@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "Space Research Institute of RAS"
+  ],
+  "creator": [
+    "Space Research Institute of RAS"
+  ],
+  "description": [
+    "The dataset contains fragments of (A)SAR images obtained  from April to October, 2006 the north eastern part of the Black Sea and featuring regions with heavy marine traffic, those of Kerch Strait,  Novorossisk, Sochi and Taupse ports\nThe dataset includes Envisat ASAR Wide and Narrow Swath images at VV and VV/VH polarizations.\nThe data is accompanied by in situ measurements of wind and wave parameters."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "35007009"
+  ],
+  "instrument": [
+    "Optical backscatter sensors"
+  ],
+  "keywords": [
+    "Optical backscatter"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-12-24"
+  ],
+  "potential_topics": [
+    "optical",
+    "black",
+    "dataset",
+    "wide",
+    "data",
+    "sea",
+    "wave",
+    "eastern",
+    "april"
+  ],
+  "publication_year": [
+    "April - October 2006"
+  ],
+  "publisher": [
+    "Space Research Institute of RAS"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2491/"
+  ],
+  "spatial_coverage": [
+    "the Black Sea"
+  ],
+  "temporal_coverage": [
+    "April - October 2006"
+  ],
+  "title": [
+    "Ship monitoring in Black Sea using remote sensing (2006)"
+  ],
+  "version": [
+    null
+  ]
+}

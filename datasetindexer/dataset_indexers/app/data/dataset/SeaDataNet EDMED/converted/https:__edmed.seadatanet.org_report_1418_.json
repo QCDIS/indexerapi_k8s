@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "Hedinn Valdimarsson"
+  ],
+  "contributor": [
+    "Marine Research Institute"
+  ],
+  "creator": [
+    "Marine Research Institute"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "oxygen",
+    "microbe biomass and diversity",
+    "marine habitat properties",
+    "ocean sound",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "ocean colour"
+  ],
+  "identifier": [
+    "16001009"
+  ],
+  "instrument": [
+    "CTD; discrete water samplers; autoanalysers; titrators; spectrophotometers"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Partial pressure (pCO2) and fugacity (fCO2) of carbon dioxide in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Total dissolved inorganic carbon (TCO2) concentration in the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-28"
+  ],
+  "potential_topics": [
+    "process",
+    "water",
+    "dissolved",
+    "carbon",
+    "research",
+    "oxygen",
+    "phosphate",
+    "column",
+    "dioxide",
+    "marine",
+    "partial",
+    "concentration",
+    "ocean",
+    "understanding"
+  ],
+  "publication_year": [
+    "2005-2009"
+  ],
+  "publisher": [
+    "Marine Research Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1418/"
+  ],
+  "spatial_coverage": [
+    "Greenland",
+    "The North Atlantic",
+    "Arctic"
+  ],
+  "temporal_coverage": [
+    "Scheduled to run 2005-2009.",
+    "2005-2009"
+  ],
+  "title": [
+    "Marine Carbon Sources and Sinks Assessment (CARBOOCEAN)"
+  ],
+  "version": [
+    null
+  ]
+}

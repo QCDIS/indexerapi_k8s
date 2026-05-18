@@ -1,0 +1,94 @@
+{
+  "contact": [],
+  "contributor": [
+    "Royal Netherlands Navy",
+    "Hydrographic Service"
+  ],
+  "creator": [
+    "Royal Netherlands Navy",
+    "Hydrographic Service"
+  ],
+  "description": [
+    "Routine hydrographic surveys cover the Dutch Continental Shelf of the North Sea. All bathymetry is reduced to chart datum. Data are maintained in digital databases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "20008001"
+  ],
+  "instrument": [
+    "Sea level recorders; sidescan sonars; magnetometers; acoustic backscatter sensors; single-beam echosounders; multi-beam echosounders; meteorological packages"
+  ],
+  "keywords": [
+    "Sea level; Air pressure; Cloud cover height and extent; Atmospheric humidity; Bathymetry and Elevation; Sediment acoustics; Side-scan sonar; Temperature of the water column; Geological sample magnetic, electrical and acoustic properties; Sound velocity and travel time in the water column; Atmospheric visibility and transparency; Air temperature; Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-03-16"
+  ],
+  "potential_topics": [
+    "water",
+    "digital",
+    "air",
+    "temperature",
+    "cover",
+    "atmospheric",
+    "continental",
+    "data",
+    "shelf",
+    "sea",
+    "north",
+    "the",
+    "acoustic"
+  ],
+  "publication_year": [
+    "1990"
+  ],
+  "publisher": [
+    "Royal Netherlands Navy",
+    "Hydrographic Service"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3001/"
+  ],
+  "spatial_coverage": [
+    "North Sea"
+  ],
+  "temporal_coverage": [
+    "1990",
+    "1990-present"
+  ],
+  "title": [
+    "NLHO, Digital bathymetric and ancilliary data of the NL Continental Shelf of the North Sea"
+  ],
+  "version": [
+    null
+  ]
+}

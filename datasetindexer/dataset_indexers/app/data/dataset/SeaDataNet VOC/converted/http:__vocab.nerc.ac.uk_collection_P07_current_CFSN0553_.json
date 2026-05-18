@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'Litter carbon' is dead inorganic material in or above the soil quantified as the mass of carbon which it contains. The litter carbon flux is the rate of production of litter. In accordance with common usage in geophysical disciplines, 'flux' implies per unit area, called 'flux density' in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0553"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:51"
+  ],
+  "potential_topics": [
+    "called",
+    "dead",
+    "flux",
+    "carbon",
+    "litter",
+    "mass",
+    "per",
+    "production",
+    "accordance"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0553"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0553/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "litter_carbon_flux"
+  ],
+  "version": [
+    "2"
+  ]
+}

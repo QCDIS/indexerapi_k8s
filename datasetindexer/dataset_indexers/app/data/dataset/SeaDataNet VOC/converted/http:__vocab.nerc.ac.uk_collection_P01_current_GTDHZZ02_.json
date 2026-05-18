@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A statistic computed, by any model, from wave measurements that correspond to the average height of the highest one third of the waves, where the height is defined as the vertical distance from a wave trough to the following wave crest."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GTDHZZ02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-03"
+  ],
+  "potential_topics": [
+    "distance",
+    "wave",
+    "vertical",
+    "following",
+    "trough",
+    "statistic",
+    "highest",
+    "height",
+    "defined",
+    "one",
+    "third"
+  ],
+  "publication_year": [
+    "2025-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GTDHZZ02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GTDHZZ02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant wave height of waves {Hs} on the water body by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

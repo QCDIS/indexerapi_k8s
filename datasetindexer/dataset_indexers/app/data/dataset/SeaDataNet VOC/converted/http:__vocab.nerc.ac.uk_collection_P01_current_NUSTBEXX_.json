@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A term indicating the nutritional status category (emaciation score) of one or more specimens of a marine vertebrate (identified elsewhere in the data or metadata) in the sample or observation. This may refer to a single individual if the sample count is one. Examples: Good, Slight emaciation, Severe emaciation, Intermediate emaciation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NUSTBEXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-16T18:10:18"
+  ],
+  "potential_topics": [
+    "slight",
+    "intermediate",
+    "count",
+    "sample",
+    "indicating",
+    "may",
+    "one",
+    "elsewhere",
+    "status"
+  ],
+  "publication_year": [
+    "2019-03-16T18:10:18"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NUSTBEXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NUSTBEXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Nutritional status category of biological entity specified elsewhere"
+  ],
+  "version": [
+    "1"
+  ]
+}

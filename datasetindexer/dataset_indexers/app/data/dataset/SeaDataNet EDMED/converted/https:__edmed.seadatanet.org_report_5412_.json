@@ -1,0 +1,84 @@
+{
+  "contact": [
+    "Head of Laboratory",
+    "Nikitin Oleg"
+  ],
+  "contributor": [
+    "State Oceanographic Institute"
+  ],
+  "creator": [
+    "State Oceanographic Institute"
+  ],
+  "description": [
+    "Long-term monitoring of Caspian Sea level fluctuation conducted by Hydrometeorological Service of Russia and neighbouring countries at coastal Stations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "sea surface height"
+  ],
+  "identifier": [
+    "caspiansealevel_1892-2008"
+  ],
+  "instrument": [
+    "Observers"
+  ],
+  "keywords": [
+    "Sea level"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-21"
+  ],
+  "potential_topics": [
+    "conducted",
+    "level",
+    "sea",
+    "monitoring",
+    "coastal"
+  ],
+  "publication_year": [
+    "October 1892 - December 2008"
+  ],
+  "publisher": [
+    "State Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5412/"
+  ],
+  "spatial_coverage": [
+    "Iran",
+    "the Caspian Sea"
+  ],
+  "temporal_coverage": [
+    "October 1892 - December 2008"
+  ],
+  "title": [
+    "Caspian Sea Level (1892-2008)"
+  ],
+  "version": [
+    null
+  ]
+}

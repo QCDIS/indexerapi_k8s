@@ -1,0 +1,89 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The surface called \"surface\" means the lower boundary of the atmosphere. \"Downward\" indicates a vector component which is positive when directed downward (negative upward). In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. In ocean biogeochemistry models, an \"abiotic analogue\" is used to simulate the effect on a modelled variable when biological effects on ocean carbon concentration and alkalinity are ignored. The phrase \"expressed_as\" is used in the construction A_expressed_as_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A. The chemical formula for carbon dioxide is CO2."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "surface currents",
+    "inorganic carbon",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "ocean colour",
+    "sea surface currents",
+    "ocean sound"
+  ],
+  "identifier": [
+    "SDN:P07::B8UJPX8C"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-27T15:08:34"
+  ],
+  "potential_topics": [
+    "surface",
+    "called",
+    "name",
+    "downward",
+    "chemical",
+    "constituent",
+    "carbon",
+    "standard",
+    "ocean",
+    "used",
+    "effect"
+  ],
+  "publication_year": [
+    "2017-03-27T15:08:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::B8UJPX8C"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/B8UJPX8C/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "surface_downward_mass_flux_of_carbon_dioxide_abiotic_analogue_expressed_as_carbon"
+  ],
+  "version": [
+    "1"
+  ]
+}

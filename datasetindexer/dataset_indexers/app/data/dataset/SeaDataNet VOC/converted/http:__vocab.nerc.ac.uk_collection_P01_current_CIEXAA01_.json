@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "One of the numeric tristimulus values which describes the chromaticity of sediment colour at a given luminance as defined by the CIE 1931 colour space."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CIEXAA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-09-18T10:14:04"
+  ],
+  "potential_topics": [
+    "given",
+    "numeric",
+    "defined",
+    "one",
+    "sediment",
+    "describes"
+  ],
+  "publication_year": [
+    "2013-09-18T10:14:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CIEXAA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CIEXAA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "CIE tristimulus value X (CIE 1931 XYZ colour space) of the sediment by calculated using CIE algorithm with 2 degree standard observer and D65 illuminant"
+  ],
+  "version": [
+    "1"
+  ]
+}

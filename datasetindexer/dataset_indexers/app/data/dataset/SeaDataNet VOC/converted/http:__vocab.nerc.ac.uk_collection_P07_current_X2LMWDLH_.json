@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::X2LMWDLH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-27T15:08:34"
+  ],
+  "potential_topics": [
+    "name",
+    "chemical",
+    "process",
+    "term",
+    "standard",
+    "quantity",
+    "represented",
+    "phrase",
+    "family"
+  ],
+  "publication_year": [
+    "2017-03-27T15:08:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::X2LMWDLH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/X2LMWDLH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_ocean_mole_content_of_organic_carbon_due_to_sedimentation"
+  ],
+  "version": [
+    "1"
+  ]
+}

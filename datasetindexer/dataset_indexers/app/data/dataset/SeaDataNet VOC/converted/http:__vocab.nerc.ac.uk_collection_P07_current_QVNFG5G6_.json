@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Number concentration\" means the number of particles or other specified objects per unit volume. \"Pm2p5 aerosol\" means atmospheric particulate compounds with an aerodynamic diameter of less than or equal to 2.5 micrometers. To specify the relative humidity and temperature at which the particle size applies, provide scalar coordinate variables with the standard names of, respectively, \"relative_humidity\" and \"air_temperature\"."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P07::QVNFG5G6"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-26T15:24:29"
+  ],
+  "potential_topics": [
+    "size",
+    "equal",
+    "scalar",
+    "humidity",
+    "diameter",
+    "particulate",
+    "standard",
+    "relative",
+    "number",
+    "particle"
+  ],
+  "publication_year": [
+    "2017-06-26T15:24:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::QVNFG5G6"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/QVNFG5G6/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "number_concentration_of_pm2p5_aerosol_particles_in_air"
+  ],
+  "version": [
+    "3"
+  ]
+}

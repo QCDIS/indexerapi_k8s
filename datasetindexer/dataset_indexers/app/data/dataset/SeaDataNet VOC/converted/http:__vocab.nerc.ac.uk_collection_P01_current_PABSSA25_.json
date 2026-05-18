@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statement of whether Salmonella is present or absent from a specified sample of sediment."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PABSSA25"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-13T14:58:11"
+  ],
+  "potential_topics": [
+    "whether",
+    "statement",
+    "salmonella",
+    "sample",
+    "present",
+    "specified",
+    "absent"
+  ],
+  "publication_year": [
+    "2019-03-13T14:58:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PABSSA25"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PABSSA25/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Presence or absence of Salmonella (ITIS: 302: WoRMS 571268) in 25g dry weight of sediment"
+  ],
+  "version": [
+    "1"
+  ]
+}

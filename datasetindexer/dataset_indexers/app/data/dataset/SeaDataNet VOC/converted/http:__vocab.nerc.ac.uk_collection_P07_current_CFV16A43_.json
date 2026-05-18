@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area.  \"Litter carbon\" is dead plant material in or above the soil quantified as the mass of carbon which it contains.  The surface called \"surface\" means the lower boundary of the atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "surface currents",
+    "inorganic carbon",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFV16A43"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:52"
+  ],
+  "potential_topics": [
+    "surface",
+    "lower",
+    "dead",
+    "called",
+    "boundary",
+    "quantified",
+    "carbon",
+    "plant",
+    "quantity",
+    "material"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A43"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A43/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "subsurface_litter_carbon_content"
+  ],
+  "version": [
+    "2"
+  ]
+}

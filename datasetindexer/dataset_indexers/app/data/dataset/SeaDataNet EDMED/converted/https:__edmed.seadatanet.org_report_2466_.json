@@ -1,0 +1,75 @@
+{
+  "contact": [
+    "Sergei I. Mastryukov"
+  ],
+  "contributor": [
+    "State Research Institute for Navigation and Hydrography, Ministry of Defense"
+  ],
+  "creator": [
+    "State Research Institute for Navigation and Hydrography, Ministry of Defense"
+  ],
+  "description": [
+    "The data set contains 900 magnetic drawing boards and maps with isolinies, 100 charts based on observations from Russian navy RVs.\nThe set is included into the information base of the SRINH data bank."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "35003007"
+  ],
+  "instrument": [
+    "Magnetometers"
+  ],
+  "keywords": [
+    "Gravity; Magnetics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "magnetic",
+    "included",
+    "navy",
+    "set",
+    "data",
+    "base",
+    "information"
+  ],
+  "publication_year": [
+    "1960 - 1998"
+  ],
+  "publisher": [
+    "State Research Institute for Navigation and Hydrography, Ministry of Defense"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2466/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1960 - 1998"
+  ],
+  "title": [
+    "Magnetic investigations from Russian navy RVs"
+  ],
+  "version": [
+    null
+  ]
+}

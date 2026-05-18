@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The standard deviation of the maximum change in fluorescence quantum yield measured in a water sample using single-turnover fast repetition rate fluorometry."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NF01FR02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-10-25T12:21:53"
+  ],
+  "potential_topics": [
+    "repetition",
+    "water",
+    "measured",
+    "quantum",
+    "rate",
+    "standard",
+    "fast",
+    "fluorescence",
+    "change",
+    "maximum",
+    "yield",
+    "sample",
+    "deviation",
+    "using"
+  ],
+  "publication_year": [
+    "2016-10-25T12:21:53"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NF01FR02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NF01FR02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Photochemical quantum efficiency standard deviation {Fv/Fm} in the water body by single turnover fast repetition rate (FRR) fluorometry"
+  ],
+  "version": [
+    "2"
+  ]
+}

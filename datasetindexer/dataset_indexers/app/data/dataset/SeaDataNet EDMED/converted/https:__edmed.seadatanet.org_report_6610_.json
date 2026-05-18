@@ -1,0 +1,98 @@
+{
+  "contact": [
+    "Giani Michele"
+  ],
+  "contributor": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "creator": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "description": [
+    "These datasets consist of water column measurements (total and organic carbon concentrations, chlorophyll pigment, nitrogen and phosphorus concentration) collected by water samplers in North Adriatic Sea during the EPOCA monitoring program, from March to December 2011: EPOCA1 (16-17 MAR 2011), EPOCA2 (29-AUG/01-SEP 2011) and EPOCA3 (13 DEC 2011)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "stable carbon isotopes",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1889"
+  ],
+  "instrument": [
+    "Discrete water samplers"
+  ],
+  "keywords": [
+    "Particulate total and organic carbon concentrations in the water column; Particulate total and organic nitrogen concentrations in the water column; Dissolved total and organic nitrogen concentrations in the water column; Particulate total and organic phosphorus concentrations in the water column; Chlorophyll pigment concentrations in water bodies; Dissolved total or organic phosphorus concentration in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-08"
+  ],
+  "potential_topics": [
+    "water",
+    "pigment",
+    "total",
+    "carbon",
+    "column",
+    "particulate",
+    "organic",
+    "sea",
+    "north",
+    "march",
+    "nitrogen",
+    "concentration",
+    "monitoring",
+    "phosphorus"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6610/"
+  ],
+  "spatial_coverage": [
+    "North Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "From 16-MAR-2011 to 13-DEC-2011"
+  ],
+  "title": [
+    "Dataset of EPOCA monitoring stations in North Adriatic Sea (March - December 2011)"
+  ],
+  "version": [
+    null
+  ]
+}

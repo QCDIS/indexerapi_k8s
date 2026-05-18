@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "Fatos Hoxhaj",
+    "the Department for Water Management"
+  ],
+  "contributor": [
+    "Polytechnic University of Tirana",
+    "Institute of GeoSciences, Energy, Water and Environment"
+  ],
+  "creator": [
+    "Polytechnic University of Tirana",
+    "Institute of GeoSciences, Energy, Water and Environment"
+  ],
+  "description": [
+    "The monitoring network of coastal observations is composed by 4 stations in the coastline and 2 stations in the main lagoons of the country. In these stations the main hydrometeorological elements are observed as the tide, temperature, salinity, wind, atmospheric pressure, rainfall etc."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "49001001"
+  ],
+  "instrument": [
+    "Anemometers; sea level recorders; salinity sensor; precipitation samplers"
+  ],
+  "keywords": [
+    "Sea level; Precipitation and evaporation; Wind strength and direction; Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-05-04"
+  ],
+  "potential_topics": [
+    "water",
+    "main",
+    "salinity",
+    "temperature",
+    "precipitation",
+    "coastal",
+    "atmospheric",
+    "strength",
+    "column",
+    "sea",
+    "monitoring",
+    "wind"
+  ],
+  "publication_year": [
+    "1950 - 2007"
+  ],
+  "publisher": [
+    "Polytechnic University of Tirana",
+    "Institute of GeoSciences, Energy, Water and Environment"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2041/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1950 - 2007"
+  ],
+  "title": [
+    "Albanian Coastal Hydrometeorological Data"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of individual specimen of the specified organism used in the analysis."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NS25A402"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-10-17T10:13:43"
+  ],
+  "potential_topics": [
+    "organism",
+    "individual",
+    "number",
+    "specimen",
+    "specified",
+    "used"
+  ],
+  "publication_year": [
+    "2017-10-17T10:13:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NS25A402"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NS25A402/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Number (of specimen analyses) {sample size} of Mytilus trossulus (ITIS: 567928: WoRMS 140482)"
+  ],
+  "version": [
+    "1"
+  ]
+}

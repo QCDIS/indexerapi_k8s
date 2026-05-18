@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Martin Steinbacher",
+    "Lukas Emmenegger",
+    "Markus Leuenberger"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CO2\nEmmenegger, L., Leuenberger, M., Steinbacher, M. (2024). ICOS ATC CO2 Release, Jungfraujoch (13.9 m), 2016-12-12\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/4-Kot58QX1b5u-e8SGD8XTPy"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/4-Kot58QX1b5u-e8SGD8XTPy"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CO2",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:28:14Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/4-Kot58QX1b5u-e8SGD8XTPy"
+  ],
+  "spatial_coverage": [
+    "Switzerland"
+  ],
+  "temporal_coverage": [
+    "2016-12-12T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CO2 Release, Jungfraujoch (13.9 m), 2016-12-12\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

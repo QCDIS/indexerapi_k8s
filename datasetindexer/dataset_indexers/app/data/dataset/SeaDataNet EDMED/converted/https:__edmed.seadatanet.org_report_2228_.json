@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Sara Almeida"
+  ],
+  "contributor": [
+    "Hydrographic Institute"
+  ],
+  "creator": [
+    "Hydrographic Institute"
+  ],
+  "description": [
+    "These data sets were acquired during several research cruises off the Portuguese coast including Madeira and Azores islands.  The aims of these cruises were to characterise the properties and dynamics of the water masses in the Portuguese areas of interest to support marine resources studies."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "oxygen",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "15020003"
+  ],
+  "instrument": [
+    "Sea level recorders; discrete water samplers; salinity sensor; nutrient analysers; dissolved gas sensors"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-30"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "salinity",
+    "nitrate",
+    "oxygen",
+    "several",
+    "phosphate",
+    "column",
+    "nitrite",
+    "data",
+    "acquired",
+    "concentration"
+  ],
+  "publication_year": [
+    "1923 to 1940",
+    "1965 to 1985"
+  ],
+  "publisher": [
+    "Hydrographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2228/"
+  ],
+  "spatial_coverage": [
+    "Portugal",
+    "Azores",
+    "Madeira"
+  ],
+  "temporal_coverage": [
+    "1923 to 1940",
+    "From 1923 to 1940 (also 1965 to 1985)",
+    "1965 to 1985"
+  ],
+  "title": [
+    "Nansen cast data (with nutrients) for waters around Portugal, Azores and Madeira (1923-40, 1965-85)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The size class of the biological entities used for the observation. Specimens with sizes outside this range would not be included in the dataset."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SZCLBIO1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-03-20T12:11:07"
+  ],
+  "potential_topics": [
+    "size",
+    "included",
+    "range",
+    "biological",
+    "class",
+    "outside",
+    "used",
+    "would"
+  ],
+  "publication_year": [
+    "2024-03-20T12:11:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SZCLBIO1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SZCLBIO1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Size class of analysed biological entities"
+  ],
+  "version": [
+    "1"
+  ]
+}

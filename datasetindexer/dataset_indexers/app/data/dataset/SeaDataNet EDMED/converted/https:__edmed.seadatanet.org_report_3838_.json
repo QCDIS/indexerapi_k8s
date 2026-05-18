@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Gasparini G. P."
+  ],
+  "contributor": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "creator": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "description": [
+    "The currentmeter series in the Corsica Channel are maintained and analysed in order to detect the long term variability in the north western Mediterranean."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "OGS-EDMED-140"
+  ],
+  "instrument": [
+    "Current meters"
+  ],
+  "keywords": [
+    "Temperature of the water column; Skin temperature of the water column; Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2003-05-16"
+  ],
+  "potential_topics": [
+    "water",
+    "direction",
+    "skin",
+    "temperature",
+    "strength",
+    "north",
+    "term",
+    "order",
+    "wind"
+  ],
+  "publication_year": [
+    "1991 - 2003"
+  ],
+  "publisher": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3838/"
+  ],
+  "spatial_coverage": [
+    "Ligurian Sea"
+  ],
+  "temporal_coverage": [
+    "1991 - 2003"
+  ],
+  "title": [
+    "Current measurements in the Strait of Corsica"
+  ],
+  "version": [
+    null
+  ]
+}

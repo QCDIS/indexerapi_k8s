@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount of total nitrogen mass transported in the river channels from land into the ocean. This quantity can be provided at a certain location within the river network and floodplain (over land) or at the river mouth (over ocean) where the river enters the ocean. \"River\" refers to water in the fluvial system (stream and floodplain)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::OOI0UHIX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-01-18T09:01:44"
+  ],
+  "potential_topics": [
+    "refers",
+    "floodplain",
+    "system",
+    "land",
+    "mouth",
+    "quantity",
+    "amount",
+    "river",
+    "fluvial",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2024-01-18T09:01:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::OOI0UHIX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/OOI0UHIX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "nitrogen_mass_transport_in_river_channel"
+  ],
+  "version": [
+    "1"
+  ]
+}

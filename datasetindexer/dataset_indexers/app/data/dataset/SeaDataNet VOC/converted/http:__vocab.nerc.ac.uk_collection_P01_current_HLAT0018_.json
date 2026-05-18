@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Concentration (mass or moles) of the analyte contained in a unit volume of the part of the atmosphere composed entirely of gases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HLAT0018"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-08"
+  ],
+  "potential_topics": [
+    "contained",
+    "unit",
+    "composed",
+    "part",
+    "volume",
+    "atmosphere",
+    "entirely",
+    "concentration"
+  ],
+  "publication_year": [
+    "2016-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HLAT0018"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HLAT0018/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of limonene {CAS 138-86-3} per unit volume of the atmosphere [gaseous phase] by gas chromatography-mass spectrometry"
+  ],
+  "version": [
+    "2"
+  ]
+}

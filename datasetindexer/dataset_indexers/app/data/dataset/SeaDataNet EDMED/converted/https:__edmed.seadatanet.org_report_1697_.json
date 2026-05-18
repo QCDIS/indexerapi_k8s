@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Head of Department of Maritime Hydrotechnics"
+  ],
+  "contributor": [
+    "Department of Maritime Hydrotechnics",
+    "Maritime Institute"
+  ],
+  "creator": [
+    "Department of Maritime Hydrotechnics",
+    "Maritime Institute"
+  ],
+  "description": [
+    "The aim of the data bank is to collect and organise coastal profile data. All measured profiles are accepted, provided that their location and direction (exact coordinates of base point and azimuth of the profile) are properly determined and related to the State Geodetical Grid.\n\nThe profiles are stored, with information on their location and azimuth and date of measurements, in the form of series of pairs of numbers representing distance from base point and height with respect to reference level. Values of distance are recorded to the nearest 0.1 metre; values of height to the nearest centimetre. Data are quality controlled. Checks are made for location, direction and continuity of profiles. The remainder are echosounder records with wave effects filtered out.\n\nThe data set comprises over 1300 measurements of profiles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea state",
+    "sea surface height"
+  ],
+  "identifier": [
+    "21011001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Coastal geomorphology"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-06"
+  ],
+  "potential_topics": [
+    "height",
+    "direction",
+    "point",
+    "location",
+    "data",
+    "base",
+    "profile",
+    "coastal"
+  ],
+  "publication_year": [
+    "September 1988 - 1996"
+  ],
+  "publisher": [
+    "Department of Maritime Hydrotechnics",
+    "Maritime Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1697/"
+  ],
+  "spatial_coverage": [
+    "Gulf of Gdansk"
+  ],
+  "temporal_coverage": [
+    "From September 1988 - 1996",
+    "September 1988 - 1996"
+  ],
+  "title": [
+    "BRZEG levelling and bathymetric profiles from the Polish open sea and Gulf of Gdansk coastline, southern Baltic Sea (1988-)"
+  ],
+  "version": [
+    null
+  ]
+}

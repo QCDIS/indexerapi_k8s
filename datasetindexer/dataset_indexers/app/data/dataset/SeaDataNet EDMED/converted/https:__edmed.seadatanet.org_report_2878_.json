@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "Service Desk Data"
+  ],
+  "contributor": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "creator": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "description": [
+    "MON*FYSICA is a part of the Monitoring programme of the National Water Systems (in Dutch : Monitoring Waterstaatkundige Toestand des Lands; MWTL) The primary goal of the MWTL programme is to provide physical, chemical and biological information in relation to long term developments. So the focal point for the monitoring programme is based on trend detection. Another aim for the physical monitoring programme is to obtain information of the rising of the sea level. The Dutch marine and brackish waters are dived into areas. In field GEOGRAPHIC COVERAGE the area is mentioned.  The starting date mentioned is not necessarily the same for every location within the set. The given date is the first year data is available of one or more locations. During the given period more or less locations can be sampled due to changes in the national monitoring programme. At the time of the up-date tides are measured continuously in 105 locations of which 36 locations in the main rivers, 12 locations are situated near large lakes, 20 along tide-rivers and 37 along the coast and in the estuary Before 1987 measurements where done manually. The frequency can differ within the period given. Since 1987 most measurements are done automatically every 10 minutes. The programme is set-up in such a way that small gaps in the set of measurements can be complete by interpolation of the data-set. The tides are measured in terms of NAP.  For actual planning: www.waterplan.nl"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "20001010"
+  ],
+  "instrument": [
+    "Sea level recorders"
+  ],
+  "keywords": [
+    "Sea level"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-09-21"
+  ],
+  "potential_topics": [
+    "water",
+    "level",
+    "location",
+    "data",
+    "sea",
+    "given",
+    "information",
+    "national",
+    "physical",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1862-present"
+  ],
+  "publisher": [
+    "Rijkswaterstaat Central Information Services"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2878/"
+  ],
+  "spatial_coverage": [
+    "Western Scheldt"
+  ],
+  "temporal_coverage": [
+    "1862-present"
+  ],
+  "title": [
+    "Netherlands National Monitoring of the Tide in the Western Scheldt Region (1862-)"
+  ],
+  "version": [
+    null
+  ]
+}

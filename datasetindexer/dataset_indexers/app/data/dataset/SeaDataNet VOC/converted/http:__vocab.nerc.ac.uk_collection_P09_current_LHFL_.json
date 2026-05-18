@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Quantity of energy per unit area per unit time exchanged between the water body and the atmosphere when evaporation or condensation occurs. Positive from ocean to the atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "SDN:P09::LHFL"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-12-11T09:00:54"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "exchanged",
+    "positive",
+    "evaporation",
+    "energy",
+    "condensation",
+    "quantity",
+    "atmosphere",
+    "ocean",
+    "time",
+    "body",
+    "per",
+    "area"
+  ],
+  "publication_year": [
+    "2024-12-11T09:00:54"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::LHFL"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/LHFL/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Latent heat flux from the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

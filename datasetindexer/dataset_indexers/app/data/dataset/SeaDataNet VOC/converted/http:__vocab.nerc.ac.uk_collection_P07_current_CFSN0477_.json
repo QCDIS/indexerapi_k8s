@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "'spectral' means per unit wavelength or as a function of wavelength; spectral quantities are sometimes called 'monochromatic'. Radiation wavelength has standard name radiation_wavelength. Omnidirectional spherical irradiance is the radiation incident on unit area of a spherical (or '4-pi') collector. It is sometimes called 'scalar irradiance'. Radiation incident on a 2-pi collector has standard names of 'spherical irradiance' which specify up/downwelling."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFSN0477"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-06"
+  ],
+  "potential_topics": [
+    "name",
+    "called",
+    "unit",
+    "incident",
+    "wavelength",
+    "collector",
+    "sometimes",
+    "standard",
+    "spectral",
+    "radiation",
+    "spherical"
+  ],
+  "publication_year": [
+    "2013-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0477"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0477/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "omnidirectional_spectral_spherical_irradiance_in_sea_water"
+  ],
+  "version": [
+    "2"
+  ]
+}

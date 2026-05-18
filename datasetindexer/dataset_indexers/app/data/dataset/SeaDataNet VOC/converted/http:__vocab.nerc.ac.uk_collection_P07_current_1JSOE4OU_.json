@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Omnidirectional spherical irradiance is the radiation incident on unit area of a spherical (or \"4-pi\") collector. It is sometimes called \"scalar irradiance\". Radiation incident on a 2-pi collector has standard names of \"spherical irradiance\" which specify up/downwelling. A coordinate variable for radiation wavelength should be given the standard name radiation_wavelength."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::1JSOE4OU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-06-27T14:07:54"
+  ],
+  "potential_topics": [
+    "name",
+    "specify",
+    "collector",
+    "incident",
+    "sometimes",
+    "variable",
+    "standard",
+    "given",
+    "area",
+    "radiation",
+    "coordinate",
+    "spherical"
+  ],
+  "publication_year": [
+    "2013-06-27T14:07:54"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::1JSOE4OU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/1JSOE4OU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "omnidirectional_spherical_irradiance_per_unit_wavelength_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The construction \"moles_of_X_in_atmosphere\" means the total number of moles of X contained in the entire atmosphere, i.e, summed over the atmospheric column and over the entire globe.  The chemical formula of nitrous oxide is N2O."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "nitrous oxide"
+  ],
+  "identifier": [
+    "SDN:P07::CFV8N66"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T16:30:46"
+  ],
+  "potential_topics": [
+    "contained",
+    "summed",
+    "chemical",
+    "atmospheric",
+    "entire",
+    "construction",
+    "formula",
+    "total",
+    "column",
+    "number",
+    "oxide"
+  ],
+  "publication_year": [
+    "2009-07-06T16:30:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N66"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N66/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "moles_of_nitrous_oxide_in_atmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

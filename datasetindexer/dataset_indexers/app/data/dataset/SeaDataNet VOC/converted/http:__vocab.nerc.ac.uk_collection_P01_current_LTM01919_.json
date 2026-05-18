@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The value defining the uncertainty interval below the reported measurement when the statistical distribution of the measured phenomena is asymmetrical."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::LTM01919"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-04-10T22:41:51"
+  ],
+  "potential_topics": [
+    "value",
+    "defining",
+    "measured",
+    "distribution",
+    "interval",
+    "statistical",
+    "reported",
+    "measurement",
+    "uncertainty"
+  ],
+  "publication_year": [
+    "2019-04-10T22:41:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LTM01919"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LTM01919/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength lower uncertainty of copper-complexing organic ligands {Cu_org_ligands} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration, pH adjusted to 8.05 and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "1"
+  ]
+}

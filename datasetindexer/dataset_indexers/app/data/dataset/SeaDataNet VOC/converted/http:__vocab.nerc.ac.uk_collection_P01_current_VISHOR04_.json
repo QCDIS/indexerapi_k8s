@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum horizontal distance through the atmosphere at which an object can be seen and identified by eye, classified into European Seabirds At Sea classes (A-D) with standardised ranges where A is <1 km, B is 1-5 km, C is 5-10 km, and D is >10 km."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::VISHOR04"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-12"
+  ],
+  "potential_topics": [
+    "object",
+    "classified",
+    "distance",
+    "seen",
+    "identified",
+    "horizontal",
+    "sea",
+    "atmosphere",
+    "maximum"
+  ],
+  "publication_year": [
+    "2022-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::VISHOR04"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/VISHOR04/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Horizontal visibility (ESAS code) in the atmosphere by visual estimation and conversion to ESAS code using the visibility table"
+  ],
+  "version": [
+    "2"
+  ]
+}

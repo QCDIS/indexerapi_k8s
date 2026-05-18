@@ -1,0 +1,84 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "Zooplankton and fish catch statistics comprising species identification and abundance. Fish maturity identification and abundance are also recorded for a sub-sample of the total catch. A proportion of the data relate to unidentified species and estimated abundances (or an indication of abundance magnitude) are often recorded.  The data were obtained from the Rockall Trough region of the North East Atlantic Ocean between 1973 and 1979.   This data set is based upon samples obtained by mid-water trawls from research vessels. It incorporates digital data recorded in field notebooks and reports, together with the results of a retrospective study, in 2010, of preserved specimens from the catches. The original data were collected by John Mauchline at the Scottish Marine Biological Association (SMBA) and re-examined in 2010 by scientists at the Scottish Association for Marine Science (SAMS)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "ocean colour"
+  ],
+  "identifier": [
+    "1048SMBA_ROCKALL_TRAWL_70"
+  ],
+  "instrument": [
+    "Plankton nets; pelagic trawl nets"
+  ],
+  "keywords": [
+    "Fish morphology, age and physiology; Zooplankton taxonomy-related abundance per unit volume of the water column; Fish taxonomy-related counts"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-21"
+  ],
+  "potential_topics": [
+    "zooplankton",
+    "recorded",
+    "fish",
+    "trough",
+    "marine",
+    "catch",
+    "data",
+    "association",
+    "volume",
+    "john",
+    "unit",
+    "abundance"
+  ],
+  "publication_year": [
+    "1973-1979"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4271/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1973-1979"
+  ],
+  "title": [
+    "Scottish Marine Biological Association plankton and pelagic fish trawl data (1973 - 1979) - Rockall Trough"
+  ],
+  "version": [
+    null
+  ]
+}

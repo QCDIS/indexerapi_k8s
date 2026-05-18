@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "Scott Polar Research Institute"
+  ],
+  "creator": [
+    "Scott Polar Research Institute"
+  ],
+  "description": [
+    "This work was done as part of the Winter Greenland Sea project from F.S. Polarstern, ARKIX/1 in the Arctic Ocean, and at various sites in the Greenland Sea. There are 147 stations and all of the measurements were taken through an ice cover. The measurements show the effect of a growing and melting ice cover on the near surface hydrographic structure."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1018006"
+  ],
+  "instrument": [
+    "CTD; snow and ice samplers"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Ice motion and related parameters; Snow and ice mass, thickness and extent; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11-30"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "arctic",
+    "ice",
+    "cover",
+    "snow",
+    "column",
+    "sea"
+  ],
+  "publication_year": [
+    "February to April 1993"
+  ],
+  "publisher": [
+    "Scott Polar Research Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/288/"
+  ],
+  "spatial_coverage": [
+    "Greenland Sea"
+  ],
+  "temporal_coverage": [
+    "February to April 1993",
+    "From February to April 1993"
+  ],
+  "title": [
+    "Arctic Water Temperature-Conductivity-Depth (CTD) Data (1993)"
+  ],
+  "version": [
+    null
+  ]
+}

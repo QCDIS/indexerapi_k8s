@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Quantity of heat transferred from water to air per unit area per unit time caused by the difference in temperature between the water body and the atmosphere. Positive from ocean to the atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::SHFLXXXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "unit",
+    "water",
+    "air",
+    "temperature",
+    "positive",
+    "transferred",
+    "caused",
+    "difference",
+    "time",
+    "body",
+    "per",
+    "area"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SHFLXXXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SHFLXXXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sensible heat flux from the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

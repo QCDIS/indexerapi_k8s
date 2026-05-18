@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A velocity is a vector quantity. \"Radial velocity away from instrument\" means the component of the velocity along the line of sight of the instrument where positive implies movement away from the instrument (i.e. outward). The \"instrument\" (examples are radar and lidar) is the device used to make the observation. The \"scatterers\" are what causes the transmitted signal to be returned to the instrument (examples are aerosols, hydrometeors and refractive index irregularities), of whatever kind the instrument detects. A standard name referring to radial velocity \"toward_instrument\" should be used for a data variable having the opposite sign convention."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0406"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06"
+  ],
+  "potential_topics": [
+    "name",
+    "vector",
+    "velocity",
+    "radial",
+    "away",
+    "standard",
+    "sign",
+    "kind",
+    "instrument",
+    "radar",
+    "used"
+  ],
+  "publication_year": [
+    "2019-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0406"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0406/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "radial_velocity_of_scatterers_away_from_instrument"
+  ],
+  "version": [
+    "2"
+  ]
+}

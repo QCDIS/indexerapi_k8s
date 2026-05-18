@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "cloud_top refers to the top of the highest cloud. Height is the vertical distance above the surface. Convective cloud is that produced by the convection schemes in an atmosphere model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface height"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0712"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-09-26T18:12:43"
+  ],
+  "potential_topics": [
+    "produced",
+    "refers",
+    "vertical",
+    "convective",
+    "distance",
+    "highest",
+    "cloud",
+    "atmosphere",
+    "height",
+    "convection",
+    "top"
+  ],
+  "publication_year": [
+    "2006-09-26T18:12:43"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0712"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0712/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "convective_cloud_top_height"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Depth of mid-water measurement estimated from closely related pressure sensors, mooring configuration and conversion to seawater depth."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::DPSAZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-07T22:23:17"
+  ],
+  "potential_topics": [
+    "seawater",
+    "conversion",
+    "mooring",
+    "measurement",
+    "estimated",
+    "closely",
+    "related",
+    "configuration",
+    "pressure",
+    "depth"
+  ],
+  "publication_year": [
+    "2018-09-07T22:23:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DPSAZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DPSAZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth below surface of the water body by unknown instrument and estimation by interpolation between pressure sensors and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

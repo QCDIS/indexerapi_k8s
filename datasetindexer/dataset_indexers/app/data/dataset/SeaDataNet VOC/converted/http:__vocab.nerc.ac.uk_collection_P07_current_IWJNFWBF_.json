@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The trough is the lowest point of a wave. Trough depth is the vertical distance between the trough and the calm sea surface. Maximum trough depth is the maximum value measured during the observation period."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "seagrass cover and composition",
+    "sea surface height",
+    "sea level",
+    "mangrove cover and composition",
+    "sea surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "macroalgal canopy cover and composition",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::IWJNFWBF"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-07-19T15:18:51"
+  ],
+  "potential_topics": [
+    "value",
+    "point",
+    "measured",
+    "distance",
+    "vertical",
+    "trough",
+    "sea",
+    "maximum",
+    "calm",
+    "depth"
+  ],
+  "publication_year": [
+    "2016-07-19T15:18:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::IWJNFWBF"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/IWJNFWBF/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sea_surface_wave_maximum_trough_depth"
+  ],
+  "version": [
+    "1"
+  ]
+}

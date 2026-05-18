@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount (mass or moles) of the specified chemical entity contained in aerosols within the specified size fraction isolated from a volume of atmosphere using the specified method."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::AEC011CC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-01-11T14:50:34"
+  ],
+  "potential_topics": [
+    "contained",
+    "size",
+    "chemical",
+    "entity",
+    "fraction",
+    "volume",
+    "within",
+    "atmosphere",
+    "isolated",
+    "using",
+    "specified"
+  ],
+  "publication_year": [
+    "2019-01-11T14:50:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::AEC011CC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/AEC011CC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of soluble nitrate {soluble_NO3- CAS 14797-55-8} per unit volume of the atmosphere [aerosol >1um phase] by filtration, water leaching"
+  ],
+  "version": [
+    "1"
+  ]
+}

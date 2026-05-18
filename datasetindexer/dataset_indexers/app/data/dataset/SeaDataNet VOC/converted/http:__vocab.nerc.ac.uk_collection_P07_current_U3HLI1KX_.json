@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The magnitude of an acoustic signal emitted by the instrument toward a reflecting surface and received again by the instrument."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::U3HLI1KX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-09-14T20:42:12"
+  ],
+  "potential_topics": [
+    "emitted",
+    "surface",
+    "reflecting",
+    "magnitude",
+    "toward",
+    "received",
+    "acoustic",
+    "signal",
+    "instrument"
+  ],
+  "publication_year": [
+    "2020-09-14T20:42:12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::U3HLI1KX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/U3HLI1KX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "signal_intensity_from_multibeam_acoustic_doppler_velocity_sensor_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

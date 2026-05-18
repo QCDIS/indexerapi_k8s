@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The colour of a water sample measured according to the Platinum-Cobalt APHA-Hazen colour scale method based on the yellow colour of a sample produced by the addition of 500 ppm of platinum-cobalt (\"yellowness index\")."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::COLCOPT1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-11-27T09:37:04"
+  ],
+  "potential_topics": [
+    "produced",
+    "scale",
+    "water",
+    "measured",
+    "ppm",
+    "method",
+    "according",
+    "based",
+    "sample",
+    "yellow",
+    "addition"
+  ],
+  "publication_year": [
+    "2022-11-27T09:37:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::COLCOPT1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/COLCOPT1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Colour (Pt/Co scale) of water in the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

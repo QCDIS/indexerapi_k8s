@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Bathymetric depth derived from the 1-minute grid provided on the GEBCO CE CD-ROM"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MBANGBCE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "provided",
+    "depth",
+    "derived",
+    "grid"
+  ],
+  "publication_year": [
+    "2024-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MBANGBCE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MBANGBCE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Bathymetric depth of seafloor relative to Mean Sea Level datum {sea-floor depth} in the water body by derivation from GEBCO centenary edition 1-minute global grid"
+  ],
+  "version": [
+    "2"
+  ]
+}

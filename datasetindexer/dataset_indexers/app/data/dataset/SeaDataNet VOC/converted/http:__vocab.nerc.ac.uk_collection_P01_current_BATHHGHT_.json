@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The vertical separation of a point above sea surface elevation averaged over a long period of time which approximates to the Earth's geoid."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::BATHHGHT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-01-13T11:25:02"
+  ],
+  "potential_topics": [
+    "surface",
+    "long",
+    "point",
+    "vertical",
+    "approximates",
+    "separation",
+    "elevation",
+    "sea",
+    "averaged",
+    "period",
+    "time"
+  ],
+  "publication_year": [
+    "2025-01-13T11:25:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BATHHGHT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BATHHGHT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Topographic height of seafloor relative to Mean Sea Level datum {sea-floor height}"
+  ],
+  "version": [
+    "4"
+  ]
+}

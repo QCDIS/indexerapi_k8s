@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This describes a range, not single value and is therefore nonsense as a parameter dictionary term.  DO NOT USE."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::N63B7962"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-02-20T09:34:29"
+  ],
+  "potential_topics": [
+    "value",
+    "parameter",
+    "describes",
+    "therefore",
+    "single",
+    "nonsense",
+    "dictionary"
+  ],
+  "publication_year": [
+    "2014-02-20T09:34:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::N63B7962"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/N63B7962/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Relative abundance of amplifiable DNA sequences (95 percent confidence interval) of Bacteroidetes [Subgroup: True Agg58] in the water body by polymerase chain reaction with True Agg58 primer; serial dilution and relative UV fluorescence product assay and most probable number analysis"
+  ],
+  "version": [
+    "3"
+  ]
+}

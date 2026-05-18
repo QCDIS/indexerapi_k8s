@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "An integer specifying one of eleven degrees of colour lightness/darkness following the classification of Munsell (1912) based on visual examination"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MUVALSED"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10"
+  ],
+  "potential_topics": [
+    "examination",
+    "following",
+    "integer",
+    "based",
+    "visual",
+    "specifying",
+    "eleven",
+    "one",
+    "classification"
+  ],
+  "publication_year": [
+    "2010-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MUVALSED"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MUVALSED/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Munsell value of sediment by visual estimation"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "creator": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "description": [
+    "The hydrographic conditions in the northern Kattegat were investigated in a 5 year project study called 'The Baltic Entrance Project: the GF Section'. In this study two sampling series at the same location are compared. The sampling frequencies differ by a factor 15. The impact on mean values of salinity and total phosphorus is discussed. The high frequency data are thinned and re-processed. Simulations of low frequency sampling are performed using high frequency data. The choice of sampling occasions and sampling frequency is important since it will influence both short and long term values, especially of surface salinity. The data has been quality controlled."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface temperature",
+    "subsurface salinity",
+    "surface currents"
+  ],
+  "identifier": [
+    "18001005"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Air pressure; Air temperature; Wind strength and direction; Salinity of the water column; Dissolved total and organic nitrogen concentrations in the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-09-26"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "total",
+    "air",
+    "temperature",
+    "sampling",
+    "study",
+    "strength",
+    "column",
+    "project",
+    "frequency",
+    "high",
+    "data",
+    "kattegat"
+  ],
+  "publication_year": [
+    "1974-08",
+    "1977-11"
+  ],
+  "publisher": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/32/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1974-08 to 1977-11",
+    "1974-08",
+    "1977-11"
+  ],
+  "title": [
+    "The infuence of sampling frequency on the study of time variations of hydrographic parameters (1974-1977)"
+  ],
+  "version": [
+    null
+  ]
+}

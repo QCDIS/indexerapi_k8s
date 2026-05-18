@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Opaque key term identifying the type of particles belonging to a specific flow cytometry cluster, taken from the NVS SeaDataCloud Flow Cytometry Standardised Cluster Names controlled vocabulary F02."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IDCLFL02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-02-01T21:53:44"
+  ],
+  "potential_topics": [
+    "controlled",
+    "belonging",
+    "vocabulary",
+    "cluster",
+    "key",
+    "opaque",
+    "flow",
+    "identifying",
+    "term",
+    "specific",
+    "taken",
+    "type"
+  ],
+  "publication_year": [
+    "2018-02-01T21:53:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IDCLFL02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IDCLFL02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Registered name identifier of flow cytometry cluster by classification to a term from the NVS SeaDataCloud Flow Cytometry Standardised Cluster Names Vocabulary (SDN:F02::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

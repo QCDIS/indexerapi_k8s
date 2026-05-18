@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Concentration (mass or moles) of the analyte contained in a unit volume of the part of the atmosphere composed entirely of gases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HLAT0014"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-07"
+  ],
+  "potential_topics": [
+    "contained",
+    "unit",
+    "composed",
+    "volume",
+    "entirely",
+    "part",
+    "atmosphere",
+    "concentration"
+  ],
+  "publication_year": [
+    "2016-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HLAT0014"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HLAT0014/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of myrcene {CAS 123-35-3} per unit volume of the atmosphere [gaseous phase] by gas chromatography-mass spectrometry"
+  ],
+  "version": [
+    "1"
+  ]
+}

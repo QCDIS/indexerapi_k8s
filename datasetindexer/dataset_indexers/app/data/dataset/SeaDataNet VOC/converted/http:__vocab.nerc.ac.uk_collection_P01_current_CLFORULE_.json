@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Colour of the water column matched against a set of standard vials of coloured liquids identified by numerical labels from 1-21."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CLFORULE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-08-14T11:28:29"
+  ],
+  "potential_topics": [
+    "matched",
+    "water",
+    "column",
+    "identified",
+    "standard",
+    "numerical",
+    "set"
+  ],
+  "publication_year": [
+    "2014-08-14T11:28:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CLFORULE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CLFORULE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Colour of the water body by visual estimation and conversion to a number on the Forel-Ule scale"
+  ],
+  "version": [
+    "2"
+  ]
+}

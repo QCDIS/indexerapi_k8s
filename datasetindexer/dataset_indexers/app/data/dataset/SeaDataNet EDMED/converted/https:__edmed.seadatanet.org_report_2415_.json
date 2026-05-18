@@ -1,0 +1,80 @@
+{
+  "contact": [
+    "Gabriel Ion"
+  ],
+  "contributor": [
+    "National Institute of Marine Geology"
+  ],
+  "creator": [
+    "National Institute of Marine Geology"
+  ],
+  "description": [
+    "The objective of the project was to produce a complex sedimentological map of the Romanian sector of the Western Black Sea. In the framework of this project seafloor samples have been acquired using a Van Veen grab. The code of these measurements was BS-SED (bottom sediments for 1:200 000 and 1:50 000 scale sedimentological map). These samples have been taken for sub-sampling in order to analyses them for grain sieze, clay mineralogy, heavy minerals, forams, ostracods, molluscs, pollen and CaCo3 contents. Data are in electronic format and as graphs on paper. The positioning has been done by means of the HiFix system."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "seagrass cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition"
+  ],
+  "identifier": [
+    "41002004"
+  ],
+  "instrument": [
+    "Sediment grabs"
+  ],
+  "keywords": [
+    "Mineralogical composition; Sediment microfossil morphology parameters; Mineral chemistry; Sediment grain size parameters; Inorganic chemical composition of sediment or rocks; Sediment pollen content; Carbon concentrations in sediment"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-06"
+  ],
+  "potential_topics": [
+    "sediment",
+    "western",
+    "sector",
+    "black",
+    "grain",
+    "map",
+    "composition"
+  ],
+  "publication_year": [
+    "1980"
+  ],
+  "publisher": [
+    "National Institute of Marine Geology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2415/"
+  ],
+  "spatial_coverage": [
+    "Western Black Sea"
+  ],
+  "temporal_coverage": [
+    "1980"
+  ],
+  "title": [
+    "Bottom sediments of the Romanian sector of the Western Black Sea - BS_SED/1980"
+  ],
+  "version": [
+    null
+  ]
+}

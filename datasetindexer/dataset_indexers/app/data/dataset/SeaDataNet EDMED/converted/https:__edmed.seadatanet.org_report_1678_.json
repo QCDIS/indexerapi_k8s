@@ -1,0 +1,95 @@
+{
+  "contact": [],
+  "contributor": [
+    "Maritime Institute"
+  ],
+  "creator": [
+    "Maritime Institute"
+  ],
+  "description": [
+    "The measuring network contains 22 stations of water-level measurements. Among these stations, 3 belong to the Institute of Meteorology and Water Management and 17 to the Maritime Institute Szczecin Branch (MISB). In addition, 3 non-operational stations of MISB are included. Graphs obtained from measuring devices are currently digitized, verified with regard to possible devices malfunctioning and subsequently placed into the computer database as time series of water levels for particular stations. Density of digitizing equals 150 points per week on average and depends on the variability of the levels. The database hard-copy outputs are either graphical or tabular.\n\nDatabase records are currently used for the development and application of hydrological and hydraulic mathematical models of the region and can be used for stochastic analysis as well.\n\nThe database outputs can be linked with the RC10 database (the system for digitized measurements of hydrological and meteorological variables)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "sea state",
+    "hard coral cover and composition",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition",
+    "sea surface height"
+  ],
+  "identifier": [
+    "21008001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Sea level"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-08"
+  ],
+  "potential_topics": [
+    "water",
+    "measuring",
+    "level",
+    "network",
+    "used",
+    "database",
+    "meteorology",
+    "institute",
+    "sea",
+    "digitized",
+    "branch",
+    "maritime"
+  ],
+  "publication_year": [
+    "1983 - 1996"
+  ],
+  "publisher": [
+    "Maritime Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1678/"
+  ],
+  "spatial_coverage": [
+    "Poland",
+    "Baltic Sea",
+    "Odra river",
+    "Odra Lagoon"
+  ],
+  "temporal_coverage": [
+    "1983 - 1996"
+  ],
+  "title": [
+    "HIMOS - hydrology and meteorology of Szczecin Odra river, southern Baltic Sea (1983-)"
+  ],
+  "version": [
+    null
+  ]
+}

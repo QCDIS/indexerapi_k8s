@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In accordance with common usage in geophysical disciplines, 'flux' implies per unit area, called 'flux density' in physics. The atmosphere convective mass flux is the vertical transport of mass for a field of cumulus clouds or thermals, given by the product of air density and vertical velocity. For an area-average, cell_methods should specify whether the average is over all the area or the area of updrafts only."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0009"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-03-11T13:08:04"
+  ],
+  "potential_topics": [
+    "density",
+    "field",
+    "vertical",
+    "specify",
+    "implies",
+    "flux",
+    "mass",
+    "common",
+    "area",
+    "accordance"
+  ],
+  "publication_year": [
+    "2010-03-11T13:08:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0009"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0009/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_convective_mass_flux"
+  ],
+  "version": [
+    "1"
+  ]
+}

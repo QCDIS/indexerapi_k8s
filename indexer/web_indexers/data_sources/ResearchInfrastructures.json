@@ -1,0 +1,1331 @@
+{
+  "icos-cp.eu": {
+    "id": 1,
+    "url": "https://www.icos-cp.eu/",
+    "domain": "Multi-domain",
+    "title": "Integrated Carbon Observation System",
+    "acronym": "ICOS",
+    "domain_names": [
+      "icos-cp.eu",
+      "icos-atc.lsce.ipsl.fr",
+      "www.icos-etc.eu",
+      "www.icos-cal.eu"
+    ]
+  },
+  "seadatanet.org": {
+    "id": 2,
+    "url": "https://www.seadatanet.org/",
+    "domain": "Marine",
+    "title": "Pan-European infrastructure for ocean and marine data management",
+    "acronym": "SeaDataNet",
+    "domain_names": [
+      "seadatanet.org"
+    ]
+  },
+  "lifewatch.eu": {
+    "id": 3,
+    "url": "https://www.lifewatch.eu/",
+    "domain": "Multi-domain",
+    "title": "An e-Infrastructure for basic research on biodiversity and ecosystems",
+    "acronym": "LifeWatch",
+    "domain_names": [
+      "lifewatch.eu"
+    ]
+  },
+  "anaee.eu": {
+    "id": 4,
+    "url": "https://www.anaee.eu/",
+    "domain": "Terrestrial ecosystem / Biodiversity",
+    "title": "Analysis and Experimentation on Ecosystems",
+    "acronym": "AnaEE",
+    "domain_names": [
+      "anaee.eu"
+    ]
+  },
+  "actris.eu": {
+    "id": 5,
+    "url": "https://www.actris.eu/",
+    "domain": "Atmospheric",
+    "title": "The Aerosol, Clouds and Trace Gases Research Infrastructure",
+    "acronym": "ACTRIS",
+    "domain_names": [
+      "actris.eu",
+      "actris.nilu.no",
+      "actris-ecac.eu"
+    ]
+  },
+  "aquacosm.eu": {
+    "id": 6,
+    "url": "https://www.aquacosm.eu/",
+    "domain": "Marine / Freshwater",
+    "title": "EU network of mesocosms facilities for research on marine and freshwater",
+    "acronym": "AQUACOSM",
+    "domain_names": [
+      "aquacosm.eu"
+    ]
+  },
+  "arise-project.eu": {
+    "id": 7,
+    "url": "http://arise-project.eu/",
+    "domain": "Atmosphere",
+    "title": "Atmospheric dynamics Research InfraStructure in Europe",
+    "acronym": "ARISE",
+    "domain_names": [
+      "arise-project.eu",
+      "arise-portal.eu"
+    ]
+  },
+  "danubius-pp.eu": {
+    "id": 8,
+    "url": "https://www.danubius-ri.eu/",
+    "domain": "River / Marine",
+    "title": "Preparatory Phase For The Paneuropean Research Infrastructure",
+    "acronym": "DANUBIUS-RI",
+    "domain_names": [
+      "danubius-ri.eu",
+      "danubius-ri.de"
+    ]
+  },
+  "dissco.eu": {
+    "id": 9,
+    "url": "https://www.dissco.eu/",
+    "domain": "Terrestrial ecosystem / Biodiversity",
+    "title": "Distributed System of Scientific Collections",
+    "acronym": "DiSSCo",
+    "domain_names": [
+      "dissco.eu",
+      "dissco.tech"
+    ]
+  },
+  "eiscat.se": {
+    "id": 10,
+    "url": "https://eiscat.se/",
+    "domain": "Atmospheric",
+    "title": "EISCAT Scientific Association",
+    "acronym": "EISCAT 3D",
+    "domain_names": [
+      "eiscat.se",
+      "eiscat.uit.no"
+    ]
+  },
+  "elter-ri.eu": {
+    "id": 11,
+    "url": "https://elter-ri.eu/",
+    "domain": "Biodiversity / Ecosystems",
+    "title": "Long-Term Ecosystem Research in Europe",
+    "acronym": "eLTER RI",
+    "domain_names": [
+      "elter-ri.eu"
+    ]
+  },
+  "embrc.eu": {
+    "id": 12,
+    "url": "https://www.embrc.eu/",
+    "domain": "Marine / Biodiversity",
+    "title": "Long-Term Ecosystem Research in Europe",
+    "acronym": "EMBRC",
+    "domain_names": [
+      "embrc.eu"
+    ]
+  },
+  "emso.eu": {
+    "id": 13,
+    "url": "https://emso.eu/",
+    "domain": "Multi-domain",
+    "title": "European Multidisciplinary Seafloor and water column Observatory",
+    "acronym": "EMSO",
+    "domain_names": [
+      "emso.eu"
+    ]
+  },
+  "emphasis.plant-phenotyping.eu": {
+    "id": 14,
+    "url": "https://emphasis.plant-phenotyping.eu/",
+    "domain": "Terrestrial Ecosystem",
+    "title": "European Infrastructure for Plant Phenotyping",
+    "acronym": "EMPHASIS",
+    "domain_names": [
+      "emphasis.plant-phenotyping.eu"
+    ]
+  },
+  "epos-eu.org": {
+    "id": 15,
+    "url": "https://www.epos-eu.org/",
+    "domain": "Solid Earth Science",
+    "title": "European Plate Observing System",
+    "acronym": "EPOS",
+    "domain_names": [
+      "epos-eu.org"
+    ]
+  },
+  "eufar.net": {
+    "id": 16,
+    "url": "https://www.eufar.net/",
+    "domain": "Atmospheric",
+    "title": "The EUropean Facility for Airborne Research",
+    "acronym": "EUFAR",
+    "domain_names": [
+      "eufar.net"
+    ]
+  },
+  "euro-argo.eu": {
+    "id": 17,
+    "url": "https://www.euro-argo.eu/",
+    "domain": "Marine",
+    "title": "European Research Infrastructure Consortium for observing the Ocean",
+    "acronym": "Euro-Argo ERIC",
+    "domain_names": [
+      "euro-argo.eu"
+    ]
+  },
+  "eurofleets.eu": {
+    "id": 18,
+    "url": "https://www.eurofleets.eu/",
+    "domain": "Marine",
+    "title": "An alliance of European marine research infrastructure to meet the evolving needs of the research and industrial communities",
+    "acronym": "EUROFLEETS+",
+    "domain_names": [
+      "eurofleets.eu"
+    ]
+  },
+  "eurogoos.eu": {
+    "id": 19,
+    "url": "https://eurogoos.eu/",
+    "domain": "Marine",
+    "title": "European Global Ocean Observing System",
+    "acronym": "EuroGOOS",
+    "domain_names": [
+      "eurogoos.eu"
+    ]
+  },
+  "eurochamp.org": {
+    "id": 20,
+    "url": "https://www.eurochamp.org/",
+    "domain": "Atmospheric",
+    "title": "Integration of European Simulation Chambers for Investigating Atmospheric Processes",
+    "acronym": "EUROCHAMP",
+    "domain_names": [
+      "eurochamp.org"
+    ]
+  },
+  "hemera-h2020.eu": {
+    "id": 21,
+    "url": "https://www.hemera-h2020.eu/",
+    "domain": "Atmospheric",
+    "title": "Integrated access to balloon-borne platforms for innovative research and technology",
+    "acronym": "HEMERA",
+    "domain_names": [
+      "hemera-h2020.eu"
+    ]
+  },
+  "iagos.org": {
+    "id": 22,
+    "url": "https://www.iagos.org/",
+    "domain": "Atmospheric",
+    "title": "In Service Aircraft for a Global Observing System",
+    "acronym": "IAGOS",
+    "domain_names": [
+      "iagos.org",
+      "iagos-data.fr",
+      "iagos-comm.iek.fz-juelich.de"
+    ]
+  },
+  "eu-interact.org": {
+    "id": 23,
+    "url": "https://eu-interact.org/",
+    "domain": "Terrestrial Ecosystem",
+    "title": "Building Capacity For Environmental Research And Monitoring In Arctic And Neighbouring Alpine And Forest Areas",
+    "acronym": "INTERACT",
+    "domain_names": [
+      "eu-interact.org",
+      "interact-gis.org"
+    ]
+  },
+  "is.enes.org": {
+    "id": 24,
+    "url": "https://is.enes.org/",
+    "domain": "Multi-domain",
+    "title": "Infrastructure For The European Network For Earth System Modelling Enes",
+    "acronym": "IS-ENES",
+    "domain_names": [
+      "is.enes.org",
+      "is-enes3.github.io"
+    ]
+  },
+  "jerico-ri.eu": {
+    "id": 25,
+    "url": "https://www.jerico-ri.eu/",
+    "domain": "Marine",
+    "title": "The European Integrated Infrastructure For In Situ Coastal Observation",
+    "acronym": "JERICO-RI",
+    "domain_names": [
+      "jerico-ri.eu"
+    ]
+  },
+  "sios-svalbard.org": {
+    "id": 26,
+    "url": "https://www.sios-svalbard.org/",
+    "domain": "Multi-domain",
+    "title": "Svalbard integrated Earth observing system",
+    "acronym": "SIOS",
+    "domain_names": [
+      "sios-svalbard.org"
+    ]
+  },
+  "envri.eu": {
+    "id": 27,
+    "url": "https://envri.eu/",
+    "domain": "Multi-domain",
+    "title": "ENVRI community",
+    "acronym": "KB",
+    "domain_names": [
+      "envri.eu"
+    ]
+  },
+  "groom-ri.eu": {
+    "id": 28,
+    "url": "https://www.groom-ri.eu/",
+    "domain": "Marine",
+    "title": "Gliders for Research, Ocean Observation and Management",
+    "acronym": "GROOM-RI",
+    "domain_names": [
+      "groom-ri.eu"
+    ]
+  },
+  "cetaf.org": {
+    "id": 29,
+    "url": "https://cetaf.org/",
+    "domain": "Biodiversity",
+    "title": "Consortium of European Taxonomic Facilities",
+    "acronym": "CETAF",
+    "domain_names": [
+      "cetaf.org"
+    ]
+  },
+  "hubtest.envri-fair.eu": {
+    "id": 30,
+    "url": "https://envri-hub.envri.eu/",
+    "domain": "Multi-domain",
+    "title": "ENVRI hub",
+    "acronym": "ENVRI-HUB",
+    "domain_names": [
+      "envri-hub.envri.eu"
+    ]
+  },
+  "iagos.aeris-data.fr": {
+    "id": 31,
+    "url": "https://iagos.aeris-data.fr/download-instructions/",
+    "domain": "Data Usage",
+    "title": "How to use the Data Portal",
+    "acronym": "IAGOS-HUB",
+    "domain_names": [
+      "iagos.aeris-data.fr"
+    ]
+  },
+  "www.argodatamgt.org": {
+    "id": 32,
+    "url": "http://www.argodatamgt.org/Access-to-data/Argo-GDAC-synchronization-service",
+    "domain": "Data Synchronization",
+    "title": "Argo GDAC Synchronization Service",
+    "acronym": "ARGO-GDAC",
+    "domain_names": [
+      "www.argodatamgt.org"
+    ]
+  },
+  "data.marine.copernicus.eu/INSITU_GLO_PHY_TS_DISCRETE_MY_013_001": {
+    "id": 33,
+    "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_TS_DISCRETE_MY_013_001/description",
+    "domain": "Oceanographic Data",
+    "title": "In Situ Global Physical Time Series Discrete MyOcean",
+    "acronym": "CMEMS-DISCRETE",
+    "domain_names": [
+      "data.marine.copernicus.eu"
+    ]
+  },
+  "www.data-terra.org/pole-odatis": {
+    "id": 34,
+    "url": "https://www.data-terra.org/pole-odatis/",
+    "domain": "Ocean Data Infrastructure",
+    "title": "ODATIS - Ocean Data Hub",
+    "acronym": "ODATIS",
+    "domain_names": [
+      "www.data-terra.org"
+    ]
+  },
+  "data.blue-cloud.org": {
+    "id": 35,
+    "url": "https://data.blue-cloud.org/search/argo",
+    "domain": "Marine Data Search",
+    "title": "Blue-Cloud Argo Data Search",
+    "acronym": "BLUE-CLOUD",
+    "domain_names": [
+      "data.blue-cloud.org"
+    ]
+  },
+  "envrihub.vm.fedcloud.eu": {
+    "id": 36,
+    "url": "https://envrihub.vm.fedcloud.eu/",
+    "domain": "Environmental Data Integration",
+    "title": "ENVRIhub Portal",
+    "acronym": "ENVRIHUB",
+    "domain_names": [
+      "envrihub.vm.fedcloud.eu"
+    ]
+  },
+  "vocab.nerc.ac.uk": {
+    "id": 37,
+    "url": "https://vocab.nerc.ac.uk/",
+    "domain": "Semantic Vocabulary",
+    "title": "NERC Vocabulary Server",
+    "acronym": "NVS",
+    "domain_names": [
+      "vocab.nerc.ac.uk"
+    ]
+  },
+  "fleetmonitoring.euro-argo.eu": {
+    "id": 38,
+    "url": "https://fleetmonitoring.euro-argo.eu/dashboard?Status=Active",
+    "domain": "Operational Monitoring",
+    "title": "Euro-Argo Fleet Monitoring Dashboard",
+    "acronym": "EURO-ARGO-FLEET",
+    "domain_names": [
+      "fleetmonitoring.euro-argo.eu"
+    ]
+  },
+  "dataselection.euro-argo.eu": {
+    "id": 39,
+    "url": "https://dataselection.euro-argo.eu/",
+    "domain": "Data Access",
+    "title": "Euro-Argo Data Selection Tool",
+    "acronym": "EURO-ARGO-SELECT",
+    "domain_names": [
+      "dataselection.euro-argo.eu"
+    ]
+  },
+  "erddap.ifremer.fr": {
+    "id": 40,
+    "url": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats.html",
+    "domain": "Ocean Data Server",
+    "title": "IFREMER ERDDAP Argo Floats",
+    "acronym": "ERDDAP-ARGO",
+    "domain_names": [
+      "erddap.ifremer.fr"
+    ]
+  },
+  "stac-browser.ifremer.fr": {
+    "id": 41,
+    "url": "https://stac-browser.ifremer.fr/?.language=en",
+    "domain": "Metadata Catalog",
+    "title": "IFREMER STAC Browser",
+    "acronym": "STAC-IFREMER",
+    "domain_names": [
+      "stac-browser.ifremer.fr"
+    ]
+  },
+  "data.marine.copernicus.eu/INSITU_GLO_PHY_TS_OA_MY_013_052": {
+    "id": 43,
+    "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_TS_OA_MY_013_052/description",
+    "domain": "Ocean Reprocessed Data",
+    "title": "CMEMS INSITU GLO PHY TS OA MY 013 052",
+    "acronym": "CMEMS-OA-MY",
+    "domain_names": [
+      "data.marine.copernicus.eu"
+    ]
+  },
+  "data.marine.copernicus.eu/INSITU_GLO_PHY_TS_OA_NRT_013_002": {
+    "id": 44,
+    "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_TS_OA_NRT_013_002/description",
+    "domain": "Near Real-Time Ocean Data",
+    "title": "CMEMS INSITU GLO PHY TS OA NRT 013 002",
+    "acronym": "CMEMS-OA-NRT",
+    "domain_names": [
+      "data.marine.copernicus.eu"
+    ]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/2p2f3-zv752": {
+    "id": 45,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=2p2f3-zv752&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – 2p2f3-zv752",
+    "acronym": "OAR-2P2F3-ZV752",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/2p2f3-zv752": {
+    "id": 46,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/2p2f3-zv752",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 2p2f3-zv752 (API)",
+    "acronym": "EXT-2P2F3-ZV752",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/2p2f3-zv752": {
+    "id": 47,
+    "url": "https://dar.elter-ri.eu/external-datasets/2p2f3-zv752",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 2p2f3-zv752 (HTML)",
+    "acronym": "EXT-2P2F3-ZV752",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "hdl.handle.net/11304/8f20e68a-6592-46c3-a173-a1dccf6f6cd5": {
+    "id": 48,
+    "url": "https://hdl.handle.net/11304/8f20e68a-6592-46c3-a173-a1dccf6f6cd5",
+    "domain": "hdl.handle.net",
+    "title": "Handle Record – 11304/8f20e68a-6592-46c3-a173-a1dccf6f6cd5",
+    "acronym": "HANDLE-8F20E68A",
+    "domain_names": ["hdl.handle.net"]
+  },
+  "hdl.handle.net/11304/d05df18b-8865-4227-8438-a408f86ec447": {
+    "id": 49,
+    "url": "https://hdl.handle.net/11304/d05df18b-8865-4227-8438-a408f86ec447",
+    "domain": "hdl.handle.net",
+    "title": "Handle Record – 11304/d05df18b-8865-4227-8438-a408f86ec447",
+    "acronym": "HANDLE-D05DF18B",
+    "domain_names": ["hdl.handle.net"]
+  },
+  "hdl.handle.net/11304/1ced2053-faad-4798-b51e-bfda901eed55": {
+    "id": 50,
+    "url": "https://hdl.handle.net/11304/1ced2053-faad-4798-b51e-bfda901eed55",
+    "domain": "hdl.handle.net",
+    "title": "Handle Record – 11304/1ced2053-faad-4798-b51e-bfda901eed55",
+    "acronym": "HANDLE-1CED2053",
+    "domain_names": ["hdl.handle.net"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/d0pxm-wcm28": {
+    "id": 51,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=d0pxm-wcm28&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – d0pxm-wcm28",
+    "acronym": "OAR-D0PXM-WCM28",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/d0pxm-wcm28": {
+    "id": 52,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/d0pxm-wcm28",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – d0pxm-wcm28 (API)",
+    "acronym": "EXT-D0PXM-WCM28",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/d0pxm-wcm28": {
+    "id": 53,
+    "url": "https://dar.elter-ri.eu/external-datasets/d0pxm-wcm28",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – d0pxm-wcm28 (HTML)",
+    "acronym": "EXT-D0PXM-WCM28",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "hdl.handle.net/11304/c04e15ed-ff32-445c-b316-3fc76c30499e": {
+    "id": 54,
+    "url": "https://hdl.handle.net/11304/c04e15ed-ff32-445c-b316-3fc76c30499e",
+    "domain": "hdl.handle.net",
+    "title": "Handle Record – 11304/c04e15ed-ff32-445c-b316-3fc76c30499e",
+    "acronym": "HANDLE-C04E15ED",
+    "domain_names": ["hdl.handle.net"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/gb9p2-bap84": {
+    "id": 55,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=gb9p2-bap84&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – gb9p2-bap84",
+    "acronym": "OAR-GB9P2-BAP84",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/gb9p2-bap84": {
+    "id": 56,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/gb9p2-bap84",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gb9p2-bap84 (API)",
+    "acronym": "EXT-GB9P2-BAP84",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/gb9p2-bap84": {
+    "id": 57,
+    "url": "https://dar.elter-ri.eu/external-datasets/gb9p2-bap84",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gb9p2-bap84 (HTML)",
+    "acronym": "EXT-GB9P2-BAP84",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/Aq-j5f9Bp_fGhjp6vcXpE32O": {
+    "id": 58,
+    "url": "https://data.fieldsites.se/objects/Aq-j5f9Bp_fGhjp6vcXpE32O",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – Aq-j5f9Bp_fGhjp6vcXpE32O",
+    "acronym": "FS-AQ-J5F9BP",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/s5627-q0j33": {
+    "id": 59,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=s5627-q0j33&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – s5627-q0j33",
+    "acronym": "OAR-S5627-Q0J33",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/s5627-q0j33": {
+    "id": 60,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/s5627-q0j33",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – s5627-q0j33 (API)",
+    "acronym": "EXT-S5627-Q0J33",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/s5627-q0j33": {
+    "id": 61,
+    "url": "https://dar.elter-ri.eu/external-datasets/s5627-q0j33",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – s5627-q0j33 (HTML)",
+    "acronym": "EXT-S5627-Q0J33",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/JrhMJ7YeOiC1Q0WtxL7gZEn3": {
+    "id": 62,
+    "url": "https://data.fieldsites.se/objects/JrhMJ7YeOiC1Q0WtxL7gZEn3",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – JrhMJ7YeOiC1Q0WtxL7gZEn3",
+    "acronym": "FS-JRHMJ7YE",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/ar0ay-05n16": {
+    "id": 63,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=ar0ay-05n16&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – ar0ay-05n16",
+    "acronym": "OAR-AR0AY-05N16",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/ar0ay-05n16": {
+    "id": 64,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/ar0ay-05n16",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – ar0ay-05n16 (API)",
+    "acronym": "EXT-AR0AY-05N16",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/ar0ay-05n16": {
+    "id": 65,
+    "url": "https://dar.elter-ri.eu/external-datasets/ar0ay-05n16",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – ar0ay-05n16 (HTML)",
+    "acronym": "EXT-AR0AY-05N16",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/qvLqJAFpDN2XC_C10Qe-i15c": {
+    "id": 66,
+    "url": "https://data.fieldsites.se/objects/qvLqJAFpDN2XC_C10Qe-i15c",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – qvLqJAFpDN2XC_C10Qe-i15c",
+    "acronym": "FS-QVLQJAFP",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/g4dga-kga87": {
+    "id": 67,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=g4dga-kga87&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – g4dga-kga87",
+    "acronym": "OAR-G4DGA-KGA87",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/g4dga-kga87": {
+    "id": 68,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/g4dga-kga87",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – g4dga-kga87 (API)",
+    "acronym": "EXT-G4DGA-KGA87",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/g4dga-kga87": {
+    "id": 69,
+    "url": "https://dar.elter-ri.eu/external-datasets/g4dga-kga87",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – g4dga-kga87 (HTML)",
+    "acronym": "EXT-G4DGA-KGA87",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/rRm9c842FoWVfcW7GklRTavQ": {
+    "id": 70,
+    "url": "https://data.fieldsites.se/objects/rRm9c842FoWVfcW7GklRTavQ",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – rRm9c842FoWVfcW7GklRTavQ",
+    "acronym": "FS-RRM9C842",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/gfxfv-6fg80": {
+    "id": 71,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=gfxfv-6fg80&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – gfxfv-6fg80",
+    "acronym": "OAR-GFXFV-6FG80",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/gfxfv-6fg80": {
+    "id": 72,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/gfxfv-6fg80",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gfxfv-6fg80 (API)",
+    "acronym": "EXT-GFXFV-6FG80",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/gfxfv-6fg80": {
+    "id": 73,
+    "url": "https://dar.elter-ri.eu/external-datasets/gfxfv-6fg80",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gfxfv-6fg80 (HTML)",
+    "acronym": "EXT-GFXFV-6FG80",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/A0TZIQD4DbNd2iqGMHu_M4lU": {
+    "id": 74,
+    "url": "https://data.fieldsites.se/objects/A0TZIQD4DbNd2iqGMHu_M4lU",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – A0TZIQD4DbNd2iqGMHu_M4lU",
+    "acronym": "FS-A0TZIQD4",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/jtrr3-sa742": {
+    "id": 75,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=jtrr3-sa742&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – jtrr3-sa742",
+    "acronym": "OAR-JTRR3-SA742",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/jtrr3-sa742": {
+    "id": 76,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/jtrr3-sa742",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – jtrr3-sa742 (API)",
+    "acronym": "EXT-JTRR3-SA742",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/jtrr3-sa742": {
+    "id": 77,
+    "url": "https://dar.elter-ri.eu/external-datasets/jtrr3-sa742",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – jtrr3-sa742 (HTML)",
+    "acronym": "EXT-JTRR3-SA742",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/PAdGRZeVbfb8_EvQv6e0xD4j": {
+    "id": 78,
+    "url": "https://data.fieldsites.se/objects/PAdGRZeVbfb8_EvQv6e0xD4j",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – PAdGRZeVbfb8_EvQv6e0xD4j",
+    "acronym": "FS-PADGRZEV",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/9pqqx-s3213": {
+    "id": 79,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=9pqqx-s3213&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – 9pqqx-s3213",
+    "acronym": "OAR-9PQQX-S3213",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/9pqqx-s3213": {
+    "id": 80,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/9pqqx-s3213",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 9pqqx-s3213 (API)",
+    "acronym": "EXT-9PQQX-S3213",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/9pqqx-s3213": {
+    "id": 81,
+    "url": "https://dar.elter-ri.eu/external-datasets/9pqqx-s3213",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 9pqqx-s3213 (HTML)",
+    "acronym": "EXT-9PQQX-S3213",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/po4YzOHUhe5gI8WQ8N-E--5P": {
+    "id": 82,
+    "url": "https://data.fieldsites.se/objects/po4YzOHUhe5gI8WQ8N-E--5P",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – po4YzOHUhe5gI8WQ8N-E--5P",
+    "acronym": "FS-PO4YZOHU",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/7jc35-ezz94": {
+    "id": 83,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=7jc35-ezz94&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – 7jc35-ezz94",
+    "acronym": "OAR-7JC35-EZZ94",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/7jc35-ezz94": {
+    "id": 84,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/7jc35-ezz94",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 7jc35-ezz94 (API)",
+    "acronym": "EXT-7JC35-EZZ94",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/7jc35-ezz94": {
+    "id": 85,
+    "url": "https://dar.elter-ri.eu/external-datasets/7jc35-ezz94",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 7jc35-ezz94 (HTML)",
+    "acronym": "EXT-7JC35-EZZ94",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/WtF5sioaxmtCu61bch6Syuz-": {
+    "id": 86,
+    "url": "https://data.fieldsites.se/objects/WtF5sioaxmtCu61bch6Syuz-",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – WtF5sioaxmtCu61bch6Syuz-",
+    "acronym": "FS-WTFSIOAX",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/g4gk7-wse77": {
+    "id": 87,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=g4gk7-wse77&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – g4gk7-wse77",
+    "acronym": "OAR-G4GK7-WSE77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/g4gk7-wse77": {
+    "id": 88,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/g4gk7-wse77",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – g4gk7-wse77 (API)",
+    "acronym": "EXT-G4GK7-WSE77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/g4gk7-wse77": {
+    "id": 89,
+    "url": "https://dar.elter-ri.eu/external-datasets/g4gk7-wse77",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – g4gk7-wse77 (HTML)",
+    "acronym": "EXT-G4GK7-WSE77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/4Qqc9wwjdMZTybjsUAlu5LB7": {
+    "id": 90,
+    "url": "https://data.fieldsites.se/objects/4Qqc9wwjdMZTybjsUAlu5LB7",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – 4Qqc9wwjdMZTybjsUAlu5LB7",
+    "acronym": "FS-4QQC9WWJ",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/1hts1-69t77": {
+    "id": 91,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=1hts1-69t77&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – 1hts1-69t77",
+    "acronym": "OAR-1HTS1-69T77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/1hts1-69t77": {
+    "id": 92,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/1hts1-69t77",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 1hts1-69t77 (API)",
+    "acronym": "EXT-1HTS1-69T77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/1hts1-69t77": {
+    "id": 93,
+    "url": "https://dar.elter-ri.eu/external-datasets/1hts1-69t77",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 1hts1-69t77 (HTML)",
+    "acronym": "EXT-1HTS1-69T77",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/pu7Qk3ngQdJLR7-XKufg9SPe": {
+    "id": 94,
+    "url": "https://data.fieldsites.se/objects/pu7Qk3ngQdJLR7-XKufg9SPe",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – pu7Qk3ngQdJLR7-XKufg9SPe",
+    "acronym": "FS-PU7QK3NG",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/gs3y8-2gk24": {
+    "id": 95,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=gs3y8-2gk24&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – gs3y8-2gk24",
+    "acronym": "OAR-GS3Y8-2GK24",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/gs3y8-2gk24": {
+    "id": 96,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/gs3y8-2gk24",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gs3y8-2gk24 (API)",
+    "acronym": "EXT-GS3Y8-2GK24",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/gs3y8-2gk24": {
+    "id": 97,
+    "url": "https://dar.elter-ri.eu/external-datasets/gs3y8-2gk24",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gs3y8-2gk24 (HTML)",
+    "acronym": "EXT-GS3Y8-2GK24",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/PTxCnab03OeRioPfOSWgb1z0": {
+    "id": 98,
+    "url": "https://data.fieldsites.se/objects/PTxCnab03OeRioPfOSWgb1z0",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – PTxCnab03OeRioPfOSWgb1z0",
+    "acronym": "FS-PTXCNAB0",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/ms94w-fzh43": {
+    "id": 99,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=ms94w-fzh43&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – ms94w-fzh43",
+    "acronym": "OAR-MS94W-FZH43",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/ms94w-fzh43": {
+    "id": 100,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/ms94w-fzh43",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – ms94w-fzh43 (API)",
+    "acronym": "EXT-MS94W-FZH43",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/ms94w-fzh43": {
+    "id": 101,
+    "url": "https://dar.elter-ri.eu/external-datasets/ms94w-fzh43",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – ms94w-fzh43 (HTML)",
+    "acronym": "EXT-MS94W-FZH43",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/OU3AlJEY5HOEpL4u2c7_eYsE": {
+    "id": 102,
+    "url": "https://data.fieldsites.se/objects/OU3AlJEY5HOEpL4u2c7_eYsE",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – OU3AlJEY5HOEpL4u2c7_eYsE",
+    "acronym": "FS-OU3ALJEY",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/fspx4-nrd56": {
+    "id": 103,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=fspx4-nrd56&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – fspx4-nrd56",
+    "acronym": "OAR-FSPX4-NRD56",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/fspx4-nrd56": {
+    "id": 104,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/fspx4-nrd56",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – fspx4-nrd56 (API)",
+    "acronym": "EXT-FSPX4-NRD56",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/fspx4-nrd56": {
+    "id": 105,
+    "url": "https://dar.elter-ri.eu/external-datasets/fspx4-nrd56",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – fspx4-nrd56 (HTML)",
+    "acronym": "EXT-FSPX4-NRD56",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/GDUSsXTyp9CjdyhIfaJANAdv": {
+    "id": 106,
+    "url": "https://data.fieldsites.se/objects/GDUSsXTyp9CjdyhIfaJANAdv",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – GDUSsXTyp9CjdyhIfaJANAdv",
+    "acronym": "FS-GDUSSXTY",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/wvyq4-3r391": {
+    "id": 107,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=wvyq4-3r391&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – wvyq4-3r391",
+    "acronym": "OAR-WVYQ4-3R391",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/wvyq4-3r391": {
+    "id": 108,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/wvyq4-3r391",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – wvyq4-3r391 (API)",
+    "acronym": "EXT-WVYQ4-3R391",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/wvyq4-3r391": {
+    "id": 109,
+    "url": "https://dar.elter-ri.eu/external-datasets/wvyq4-3r391",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – wvyq4-3r391 (HTML)",
+    "acronym": "EXT-WVYQ4-3R391",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/2p7P4ZbtWVDY5gYTuLvFzmIN": {
+    "id": 110,
+    "url": "https://data.fieldsites.se/objects/2p7P4ZbtWVDY5gYTuLvFzmIN",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – 2p7P4ZbtWVDY5gYTuLvFzmIN",
+    "acronym": "FS-2P7P4ZBT",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/08tq6-n6q78": {
+    "id": 111,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=08tq6-n6q78&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – 08tq6-n6q78",
+    "acronym": "OAR-08TQ6-N6Q78",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/08tq6-n6q78": {
+    "id": 112,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/08tq6-n6q78",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 08tq6-n6q78 (API)",
+    "acronym": "EXT-08TQ6-N6Q78",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/08tq6-n6q78": {
+    "id": 113,
+    "url": "https://dar.elter-ri.eu/external-datasets/08tq6-n6q78",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – 08tq6-n6q78 (HTML)",
+    "acronym": "EXT-08TQ6-N6Q78",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/SrGVudsrioJpJkNlRGXyGvYR": {
+    "id": 114,
+    "url": "https://data.fieldsites.se/objects/SrGVudsrioJpJkNlRGXyGvYR",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – SrGVudsrioJpJkNlRGXyGvYR",
+    "acronym": "FS-SRGVUDSR",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/yxsps-3w124": {
+    "id": 115,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=yxsps-3w124&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – yxsps-3w124",
+    "acronym": "OAR-YXSPS-3W124",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/yxsps-3w124": {
+    "id": 116,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/yxsps-3w124",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – yxsps-3w124 (API)",
+    "acronym": "EXT-YXSPS-3W124",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/yxsps-3w124": {
+    "id": 117,
+    "url": "https://dar.elter-ri.eu/external-datasets/yxsps-3w124",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – yxsps-3w124 (HTML)",
+    "acronym": "EXT-YXSPS-3W124",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/3bmzs0zInWJqRwWlyA55JW5x": {
+    "id": 118,
+    "url": "https://data.fieldsites.se/objects/3bmzs0zInWJqRwWlyA55JW5x",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – 3bmzs0zInWJqRwWlyA55JW5x",
+    "acronym": "FS-3BMZS0ZI",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/my9pk-9n818": {
+    "id": 119,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=my9pk-9n818&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – my9pk-9n818",
+    "acronym": "OAR-MY9PK-9N818",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/my9pk-9n818": {
+    "id": 120,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/my9pk-9n818",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – my9pk-9n818 (API)",
+    "acronym": "EXT-MY9PK-9N818",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/my9pk-9n818": {
+    "id": 121,
+    "url": "https://dar.elter-ri.eu/external-datasets/my9pk-9n818",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – my9pk-9n818 (HTML)",
+    "acronym": "EXT-MY9PK-9N818",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "data.fieldsites.se/objects/mb01Qsj7sRkJZiQsFzaUJgVS": {
+    "id": 122,
+    "url": "https://data.fieldsites.se/objects/mb01Qsj7sRkJZiQsFzaUJgVS",
+    "domain": "data.fieldsites.se",
+    "title": "Fieldsites Object – mb01Qsj7sRkJZiQsFzaUJgVS",
+    "acronym": "FS-MB01QSJ7",
+    "domain_names": ["data.fieldsites.se"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/gwm4n-q9a42": {
+    "id": 123,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=gwm4n-q9a42&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – gwm4n-q9a42",
+    "acronym": "OAR-GWM4N-Q9A42",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/gwm4n-q9a42": {
+    "id": 124,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/gwm4n-q9a42",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gwm4n-q9a42 (API)",
+    "acronym": "EXT-GWM4N-Q9A42",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/gwm4n-q9a42": {
+    "id": 125,
+    "url": "https://dar.elter-ri.eu/external-datasets/gwm4n-q9a42",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – gwm4n-q9a42 (HTML)",
+    "acronym": "EXT-GWM4N-Q9A42",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/146/download": {
+    "id": 126,
+    "url": "https://dataregistry.lteritalia.it/documents/146/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 146 – Download",
+    "acronym": "LTER-IT-146",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/xa2b3-3wm08": {
+    "id": 127,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=xa2b3-3wm08&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – xa2b3-3wm08",
+    "acronym": "OAR-XA2B3-3WM08",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/xa2b3-3wm08": {
+    "id": 128,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/xa2b3-3wm08",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – xa2b3-3wm08 (API)",
+    "acronym": "EXT-XA2B3-3WM08",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/xa2b3-3wm08": {
+    "id": 129,
+    "url": "https://dar.elter-ri.eu/external-datasets/xa2b3-3wm08",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – xa2b3-3wm08 (HTML)",
+    "acronym": "EXT-XA2B3-3WM08",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/147/download": {
+    "id": 130,
+    "url": "https://dataregistry.lteritalia.it/documents/147/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 147 – Download",
+    "acronym": "LTER-IT-147",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/hsxw7-x2229": {
+    "id": 131,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=hsxw7-x2229&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – hsxw7-x2229",
+    "acronym": "OAR-HSXW7-X2229",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/hsxw7-x2229": {
+    "id": 132,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/hsxw7-x2229",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – hsxw7-x2229 (API)",
+    "acronym": "EXT-HSXW7-X2229",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/hsxw7-x2229": {
+    "id": 133,
+    "url": "https://dar.elter-ri.eu/external-datasets/hsxw7-x2229",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – hsxw7-x2229 (HTML)",
+    "acronym": "EXT-HSXW7-X2229",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/148/download": {
+    "id": 134,
+    "url": "https://dataregistry.lteritalia.it/documents/148/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 148 – Download",
+    "acronym": "LTER-IT-148",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/mq863-kja52": {
+    "id": 135,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=mq863-kja52&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – mq863-kja52",
+    "acronym": "OAR-MQ863-KJA52",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/mq863-kja52": {
+    "id": 136,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/mq863-kja52",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – mq863-kja52 (API)",
+    "acronym": "EXT-MQ863-KJA52",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/mq863-kja52": {
+    "id": 137,
+    "url": "https://dar.elter-ri.eu/external-datasets/mq863-kja52",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – mq863-kja52 (HTML)",
+    "acronym": "EXT-MQ863-KJA52",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/150/download": {
+    "id": 138,
+    "url": "https://dataregistry.lteritalia.it/documents/150/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 150 – Download",
+    "acronym": "LTER-IT-150",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/zfpjq-jw223": {
+    "id": 139,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=zfpjq-jw223&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – zfpjq-jw223",
+    "acronym": "OAR-ZFPJQ-JW223",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/zfpjq-jw223": {
+    "id": 140,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/zfpjq-jw223",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – zfpjq-jw223 (API)",
+    "acronym": "EXT-ZFPJQ-JW223",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/zfpjq-jw223": {
+    "id": 141,
+    "url": "https://dar.elter-ri.eu/external-datasets/zfpjq-jw223",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – zfpjq-jw223 (HTML)",
+    "acronym": "EXT-ZFPJQ-JW223",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/151/download": {
+    "id": 142,
+    "url": "https://dataregistry.lteritalia.it/documents/151/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 151 – Download",
+    "acronym": "LTER-IT-151",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.elter-ri.eu/api/oar/online-assets/k2qvg-6fn23": {
+    "id": 143,
+    "url": "https://dar.elter-ri.eu/api/oar/online-assets?darAssetId=k2qvg-6fn23&darAssetType=external-dataset",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR OAR Online Assets – k2qvg-6fn23",
+    "acronym": "OAR-K2QVG-6FN23",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/api/external-datasets/k2qvg-6fn23": {
+    "id": 144,
+    "url": "https://dar.elter-ri.eu/api/external-datasets/k2qvg-6fn23",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – k2qvg-6fn23 (API)",
+    "acronym": "EXT-K2QVG-6FN23",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dar.elter-ri.eu/external-datasets/k2qvg-6fn23": {
+    "id": 145,
+    "url": "https://dar.elter-ri.eu/external-datasets/k2qvg-6fn23",
+    "domain": "dar.elter-ri.eu",
+    "title": "DAR External Dataset – k2qvg-6fn23 (HTML)",
+    "acronym": "EXT-K2QVG-6FN23",
+    "domain_names": ["dar.elter-ri.eu"]
+  },
+  "dataregistry.lteritalia.it/documents/152/download": {
+    "id": 146,
+    "url": "https://dataregistry.lteritalia.it/documents/152/download",
+    "domain": "dataregistry.lteritalia.it",
+    "title": "LTER Italia Document 152 – Download",
+    "acronym": "LTER-IT-152",
+    "domain_names": ["dataregistry.lteritalia.it"]
+  },
+  "dar.dev.elter-ri.eu/documentation": {
+    "id": 153,
+    "url": "https://dar.dev.elter-ri.eu/documentation",
+    "domain": "eLTER Data Access and Representation (DAR)",
+    "title": "DAR Developer Documentation",
+    "acronym": "DAR-Docs",
+    "domain_names": [
+      "dar.dev.elter-ri.eu"
+    ]
+  },
+  "vocabs.lter-europe.net/rest/v1/EnvThes": {
+    "id": 154,
+    "url": "https://vocabs.lter-europe.net/rest/v1/EnvThes/",
+    "domain": "eLTER Controlled Vocabularies",
+    "title": "EnvThes Vocabulary Service",
+    "acronym": "EnvThes",
+    "domain_names": [
+      "vocabs.lter-europe.net"
+    ]
+  },
+  "www.elter-ri.eu": {
+    "id": 155,
+    "url": "https://www.elter-ri.eu/",
+    "domain": "eLTER Research Infrastructure",
+    "title": "eLTER Website",
+    "acronym": "eLTER",
+    "domain_names": [
+      "www.elter-ri.eu"
+    ]
+  },
+  "elter-ri.eu/elter-market-place": {
+    "id": 156,
+    "url": "https://elter-ri.eu/elter-market-place",
+    "domain": "eLTER Services",
+    "title": "eLTER Marketplace",
+    "acronym": "eLTER-MP",
+    "domain_names": [
+      "elter-ri.eu"
+    ]
+  },
+  "deims.org/search/sites/lter": {
+    "id": 157,
+    "url": "https://deims.org/search/sites/lter",
+    "domain": "eLTER Sites Catalog",
+    "title": "DEIMS-SDR Sites Search",
+    "acronym": "DEIMS-SDR",
+    "domain_names": [
+      "deims.org"
+    ]
+  },
+  "deims.org/models/?id=site": {
+    "id": 158,
+    "url": "https://deims.org/models/?id=site",
+    "domain": "eLTER Model Documentation",
+    "title": "DEIMS-SDR Site Model Documentation",
+    "acronym": "DEIMS-Models",
+    "domain_names": [
+      "deims.org"
+    ]
+  },
+  "deims.org/api": {
+    "id": 159,
+    "url": "https://deims.org/api",
+    "domain": "eLTER Sites API",
+    "title": "DEIMS-SDR API",
+    "acronym": "DEIMS-API",
+    "domain_names": [
+      "deims.org"
+    ]
+  }
+}

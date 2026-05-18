@@ -1,0 +1,96 @@
+{
+  "contact": [
+    "A. Iona"
+  ],
+  "contributor": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "creator": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "description": [
+    "The overall objective of the MEDAR/MEDATLAS II project is to make available a comprehensive data product of multi-disciplinary in-situ data and information in the Mediterranean and Black Sea, through a wide co-operation of the Mediterranean countries. The specific project objectives are: 1. to compile and safeguard historical data, with special attention to the East and South regions and the coastal areas, most of these data being regularly collected by the Mediterranean bordering countries in the frame of national regional or international programmes, and occasionally by a few other countries; 2. to make available comparable and compatible data sets of : temperature, salinity, oxygen, nitrate, nitrite, ammonia, total nitrogen, phosphate, total phosphorus, silicate, H2S, pH, alkalinity, chlorophyll-a profiles by using a common protocol for formatting and quality checking; 3. to prepare and disseminate qualified value added products by using efficient gridding and mapping methodology; 4. to enhance communication between data managers and scientists to improve the data circulation.This data set comprises data from 2061 cruises conducted by various countries in the Mediterranean and the Black Sea and includes samples from 88323 stations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "6005043"
+  ],
+  "instrument": [
+    "Discrete water samplers"
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Nitrite concentration parameters in the water column; Alkalinity, acidity and pH of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-03-23"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "ii",
+    "concentration",
+    "a",
+    "black",
+    "set",
+    "column",
+    "data",
+    "sea",
+    "national"
+  ],
+  "publication_year": [
+    "1889-2000"
+  ],
+  "publisher": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1215/"
+  ],
+  "spatial_coverage": [
+    "Mediterranean Sea",
+    "Black Sea"
+  ],
+  "temporal_coverage": [
+    "1889-2000"
+  ],
+  "title": [
+    "MEDAR/MEDATLAS II Bottle Data of the Mediterranean and the Black Sea"
+  ],
+  "version": [
+    null
+  ]
+}

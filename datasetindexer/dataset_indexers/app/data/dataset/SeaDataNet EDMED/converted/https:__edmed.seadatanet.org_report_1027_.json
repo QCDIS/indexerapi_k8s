@@ -1,0 +1,75 @@
+{
+  "contact": [
+    "Coastal Services Department"
+  ],
+  "contributor": [
+    "Belfotop NV"
+  ],
+  "creator": [
+    "Belfotop NV"
+  ],
+  "description": [
+    "The data set consists of depth soundings along closely spaced lines, performed by the surveying hovercraft BEASAC III. The survey frequency ranges from monthly (main harbour access channels) to yearly (nearshore). The data are used for the production of official nautical maps, for dredging monitoring and for morphological monitoring."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition"
+  ],
+  "identifier": [
+    "11017002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Moored instrument depth"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-08-10"
+  ],
+  "potential_topics": [
+    "depth",
+    "access",
+    "data",
+    "morphological",
+    "moored",
+    "monitoring"
+  ],
+  "publication_year": [
+    "August 1985 - 1992"
+  ],
+  "publisher": [
+    "Belfotop NV"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1027/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "August 1985 - 1992"
+  ],
+  "title": [
+    "Bathymetric soundings in Belgian coastal waters"
+  ],
+  "version": [
+    null
+  ]
+}

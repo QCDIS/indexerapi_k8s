@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Productivity of carbon\" refers to the production of biomass expressed as the mass of carbon which it contains.  \"Productivity\" means production per unit area. Net primary productivity is the excess of gross primary productivity of organic carbon (the rate of synthesis of biomass from inorganic precursors) by autotrophs (\"producers\"), for example,  photosynthesis in phytoplankton, over the rate at which the autotrophs themselves respire some of this biomass.  'Miscellaneous phytoplankton' are all those phytoplankton that are not diatoms, diazotrophs, calcareous phytoplankton, picophytoplankton or other seperately named components of the phytoplankton population. Phytoplankton are autotrophic prokaryotic or eukaryotic algae that live near the water surface where there is sufficient light to support photosynthesis."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "stable carbon isotopes",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "SDN:P07::CF14N50"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-11"
+  ],
+  "potential_topics": [
+    "productivity",
+    "biomass",
+    "primary",
+    "photosynthesis",
+    "carbon",
+    "rate",
+    "gross",
+    "phytoplankton",
+    "production"
+  ],
+  "publication_year": [
+    "2013-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N50"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N50/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "net_primary_mole_productivity_of_carbon_by_miscellaneous_phytoplankton"
+  ],
+  "version": [
+    "2"
+  ]
+}

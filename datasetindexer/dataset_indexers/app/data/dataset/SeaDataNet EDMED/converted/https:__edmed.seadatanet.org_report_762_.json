@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "Amerada Hess Limited"
+  ],
+  "creator": [
+    "Amerada Hess Limited"
+  ],
+  "description": [
+    "The data set comprises current meter measurements made at Leman and Indefatigable in the Southern North Sea, collected by Huntings Surveys and Marex (now Paras), as follows:    Site      Latitude  Longitude  Water   Start Date     End Date                                  Depth                                   (m) Leman 27A    53 03N    002 14E     91    07 Oct 1969    22 Sep 1970 Inde 49/18   53 22N    002 34E    202    19 Jan 1971    04 Dec 1971 Leman 27A    53 03N    002 14E     64    01 Dec 1972    10 Dec 1975 Inde 18a     53 22N    002 34E     52    01 Dec 1972    15 Dec 1975"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "1057001"
+  ],
+  "instrument": [
+    "Current meters"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11-30"
+  ],
+  "potential_topics": [
+    "comprises",
+    "water",
+    "southern",
+    "velocity",
+    "date",
+    "column",
+    "vertical",
+    "data",
+    "north",
+    "end",
+    "meter",
+    "current"
+  ],
+  "publication_year": [
+    "October 1969 to September 1970",
+    "1971 to December 1971",
+    "December 1972",
+    "December 1975"
+  ],
+  "publisher": [
+    "Amerada Hess Limited"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/762/"
+  ],
+  "spatial_coverage": [
+    "Southern North Sea"
+  ],
+  "temporal_coverage": [
+    "From October 1969 to September 1970, from Janaury 1971 to December 1971, from December 1972 to December 1975",
+    "December 1972",
+    "October 1969 to September 1970",
+    "December 1975",
+    "1971 to December 1971"
+  ],
+  "title": [
+    "Current meter data from the Southern North Sea (1969-1975)"
+  ],
+  "version": [
+    null
+  ]
+}

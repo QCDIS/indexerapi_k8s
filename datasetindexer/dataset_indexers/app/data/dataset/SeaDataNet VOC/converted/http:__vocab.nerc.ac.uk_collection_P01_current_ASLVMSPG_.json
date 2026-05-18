@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mean Sea Level is defined as sea level at a given location averaged over an unspecified long period of time"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ASLVMSPG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-04-23T17:08:46"
+  ],
+  "potential_topics": [
+    "mean",
+    "long",
+    "unspecified",
+    "given",
+    "sea",
+    "averaged",
+    "period",
+    "time",
+    "defined",
+    "location",
+    "level"
+  ],
+  "publication_year": [
+    "2024-04-23T17:08:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ASLVMSPG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ASLVMSPG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Surface elevation relative to Mean Sea Level datum of the water body by fixed in-situ pressure sensor"
+  ],
+  "version": [
+    "2"
+  ]
+}

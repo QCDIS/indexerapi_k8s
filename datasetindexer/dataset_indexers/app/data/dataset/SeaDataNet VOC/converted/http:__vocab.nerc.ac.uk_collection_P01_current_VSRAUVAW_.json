@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The radiation flux integrated over the UV-A (315-400nm) wavelengths travelling vertically downwards through the atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::VSRAUVAW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12"
+  ],
+  "potential_topics": [
+    "integrated",
+    "flux",
+    "downwards",
+    "atmosphere",
+    "vertically",
+    "radiation"
+  ],
+  "publication_year": [
+    "2017-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::VSRAUVAW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/VSRAUVAW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Downwelling vector irradiance as energy of electromagnetic radiation (ultra-violet A wavelengths) in the atmosphere by cosine-collector radiometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

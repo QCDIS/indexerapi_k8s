@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The water flux or volume transport in rivers is the amount of water flowing in the river channel and flood plain. \"Water\" means water in all phases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::BHMHISG2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-17T15:31"
+  ],
+  "potential_topics": [
+    "water",
+    "channel",
+    "transport",
+    "flowing",
+    "flux",
+    "volume",
+    "amount",
+    "river",
+    "flood"
+  ],
+  "publication_year": [
+    "2016-05-17T15:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::BHMHISG2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/BHMHISG2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "water_volume_transport_in_river_channel"
+  ],
+  "version": [
+    "1"
+  ]
+}

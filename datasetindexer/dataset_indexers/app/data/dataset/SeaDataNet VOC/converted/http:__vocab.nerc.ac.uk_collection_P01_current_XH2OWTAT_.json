@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The proportion as a ratio of quantity of matter of H2O in a sample of undried atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P01::XH2OWTAT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06"
+  ],
+  "potential_topics": [
+    "ratio",
+    "matter",
+    "quantity",
+    "atmosphere",
+    "sample",
+    "proportion"
+  ],
+  "publication_year": [
+    "2017-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::XH2OWTAT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/XH2OWTAT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mole fraction of water {H2O CAS 7732-18-5} {xH2O} in the atmosphere"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The effective radius of a size distribution of particles, such as aerosols, cloud droplets or ice crystals, is the area weighted mean radius of particle size. It is calculated as the ratio of the third to the second moment of the particle size distribution."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::MRXUEVAS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-09-17T07:06:5"
+  ],
+  "potential_topics": [
+    "mean",
+    "size",
+    "distribution",
+    "ice",
+    "weighted",
+    "cloud",
+    "effective",
+    "radius",
+    "third",
+    "particle"
+  ],
+  "publication_year": [
+    "2019-09-17T07:06:5"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::MRXUEVAS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/MRXUEVAS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "effective_radius_of_cloud_liquid_water_particle"
+  ],
+  "version": [
+    "2"
+  ]
+}

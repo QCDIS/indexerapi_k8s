@@ -1,0 +1,79 @@
+{
+  "contact": [
+    "Diana Turbervill"
+  ],
+  "contributor": [
+    "Pembrokeshire County Council"
+  ],
+  "creator": [
+    "Pembrokeshire County Council"
+  ],
+  "description": [
+    "Data are collected to monitor levels of background radiation at 16 sites in the Preseli, Pembrokeshire district, West Wales, UK. Monitoring is carried out four times yearly."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "1042003"
+  ],
+  "instrument": [
+    "Radiometers; gamma-ray spectrometers; continuous air samplers"
+  ],
+  "keywords": [
+    "Unspecified"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-15"
+  ],
+  "potential_topics": [
+    "radiation",
+    "west",
+    "data",
+    "background",
+    "monitoring"
+  ],
+  "publication_year": [
+    "March 1998",
+    "January 1987"
+  ],
+  "publisher": [
+    "Pembrokeshire County Council"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/606/"
+  ],
+  "spatial_coverage": [
+    "West Wales",
+    "UK",
+    "Irish Sea",
+    "Pembrokeshire"
+  ],
+  "temporal_coverage": [
+    "March 1998",
+    "From January 1987 to March 1998 (sampling discontinued in March 1998)",
+    "January 1987"
+  ],
+  "title": [
+    "Monitoring Background Levels of Radiation in Preseli, West Wales, UK (1987-)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Sexual category of an organism or group of organisms named elsewhere in the data schema. The sex is determine according to protocols which may vary depending on the type of organism and which are based on the observation of known biological characteristics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::ENTSEX01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-07-10T14:51:07"
+  ],
+  "potential_topics": [
+    "vary",
+    "organism",
+    "sexual",
+    "according",
+    "based",
+    "depending",
+    "observation",
+    "data",
+    "named",
+    "biological",
+    "known",
+    "category",
+    "may",
+    "elsewhere",
+    "determine",
+    "type"
+  ],
+  "publication_year": [
+    "2023-07-10T14:51:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ENTSEX01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ENTSEX01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sex of biological entity specified elsewhere"
+  ],
+  "version": [
+    "5"
+  ]
+}

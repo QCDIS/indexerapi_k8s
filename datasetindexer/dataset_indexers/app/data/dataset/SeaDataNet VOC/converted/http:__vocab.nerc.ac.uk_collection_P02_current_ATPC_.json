@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters quantifying and categorising the particulate phases (solids and aerosols) of the atmosphere, excluding chemical composition"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "seagrass cover and composition",
+    "mangrove cover and composition",
+    "particulate matter",
+    "invertebrate abundance and distribution",
+    "macroalgal canopy cover and composition"
+  ],
+  "identifier": [
+    "SDN:P02::ATPC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-05-26T13:26:07"
+  ],
+  "potential_topics": [
+    "chemical",
+    "excluding",
+    "composition",
+    "particulate",
+    "quantifying"
+  ],
+  "publication_year": [
+    "2006-05-26T13:26:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P02::ATPC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P02/current/ATPC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atmospheric particulates"
+  ],
+  "version": [
+    "2"
+  ]
+}

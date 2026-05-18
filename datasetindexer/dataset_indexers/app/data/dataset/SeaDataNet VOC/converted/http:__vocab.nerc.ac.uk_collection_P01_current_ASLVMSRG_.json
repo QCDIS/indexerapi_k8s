@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Rijkswaterstaat Mean Sea Level defined as the mean sea level for a period of minimal 2 days converted to a many-year average based on measurements taken at the specified location"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ASLVMSRG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-04-23T17:08:46"
+  ],
+  "potential_topics": [
+    "mean",
+    "minimal",
+    "converted",
+    "based",
+    "average",
+    "sea",
+    "taken",
+    "period",
+    "defined",
+    "location",
+    "level"
+  ],
+  "publication_year": [
+    "2024-04-23T17:08:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ASLVMSRG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ASLVMSRG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Surface elevation relative to Rijkswaterstaat Mean Sea Level of the water body by radar water level recorder"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of breeding pairs or occupied territories of a given species in a given area. This number is determined by standardized interpretation of several types of territory-indicative behavior (song, pair bond, alarm, nest, etc.) observed during several visits to the survey area. The number of visits depends on habitat and species selection (all species or a fixed selection of rare or scarce species)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SOVO0001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-01-21T13:55:16"
+  ],
+  "potential_topics": [
+    "selection",
+    "depends",
+    "given",
+    "pair",
+    "number",
+    "several"
+  ],
+  "publication_year": [
+    "2016-01-21T13:55:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SOVO0001"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SOVO0001/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count (breeding pairs) of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

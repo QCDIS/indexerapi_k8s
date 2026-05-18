@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Flow injection gas diffusion analysis of teflon filter"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::AMMAFIPT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08"
+  ],
+  "potential_topics": [
+    "injection",
+    "flow",
+    "diffusion",
+    "filter",
+    "gas",
+    "analysis"
+  ],
+  "publication_year": [
+    "2015-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::AMMAFIPT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/AMMAFIPT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of monomethylamine {CAS 74-89-5} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion"
+  ],
+  "version": [
+    "2"
+  ]
+}

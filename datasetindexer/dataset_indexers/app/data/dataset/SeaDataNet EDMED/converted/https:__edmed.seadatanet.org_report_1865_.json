@@ -1,0 +1,84 @@
+{
+  "contact": [
+    "Avtanadil Kordzadze"
+  ],
+  "contributor": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "creator": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "description": [
+    "The data have been derived within the ARENA IP. The data set consists of climatological data, as following:\n- x and y components of wind stress on a sea surface\n- net surface heat flux\n- atmospheric precipitation\n- evaporation\n- three-dimensional fields of x and y components of sea current velocity, T and S , calculated by basin scale model of BS  of MHI, Sevastopol. The above data were calculated by on the basis of numerical model ALADIN and satellite data. The data introduced are for some parts of the Georgian Black Sea limited with liquid boundary along 41E. Data are on grid with following parameters: grid step - 1km,\namount of grid nodes along axis x is 69, along axis y 203."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "39011010"
+  ],
+  "instrument": [
+    "Satellite tracking system"
+  ],
+  "keywords": [
+    "Heat fluxes between the water column and the atmosphere"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-20"
+  ],
+  "potential_topics": [
+    "grid",
+    "satellite",
+    "black",
+    "data",
+    "sea",
+    "calculated",
+    "along",
+    "limited"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1865/"
+  ],
+  "spatial_coverage": [
+    "Black Sea"
+  ],
+  "temporal_coverage": [
+    "7/22/2005 - 7/26/2005"
+  ],
+  "title": [
+    "Two-hour-step climatological data for Black Sea coast (22 July, 2005, 12.00h - 26 July, 2005, 12.00 h)"
+  ],
+  "version": [
+    null
+  ]
+}

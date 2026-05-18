@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The depth of water accumulating per unit time from any form of precipitation (rain, snow, hail) from the atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::PRRT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-08T09:11:19"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "form",
+    "precipitation",
+    "time",
+    "per",
+    "accumulating",
+    "depth"
+  ],
+  "publication_year": [
+    "2009-04-08T09:11:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::PRRT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/PRRT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "PRECIPITATION RATE"
+  ],
+  "version": [
+    "3"
+  ]
+}

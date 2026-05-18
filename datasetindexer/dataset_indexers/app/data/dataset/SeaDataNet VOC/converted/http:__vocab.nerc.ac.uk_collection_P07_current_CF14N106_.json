@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "inorganic carbon",
+    "stable carbon isotopes",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CF14N106"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-04T14:52:1"
+  ],
+  "potential_topics": [
+    "name",
+    "inorganic",
+    "carbon",
+    "standard",
+    "term",
+    "quantity",
+    "phrase",
+    "family"
+  ],
+  "publication_year": [
+    "2019-02-04T14:52:1"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N106"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N106/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_ocean_mole_content_of_dissolved_inorganic_carbon_due_to_biological_processes"
+  ],
+  "version": [
+    "2"
+  ]
+}

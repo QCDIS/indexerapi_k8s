@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation qualifying the transparency of micro-litter particles observed in a water sample using categories defined in the EMODnet chemistry micro-litter reporting protocol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MLITROPW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-26T10:01:06"
+  ],
+  "potential_topics": [
+    "qualifying",
+    "water",
+    "text",
+    "reporting",
+    "observed",
+    "transparency",
+    "sample",
+    "chemistry",
+    "defined",
+    "using"
+  ],
+  "publication_year": [
+    "2021-04-26T10:01:06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITROPW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITROPW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Transparency class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "2"
+  ]
+}

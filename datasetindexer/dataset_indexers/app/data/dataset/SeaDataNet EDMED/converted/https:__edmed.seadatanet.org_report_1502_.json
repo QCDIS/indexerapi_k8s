@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "creator": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "description": [
+    "Long time series of oceanographic stations at fixed positions, and standard depths, carried out by local fishermen. Eggum is one of currently 8 stations in activity. All oceanographic data are processed, and partly quality controlled. Simple meteorological observations are normally carried out on each station (no QA)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "17001019"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-03"
+  ],
+  "potential_topics": [
+    "water",
+    "station",
+    "salinity",
+    "temperature",
+    "oceanographic",
+    "column",
+    "standard",
+    "carried",
+    "data",
+    "fixed",
+    "eggum"
+  ],
+  "publication_year": [
+    "1935"
+  ],
+  "publisher": [
+    "Norwegian Marine Data Centre",
+    "Institute of Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1502/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1935",
+    "From 1935, ongoing. Sampling-frequency: Approx. 2-3 stations/month."
+  ],
+  "title": [
+    "Fixed Oceanographic Station - Eggum (1935-)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Juha Hatakka"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nHatakka, J. (2024). ICOS ATC CH4 Release, Pallas (12.0 m), 2017-09-16\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/lMY9pSZLevM3UXmNVKiKl4WH"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/lMY9pSZLevM3UXmNVKiKl4WH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:36:20Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/lMY9pSZLevM3UXmNVKiKl4WH"
+  ],
+  "spatial_coverage": [
+    "Finland"
+  ],
+  "temporal_coverage": [
+    "2017-09-16T00:00:00Z/2024-03-31T23:00:00Z",
+    "2017-09"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Pallas (12.0 m), 2017-09-16\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Average number of young per breeding pair, of a given species in the survey area that have gained independence from parents (e.g. fledged for birds) successfully."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SOVO0006"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-01-21T13:55:16"
+  ],
+  "potential_topics": [
+    "survey",
+    "independence",
+    "gained",
+    "young",
+    "breeding",
+    "average",
+    "given",
+    "fledged",
+    "per",
+    "area",
+    "number"
+  ],
+  "publication_year": [
+    "2016-01-21T13:55:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SOVO0006"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SOVO0006/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mean viable offspring (per breeding pair) {fledging success} of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

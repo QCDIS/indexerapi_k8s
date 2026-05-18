@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "This dataset contains wave data collected by surface moorings across three sites (D1, D2 and D3) west of the Isle of Islay between February 2012 and August 2012. There was a Datawell Mk.III directional Waverider buoy moored at each of the three sites collecting the wave data every 30 minutes. The data were collected as part of the metocean survey of the proposed Islay Offshore Windfarm. Partrac Ltd were contracted to conduct the data collection by SSE Renewables and provided the data to The Crown Estate as the landowner of the UK seabed out to 12 nautical miles. The data and associated metadata reports are held at the British Oceanographic Data Centre, as a MEDIN Data Archiving Centre."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1048Partrac_wave_moorings"
+  ],
+  "instrument": [
+    "Wave recorders"
+  ],
+  "keywords": [
+    "Wave direction; Wave height and period statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-21"
+  ],
+  "potential_topics": [
+    "height",
+    "august",
+    "isle",
+    "oceanographic",
+    "west",
+    "estate",
+    "period",
+    "crown",
+    "data",
+    "three",
+    "wave",
+    "collected"
+  ],
+  "publication_year": [
+    "February 2012",
+    "August 2012"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6816/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "February 2012 to August 2012",
+    "February 2012",
+    "August 2012"
+  ],
+  "title": [
+    "Wave data collected from moorings west of the Isle of Islay (2012)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Measurement obtained from sensor used to determine location of instrument in the water column, mounted on a semi-rigid structure, e.g. mooring."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HRMSEM01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-11-02T13:22:32"
+  ],
+  "potential_topics": [
+    "location",
+    "water",
+    "mounted",
+    "measurement",
+    "obtained",
+    "sensor",
+    "instrument",
+    "determine",
+    "used"
+  ],
+  "publication_year": [
+    "2023-11-02T13:22:32"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HRMSEM01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HRMSEM01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth standard deviation below surface (during sampling event) of the water body by semi-fixed in-situ pressure sensor and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "2"
+  ]
+}

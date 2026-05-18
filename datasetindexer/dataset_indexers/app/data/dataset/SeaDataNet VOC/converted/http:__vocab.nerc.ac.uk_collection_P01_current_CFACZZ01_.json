@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A measure of the quality of the returned pulse from an altimeter. Correlation factor ranges from 0 to 1. A value of 1 represents a perfect return echo with negligible noise and distortion."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CFACZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-01"
+  ],
+  "potential_topics": [
+    "value",
+    "noise",
+    "echo",
+    "quality",
+    "return",
+    "perfect",
+    "represents",
+    "returned",
+    "factor",
+    "negligible",
+    "pulse",
+    "measure",
+    "correlation"
+  ],
+  "publication_year": [
+    "2023-01"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CFACZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CFACZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Correlation factor of acoustic signal returns from the bed by altimeter"
+  ],
+  "version": [
+    "1"
+  ]
+}

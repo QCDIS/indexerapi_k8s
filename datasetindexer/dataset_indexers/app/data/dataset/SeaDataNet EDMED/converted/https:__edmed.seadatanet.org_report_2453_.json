@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "National Oceanographic Data Centre",
+    "Mikhailov Nickolay"
+  ],
+  "contributor": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "creator": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "description": [
+    "The data set contains observations from 2 Russian coastal stations: Anapa, Novorossiysk. \nThe frequency is 1 obs/day.\nThe data are checked visually, syntactically and for limiting values."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice",
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "35001036"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Ice age; Ice motion and related parameters; Air temperature"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "ice",
+    "air",
+    "temperature",
+    "motion",
+    "syntactically",
+    "set",
+    "frequency",
+    "data",
+    "contains",
+    "checked",
+    "related",
+    "coastal"
+  ],
+  "publication_year": [
+    "1977 - 2005"
+  ],
+  "publisher": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2453/"
+  ],
+  "spatial_coverage": [
+    "The Black Sea"
+  ],
+  "temporal_coverage": [
+    "1977 - 2005"
+  ],
+  "title": [
+    "Black Sea time series of coastal ice observations (1977 - 2005)"
+  ],
+  "version": [
+    null
+  ]
+}

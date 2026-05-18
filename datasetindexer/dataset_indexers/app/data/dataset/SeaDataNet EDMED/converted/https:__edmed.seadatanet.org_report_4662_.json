@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "BRUNET"
+  ],
+  "contributor": [
+    "Laboratory of Oceanography and Climate, Experiments"
+  ],
+  "creator": [
+    "Laboratory of Oceanography and Climate, Experiments"
+  ],
+  "description": [
+    "PARTIAL PRESSURE OF CO2 IN THE OCEAN SURFACE WATER (LOCEAN, PARIS)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "ocean colour",
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "ocean sound",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "LPCPCO"
+  ],
+  "instrument": [
+    "Fluorometers; thermosalinographs; pH sensors; elemental analysers; colorimeters; dissolved gas sensors"
+  ],
+  "keywords": [
+    "Carbon monoxide and dioxide concentrations in the atmosphere; Carbonate chemistry in sediment pore waters; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nutrient concentrations in sediment pore waters; Partial pressure (pCO2) and fugacity (fCO2) of carbon dioxide in the water column; Raw temperature and/or salinity instrument output; Alkalinity, acidity and pH of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-05-14"
+  ],
+  "potential_topics": [
+    "water",
+    "surface",
+    "carbon",
+    "pressure",
+    "column",
+    "pore",
+    "partial",
+    "ocean"
+  ],
+  "publication_year": [
+    "1984"
+  ],
+  "publisher": [
+    "Laboratory of Oceanography and Climate, Experiments"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4662/"
+  ],
+  "spatial_coverage": [
+    "the Antarctic ocean",
+    "Red Sea",
+    "Indian Ocean"
+  ],
+  "temporal_coverage": [
+    "1984",
+    "1984 --->"
+  ],
+  "title": [
+    "PARTIAL PRESSURE OF CO2 IN THE OCEAN SURFACE WATER (LOCEAN)"
+  ],
+  "version": [
+    null
+  ]
+}

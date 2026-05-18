@@ -1,0 +1,76 @@
+{
+  "contact": [
+    "Boris Trotsenko"
+  ],
+  "contributor": [
+    "Southern Scientific Research Institute of Marine Fisheries and Oceanography"
+  ],
+  "creator": [
+    "Southern Scientific Research Institute of Marine Fisheries and Oceanography"
+  ],
+  "description": [
+    "Mean daily water temperature (surface layer) from \"Opasnoe\" coastal station."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "Meteo_Kerch_03"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-03-26"
+  ],
+  "potential_topics": [
+    "water",
+    "temperature",
+    "column",
+    "mean",
+    "daily",
+    "coastal"
+  ],
+  "publication_year": [
+    "1992"
+  ],
+  "publisher": [
+    "Southern Scientific Research Institute of Marine Fisheries and Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5843/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1992 onwards",
+    "1992"
+  ],
+  "title": [
+    "Meteo-data: Kerch (\"Opasnoe\" coastal station)"
+  ],
+  "version": [
+    null
+  ]
+}

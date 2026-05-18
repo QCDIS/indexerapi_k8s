@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. \"Layer\" means any layer with upper and lower boundaries that have constant values in some vertical coordinate. There must be a vertical coordinate variable indicating the extent of the layer(s). If the layers are model layers, the vertical coordinate can be \"model_level_number\", but it is recommended to specify a physical coordinate (in a scalar or auxiliary coordinate variable) as well. The \"content_of_X_in_atmosphere_layer\" refers to the vertical integral between two specified levels in the atmosphere. The chemical formula for water is H2O. \"O\" means the element \"oxygen\" and \"18O\" is the stable isotope \"oxygen-18\"."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "stable carbon isotopes"
+  ],
+  "identifier": [
+    "SDN:P07::EOWSGQYD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-05-15T09:59:16"
+  ],
+  "potential_topics": [
+    "vertical",
+    "variable",
+    "layer",
+    "isotope",
+    "stable",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2018-05-15T09:59:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::EOWSGQYD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/EOWSGQYD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_content_of_water_vapor_containing_18O_in_atmosphere_layer"
+  ],
+  "version": [
+    "1"
+  ]
+}

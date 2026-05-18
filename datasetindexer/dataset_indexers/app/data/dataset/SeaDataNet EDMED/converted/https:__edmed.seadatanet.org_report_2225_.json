@@ -1,0 +1,100 @@
+{
+  "contact": [
+    "Aurora Bizarro"
+  ],
+  "contributor": [
+    "Hydrographic Institute"
+  ],
+  "creator": [
+    "Hydrographic Institute"
+  ],
+  "description": [
+    "Samples of the bottom surface, sub-bottom layers and rocks have been collected on the continental shelf and slope from June 1974 to October 2009, under the SEPLAT programme. The different samples were collected in the following way: a) bottom surface sediments - Shipeck, Van Veen and Smith McIntyre; b) sub-bottom layers - Gravity Corer; and c) rock samples - Cnexo-Ville. For each sample we have the following information: latitude, longitude, depth, hour, day, month and year.  For each sample of bottom surface sediment we have recorded the following characteristics: colour, macroscopic classification, statistical parameters, total carbon, total organic carbon, carbonate and clay for the Algarve coast. We have published four sediment information charts, covering from Cape Roca (west of Lisbon) to Guadiana river mouth (South Spanish border). Furthermore, we have some seismic profiles and some side scan coverage for the Portuguese shelf. Other relevant information: water column sediments, temperature, salinity and turbidity data."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "15019001"
+  ],
+  "instrument": [
+    "Salinity sensor; sediment grabs; unconsolidated sediment corers; rock corers"
+  ],
+  "keywords": [
+    "Date and time; Carbonate chemistry in sediment pore waters; Mineralogical composition; Sediment grain size parameters; Salinity of the water column; Temperature of the water column; Concentration of suspended particulate material in the water column; Raw suspended particulate material concentration sensor output; Sediment water content, porosity and surface area; Geological sample density; Dissolved organic carbon concentrations in sediment pore waters; Carbon concentrations in sediment"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08-06"
+  ],
+  "potential_topics": [
+    "sediment",
+    "water",
+    "salinity",
+    "surface",
+    "suspended",
+    "sensor",
+    "carbon",
+    "sample",
+    "collected",
+    "column",
+    "bottom",
+    "pore",
+    "shelf",
+    "rock",
+    "information",
+    "following",
+    "concentration"
+  ],
+  "publication_year": [
+    "1974 to 2009"
+  ],
+  "publisher": [
+    "Hydrographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2225/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1974 to 2009",
+    "From 1974 to 2009"
+  ],
+  "title": [
+    "Data on the sediments and rocks of the continental shelf and slope off Portugal (1974 - 2009)"
+  ],
+  "version": [
+    null
+  ]
+}

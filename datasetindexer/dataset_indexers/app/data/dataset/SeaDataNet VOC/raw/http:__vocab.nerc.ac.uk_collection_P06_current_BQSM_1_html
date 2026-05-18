@@ -1,0 +1,2900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Becquerels per square metre</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P06/current/BQSM/1/">http://vocab.nerc.ac.uk/collection/P06/current/BQSM/1/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P06/current/">BODC-approved data storage units</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Bq/m^2
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">One radioactive disintegration per second per SI unit area.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2015-03-26T14:48:06</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P06::BQSM</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/dc/terms/isVersionOf">Is Version Of</a></th>
+              <td colspan="2"><a href="/collection/P06/current/BQSM/">BQSM</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+						
+							<td>
+								QUDT concepts 
+							</td>
+							<td colspan="2"><a href="http://qudt.org/vocab/unit/BQ-PER-M2">http://qudt.org/vocab/unit/BQ-PER-M2</a></td>
+						
+							</td>
+						
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/X210XINV/">X210XINV</a></code></td>
+                <td>Excess activity inventory of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/X210EINV/">X210EINV</a></code></td>
+                <td>Excess activity inventory standard error of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (363)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FKH485EY/">FKH485EY</a></code></td>
+                <td>surface_radioactivity_content</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q3H382LX/">Q3H382LX</a></code></td>
+                <td>surface_radioactivity_content_of_101Mo</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MMUG7PMI/">MMUG7PMI</a></code></td>
+                <td>surface_radioactivity_content_of_101Tc</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JRYRLENJ/">JRYRLENJ</a></code></td>
+                <td>surface_radioactivity_content_of_102Mo</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CTNNMI6G/">CTNNMI6G</a></code></td>
+                <td>surface_radioactivity_content_of_102mTc</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J9O9W6EG/">J9O9W6EG</a></code></td>
+                <td>surface_radioactivity_content_of_102Tc</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H9MX26ME/">H9MX26ME</a></code></td>
+                <td>surface_radioactivity_content_of_103mRh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/34XXBP6R/">34XXBP6R</a></code></td>
+                <td>surface_radioactivity_content_of_103Ru</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QPKERA6T/">QPKERA6T</a></code></td>
+                <td>surface_radioactivity_content_of_104Tc</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCNLNIHM/">CCNLNIHM</a></code></td>
+                <td>surface_radioactivity_content_of_105mRh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZXDAMK75/">ZXDAMK75</a></code></td>
+                <td>surface_radioactivity_content_of_105Rh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F4EUFP48/">F4EUFP48</a></code></td>
+                <td>surface_radioactivity_content_of_105Ru</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WB4QAY2N/">WB4QAY2N</a></code></td>
+                <td>surface_radioactivity_content_of_106mRh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NAHAICWP/">NAHAICWP</a></code></td>
+                <td>surface_radioactivity_content_of_106Rh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X51E8GMP/">X51E8GMP</a></code></td>
+                <td>surface_radioactivity_content_of_106Ru</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F9CVXWYZ/">F9CVXWYZ</a></code></td>
+                <td>surface_radioactivity_content_of_107mPd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D1NHU6H5/">D1NHU6H5</a></code></td>
+                <td>surface_radioactivity_content_of_107Pd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3YPXA7VJ/">3YPXA7VJ</a></code></td>
+                <td>surface_radioactivity_content_of_107Rh</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5HV8F33O/">5HV8F33O</a></code></td>
+                <td>surface_radioactivity_content_of_109mAg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/52IUWBLO/">52IUWBLO</a></code></td>
+                <td>surface_radioactivity_content_of_109Pd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZOTJCWUJ/">ZOTJCWUJ</a></code></td>
+                <td>surface_radioactivity_content_of_110mAg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5WHTCL3T/">5WHTCL3T</a></code></td>
+                <td>surface_radioactivity_content_of_111Ag</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T0FQXBIC/">T0FQXBIC</a></code></td>
+                <td>surface_radioactivity_content_of_111mAg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AN92DWEC/">AN92DWEC</a></code></td>
+                <td>surface_radioactivity_content_of_111mCd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A1Q03958/">A1Q03958</a></code></td>
+                <td>surface_radioactivity_content_of_111mPd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8GBSQ1PS/">8GBSQ1PS</a></code></td>
+                <td>surface_radioactivity_content_of_111Pd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J57FPBOP/">J57FPBOP</a></code></td>
+                <td>surface_radioactivity_content_of_112Ag</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YDDTEOU5/">YDDTEOU5</a></code></td>
+                <td>surface_radioactivity_content_of_112Pd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/06QUDWX0/">06QUDWX0</a></code></td>
+                <td>surface_radioactivity_content_of_113Ag</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SENVDGRH/">SENVDGRH</a></code></td>
+                <td>surface_radioactivity_content_of_113Cd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U2SI4T3U/">U2SI4T3U</a></code></td>
+                <td>surface_radioactivity_content_of_113mAg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RT0WIZ5D/">RT0WIZ5D</a></code></td>
+                <td>surface_radioactivity_content_of_113mCd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XFWO8ES1/">XFWO8ES1</a></code></td>
+                <td>surface_radioactivity_content_of_113mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6YJGL585/">6YJGL585</a></code></td>
+                <td>surface_radioactivity_content_of_115Ag</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/18GSR3VF/">18GSR3VF</a></code></td>
+                <td>surface_radioactivity_content_of_115Cd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YVCZHRK1/">YVCZHRK1</a></code></td>
+                <td>surface_radioactivity_content_of_115In</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V6L18VRV/">V6L18VRV</a></code></td>
+                <td>surface_radioactivity_content_of_115mAg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G4OS42JH/">G4OS42JH</a></code></td>
+                <td>surface_radioactivity_content_of_115mCd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FY914OE0/">FY914OE0</a></code></td>
+                <td>surface_radioactivity_content_of_115mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7CQEXEJE/">7CQEXEJE</a></code></td>
+                <td>surface_radioactivity_content_of_116In</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ILBKWZFP/">ILBKWZFP</a></code></td>
+                <td>surface_radioactivity_content_of_116mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BTKWOTWW/">BTKWOTWW</a></code></td>
+                <td>surface_radioactivity_content_of_117Cd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/45XGD9AU/">45XGD9AU</a></code></td>
+                <td>surface_radioactivity_content_of_117In</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S9E6COR5/">S9E6COR5</a></code></td>
+                <td>surface_radioactivity_content_of_117mCd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U6CGJGJG/">U6CGJGJG</a></code></td>
+                <td>surface_radioactivity_content_of_117mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FXPOMWE7/">FXPOMWE7</a></code></td>
+                <td>surface_radioactivity_content_of_117mSn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YKMLLS0Y/">YKMLLS0Y</a></code></td>
+                <td>surface_radioactivity_content_of_118Cd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KGVWERQV/">KGVWERQV</a></code></td>
+                <td>surface_radioactivity_content_of_118In</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KPQLEFKJ/">KPQLEFKJ</a></code></td>
+                <td>surface_radioactivity_content_of_118mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D4AEX5R2/">D4AEX5R2</a></code></td>
+                <td>surface_radioactivity_content_of_119In</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/69RPFHOR/">69RPFHOR</a></code></td>
+                <td>surface_radioactivity_content_of_119mIn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MK63AMH2/">MK63AMH2</a></code></td>
+                <td>surface_radioactivity_content_of_119mSn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8YU5J8HW/">8YU5J8HW</a></code></td>
+                <td>surface_radioactivity_content_of_11C</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1HQVJE57/">1HQVJE57</a></code></td>
+                <td>surface_radioactivity_content_of_121mSn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LZ2INFDX/">LZ2INFDX</a></code></td>
+                <td>surface_radioactivity_content_of_121Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZBSIHW1O/">ZBSIHW1O</a></code></td>
+                <td>surface_radioactivity_content_of_123mSn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AA7RJCCX/">AA7RJCCX</a></code></td>
+                <td>surface_radioactivity_content_of_123Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2W7BHXI3/">2W7BHXI3</a></code></td>
+                <td>surface_radioactivity_content_of_124mSb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8XNUBJ60/">8XNUBJ60</a></code></td>
+                <td>surface_radioactivity_content_of_124Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K8KBEXRC/">K8KBEXRC</a></code></td>
+                <td>surface_radioactivity_content_of_125mTe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0L7JO278/">0L7JO278</a></code></td>
+                <td>surface_radioactivity_content_of_125Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VILM01EW/">VILM01EW</a></code></td>
+                <td>surface_radioactivity_content_of_125Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4CZT4K85/">4CZT4K85</a></code></td>
+                <td>surface_radioactivity_content_of_126mSb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZRPY4AMP/">ZRPY4AMP</a></code></td>
+                <td>surface_radioactivity_content_of_126Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O9ZTBNCK/">O9ZTBNCK</a></code></td>
+                <td>surface_radioactivity_content_of_126Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UYLGXAPN/">UYLGXAPN</a></code></td>
+                <td>surface_radioactivity_content_of_127mTe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6SJDYZME/">6SJDYZME</a></code></td>
+                <td>surface_radioactivity_content_of_127Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UDFA4QV0/">UDFA4QV0</a></code></td>
+                <td>surface_radioactivity_content_of_127Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XNJ2MBE6/">XNJ2MBE6</a></code></td>
+                <td>surface_radioactivity_content_of_127Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FDEUBXYJ/">FDEUBXYJ</a></code></td>
+                <td>surface_radioactivity_content_of_128mSb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3ULRAZF7/">3ULRAZF7</a></code></td>
+                <td>surface_radioactivity_content_of_128Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YXJF61PR/">YXJF61PR</a></code></td>
+                <td>surface_radioactivity_content_of_128Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SFP3I3Q6/">SFP3I3Q6</a></code></td>
+                <td>surface_radioactivity_content_of_129I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H0NK3B90/">H0NK3B90</a></code></td>
+                <td>surface_radioactivity_content_of_129mTe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/41DS5UVP/">41DS5UVP</a></code></td>
+                <td>surface_radioactivity_content_of_129mXe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RFG9S0U3/">RFG9S0U3</a></code></td>
+                <td>surface_radioactivity_content_of_129Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4O9B7F67/">4O9B7F67</a></code></td>
+                <td>surface_radioactivity_content_of_129Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TBK8EI6R/">TBK8EI6R</a></code></td>
+                <td>surface_radioactivity_content_of_130I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M0FPGP81/">M0FPGP81</a></code></td>
+                <td>surface_radioactivity_content_of_130mI</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6Q586TEA/">6Q586TEA</a></code></td>
+                <td>surface_radioactivity_content_of_130mSb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A7U2L9A8/">A7U2L9A8</a></code></td>
+                <td>surface_radioactivity_content_of_130Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DZLG2A78/">DZLG2A78</a></code></td>
+                <td>surface_radioactivity_content_of_130Sn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZF05JOPG/">ZF05JOPG</a></code></td>
+                <td>surface_radioactivity_content_of_131I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NA7CGUTJ/">NA7CGUTJ</a></code></td>
+                <td>surface_radioactivity_content_of_131mTe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CWV3HDDQ/">CWV3HDDQ</a></code></td>
+                <td>surface_radioactivity_content_of_131mXe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/28WV1HCW/">28WV1HCW</a></code></td>
+                <td>surface_radioactivity_content_of_131Sb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HSKA3WJU/">HSKA3WJU</a></code></td>
+                <td>surface_radioactivity_content_of_131Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WQNRZQG1/">WQNRZQG1</a></code></td>
+                <td>surface_radioactivity_content_of_132I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4UJ0X79G/">4UJ0X79G</a></code></td>
+                <td>surface_radioactivity_content_of_132Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQQTA1XU/">PQQTA1XU</a></code></td>
+                <td>surface_radioactivity_content_of_133I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X2UNXGGP/">X2UNXGGP</a></code></td>
+                <td>surface_radioactivity_content_of_133mI</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9463AFMD/">9463AFMD</a></code></td>
+                <td>surface_radioactivity_content_of_133mTe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I93Q99NX/">I93Q99NX</a></code></td>
+                <td>surface_radioactivity_content_of_133mXe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PKNTEJP8/">PKNTEJP8</a></code></td>
+                <td>surface_radioactivity_content_of_133Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q484Y0FK/">Q484Y0FK</a></code></td>
+                <td>surface_radioactivity_content_of_133Xe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NIHUDHJO/">NIHUDHJO</a></code></td>
+                <td>surface_radioactivity_content_of_134Cs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/II55MZMS/">II55MZMS</a></code></td>
+                <td>surface_radioactivity_content_of_134I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MZFOLS4X/">MZFOLS4X</a></code></td>
+                <td>surface_radioactivity_content_of_134mCs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/82BHCZEX/">82BHCZEX</a></code></td>
+                <td>surface_radioactivity_content_of_134mI</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2S0BBV0F/">2S0BBV0F</a></code></td>
+                <td>surface_radioactivity_content_of_134mXe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4MODYAJ8/">4MODYAJ8</a></code></td>
+                <td>surface_radioactivity_content_of_134Te</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0WLLW4O2/">0WLLW4O2</a></code></td>
+                <td>surface_radioactivity_content_of_135Cs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AFZN3MEY/">AFZN3MEY</a></code></td>
+                <td>surface_radioactivity_content_of_135I</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GIPYF1PK/">GIPYF1PK</a></code></td>
+                <td>surface_radioactivity_content_of_135mBa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N5S4NYBR/">N5S4NYBR</a></code></td>
+                <td>surface_radioactivity_content_of_135mCs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I5BH1IZU/">I5BH1IZU</a></code></td>
+                <td>surface_radioactivity_content_of_135mXe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UN1IWRKL/">UN1IWRKL</a></code></td>
+                <td>surface_radioactivity_content_of_135Xe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TGJ2HA3H/">TGJ2HA3H</a></code></td>
+                <td>surface_radioactivity_content_of_136Cs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JQ5TP0V3/">JQ5TP0V3</a></code></td>
+                <td>surface_radioactivity_content_of_137Cs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TXVBVX0A/">TXVBVX0A</a></code></td>
+                <td>surface_radioactivity_content_of_137mBa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A9G0MM0M/">A9G0MM0M</a></code></td>
+                <td>surface_radioactivity_content_of_137Xe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RPPL9QNU/">RPPL9QNU</a></code></td>
+                <td>surface_radioactivity_content_of_138Cs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1VVUYJ1Q/">1VVUYJ1Q</a></code></td>
+                <td>surface_radioactivity_content_of_138Xe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UPTR5U8R/">UPTR5U8R</a></code></td>
+                <td>surface_radioactivity_content_of_139Ba</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZNSX059Q/">ZNSX059Q</a></code></td>
+                <td>surface_radioactivity_content_of_13N</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MJY958BB/">MJY958BB</a></code></td>
+                <td>surface_radioactivity_content_of_140Ba</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BEKZTG9T/">BEKZTG9T</a></code></td>
+                <td>surface_radioactivity_content_of_140La</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/13WGHAZA/">13WGHAZA</a></code></td>
+                <td>surface_radioactivity_content_of_141Ce</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YVK6FU3E/">YVK6FU3E</a></code></td>
+                <td>surface_radioactivity_content_of_141La</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DW35XFAS/">DW35XFAS</a></code></td>
+                <td>surface_radioactivity_content_of_142Ce</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WFVHWGY0/">WFVHWGY0</a></code></td>
+                <td>surface_radioactivity_content_of_142La</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YX0IMWLX/">YX0IMWLX</a></code></td>
+                <td>surface_radioactivity_content_of_142mPr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EIWG7BTQ/">EIWG7BTQ</a></code></td>
+                <td>surface_radioactivity_content_of_142Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1A1V7S87/">1A1V7S87</a></code></td>
+                <td>surface_radioactivity_content_of_143Ce</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VLDHLPQT/">VLDHLPQT</a></code></td>
+                <td>surface_radioactivity_content_of_143La</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P88KQPO4/">P88KQPO4</a></code></td>
+                <td>surface_radioactivity_content_of_143Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NX8YMUKU/">NX8YMUKU</a></code></td>
+                <td>surface_radioactivity_content_of_144Ce</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FWUOG935/">FWUOG935</a></code></td>
+                <td>surface_radioactivity_content_of_144mPr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P20CK1W9/">P20CK1W9</a></code></td>
+                <td>surface_radioactivity_content_of_144Nd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QTWB5ITO/">QTWB5ITO</a></code></td>
+                <td>surface_radioactivity_content_of_144Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZJ9UT8HS/">ZJ9UT8HS</a></code></td>
+                <td>surface_radioactivity_content_of_145Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VGXTAJQ9/">VGXTAJQ9</a></code></td>
+                <td>surface_radioactivity_content_of_146Ce</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZIQR6M5K/">ZIQR6M5K</a></code></td>
+                <td>surface_radioactivity_content_of_146Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HGUX3KLT/">HGUX3KLT</a></code></td>
+                <td>surface_radioactivity_content_of_147Nd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IZ5VGXQQ/">IZ5VGXQQ</a></code></td>
+                <td>surface_radioactivity_content_of_147Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/68E18PKZ/">68E18PKZ</a></code></td>
+                <td>surface_radioactivity_content_of_147Pr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AZJK9NMQ/">AZJK9NMQ</a></code></td>
+                <td>surface_radioactivity_content_of_147Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9F59UO5F/">9F59UO5F</a></code></td>
+                <td>surface_radioactivity_content_of_148mPm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M0QBPPGA/">M0QBPPGA</a></code></td>
+                <td>surface_radioactivity_content_of_148Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4KYNIHSD/">4KYNIHSD</a></code></td>
+                <td>surface_radioactivity_content_of_148Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HMIY85S5/">HMIY85S5</a></code></td>
+                <td>surface_radioactivity_content_of_149Nd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/E1RI752Z/">E1RI752Z</a></code></td>
+                <td>surface_radioactivity_content_of_149Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WRCKLU9K/">WRCKLU9K</a></code></td>
+                <td>surface_radioactivity_content_of_149Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1RFM07BV/">1RFM07BV</a></code></td>
+                <td>surface_radioactivity_content_of_150Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1WRX8EPL/">1WRX8EPL</a></code></td>
+                <td>surface_radioactivity_content_of_151Nd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1IY2MG8V/">1IY2MG8V</a></code></td>
+                <td>surface_radioactivity_content_of_151Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V48ALS3P/">V48ALS3P</a></code></td>
+                <td>surface_radioactivity_content_of_151Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O119RLKY/">O119RLKY</a></code></td>
+                <td>surface_radioactivity_content_of_152mPm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K3QWPGJ4/">K3QWPGJ4</a></code></td>
+                <td>surface_radioactivity_content_of_152Nd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D22YYKEJ/">D22YYKEJ</a></code></td>
+                <td>surface_radioactivity_content_of_152Pm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/504FSRM3/">504FSRM3</a></code></td>
+                <td>surface_radioactivity_content_of_153Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NBXJTY14/">NBXJTY14</a></code></td>
+                <td>surface_radioactivity_content_of_154Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RVR8AJ1G/">RVR8AJ1G</a></code></td>
+                <td>surface_radioactivity_content_of_155Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CTAIH36C/">CTAIH36C</a></code></td>
+                <td>surface_radioactivity_content_of_155Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BHE49LO4/">BHE49LO4</a></code></td>
+                <td>surface_radioactivity_content_of_156Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9DJWC2S1/">9DJWC2S1</a></code></td>
+                <td>surface_radioactivity_content_of_156Sm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/L1031JZR/">L1031JZR</a></code></td>
+                <td>surface_radioactivity_content_of_157Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/62CID062/">62CID062</a></code></td>
+                <td>surface_radioactivity_content_of_158Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IKCO2MFI/">IKCO2MFI</a></code></td>
+                <td>surface_radioactivity_content_of_159Eu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VP4DAED6/">VP4DAED6</a></code></td>
+                <td>surface_radioactivity_content_of_159Gd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CS1ZO1OS/">CS1ZO1OS</a></code></td>
+                <td>surface_radioactivity_content_of_15O</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FGZVIH2X/">FGZVIH2X</a></code></td>
+                <td>surface_radioactivity_content_of_160Tb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HB6SWC57/">HB6SWC57</a></code></td>
+                <td>surface_radioactivity_content_of_161Tb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IJI9WH1M/">IJI9WH1M</a></code></td>
+                <td>surface_radioactivity_content_of_162Gd</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1S2IV51Z/">1S2IV51Z</a></code></td>
+                <td>surface_radioactivity_content_of_162mTb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BKVJGRWK/">BKVJGRWK</a></code></td>
+                <td>surface_radioactivity_content_of_162Tb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4HYC9MDK/">4HYC9MDK</a></code></td>
+                <td>surface_radioactivity_content_of_163Tb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z31MNO6Q/">Z31MNO6Q</a></code></td>
+                <td>surface_radioactivity_content_of_165Dy</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N6TBQ5BU/">N6TBQ5BU</a></code></td>
+                <td>surface_radioactivity_content_of_18F</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EZPJN11Z/">EZPJN11Z</a></code></td>
+                <td>surface_radioactivity_content_of_206Hg</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UDRWK681/">UDRWK681</a></code></td>
+                <td>surface_radioactivity_content_of_206Tl</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2AI7HE2F/">2AI7HE2F</a></code></td>
+                <td>surface_radioactivity_content_of_207mPb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F90UYJIP/">F90UYJIP</a></code></td>
+                <td>surface_radioactivity_content_of_207Tl</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9NLB8450/">9NLB8450</a></code></td>
+                <td>surface_radioactivity_content_of_208Tl</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1R3TWUI7/">1R3TWUI7</a></code></td>
+                <td>surface_radioactivity_content_of_209Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Y63F4I2Q/">Y63F4I2Q</a></code></td>
+                <td>surface_radioactivity_content_of_209Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V3ON2UDA/">V3ON2UDA</a></code></td>
+                <td>surface_radioactivity_content_of_209Tl</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3EA1SMPO/">3EA1SMPO</a></code></td>
+                <td>surface_radioactivity_content_of_210Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GHUC3LDE/">GHUC3LDE</a></code></td>
+                <td>surface_radioactivity_content_of_210Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KKOZPKWO/">KKOZPKWO</a></code></td>
+                <td>surface_radioactivity_content_of_210Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/L1ZLJUHD/">L1ZLJUHD</a></code></td>
+                <td>surface_radioactivity_content_of_210Tl</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N4AII95X/">N4AII95X</a></code></td>
+                <td>surface_radioactivity_content_of_211Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7M8RPACU/">7M8RPACU</a></code></td>
+                <td>surface_radioactivity_content_of_211Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QCFSIK8E/">QCFSIK8E</a></code></td>
+                <td>surface_radioactivity_content_of_211Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6YCFS72W/">6YCFS72W</a></code></td>
+                <td>surface_radioactivity_content_of_212Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PM8QT92Y/">PM8QT92Y</a></code></td>
+                <td>surface_radioactivity_content_of_212Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWDW5COF/">JWDW5COF</a></code></td>
+                <td>surface_radioactivity_content_of_212Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NDZ0FTXT/">NDZ0FTXT</a></code></td>
+                <td>surface_radioactivity_content_of_213Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VCNNO7VH/">VCNNO7VH</a></code></td>
+                <td>surface_radioactivity_content_of_213Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FM5V7JV8/">FM5V7JV8</a></code></td>
+                <td>surface_radioactivity_content_of_213Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8XAUWCJF/">8XAUWCJF</a></code></td>
+                <td>surface_radioactivity_content_of_214Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HWAWCA76/">HWAWCA76</a></code></td>
+                <td>surface_radioactivity_content_of_214Pb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XG6OFMY6/">XG6OFMY6</a></code></td>
+                <td>surface_radioactivity_content_of_214Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IPSPJ5QW/">IPSPJ5QW</a></code></td>
+                <td>surface_radioactivity_content_of_215At</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UWKRSRXF/">UWKRSRXF</a></code></td>
+                <td>surface_radioactivity_content_of_215Bi</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WWDGLOT3/">WWDGLOT3</a></code></td>
+                <td>surface_radioactivity_content_of_215Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DWPJP8AY/">DWPJP8AY</a></code></td>
+                <td>surface_radioactivity_content_of_216At</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B02T5FC0/">B02T5FC0</a></code></td>
+                <td>surface_radioactivity_content_of_216Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9OWOYYHF/">9OWOYYHF</a></code></td>
+                <td>surface_radioactivity_content_of_217At</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9XIUMYGE/">9XIUMYGE</a></code></td>
+                <td>surface_radioactivity_content_of_217Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EPEHJBCO/">EPEHJBCO</a></code></td>
+                <td>surface_radioactivity_content_of_218At</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P40R70T2/">P40R70T2</a></code></td>
+                <td>surface_radioactivity_content_of_218Po</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CI25EOUL/">CI25EOUL</a></code></td>
+                <td>surface_radioactivity_content_of_218Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TSM7P267/">TSM7P267</a></code></td>
+                <td>surface_radioactivity_content_of_219At</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VSZ67C2K/">VSZ67C2K</a></code></td>
+                <td>surface_radioactivity_content_of_219Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OBBY8201/">OBBY8201</a></code></td>
+                <td>surface_radioactivity_content_of_220Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A9AD51BZ/">A9AD51BZ</a></code></td>
+                <td>surface_radioactivity_content_of_221Fr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GLV35O6U/">GLV35O6U</a></code></td>
+                <td>surface_radioactivity_content_of_221Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AHOA80OD/">AHOA80OD</a></code></td>
+                <td>surface_radioactivity_content_of_222Fr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/97AN18NH/">97AN18NH</a></code></td>
+                <td>surface_radioactivity_content_of_222Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2YHO1NVH/">2YHO1NVH</a></code></td>
+                <td>surface_radioactivity_content_of_222Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CD12V8PY/">CD12V8PY</a></code></td>
+                <td>surface_radioactivity_content_of_223Fr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M7661BKO/">M7661BKO</a></code></td>
+                <td>surface_radioactivity_content_of_223Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9NN2YOQ0/">9NN2YOQ0</a></code></td>
+                <td>surface_radioactivity_content_of_223Rn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V2ANACEJ/">V2ANACEJ</a></code></td>
+                <td>surface_radioactivity_content_of_224Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CHXE3LOX/">CHXE3LOX</a></code></td>
+                <td>surface_radioactivity_content_of_225Ac</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0GPAPD4P/">0GPAPD4P</a></code></td>
+                <td>surface_radioactivity_content_of_225Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F07IYNBF/">F07IYNBF</a></code></td>
+                <td>surface_radioactivity_content_of_226Ac</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF7JHMBE/">CF7JHMBE</a></code></td>
+                <td>surface_radioactivity_content_of_226Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MPWU7SAM/">MPWU7SAM</a></code></td>
+                <td>surface_radioactivity_content_of_226Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NMEKQ8AR/">NMEKQ8AR</a></code></td>
+                <td>surface_radioactivity_content_of_227Ac</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X9K9MYK0/">X9K9MYK0</a></code></td>
+                <td>surface_radioactivity_content_of_227Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YLZAJFVS/">YLZAJFVS</a></code></td>
+                <td>surface_radioactivity_content_of_227Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R175YF3G/">R175YF3G</a></code></td>
+                <td>surface_radioactivity_content_of_228Ac</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7ZC0ORUD/">7ZC0ORUD</a></code></td>
+                <td>surface_radioactivity_content_of_228Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7AG9LEE7/">7AG9LEE7</a></code></td>
+                <td>surface_radioactivity_content_of_228Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5OXHKUYV/">5OXHKUYV</a></code></td>
+                <td>surface_radioactivity_content_of_229Ac</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3LHWCHI3/">3LHWCHI3</a></code></td>
+                <td>surface_radioactivity_content_of_229Ra</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VN4RFRYC/">VN4RFRYC</a></code></td>
+                <td>surface_radioactivity_content_of_229Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YMC52OKZ/">YMC52OKZ</a></code></td>
+                <td>surface_radioactivity_content_of_230Pa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QR1UX2GN/">QR1UX2GN</a></code></td>
+                <td>surface_radioactivity_content_of_230Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T811AIWV/">T811AIWV</a></code></td>
+                <td>surface_radioactivity_content_of_230U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ARXW0V2G/">ARXW0V2G</a></code></td>
+                <td>surface_radioactivity_content_of_231Pa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FMTSIANA/">FMTSIANA</a></code></td>
+                <td>surface_radioactivity_content_of_231Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PNGZN8J0/">PNGZN8J0</a></code></td>
+                <td>surface_radioactivity_content_of_231U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0R0JQ51G/">0R0JQ51G</a></code></td>
+                <td>surface_radioactivity_content_of_232Pa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9WCH2TYI/">9WCH2TYI</a></code></td>
+                <td>surface_radioactivity_content_of_232Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWQBZPI1/">JWQBZPI1</a></code></td>
+                <td>surface_radioactivity_content_of_232U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7MW01FJO/">7MW01FJO</a></code></td>
+                <td>surface_radioactivity_content_of_233Pa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FG81BOOD/">FG81BOOD</a></code></td>
+                <td>surface_radioactivity_content_of_233Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BIE3CBV8/">BIE3CBV8</a></code></td>
+                <td>surface_radioactivity_content_of_233U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FP2I9GLN/">FP2I9GLN</a></code></td>
+                <td>surface_radioactivity_content_of_234mPa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I3AB2KO0/">I3AB2KO0</a></code></td>
+                <td>surface_radioactivity_content_of_234Pa</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQXR77PL/">PQXR77PL</a></code></td>
+                <td>surface_radioactivity_content_of_234Th</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/49GDOO4E/">49GDOO4E</a></code></td>
+                <td>surface_radioactivity_content_of_234U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F98HS0G2/">F98HS0G2</a></code></td>
+                <td>surface_radioactivity_content_of_235Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IW2DFFIF/">IW2DFFIF</a></code></td>
+                <td>surface_radioactivity_content_of_235Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F27CKCMR/">F27CKCMR</a></code></td>
+                <td>surface_radioactivity_content_of_235U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I1VAIV72/">I1VAIV72</a></code></td>
+                <td>surface_radioactivity_content_of_236mNp</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ID3BIPJG/">ID3BIPJG</a></code></td>
+                <td>surface_radioactivity_content_of_236Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/43VJT7LA/">43VJT7LA</a></code></td>
+                <td>surface_radioactivity_content_of_236Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M44P5VTI/">M44P5VTI</a></code></td>
+                <td>surface_radioactivity_content_of_236U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S3Q3QGLP/">S3Q3QGLP</a></code></td>
+                <td>surface_radioactivity_content_of_237Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U4VRC5YM/">U4VRC5YM</a></code></td>
+                <td>surface_radioactivity_content_of_237Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/26GYM40I/">26GYM40I</a></code></td>
+                <td>surface_radioactivity_content_of_237U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OY29U2IY/">OY29U2IY</a></code></td>
+                <td>surface_radioactivity_content_of_238Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O1K82YP2/">O1K82YP2</a></code></td>
+                <td>surface_radioactivity_content_of_238Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OVUXFB9E/">OVUXFB9E</a></code></td>
+                <td>surface_radioactivity_content_of_238U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XB0COWOW/">XB0COWOW</a></code></td>
+                <td>surface_radioactivity_content_of_239Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DHILJQAV/">DHILJQAV</a></code></td>
+                <td>surface_radioactivity_content_of_239Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BZ8DI4F8/">BZ8DI4F8</a></code></td>
+                <td>surface_radioactivity_content_of_239U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AF5D9DF1/">AF5D9DF1</a></code></td>
+                <td>surface_radioactivity_content_of_240Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G353241Q/">G353241Q</a></code></td>
+                <td>surface_radioactivity_content_of_240mNp</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VRJUGCOK/">VRJUGCOK</a></code></td>
+                <td>surface_radioactivity_content_of_240Np</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OLT6NITX/">OLT6NITX</a></code></td>
+                <td>surface_radioactivity_content_of_240Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8Q4YTB8I/">8Q4YTB8I</a></code></td>
+                <td>surface_radioactivity_content_of_240U</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MEOEZD1P/">MEOEZD1P</a></code></td>
+                <td>surface_radioactivity_content_of_241Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ALE90AK9/">ALE90AK9</a></code></td>
+                <td>surface_radioactivity_content_of_241Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BD1BYXBS/">BD1BYXBS</a></code></td>
+                <td>surface_radioactivity_content_of_241Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8DR10NYJ/">8DR10NYJ</a></code></td>
+                <td>surface_radioactivity_content_of_242Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/65JVZ0FI/">65JVZ0FI</a></code></td>
+                <td>surface_radioactivity_content_of_242Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QFF3TGC5/">QFF3TGC5</a></code></td>
+                <td>surface_radioactivity_content_of_242m1Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M5NMRUCB/">M5NMRUCB</a></code></td>
+                <td>surface_radioactivity_content_of_242m2Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FY2794F4/">FY2794F4</a></code></td>
+                <td>surface_radioactivity_content_of_242Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MRLV12DF/">MRLV12DF</a></code></td>
+                <td>surface_radioactivity_content_of_243Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3S7T5900/">3S7T5900</a></code></td>
+                <td>surface_radioactivity_content_of_243Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQAKJ77P/">PQAKJ77P</a></code></td>
+                <td>surface_radioactivity_content_of_243Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3DRRRLUX/">3DRRRLUX</a></code></td>
+                <td>surface_radioactivity_content_of_244Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U7273GKS/">U7273GKS</a></code></td>
+                <td>surface_radioactivity_content_of_244Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V2C3911E/">V2C3911E</a></code></td>
+                <td>surface_radioactivity_content_of_244mAm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G2BG2SUA/">G2BG2SUA</a></code></td>
+                <td>surface_radioactivity_content_of_244Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A3UU43L4/">A3UU43L4</a></code></td>
+                <td>surface_radioactivity_content_of_245Am</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2NFVC6YY/">2NFVC6YY</a></code></td>
+                <td>surface_radioactivity_content_of_245Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6JN2NYE5/">6JN2NYE5</a></code></td>
+                <td>surface_radioactivity_content_of_245Pu</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TK4NKFF6/">TK4NKFF6</a></code></td>
+                <td>surface_radioactivity_content_of_246Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TO4N1RUJ/">TO4N1RUJ</a></code></td>
+                <td>surface_radioactivity_content_of_247Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/67OPLRFZ/">67OPLRFZ</a></code></td>
+                <td>surface_radioactivity_content_of_248Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JLQR80ZZ/">JLQR80ZZ</a></code></td>
+                <td>surface_radioactivity_content_of_249Bk</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FG46O9VT/">FG46O9VT</a></code></td>
+                <td>surface_radioactivity_content_of_249Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UZSIMDMC/">UZSIMDMC</a></code></td>
+                <td>surface_radioactivity_content_of_249Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7QJF2D3M/">7QJF2D3M</a></code></td>
+                <td>surface_radioactivity_content_of_24Na</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5VM2D78P/">5VM2D78P</a></code></td>
+                <td>surface_radioactivity_content_of_250Bk</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T3GXY9EZ/">T3GXY9EZ</a></code></td>
+                <td>surface_radioactivity_content_of_250Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BDD8PD4T/">BDD8PD4T</a></code></td>
+                <td>surface_radioactivity_content_of_250Cm</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4CV1GR1P/">4CV1GR1P</a></code></td>
+                <td>surface_radioactivity_content_of_251Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0P3VPY5U/">0P3VPY5U</a></code></td>
+                <td>surface_radioactivity_content_of_252Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q8Q00FU7/">Q8Q00FU7</a></code></td>
+                <td>surface_radioactivity_content_of_253Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0PILY4M8/">0PILY4M8</a></code></td>
+                <td>surface_radioactivity_content_of_253Es</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J75IEBXU/">J75IEBXU</a></code></td>
+                <td>surface_radioactivity_content_of_254Cf</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UUR1LV7Z/">UUR1LV7Z</a></code></td>
+                <td>surface_radioactivity_content_of_254Es</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0EPCHOFP/">0EPCHOFP</a></code></td>
+                <td>surface_radioactivity_content_of_254mEs</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6ZOFSSTT/">6ZOFSSTT</a></code></td>
+                <td>surface_radioactivity_content_of_255Es</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PXP1ROOC/">PXP1ROOC</a></code></td>
+                <td>surface_radioactivity_content_of_3H</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/96Q65MFL/">96Q65MFL</a></code></td>
+                <td>surface_radioactivity_content_of_41Ar</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZTSF1S3U/">ZTSF1S3U</a></code></td>
+                <td>surface_radioactivity_content_of_54Mn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JL4KSLR0/">JL4KSLR0</a></code></td>
+                <td>surface_radioactivity_content_of_58Co</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EJBCPR0O/">EJBCPR0O</a></code></td>
+                <td>surface_radioactivity_content_of_60Co</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RZUGHTXR/">RZUGHTXR</a></code></td>
+                <td>surface_radioactivity_content_of_72Ga</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/874Y3LT7/">874Y3LT7</a></code></td>
+                <td>surface_radioactivity_content_of_72Zn</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LHHQBDOU/">LHHQBDOU</a></code></td>
+                <td>surface_radioactivity_content_of_73Ga</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RXTM5BXP/">RXTM5BXP</a></code></td>
+                <td>surface_radioactivity_content_of_75Ge</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NWIISQRD/">NWIISQRD</a></code></td>
+                <td>surface_radioactivity_content_of_77As</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4FH5X1PP/">4FH5X1PP</a></code></td>
+                <td>surface_radioactivity_content_of_77Ge</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/03FMQBY3/">03FMQBY3</a></code></td>
+                <td>surface_radioactivity_content_of_77mGe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7QH58ZUH/">7QH58ZUH</a></code></td>
+                <td>surface_radioactivity_content_of_78As</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XXHUNNNO/">XXHUNNNO</a></code></td>
+                <td>surface_radioactivity_content_of_78Ge</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QHCOUCAE/">QHCOUCAE</a></code></td>
+                <td>surface_radioactivity_content_of_79Se</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/18MIS90F/">18MIS90F</a></code></td>
+                <td>surface_radioactivity_content_of_81mSe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VB9QKVUA/">VB9QKVUA</a></code></td>
+                <td>surface_radioactivity_content_of_81Se</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/POVWZ994/">POVWZ994</a></code></td>
+                <td>surface_radioactivity_content_of_82Br</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/98UTVHR9/">98UTVHR9</a></code></td>
+                <td>surface_radioactivity_content_of_82mBr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8SA46BW3/">8SA46BW3</a></code></td>
+                <td>surface_radioactivity_content_of_83Br</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/375EQNVW/">375EQNVW</a></code></td>
+                <td>surface_radioactivity_content_of_83mKr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3H3VKAS4/">3H3VKAS4</a></code></td>
+                <td>surface_radioactivity_content_of_83mSe</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/77HZPQ9W/">77HZPQ9W</a></code></td>
+                <td>surface_radioactivity_content_of_83Se</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T461DVJ6/">T461DVJ6</a></code></td>
+                <td>surface_radioactivity_content_of_84Br</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8WRYPCHA/">8WRYPCHA</a></code></td>
+                <td>surface_radioactivity_content_of_84mBr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GUBBSJFU/">GUBBSJFU</a></code></td>
+                <td>surface_radioactivity_content_of_85Kr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9XGKSWGP/">9XGKSWGP</a></code></td>
+                <td>surface_radioactivity_content_of_85mKr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SKKKZ5IE/">SKKKZ5IE</a></code></td>
+                <td>surface_radioactivity_content_of_86mRb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7C77XSHW/">7C77XSHW</a></code></td>
+                <td>surface_radioactivity_content_of_86Rb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U48Z3Y2P/">U48Z3Y2P</a></code></td>
+                <td>surface_radioactivity_content_of_87Kr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MYUMPYYS/">MYUMPYYS</a></code></td>
+                <td>surface_radioactivity_content_of_87Rb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YWNYLGDI/">YWNYLGDI</a></code></td>
+                <td>surface_radioactivity_content_of_88Kr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CRE7341A/">CRE7341A</a></code></td>
+                <td>surface_radioactivity_content_of_88Rb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B45DROCM/">B45DROCM</a></code></td>
+                <td>surface_radioactivity_content_of_89Kr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z6UQIWEV/">Z6UQIWEV</a></code></td>
+                <td>surface_radioactivity_content_of_89Rb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q5QPK27S/">Q5QPK27S</a></code></td>
+                <td>surface_radioactivity_content_of_89Sr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NVBWR9J7/">NVBWR9J7</a></code></td>
+                <td>surface_radioactivity_content_of_90mY</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/95SAHUOK/">95SAHUOK</a></code></td>
+                <td>surface_radioactivity_content_of_90Sr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/72AC4SVU/">72AC4SVU</a></code></td>
+                <td>surface_radioactivity_content_of_90Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V8RX87UP/">V8RX87UP</a></code></td>
+                <td>surface_radioactivity_content_of_91mY</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EOCDL5SK/">EOCDL5SK</a></code></td>
+                <td>surface_radioactivity_content_of_91Sr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F6RQV0NZ/">F6RQV0NZ</a></code></td>
+                <td>surface_radioactivity_content_of_91Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OFDA9BTU/">OFDA9BTU</a></code></td>
+                <td>surface_radioactivity_content_of_92Sr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5S5FYXPN/">5S5FYXPN</a></code></td>
+                <td>surface_radioactivity_content_of_92Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KO6KB659/">KO6KB659</a></code></td>
+                <td>surface_radioactivity_content_of_93Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2370TTAP/">2370TTAP</a></code></td>
+                <td>surface_radioactivity_content_of_93Zr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IWH4JHDZ/">IWH4JHDZ</a></code></td>
+                <td>surface_radioactivity_content_of_94mNb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWYYSR0R/">JWYYSR0R</a></code></td>
+                <td>surface_radioactivity_content_of_94Nb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5QBGU843/">5QBGU843</a></code></td>
+                <td>surface_radioactivity_content_of_94Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VU3W1K35/">VU3W1K35</a></code></td>
+                <td>surface_radioactivity_content_of_95mNb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8NN5EBV8/">8NN5EBV8</a></code></td>
+                <td>surface_radioactivity_content_of_95Nb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3RM538QU/">3RM538QU</a></code></td>
+                <td>surface_radioactivity_content_of_95Y</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWJHG5UA/">JWJHG5UA</a></code></td>
+                <td>surface_radioactivity_content_of_95Zr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YA3JXPLK/">YA3JXPLK</a></code></td>
+                <td>surface_radioactivity_content_of_96Nb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B03TCG3X/">B03TCG3X</a></code></td>
+                <td>surface_radioactivity_content_of_97mNb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I7SWJGSJ/">I7SWJGSJ</a></code></td>
+                <td>surface_radioactivity_content_of_97Nb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4OAWFAP7/">4OAWFAP7</a></code></td>
+                <td>surface_radioactivity_content_of_97Zr</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FK88QDQ8/">FK88QDQ8</a></code></td>
+                <td>surface_radioactivity_content_of_98Nb</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/93HBBA6H/">93HBBA6H</a></code></td>
+                <td>surface_radioactivity_content_of_99Mo</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V6MFWA18/">V6MFWA18</a></code></td>
+                <td>surface_radioactivity_content_of_99mTc</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QRTL68ET/">QRTL68ET</a></code></td>
+                <td>surface_radioactivity_content_of_99Tc</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P06/current/BQSM/1/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

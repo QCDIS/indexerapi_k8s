@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Geographic coordinates indicating the location of human activities identified using terms defined in the SeaDataNet controlled vocabulary 'EMODnet human activity categories' (vocab.nerc.ac.uk/collection/HA2)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MSPGLHA1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-10-21T09:53:17"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "activity",
+    "identified",
+    "human",
+    "defined",
+    "indicating",
+    "geographic",
+    "using",
+    "location"
+  ],
+  "publication_year": [
+    "2020-10-21T09:53:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MSPGLHA1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MSPGLHA1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Location (geographic coordinates) of human activity by classification to a term from the EMODnet Human Activities vocabulary (SDN:HA2::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

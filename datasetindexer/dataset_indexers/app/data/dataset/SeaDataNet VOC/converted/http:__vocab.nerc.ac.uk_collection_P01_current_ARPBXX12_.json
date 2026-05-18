@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The estimated uncertainty or 'error' associated with the specified measurement. The method used to estimate uncertainty should be described in the usage metadata."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ARPBXX12"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:35:04"
+  ],
+  "potential_topics": [
+    "associated",
+    "described",
+    "method",
+    "estimate",
+    "usage",
+    "estimated",
+    "specified",
+    "used",
+    "uncertainty"
+  ],
+  "publication_year": [
+    "2019-06-04T17:35:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARPBXX12"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARPBXX12/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atomic ratio uncertainty of lead-208/lead-206 {208Pb/206Pb} in the water body [dissolved plus reactive particulate phase]"
+  ],
+  "version": [
+    "5"
+  ]
+}

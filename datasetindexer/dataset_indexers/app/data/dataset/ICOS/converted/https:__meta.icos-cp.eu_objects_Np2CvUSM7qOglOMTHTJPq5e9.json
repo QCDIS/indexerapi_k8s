@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Max Planck Institute for Biogeochemistry",
+    "Meteorologisches Observatorium Hohenpei\u00dfenberg",
+    "Saqr Munassar",
+    "Christian R\u00f6denbeck",
+    "Deutscher Wetterdienst",
+    "Frank-Thomas Koch",
+    "Christoph Gerbig"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/Np2CvUSM7qOglOMTHTJPq5e9"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Drought 2018"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2020-06-07T12:00:00Z"
+  ],
+  "potential_topics": [
+    "nee",
+    "drought",
+    "inversion",
+    "prior",
+    "specific"
+  ],
+  "publication_year": [
+    "2020-08-12"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/Np2CvUSM7qOglOMTHTJPq5e9"
+  ],
+  "spatial_coverage": [
+    "Europe"
+  ],
+  "temporal_coverage": [
+    "2009-01-01T00:00:00Z/2018-12-31T00:00:00Z",
+    "2009-01-01T00:00:00Z/2018"
+  ],
+  "title": [
+    "JenaCarboScopeRegional inversion results for 2009-2018 for specific regions of Europe  (climatological NEE prior)"
+  ],
+  "version": [
+    null
+  ]
+}

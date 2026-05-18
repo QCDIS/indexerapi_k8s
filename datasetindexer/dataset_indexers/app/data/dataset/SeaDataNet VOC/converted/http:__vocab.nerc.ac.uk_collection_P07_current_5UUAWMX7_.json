@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Isotopic enrichment of 15N, often called delta 15N, is a measure of the ratio of stable isotopes 15N:14N. It is a parameterisation of the 15N/14N isotopic ratio in the sample with respect to the isotopic ratio in a reference standard (in this case atmospheric nitrogen). It is computed using the formula (((15N/14N)sample / (15N/14N)standard) - 1) * 1000. Particulate means suspended solids of all sizes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "stable carbon isotopes"
+  ],
+  "identifier": [
+    "SDN:P07::5UUAWMX7"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-06T17:17:13"
+  ],
+  "potential_topics": [
+    "isotopic",
+    "called",
+    "ratio",
+    "respect",
+    "case",
+    "computed",
+    "standard",
+    "sample",
+    "suspended",
+    "stable",
+    "delta"
+  ],
+  "publication_year": [
+    "2023-02-06T17:17:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::5UUAWMX7"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/5UUAWMX7/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "enrichment_of_15N_in_particulate_nitrogen_in_sea_water_expressed_as_lowercase_delta_15N_relative_to_atmospheric_nitrogen"
+  ],
+  "version": [
+    "1"
+  ]
+}

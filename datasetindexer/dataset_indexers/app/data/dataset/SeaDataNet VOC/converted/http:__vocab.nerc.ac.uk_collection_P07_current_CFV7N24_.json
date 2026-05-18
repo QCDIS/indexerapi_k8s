@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time. \"Content\" indicates a quantity per unit area. \"Nox\" means nitric oxide (NO) and nitrogen dioxide (NO2). \"Emission\" means emission from a primary source located anywhere within the atmosphere, including at the lower boundary (i.e. earth's surface). \"Emission\" is a process entirely distinct from \"re-emission\" which is used in some standard names."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "nitrous oxide"
+  ],
+  "identifier": [
+    "SDN:P07::CFV7N24"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-11"
+  ],
+  "potential_topics": [
+    "including",
+    "lower",
+    "emission",
+    "standard",
+    "oxide",
+    "used"
+  ],
+  "publication_year": [
+    "2007-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N24"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N24/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_nox_expressed_as_nitrogen_due_to_emission"
+  ],
+  "version": [
+    "1"
+  ]
+}

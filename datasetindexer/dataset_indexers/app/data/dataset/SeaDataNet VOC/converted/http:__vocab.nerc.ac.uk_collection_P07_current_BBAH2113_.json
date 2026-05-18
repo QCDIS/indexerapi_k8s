@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Amount\" means mass per unit area. The surface called \"surface\" means the lower boundary of the atmosphere. The chemical formula for carbon dioxide is CO2. Frozen carbon dioxide is found on the surface of Mars."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "surface currents",
+    "inorganic carbon",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::BBAH2113"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-07"
+  ],
+  "potential_topics": [
+    "surface",
+    "lower",
+    "dioxide",
+    "unit",
+    "boundary",
+    "carbon",
+    "found",
+    "per"
+  ],
+  "publication_year": [
+    "2011-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::BBAH2113"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/BBAH2113/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "surface_frozen_carbon_dioxide_amount"
+  ],
+  "version": [
+    "1"
+  ]
+}

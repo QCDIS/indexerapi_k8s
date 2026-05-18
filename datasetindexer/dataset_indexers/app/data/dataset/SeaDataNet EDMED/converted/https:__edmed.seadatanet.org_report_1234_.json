@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "C. Papaconstantinou"
+  ],
+  "contributor": [
+    "Marine Biological Resources",
+    "Institute of Marine Biological Resources",
+    "Hellenic Centre for Marine Research"
+  ],
+  "creator": [
+    "Marine Biological Resources",
+    "Institute of Marine Biological Resources",
+    "Hellenic Centre for Marine Research"
+  ],
+  "description": [
+    "The data are collected as part of the NCMR assessment of commercial demersal stocks in the Greek Seas. Data on Aristaeomorpha foliacea, Aristeus antennatus, Parapenaeus longirostris, Helicolenus dactylopterus and various other species are collected at sea during research cruises. Information on abundance, length frequency, age, growth, reproductive cycle and stomach content are available."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "sea surface height"
+  ],
+  "identifier": [
+    "6009009"
+  ],
+  "instrument": [
+    "Pelagic trawl nets"
+  ],
+  "keywords": [
+    "Fish taxonomy-related ash-free dry weight biomass per unit area of the bed; Fish non taxonomy-related abundance per unit volume of the water column; Fish and shellfish catch statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-03-20"
+  ],
+  "potential_topics": [
+    "water",
+    "research",
+    "fish",
+    "data",
+    "sea",
+    "collected",
+    "unit",
+    "abundance",
+    "per",
+    "reproductive"
+  ],
+  "publication_year": [
+    "1995 - 2000"
+  ],
+  "publisher": [
+    "Marine Biological Resources",
+    "Institute of Marine Biological Resources",
+    "Hellenic Centre for Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1234/"
+  ],
+  "spatial_coverage": [
+    "Ionian Sea"
+  ],
+  "temporal_coverage": [
+    "1995 - 2000"
+  ],
+  "title": [
+    "The deep marine resources and particularly the red shrimps in the Greek waters (1995-2000)"
+  ],
+  "version": [
+    null
+  ]
+}

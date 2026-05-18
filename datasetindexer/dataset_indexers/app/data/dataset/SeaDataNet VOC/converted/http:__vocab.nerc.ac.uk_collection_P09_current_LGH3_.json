@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Quantity of visible light photons per unit are per unit time travelling vertically downwards in the water column corrected for variations in water column surface illumination."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "surface currents"
+  ],
+  "identifier": [
+    "SDN:P09::LGH3"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-26T14:40:44"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "light",
+    "corrected",
+    "quantity",
+    "downwards",
+    "vertically",
+    "time",
+    "per",
+    "column"
+  ],
+  "publication_year": [
+    "2009-04-26T14:40:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::LGH3"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/LGH3/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "LIGHT IRRADIANCE CORRECTED PAR"
+  ],
+  "version": [
+    "3"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Graham Jackson"
+  ],
+  "contributor": [
+    "Defence Evaluation Research Agency"
+  ],
+  "creator": [
+    "Defence Evaluation Research Agency"
+  ],
+  "description": [
+    "The data set comprises a thermistor chain survey in the deep water of the Rockall Trough, to assess the internal wave climate in the upper 200m. Data were collected by the Applied Oceanography Section of the Sonar Performance Division at DRA, Portland. Data are stored in the DRA archive system and have been processed to the DRA standard MIDAS user data file format. The data have been screened for format and data errors and corrected to produce a 'clean' data set."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1025002"
+  ],
+  "instrument": [
+    "Satellite positioning systems; thermistor chains; sidescan sonars"
+  ],
+  "keywords": [
+    "Side-scan sonar; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "internal",
+    "temperature",
+    "set",
+    "column",
+    "chain",
+    "division",
+    "sonar",
+    "format",
+    "data",
+    "performance",
+    "system"
+  ],
+  "publication_year": [
+    "28 May to 9 June 1983"
+  ],
+  "publisher": [
+    "Defence Evaluation Research Agency"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/312/"
+  ],
+  "spatial_coverage": [
+    "North Atlantic"
+  ],
+  "temporal_coverage": [
+    "From 28 May to 9 June 1983",
+    "28 May to 9 June 1983"
+  ],
+  "title": [
+    "Internal wave climate from thermistor chain measurements in the Rockall Trough (1983)"
+  ],
+  "version": [
+    null
+  ]
+}

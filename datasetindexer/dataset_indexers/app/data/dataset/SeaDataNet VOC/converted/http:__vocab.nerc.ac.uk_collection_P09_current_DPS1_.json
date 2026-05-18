@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The maximum distance between part of a sample and the seabed such as the distance between the base of a core segment and the top of a core."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P09::DPS1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-06"
+  ],
+  "potential_topics": [
+    "distance",
+    "seabed",
+    "segment",
+    "core",
+    "base",
+    "part",
+    "sample",
+    "maximum",
+    "top"
+  ],
+  "publication_year": [
+    "2009-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::DPS1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/DPS1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "DEPTH BELOW BOTTOM-LOWER LIMIT"
+  ],
+  "version": [
+    "3"
+  ]
+}

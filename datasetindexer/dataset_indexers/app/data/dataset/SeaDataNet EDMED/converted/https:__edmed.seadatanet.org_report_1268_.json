@@ -1,0 +1,99 @@
+{
+  "contact": [
+    "F. Voutsinou"
+  ],
+  "contributor": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "creator": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "description": [
+    "Data have been collected within the framework of national and international research projects, aiming at improving the existing knowledge of the quality of the marine environment. More specifically, nutrient and dissolved oxygen data have been used in order to estimate the degree of eutrophication caused by discharges of domestic wastes or effluent from industries, and consequently to enable the protection of the marine environment from pollution. Also, nutrient data together with other physical parameters have been used to provide assistance in determining water masses and water flows. The nutrient data set comprises measurements made in a dense grid of stations covering almost all the Hellenic embayments and open sea regions, at standard depths."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "oxygen",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "6011001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Chlorophyll pigment concentrations in sediment; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Silicate concentration parameters in the water column; Nitrite concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07-07"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "environment",
+    "research",
+    "concentration",
+    "used",
+    "oxygen",
+    "column",
+    "marine",
+    "nitrite",
+    "data",
+    "nutrient",
+    "sea",
+    "national"
+  ],
+  "publication_year": [
+    "1975 - 1992"
+  ],
+  "publisher": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1268/"
+  ],
+  "spatial_coverage": [
+    "Ionian Seas",
+    "Aegean"
+  ],
+  "temporal_coverage": [
+    "1975 - 1992"
+  ],
+  "title": [
+    "Nutrients data of the Aegean and Ionian Seas (1975-1992)"
+  ],
+  "version": [
+    null
+  ]
+}

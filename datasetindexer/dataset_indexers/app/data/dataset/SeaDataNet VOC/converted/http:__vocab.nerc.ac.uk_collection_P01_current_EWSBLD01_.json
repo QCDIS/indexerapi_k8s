@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The 10-minute averaged speed of the wind (distance moved per unit time by a parcel of air) parallel to the ground at a given place and time, measured by LIDAR."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::EWSBLD01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "wind",
+    "ground",
+    "unit",
+    "measured",
+    "place",
+    "speed",
+    "moved",
+    "parcel",
+    "per",
+    "given",
+    "averaged",
+    "time",
+    "parallel"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EWSBLD01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EWSBLD01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed 10-minute mean of wind {wind speed} in the atmosphere by infra-red laser rangefinder (infra-red LIDAR)"
+  ],
+  "version": [
+    "1"
+  ]
+}

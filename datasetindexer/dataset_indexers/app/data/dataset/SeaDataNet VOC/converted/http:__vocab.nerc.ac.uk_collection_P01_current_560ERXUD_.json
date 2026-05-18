@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cosine-collector radiometer. Code with leading digit to be AVOIDED as it upsets NetCDF conventions.  Use available alternative with identical full_title."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::560ERXUD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-04-01T15:56:44"
+  ],
+  "potential_topics": [
+    "leading",
+    "alternative",
+    "code",
+    "identical",
+    "avoided",
+    "digit",
+    "available",
+    "use"
+  ],
+  "publication_year": [
+    "2014-04-01T15:56:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::560ERXUD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/560ERXUD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Downwelling vector irradiance as energy (560nm wavelength) in the water body by cosine-collector radiometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

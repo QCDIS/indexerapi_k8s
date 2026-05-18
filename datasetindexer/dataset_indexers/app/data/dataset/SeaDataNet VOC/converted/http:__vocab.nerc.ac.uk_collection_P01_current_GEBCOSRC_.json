@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Integer code used in GEBCO bathymetric data grids to identify the source of the bathymetric depth data used in an individual cell of the grid. A value of -8888 is used for cells that are land."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GEBCOSRC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-08-20T12:16:02"
+  ],
+  "potential_topics": [
+    "identify",
+    "value",
+    "integer",
+    "cell",
+    "source",
+    "data",
+    "code",
+    "individual",
+    "depth",
+    "used"
+  ],
+  "publication_year": [
+    "2013-08-20T12:16:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GEBCOSRC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GEBCOSRC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Source identifier of GEBCO grid cell data"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Peakedness of waves computed from waverider data using the formula 2*m[1,2]/m0**2 after Goda (1970)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GSPKFA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-08-23T13:14:14"
+  ],
+  "potential_topics": [
+    "using",
+    "data",
+    "formula",
+    "computed"
+  ],
+  "publication_year": [
+    "2017-08-23T13:14:14"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GSPKFA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GSPKFA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral peakedness factor of waves on the water body by waverider and Fourier analysis after Goda (1970)"
+  ],
+  "version": [
+    "3"
+  ]
+}

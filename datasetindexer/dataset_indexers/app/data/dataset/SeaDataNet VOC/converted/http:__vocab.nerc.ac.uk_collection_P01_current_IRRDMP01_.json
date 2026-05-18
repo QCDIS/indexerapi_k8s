@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity of photons from light of wavelengths between 400 and 700 nanometres travelling in all directions that irradiate a point within any body of fresh or salt water, as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::IRRDMP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04"
+  ],
+  "potential_topics": [
+    "point",
+    "salt",
+    "light",
+    "fresh",
+    "quantity",
+    "irradiate",
+    "within",
+    "numerical",
+    "predicted"
+  ],
+  "publication_year": [
+    "2022-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IRRDMP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IRRDMP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "4-pi scalar irradiance as photons of electromagnetic radiation (PAR wavelengths) per unit time per unit area of the water body by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

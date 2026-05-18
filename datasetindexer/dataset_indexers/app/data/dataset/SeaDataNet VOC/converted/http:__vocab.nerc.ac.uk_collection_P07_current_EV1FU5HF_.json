@@ -1,0 +1,89 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The surface called \"surface\" means the lower boundary of the atmosphere. \"Downward\" indicates a vector component which is positive when directed downward (negative upward). In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. In ocean biogeochemistry models, an \"abiotic analogue\" is used to simulate the effect on a modelled variable when biological effects on ocean carbon concentration and alkalinity are ignored. The phrase \"expressed_as\" is used in the construction A_expressed_as_B, where B is a chemical constituent of A. It means that the quantity indicated by the standard name is calculated solely with respect to the B contained in A, neglecting all other chemical constituents of A. Carbon14 is a radioactive isotope of carbon having six protons and eight neutrons, used in radiocarbon dating."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "surface currents",
+    "inorganic carbon",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "dissolved organic carbon",
+    "ocean colour",
+    "sea surface currents",
+    "ocean sound"
+  ],
+  "identifier": [
+    "SDN:P07::EV1FU5HF"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:52"
+  ],
+  "potential_topics": [
+    "surface",
+    "called",
+    "name",
+    "constituent",
+    "chemical",
+    "carbon",
+    "standard",
+    "effect",
+    "ocean",
+    "used",
+    "downward"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::EV1FU5HF"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/EV1FU5HF/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "surface_downward_mass_flux_of_carbon14_dioxide_abiotic_analogue_expressed_as_carbon"
+  ],
+  "version": [
+    "2"
+  ]
+}

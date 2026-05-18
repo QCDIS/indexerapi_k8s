@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "National Oceanographic Data Centre",
+    "Mikhailov Nickolay"
+  ],
+  "contributor": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "creator": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "description": [
+    "ORGANIZATION -  by stations  \nSTATISTICS -  observed data  \nFREQUENCY/GRID -  date on unstable discreteness  \nSTATIONS/LEVELS - 10 stations  \n\nData set contents  - up to 10 files in one volume\n\nOne file - data of one oceanic station for a period of observations being indicated.\n\nEach station has the specific period of observation.\n\nCONTROL  - visual for limiting values logical"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "35001015"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Silicate concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-27"
+  ],
+  "potential_topics": [
+    "water",
+    "station",
+    "nitrate",
+    "silicate",
+    "phosphate",
+    "column",
+    "ammonium",
+    "period",
+    "oceanic",
+    "file",
+    "data",
+    "nitrite",
+    "one",
+    "concentration"
+  ],
+  "publication_year": [
+    "1954-1983"
+  ],
+  "publisher": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2434/"
+  ],
+  "spatial_coverage": [
+    "Atlantic Ocean"
+  ],
+  "temporal_coverage": [
+    "1954-1983"
+  ],
+  "title": [
+    "Time Series of Deep-Sea Bathometric Observations at Oceanic Weather Stations. OSP"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the seabed habitat of marine, coastal or estuarine waters defined using HELCOM 'HUB' Underwater Biotope and Habitat Classification System."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::HELCHUB1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-06-23T12:42"
+  ],
+  "potential_topics": [
+    "describing",
+    "text",
+    "seabed",
+    "underwater",
+    "plus",
+    "habitat",
+    "term",
+    "defined",
+    "classification"
+  ],
+  "publication_year": [
+    "2021-06-23T12:42"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HELCHUB1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HELCHUB1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of habitat by classification to a term from the HELCOM 'HUB' Underwater Biotope and Habitat Classification System (SDN:M23::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Seven-digit identifier assigned by Lloyds Fairplay to all non-exempt ships over 100 tonnes gross tonnage since 1987 (compulsory since 1996)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::IMOXXXXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-01-05T13:32:13"
+  ],
+  "potential_topics": [
+    "identifier",
+    "since",
+    "tonnage",
+    "assigned",
+    "gross"
+  ],
+  "publication_year": [
+    "2011-01-05T13:32:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::IMOXXXXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/IMOXXXXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "International Maritime Organisation identifier {IMO number}"
+  ],
+  "version": [
+    "1"
+  ]
+}

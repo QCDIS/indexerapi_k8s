@@ -1,0 +1,2878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Becquerels second per cubic metre</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P06/current/BSM3/2/">http://vocab.nerc.ac.uk/collection/P06/current/BSM3/2/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P06/current/">BODC-approved data storage units</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Bq.s/m^3
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">TBC</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2019-01-20T17:48:48</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P06::BSM3</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/dc/terms/isVersionOf">Is Version Of</a></th>
+              <td colspan="2"><a href="/collection/P06/current/BSM3/">BSM3</a></td>
+            </tr>
+          
+        
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/previousVersion">Previous Version</a></th>
+          <td>
+            
+              <a href="/collection/P06/current/BSM3/1/">1</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">2</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+						
+							<td>
+								QUDT concepts 
+							</td>
+							<td colspan="2"><a href="http://qudt.org/vocab/unit/BQ-SEC-PER-M3">http://qudt.org/vocab/unit/BQ-SEC-PER-M3</a></td>
+						
+							</td>
+						
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (363)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YIZJ5GAI/">YIZJ5GAI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TFB6AVXJ/">TFB6AVXJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_101Mo_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0E1221YX/">0E1221YX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_101Tc_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BMO7V8TT/">BMO7V8TT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_102Mo_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/51Z644TH/">51Z644TH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_102mTc_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1ENAKTUH/">1ENAKTUH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_102Tc_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R7W0A10C/">R7W0A10C</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_103mRh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H61OIITB/">H61OIITB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_103Ru_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T7GM36YP/">T7GM36YP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_104Tc_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H5KAIUGO/">H5KAIUGO</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_105mRh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/55RXNA7Z/">55RXNA7Z</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_105Rh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XSHIG1QQ/">XSHIG1QQ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_105Ru_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NIGPYD8H/">NIGPYD8H</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_106mRh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I6O66SF4/">I6O66SF4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_106Rh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QB2VBNOJ/">QB2VBNOJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_106Ru_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R8FRV98V/">R8FRV98V</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_107mPd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X5XPEZTT/">X5XPEZTT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_107Pd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/C78TD60O/">C78TD60O</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_107Rh_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T0Z8MHLZ/">T0Z8MHLZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_109mAg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5T1Z3024/">5T1Z3024</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_109Pd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WU8IXKJ1/">WU8IXKJ1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_110mAg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O4YWRLA8/">O4YWRLA8</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_111Ag_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H47DXYHD/">H47DXYHD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_111mAg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K5HW3D5O/">K5HW3D5O</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_111mCd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/47LFOCU8/">47LFOCU8</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_111mPd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HBI07F8G/">HBI07F8G</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_111Pd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3IQDIUED/">3IQDIUED</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_112Ag_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SICYJONT/">SICYJONT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_112Pd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RIXPJTTB/">RIXPJTTB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_113Ag_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X0XMT58A/">X0XMT58A</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_113Cd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3CG1K40K/">3CG1K40K</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_113mAg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PU6ZU018/">PU6ZU018</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_113mCd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TBPPJDBF/">TBPPJDBF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_113mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EAINXD8V/">EAINXD8V</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115Ag_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A1CFA6AM/">A1CFA6AM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115Cd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LEAJSREU/">LEAJSREU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115In_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GXC1GXMS/">GXC1GXMS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115mAg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K62SYP02/">K62SYP02</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115mCd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DJGXG6DJ/">DJGXG6DJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_115mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D4EEQADX/">D4EEQADX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_116In_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/36U8331M/">36U8331M</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_116mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X560041D/">X560041D</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_117Cd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8VMYLXAQ/">8VMYLXAQ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_117In_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K9366F8K/">K9366F8K</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_117mCd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FY2GT83H/">FY2GT83H</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_117mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0BP70DME/">0BP70DME</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_117mSn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LQKGA9S0/">LQKGA9S0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_118Cd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZWVSX469/">ZWVSX469</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_118In_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/025PDJLV/">025PDJLV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_118mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6ZNXOX7T/">6ZNXOX7T</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_119In_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZKN4RHCA/">ZKN4RHCA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_119mIn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DDSU17HS/">DDSU17HS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_119mSn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PVSEF9E1/">PVSEF9E1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_11C_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ED874343/">ED874343</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_121mSn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NHT5ZZH7/">NHT5ZZH7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_121Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/26ESYQGH/">26ESYQGH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_123mSn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4FPTAI3D/">4FPTAI3D</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_123Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0ORMRR14/">0ORMRR14</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_124mSb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P362NO69/">P362NO69</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_124Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CZAF2P9Q/">CZAF2P9Q</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_125mTe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DVVYBJYV/">DVVYBJYV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_125Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/C96ERRZ7/">C96ERRZ7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_125Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7ZG7BZZU/">7ZG7BZZU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_126mSb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PDEXJ4DS/">PDEXJ4DS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_126Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KAYPE48I/">KAYPE48I</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_126Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LJHGFP95/">LJHGFP95</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_127mTe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CV4D75EH/">CV4D75EH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_127Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QX7NSKA4/">QX7NSKA4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_127Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/82BZYTVF/">82BZYTVF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_127Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PVAWK2GL/">PVAWK2GL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_128mSb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FCQ0LQYL/">FCQ0LQYL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_128Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JG2RKJSF/">JG2RKJSF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_128Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1P00IASX/">1P00IASX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_129I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GK5V374A/">GK5V374A</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_129mTe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P0WXJGVX/">P0WXJGVX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_129mXe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GGAE37AK/">GGAE37AK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_129Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O2O8VP33/">O2O8VP33</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_129Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZFRDYEHQ/">ZFRDYEHQ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_130I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q8LDFSA6/">Q8LDFSA6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_130mI_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Y7DOPPZ1/">Y7DOPPZ1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_130mSb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCLBHMYW/">CCLBHMYW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_130Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JQMDIS4L/">JQMDIS4L</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_130Sn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P54AFUT9/">P54AFUT9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_131I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PL6PLX1R/">PL6PLX1R</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_131mTe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UOPIGWI9/">UOPIGWI9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_131mXe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F68AND4N/">F68AND4N</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_131Sb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4TTNDXPX/">4TTNDXPX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_131Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V0ZLCBTM/">V0ZLCBTM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_132I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XVBKNRWW/">XVBKNRWW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_132Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9AFQAHSV/">9AFQAHSV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TCQI81EF/">TCQI81EF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133mI_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4Z85F4H4/">4Z85F4H4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133mTe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PMCOWK9O/">PMCOWK9O</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133mXe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8C7Q3XHM/">8C7Q3XHM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CWULQTMX/">CWULQTMX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_133Xe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZFC3IB5W/">ZFC3IB5W</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134Cs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q6U0ADIH/">Q6U0ADIH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PZ5O8HNT/">PZ5O8HNT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134mCs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1BN1CY2M/">1BN1CY2M</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134mI_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZU8I1MQR/">ZU8I1MQR</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134mXe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S5CTJ86W/">S5CTJ86W</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_134Te_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B8VGLMWX/">B8VGLMWX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135Cs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DLG3CCDY/">DLG3CCDY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135I_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PC4XNJJX/">PC4XNJJX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135mBa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4M2P1FWD/">4M2P1FWD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135mCs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UKYYVWRH/">UKYYVWRH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135mXe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EP6GHNR2/">EP6GHNR2</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_135Xe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1ZPRR558/">1ZPRR558</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_136Cs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QE4ZQEE7/">QE4ZQEE7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_137Cs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SHKUEXBI/">SHKUEXBI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_137mBa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1M87330L/">1M87330L</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_137Xe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1EO9F4GY/">1EO9F4GY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_138Cs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7OMZPTN9/">7OMZPTN9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_138Xe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4FVAJL2E/">4FVAJL2E</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_139Ba_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1QGXY8WK/">1QGXY8WK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_13N_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A8LKMXA5/">A8LKMXA5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_140Ba_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OMVZHBTM/">OMVZHBTM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_140La_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O4IAO8KN/">O4IAO8KN</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_141Ce_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z1933MWF/">Z1933MWF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_141La_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MXW76TGX/">MXW76TGX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_142Ce_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FI29TNKJ/">FI29TNKJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_142La_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AUZF4N4K/">AUZF4N4K</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_142mPr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N0FD2S9K/">N0FD2S9K</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_142Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZAQMIZA3/">ZAQMIZA3</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_143Ce_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A79IT96X/">A79IT96X</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_143La_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0XLTEMYU/">0XLTEMYU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_143Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0J8H8IGA/">0J8H8IGA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_144Ce_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VCC2L73C/">VCC2L73C</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_144mPr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F9Q7T7J3/">F9Q7T7J3</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_144Nd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JECE7X85/">JECE7X85</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_144Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EATPEYKA/">EATPEYKA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_145Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TN13QL0G/">TN13QL0G</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_146Ce_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z04HLSGZ/">Z04HLSGZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_146Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/63TOGZFP/">63TOGZFP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_147Nd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S0TEUU6T/">S0TEUU6T</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_147Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RBA7A4I0/">RBA7A4I0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_147Pr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YPS6S4MI/">YPS6S4MI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_147Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7GSG7WZD/">7GSG7WZD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_148mPm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/09VD5LSX/">09VD5LSX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_148Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FZF44HEX/">FZF44HEX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_148Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QNG8SEAX/">QNG8SEAX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_149Nd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DSWNWQQ9/">DSWNWQQ9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_149Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A4C0VPNY/">A4C0VPNY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_149Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J6Y3S8KW/">J6Y3S8KW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_150Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JTRYEUMI/">JTRYEUMI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_151Nd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OC1O0Z9C/">OC1O0Z9C</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_151Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DZCNT04V/">DZCNT04V</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_151Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TPA9RQPX/">TPA9RQPX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_152mPm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1P8I1QWY/">1P8I1QWY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_152Nd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P8NN11QH/">P8NN11QH</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_152Pm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VX43SDBZ/">VX43SDBZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_153Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YHDOJDIK/">YHDOJDIK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_154Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VR3TL988/">VR3TL988</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_155Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DUS3PF12/">DUS3PF12</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_155Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MNXYHHST/">MNXYHHST</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_156Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DWO1P4PB/">DWO1P4PB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_156Sm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2H9JEM9E/">2H9JEM9E</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_157Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EHUX6AO1/">EHUX6AO1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_158Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F7ULFK7I/">F7ULFK7I</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_159Eu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DA1DP8M9/">DA1DP8M9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_159Gd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2L1EBXZN/">2L1EBXZN</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_15O_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K1DI9NV2/">K1DI9NV2</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_160Tb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J44IKZOI/">J44IKZOI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_161Tb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0U71GV1I/">0U71GV1I</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_162Gd_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XP5GWST9/">XP5GWST9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_162mTb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EQS2CFVG/">EQS2CFVG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_162Tb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/L4D9E8Y7/">L4D9E8Y7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_163Tb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D4JW3DUD/">D4JW3DUD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_165Dy_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3ZUC2V4H/">3ZUC2V4H</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_18F_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VU8G3AZ5/">VU8G3AZ5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_206Hg_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8FOA3TWE/">8FOA3TWE</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_206Tl_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/C20KFP4X/">C20KFP4X</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_207mPb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z20A0SWY/">Z20A0SWY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_207Tl_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G5WD3VPA/">G5WD3VPA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_208Tl_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WKTGC2TB/">WKTGC2TB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_209Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZKPDM56P/">ZKPDM56P</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_209Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QTKREDGZ/">QTKREDGZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_209Tl_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Y6UY9WZV/">Y6UY9WZV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_210Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JCW6XYG6/">JCW6XYG6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_210Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N280UWLF/">N280UWLF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_210Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LNFORDDI/">LNFORDDI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_210Tl_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4SNPG00D/">4SNPG00D</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_211Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6JUAY160/">6JUAY160</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_211Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6BKYBO71/">6BKYBO71</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_211Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/46FK28K9/">46FK28K9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_212Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X5RA4DF9/">X5RA4DF9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_212Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QY9ZEIW4/">QY9ZEIW4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_212Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7BVOX70F/">7BVOX70F</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_213Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KG7R5TBS/">KG7R5TBS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_213Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FTKDXNZ5/">FTKDXNZ5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_213Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/83YYE9EG/">83YYE9EG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_214Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZBO182MC/">ZBO182MC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_214Pb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CJAQQRRB/">CJAQQRRB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_214Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U75LI0LY/">U75LI0LY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_215At_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EZXCIVK0/">EZXCIVK0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_215Bi_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H6B9ORFF/">H6B9ORFF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_215Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0RBMQLPZ/">0RBMQLPZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_216At_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JKJJNHYA/">JKJJNHYA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_216Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EZ7CFCXO/">EZ7CFCXO</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_217At_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/C9HSZHU1/">C9HSZHU1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_217Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U0DW8IA6/">U0DW8IA6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_218At_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JI35MOPX/">JI35MOPX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_218Po_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/20AYKMB8/">20AYKMB8</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_218Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M9VDD0YS/">M9VDD0YS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_219At_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HMT1V0J0/">HMT1V0J0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_219Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GR80MXH5/">GR80MXH5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_220Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J9CKX9I1/">J9CKX9I1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_221Fr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UW6JAJFJ/">UW6JAJFJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_221Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HUU4N8QB/">HUU4N8QB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_222Fr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K84MJZZC/">K84MJZZC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_222Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z5FQITOY/">Z5FQITOY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_222Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DEDVEEKA/">DEDVEEKA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_223Fr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZIQZOOYM/">ZIQZOOYM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_223Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2WTY2PMW/">2WTY2PMW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_223Rn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NAWZYUBK/">NAWZYUBK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_224Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RYSMRZXP/">RYSMRZXP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_225Ac_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DY6M8GPW/">DY6M8GPW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_225Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MRBJ6M3B/">MRBJ6M3B</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_226Ac_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AFFD4YGP/">AFFD4YGP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_226Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IGGO5AZ8/">IGGO5AZ8</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_226Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O34FSUGJ/">O34FSUGJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_227Ac_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KFEU735F/">KFEU735F</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_227Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/85VJ24XI/">85VJ24XI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_227Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7IQEG8JD/">7IQEG8JD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_228Ac_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QMMNQGMD/">QMMNQGMD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_228Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HSAJ5271/">HSAJ5271</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_228Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QYLSBHF4/">QYLSBHF4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_229Ac_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K85THIWW/">K85THIWW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_229Ra_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DPWURJ4K/">DPWURJ4K</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_229Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ESRRFP5B/">ESRRFP5B</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_230Pa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5RA8W2UG/">5RA8W2UG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_230Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2O7R4A4T/">2O7R4A4T</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_230U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4ISXFFOP/">4ISXFFOP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_231Pa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z6XWS17E/">Z6XWS17E</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_231Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/23QOAW8P/">23QOAW8P</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_231U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3EBOF2CK/">3EBOF2CK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_232Pa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DJM9N6VA/">DJM9N6VA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_232Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EPRNJ853/">EPRNJ853</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_232U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FL1I7BMK/">FL1I7BMK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_233Pa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9AHIKJPG/">9AHIKJPG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_233Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2YVT4NOT/">2YVT4NOT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_233U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H165X1BD/">H165X1BD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_234mPa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EILJT68W/">EILJT68W</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_234Pa_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X4SQM789/">X4SQM789</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_234Th_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/30PI4JYA/">30PI4JYA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_234U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CE4VYJBP/">CE4VYJBP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_235Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GUXA6KSC/">GUXA6KSC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_235Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NDOQ4XLC/">NDOQ4XLC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_235U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R9R0MLOC/">R9R0MLOC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_236mNp_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/89F3RRUS/">89F3RRUS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_236Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5W7LXI4S/">5W7LXI4S</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_236Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6JVAREVC/">6JVAREVC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_236U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/41BV7AG5/">41BV7AG5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_237Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0V05BMWR/">0V05BMWR</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_237Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EKC0JWBD/">EKC0JWBD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_237U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LQV4QJ2L/">LQV4QJ2L</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_238Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WFUQMU6R/">WFUQMU6R</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_238Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ETC11C2P/">ETC11C2P</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_238U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7ZU6EO7W/">7ZU6EO7W</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_239Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TAWDRSLW/">TAWDRSLW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_239Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/69ZBE698/">69ZBE698</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_239U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RUUHA3JU/">RUUHA3JU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_240Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LDENYNQI/">LDENYNQI</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_240mNp_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5XB97YPV/">5XB97YPV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_240Np_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZKR2YKIY/">ZKR2YKIY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_240Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MUK2MSEC/">MUK2MSEC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_240U_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LV1IVFE6/">LV1IVFE6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_241Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2UBHI9AT/">2UBHI9AT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_241Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZVKLBV8Y/">ZVKLBV8Y</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_241Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LQ6X8LD0/">LQ6X8LD0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_242Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9U8NAAB9/">9U8NAAB9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_242Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AJSOO1ST/">AJSOO1ST</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_242m1Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K2SLPD6S/">K2SLPD6S</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_242m2Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B66T8FXA/">B66T8FXA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_242Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RQFW8V8Q/">RQFW8V8Q</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_243Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X6XT8Q2S/">X6XT8Q2S</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_243Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AH055W3R/">AH055W3R</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_243Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9331XFKT/">9331XFKT</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_244Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZKAYEY1Y/">ZKAYEY1Y</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_244Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IPC18FPU/">IPC18FPU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_244mAm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1126VIXB/">1126VIXB</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_244Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K9RN9FFG/">K9RN9FFG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_245Am_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SU2619C1/">SU2619C1</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_245Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZF7S312L/">ZF7S312L</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_245Pu_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LD8O2LHR/">LD8O2LHR</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_246Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/04U31NUO/">04U31NUO</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_247Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NF56TZGW/">NF56TZGW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_248Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J4OM0C9Q/">J4OM0C9Q</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_249Bk_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IRO5V7S4/">IRO5V7S4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_249Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3R8GFQ10/">3R8GFQ10</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_249Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B5TKYZ34/">B5TKYZ34</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_24Na_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FQN0WP2U/">FQN0WP2U</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_250Bk_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3MTONBF8/">3MTONBF8</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_250Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UBAF2XK7/">UBAF2XK7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_250Cm_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FT5FU78M/">FT5FU78M</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_251Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ATNMCAHQ/">ATNMCAHQ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_252Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1TR26LC4/">1TR26LC4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_253Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FCGAN5M4/">FCGAN5M4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_253Es_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/18KH6X2H/">18KH6X2H</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_254Cf_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XV4IBY34/">XV4IBY34</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_254Es_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8K77SAOV/">8K77SAOV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_254mEs_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TYF2FYAL/">TYF2FYAL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_255Es_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5VEJW3EK/">5VEJW3EK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_3H_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/88BN0L72/">88BN0L72</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_41Ar_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DZI6A0GM/">DZI6A0GM</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_54Mn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H9OCYCXK/">H9OCYCXK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_58Co_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R0DL8DZL/">R0DL8DZL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_60Co_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3RQEC6R7/">3RQEC6R7</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_72Ga_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3W4DB2YS/">3W4DB2YS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_72Zn_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DY2Q49OO/">DY2Q49OO</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_73Ga_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QFH8H7WY/">QFH8H7WY</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_75Ge_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3VTJ620B/">3VTJ620B</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_77As_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4B8E7WCW/">4B8E7WCW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_77Ge_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/97LNFXQ2/">97LNFXQ2</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_77mGe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AAM0FKLD/">AAM0FKLD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_78As_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PSBSB2BQ/">PSBSB2BQ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_78Ge_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9DILI1YA/">9DILI1YA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_79Se_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TIE2E9JD/">TIE2E9JD</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_81mSe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5I240EDF/">5I240EDF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_81Se_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CMLTN5AK/">CMLTN5AK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_82Br_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2YVZ44LX/">2YVZ44LX</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_82mBr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/132N3P0V/">132N3P0V</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_83Br_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9OPOF8HP/">9OPOF8HP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_83mKr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9G9U1DG4/">9G9U1DG4</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_83mSe_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9XBLWWWN/">9XBLWWWN</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_83Se_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MSGLVHVF/">MSGLVHVF</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_84Br_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OLU01TOK/">OLU01TOK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_84mBr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/79QICV84/">79QICV84</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_85Kr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2BJAV4MA/">2BJAV4MA</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_85mKr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GIH5WRUW/">GIH5WRUW</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_86mRb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3JAXBMQV/">3JAXBMQV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_86Rb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DOBETSX5/">DOBETSX5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_87Kr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YXE1NWAO/">YXE1NWAO</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_87Rb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UV9KVM0M/">UV9KVM0M</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_88Kr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CZXBPTQ9/">CZXBPTQ9</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_88Rb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3R9IESDL/">3R9IESDL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_89Kr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8WEA95UK/">8WEA95UK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_89Rb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AGSVMH2D/">AGSVMH2D</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_89Sr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UGFBIHTV/">UGFBIHTV</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_90mY_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SG824NGN/">SG824NGN</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_90Sr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6EL3L3YK/">6EL3L3YK</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_90Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q1065QBP/">Q1065QBP</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_91mY_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O6T3KQX5/">O6T3KQX5</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_91Sr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O268X73I/">O268X73I</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_91Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BM7GI470/">BM7GI470</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_92Sr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5VUIB5DS/">5VUIB5DS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_92Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BCRHIIRS/">BCRHIIRS</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_93Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0RPKJ8PC/">0RPKJ8PC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_93Zr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/THQVE0YL/">THQVE0YL</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_94mNb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R2TIS5RZ/">R2TIS5RZ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_94Nb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ODIJ3NV6/">ODIJ3NV6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_94Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HIMTAJ4I/">HIMTAJ4I</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_95mNb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2FYTCRKU/">2FYTCRKU</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_95Nb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IOIYI945/">IOIYI945</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_95Y_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K94BRW7Y/">K94BRW7Y</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_95Zr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SBA4FC3Y/">SBA4FC3Y</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_96Nb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KPKG01HC/">KPKG01HC</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_97mNb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FGYJM40L/">FGYJM40L</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_97Nb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O0C6XCOG/">O0C6XCOG</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_97Zr_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NKEV4IA0/">NKEV4IA0</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_98Nb_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7TD0A3HJ/">7TD0A3HJ</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_99Mo_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OT5ZE6W6/">OT5ZE6W6</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_99mTc_in_air</td>
+            <td/></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NN4UQK03/">NN4UQK03</a></code></td>
+                <td>integral_wrt_time_of_radioactivity_concentration_of_99Tc_in_air</td>
+            <td/></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P06/current/BSM3/2/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A generic term for the concentration of N2O in the atmosphere measured in the gas phase."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::AN2OZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-03-10T08:49:24"
+  ],
+  "potential_topics": [
+    "measured",
+    "term",
+    "atmosphere",
+    "generic",
+    "gas",
+    "concentration"
+  ],
+  "publication_year": [
+    "2016-03-10T08:49:24"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::AN2OZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/AN2OZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of nitrous oxide {N2O CAS 10024-97-2} per unit volume of the atmosphere [gaseous phase]"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Downward\" indicates a vector component which is positive when directed downward (negative upward). \"x\" indicates a vector component along the grid x-axis, positive with increasing x. A downward x stress is a downward flux of momentum towards the positive direction of the model's x-axis. A positive correction is downward i.e. added to the ocean. The phrase \"sea water surface\" means the upper boundary of the liquid portion of an ocean or sea, including the boundary to floating ice if present."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour",
+    "sea surface stress",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::TYSUMMEN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06"
+  ],
+  "potential_topics": [
+    "liquid",
+    "vector",
+    "boundary",
+    "positive",
+    "ice",
+    "indicates",
+    "component",
+    "ocean",
+    "downward"
+  ],
+  "publication_year": [
+    "2019-06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::TYSUMMEN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/TYSUMMEN/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "downward_x_stress_correction_at_sea_water_surface"
+  ],
+  "version": [
+    "1"
+  ]
+}

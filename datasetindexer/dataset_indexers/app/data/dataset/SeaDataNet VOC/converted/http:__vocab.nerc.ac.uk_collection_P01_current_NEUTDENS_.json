@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The neutral density is a variable used in oceanography, introduced in 1997 by David R. Jackett and Trevor J. McDougall. It is a function of the three state variables (salinity, temperature, and pressure) and the geographical location (longitude and latitude) and it has the typical units of density (mass/volume). The level surfaces of neutral density, form the \"neutral density surfaces\", which are the most natural layer interfaces stratifying the deep ocean circulation, along which the strong lateral mixing in the ocean occurs. These surfaces are used in the analyses of ocean data and to perform models of the ocean circulation. The formation of neutral density surfaces from a given hydrographic observation requires only a call to a computational code (available for Matlab and Fortran), that contains the computational algorithm developed by Jackett and McDougall."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "ocean sound",
+    "ocean colour"
+  ],
+  "identifier": [
+    "SDN:P01::NEUTDENS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-05-20T14:49:11"
+  ],
+  "potential_topics": [
+    "computational",
+    "neutral",
+    "density",
+    "variable",
+    "ocean",
+    "layer",
+    "perform",
+    "used"
+  ],
+  "publication_year": [
+    "2016-05-20T14:49:11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NEUTDENS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NEUTDENS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Density (neutral) of the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The mass of the carbonate fraction of large particles of granular solid matter per unit volume of sediment as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P01::CNCPRT07"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-05-20T16:44:21"
+  ],
+  "potential_topics": [
+    "granular",
+    "unit",
+    "solid",
+    "fraction",
+    "matter",
+    "per",
+    "volume",
+    "mass",
+    "numerical",
+    "carbonate",
+    "predicted",
+    "large",
+    "sediment"
+  ],
+  "publication_year": [
+    "2022-05-20T16:44:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNCPRT07"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNCPRT07/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mass concentration of particles (gravel carbonate) in the sediment by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

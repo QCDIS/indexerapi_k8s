@@ -1,0 +1,95 @@
+{
+  "contact": [
+    "Darren Kindleysides",
+    "Marine",
+    "Coastal"
+  ],
+  "contributor": [
+    "Royal Society for the Protection of Birds"
+  ],
+  "creator": [
+    "Royal Society for the Protection of Birds"
+  ],
+  "description": [
+    "Data sets on shore and sea birds:\n1. Beached Bird Survey - periodic surveys of stretches of beach to count and identify (dead) washed up sea birds.\n2.  Wetland Bird Survey (WeBS) - periodic survey of coastal waters to assess numbers (and trends) in wildfowl and wading birds.\n3. Seabird  breeding colony surveys - survey/assessment of breeding seabird numbers at various colonies."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "1128001"
+  ],
+  "instrument": [
+    "Observers"
+  ],
+  "keywords": [
+    "Bird counts; Bird taxonomy-related abundance per unit area of surface"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-15"
+  ],
+  "potential_topics": [
+    "survey",
+    "surface",
+    "periodic",
+    "seabird",
+    "count",
+    "coastal",
+    "colony",
+    "data",
+    "breeding",
+    "sea",
+    "unit",
+    "bird",
+    "abundance",
+    "per"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Royal Society for the Protection of Birds"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/933/"
+  ],
+  "spatial_coverage": [
+    "Scotland"
+  ],
+  "temporal_coverage": [
+    "Not provided"
+  ],
+  "title": [
+    "Sea bird surveys around Scotland"
+  ],
+  "version": [
+    null
+  ]
+}

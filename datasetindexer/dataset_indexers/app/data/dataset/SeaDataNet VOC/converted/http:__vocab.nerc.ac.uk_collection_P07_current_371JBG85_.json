@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. \"Sinking\" is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid. Particulate means suspended solids of all sizes. Particulate inorganic carbon is carbon bound in molecules ionically that may be liberated from the particles as carbon dioxide by acidification."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux",
+    "stable carbon isotopes",
+    "inorganic carbon",
+    "particulate matter",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::371JBG85"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-06T17:17:13"
+  ],
+  "potential_topics": [
+    "called",
+    "geophysical",
+    "positive",
+    "sinking",
+    "flux",
+    "particulate",
+    "carbon",
+    "suspended",
+    "calculated"
+  ],
+  "publication_year": [
+    "2023-02-06T17:17:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::371JBG85"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/371JBG85/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sinking_mass_flux_of_particulate_inorganic_carbon_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

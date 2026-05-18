@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Mass fraction\" is used in the construction \"mass_fraction_of_X_in_Y\", where X is a material constituent of Y. It means the ratio of the mass of X to the mass of Y (including X). A chemical species or biological group denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". Rain\" means drops of water falling through the atmosphere that have a diameter greater than 0.5 mm. \"Drizzle\" means drops of water falling through the atmosphere that have a diameter typically in the range 0.2-0.5 mm."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::IECJ4WAM"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-03"
+  ],
+  "potential_topics": [
+    "water",
+    "diameter",
+    "constituent",
+    "typically",
+    "biological",
+    "falling",
+    "mass",
+    "atmosphere",
+    "used"
+  ],
+  "publication_year": [
+    "2020-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::IECJ4WAM"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/IECJ4WAM/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_rain_and_drizzle_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

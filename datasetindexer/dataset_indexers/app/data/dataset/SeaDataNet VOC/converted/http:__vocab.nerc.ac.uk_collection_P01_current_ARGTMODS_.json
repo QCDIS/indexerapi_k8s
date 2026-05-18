@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Carbonate system parameter calculated from two of pCO2, DIC, TA and pH, within the sediment pore water as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::ARGTMODS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-05-19T14:33:31"
+  ],
+  "potential_topics": [
+    "parameter",
+    "system",
+    "water",
+    "pore",
+    "sediment",
+    "within",
+    "two",
+    "numerical",
+    "predicted",
+    "calculated",
+    "carbonate"
+  ],
+  "publication_year": [
+    "2022-05-19T14:33:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ARGTMODS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ARGTMODS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Saturation state of aragonite {CAS 14791-73-2} in the sediment pore water by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

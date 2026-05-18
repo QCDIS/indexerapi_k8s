@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A decimal coefficient lower or equal to 1 that indicates the proportion of the sample that is represented in the sub-sample. This value allows to rescale the counted (and measured) individuals to the total sampling effort applied at sample level. If no proportional subsampling occurred this value should equal 1."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SSAMPC01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-03"
+  ],
+  "potential_topics": [
+    "value",
+    "equal",
+    "occurred",
+    "coefficient",
+    "decimal",
+    "effort",
+    "counted",
+    "allows",
+    "sample",
+    "total",
+    "proportion",
+    "applied"
+  ],
+  "publication_year": [
+    "2014-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SSAMPC01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SSAMPC01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sub-sampling coefficient"
+  ],
+  "version": [
+    "1"
+  ]
+}

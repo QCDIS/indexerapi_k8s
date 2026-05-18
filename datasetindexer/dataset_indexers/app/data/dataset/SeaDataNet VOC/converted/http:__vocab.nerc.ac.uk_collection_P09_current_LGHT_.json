@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Quantity of visible light photons per unit are per unit time travelling vertically downwards in the water column."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::LGHT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-26T14:40:44"
+  ],
+  "potential_topics": [
+    "unit",
+    "water",
+    "light",
+    "visible",
+    "quantity",
+    "downwards",
+    "vertically",
+    "time",
+    "per"
+  ],
+  "publication_year": [
+    "2009-04-26T14:40:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::LGHT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/LGHT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "LIGHT IRRADIANCE IMMERGED PAR"
+  ],
+  "version": [
+    "3"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A term indicating a single cause of death of one or more specimens of a marine vertebrate (identified elsewhere in the data or metadata) in the sample or observation. This may refer to a single individual if the sample count is one."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties"
+  ],
+  "identifier": [
+    "SDN:P01::DEACBEXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-16T15:27:17"
+  ],
+  "potential_topics": [
+    "vertebrate",
+    "refer",
+    "single",
+    "marine",
+    "data",
+    "term",
+    "count",
+    "individual",
+    "cause",
+    "sample",
+    "one",
+    "elsewhere"
+  ],
+  "publication_year": [
+    "2019-03-16T15:27:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEACBEXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEACBEXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Cause of death of biological entity specified elsewhere"
+  ],
+  "version": [
+    "1"
+  ]
+}

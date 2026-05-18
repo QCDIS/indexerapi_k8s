@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Nitrogen growth limitation\" means the ratio of the growth rate of a biological population in the environment (where there is a finite availability of nitrogen) to the theoretical growth rate if there were no such limit on nitrogen availability. Phytoplankton are algae that grow where there is sufficient light to support photosynthesis. Diazotrophic phytoplankton are phytoplankton (predominantly from Phylum Cyanobacteria) that are able to fix molecular nitrogen (gas or solute) in addition to nitrate and ammonium."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::S0J575JU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-03-09T15:56:07"
+  ],
+  "potential_topics": [
+    "support",
+    "growth",
+    "phylum",
+    "light",
+    "theoretical",
+    "rate",
+    "algae",
+    "phytoplankton",
+    "addition",
+    "nitrogen",
+    "availability"
+  ],
+  "publication_year": [
+    "2020-03-09T15:56:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::S0J575JU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/S0J575JU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "nitrogen_growth_limitation_of_diazotrophic_phytoplankton"
+  ],
+  "version": [
+    "1"
+  ]
+}

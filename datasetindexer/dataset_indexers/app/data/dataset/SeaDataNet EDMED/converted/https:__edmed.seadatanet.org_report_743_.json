@@ -1,0 +1,96 @@
+{
+  "contact": [],
+  "contributor": [
+    "Proudman Oceanographic Laboratory"
+  ],
+  "creator": [
+    "Proudman Oceanographic Laboratory"
+  ],
+  "description": [
+    "A three phase deployment of the new Ocean Surface Current Radar system (OSCR-2) was made along the Cumbrian coast between Walney Island and Silloth. The deployments were:  Phase 1: 29 September 1989 to 17 October 1989   St. Bees/Skelda Phase 2: 20 October 1989   to 03 November 1989  Walney Island/Kirkbank Phase 3: 28 November 1989  to 19 December 1989  Maryport/Silloth  The system used a beam forming receiver aerial composed of 16 elements equally spaced over 85 metres. The bin size is 1km. The system uses digital beam forming techniques which allowed all the data to be collected over the survey area in 2 consecutive 5 minute periods.  Tidal analysis of radial current time series for each data point was made separately. The tidal analysis was based on the 'Harmonic method'. All three surveys collected data over periods exceeding 15 days, thus allowing 15 day analyses to be completed where possible (allowing 16 constituents to be determined)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "1054006"
+  ],
+  "instrument": [
+    "Surface current radars"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "water",
+    "radar",
+    "surface",
+    "velocity",
+    "day",
+    "phase",
+    "analysis",
+    "column",
+    "made",
+    "data",
+    "coast",
+    "along",
+    "october",
+    "current",
+    "december",
+    "system"
+  ],
+  "publication_year": [
+    "October to December 1989"
+  ],
+  "publisher": [
+    "Proudman Oceanographic Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/743/"
+  ],
+  "spatial_coverage": [
+    "Irish Sea"
+  ],
+  "temporal_coverage": [
+    "October to December 1989",
+    "From October to December 1989"
+  ],
+  "title": [
+    "HF Radar along the Cumbrian coast (October-December 1989)"
+  ],
+  "version": [
+    null
+  ]
+}

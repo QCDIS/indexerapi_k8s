@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "M. Vincx"
+  ],
+  "contributor": [
+    "Ghent University",
+    "Faculty of Sciences",
+    "Department of Biology"
+  ],
+  "creator": [
+    "Ghent University",
+    "Faculty of Sciences",
+    "Department of Biology"
+  ],
+  "description": [
+    "From 1971 onwards, seasonal data (at least twice a year) of the above mentioned parameters are obtained from subsamples (10 cm2) out of the box-core samples of the Southern Bight of the North Sea with detailed information on the Belgian coastal area. Species lists are complete for nematodes, and partially complete for the copepods. Other meiofauna data are not available on the species level. From 1979 onwards, similar data are available for the Western Scheldt.\n\nKenyan mangroves: species lists of nematodes from mangrove areas for Sep 1989, Sep 1990.\n\nGreenland (Disko Island) : species list of nematodes from July 1990.\nAntarctica : meiobenthic taxa, species list of nematodes from Jan 1989 (EPOS leg III expedition)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "11024001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Zoobenthos generic abundance"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-08-10"
+  ],
+  "potential_topics": [
+    "generic",
+    "mangrove",
+    "western",
+    "data",
+    "sea",
+    "available",
+    "north",
+    "list",
+    "abundance"
+  ],
+  "publication_year": [
+    "1971 to 1992"
+  ],
+  "publisher": [
+    "Ghent University",
+    "Faculty of Sciences",
+    "Department of Biology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1044/"
+  ],
+  "spatial_coverage": [
+    "Western Scheldt",
+    "North Sea",
+    "Antarctica",
+    "Greenland"
+  ],
+  "temporal_coverage": [
+    "1971 to 1992",
+    "From 1971 to 1992"
+  ],
+  "title": [
+    "Meiobenthos of the Southern Bight of the North Sea, Western Scheldt and also Greenland, Antarctica and the Kenyan mangroves"
+  ],
+  "version": [
+    null
+  ]
+}

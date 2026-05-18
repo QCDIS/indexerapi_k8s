@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cartesian x co-ordinate of a point relative to the Ordnance Survey Great Britain 1936 datum measured using a C-Nav3050 satellite positioning system receiver"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::EASTOSCN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-11T12:04:29"
+  ],
+  "potential_topics": [
+    "survey",
+    "system",
+    "measured",
+    "datum",
+    "point",
+    "satellite",
+    "receiver",
+    "positioning",
+    "ordnance",
+    "great",
+    "using",
+    "relative"
+  ],
+  "publication_year": [
+    "2019-02-11T12:04:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EASTOSCN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EASTOSCN/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Easting relative to OSGB36 by C-Nav3050 satellite positioning system receiver"
+  ],
+  "version": [
+    "1"
+  ]
+}

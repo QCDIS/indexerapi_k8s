@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The ratio of total fresh mass to mass after drying of leaves from the seagrass Posidonia oceanica."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::WWDWRA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-13T16:57:22"
+  ],
+  "potential_topics": [
+    "ratio",
+    "drying",
+    "fresh",
+    "mass",
+    "total"
+  ],
+  "publication_year": [
+    "2018-07-13T16:57:22"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::WWDWRA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/WWDWRA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Wet weight to dry weight ratio of Posidonia oceanica (ITIS: 897411: WoRMS 145794) [Subcomponent: leaves] within a given area of the bed"
+  ],
+  "version": [
+    "1"
+  ]
+}

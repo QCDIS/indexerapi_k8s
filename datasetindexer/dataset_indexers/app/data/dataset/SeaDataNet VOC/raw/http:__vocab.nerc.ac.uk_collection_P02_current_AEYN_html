@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Concentration of alkenes and alkynes in the atmosphere</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/AEYN/">http://vocab.nerc.ac.uk/collection/P02/current/AEYN/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Atm_Alkene+yne
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Alkene and alkyne concentrations in all phases of the atmosphere</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2004-07-30T14:35:</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::AEYN</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/AEYN/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/26/">26</a></code></td>
+                <td>Atmospheric conditions</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172470/">Mapping: 172470</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/004/">004</a></code></td>
+                <td>climatologyMeteorologyAtmosphere</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33543/">Mapping: 33543</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392669/">Mapping: 1392669</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/206330/">Mapping: 206330</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P03 SeaDataNet Agreed Parameter Groups - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/M005/">M005</a></code></td>
+                <td>Atmospheric chemistry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2134/">Mapping: 2134</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/C025/">C025</a></code></td>
+                <td>Hydrocarbons</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2121/">Mapping: 2121</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/H320/">H320</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Carbon and Hydrocarbon Compounds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/142/">Mapping: 142</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G140/">G140</a></code></td>
+                <td>EARTH SCIENCE &gt; Atmosphere &gt; Atmospheric Chemistry/Carbon and Hydrocarbon Compounds &gt; Non-methane Hydrocarbons</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/148/">Mapping: 148</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (16)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HLAUC012/">HLAUC012</a></code></td>
+                <td>Concentration combined uncertainty of 2-methyl-1,3-butadiene {isoprene CAS 78-79-5} per unit volume of the atmosphere [gaseous phase] by gas chromatography-mass spectrometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/868392/">Mapping: 868392</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GYA4GCXX/">GYA4GCXX</a></code></td>
+                <td>Concentration of 1,2-butadiene {CAS 590-19-2} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/371206/">Mapping: 371206</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GYB4GCXX/">GYB4GCXX</a></code></td>
+                <td>Concentration of 1,3-butadiene {CAS 106-99-0} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/371210/">Mapping: 371210</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GW04GCXX/">GW04GCXX</a></code></td>
+                <td>Concentration of 1-butene {CAS 106-98-9} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/363878/">Mapping: 363878</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GW06GCXX/">GW06GCXX</a></code></td>
+                <td>Concentration of 1-hexene {CAS 592-41-6} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/364438/">Mapping: 364438</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GW05GCXX/">GW05GCXX</a></code></td>
+                <td>Concentration of 1-pentene {CAS 109-67-1} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/364434/">Mapping: 364434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GYI5GCXX/">GYI5GCXX</a></code></td>
+                <td>Concentration of 2-methyl-1,3-butadiene {isoprene CAS 78-79-5} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370978/">Mapping: 370978</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HLAT0012/">HLAT0012</a></code></td>
+                <td>Concentration of 2-methyl-1,3-butadiene {isoprene CAS 78-79-5} per unit volume of the atmosphere [gaseous phase] by gas chromatography-mass spectrometry</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/867208/">Mapping: 867208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWA4GCTX/">GWA4GCTX</a></code></td>
+                <td>Concentration of cis-2-butene {CAS 590-18-1} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370794/">Mapping: 370794</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWA5GCXX/">GWA5GCXX</a></code></td>
+                <td>Concentration of cis-2-pentene {CAS 627-20-3} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370990/">Mapping: 370990</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GW02GCXX/">GW02GCXX</a></code></td>
+                <td>Concentration of ethene {ethylene C2H4 CAS 74-85-1} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/363870/">Mapping: 363870</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GV02GCXX/">GV02GCXX</a></code></td>
+                <td>Concentration of ethyne {acetylene CAS 74-86-2} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/364658/">Mapping: 364658</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWI4GCXX/">GWI4GCXX</a></code></td>
+                <td>Concentration of methylpropene {i-butene isobutene C4H8 CAS 115-11-7} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/371214/">Mapping: 371214</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GW03GCXX/">GW03GCXX</a></code></td>
+                <td>Concentration of propene {propylene CAS 115-07-1} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/363874/">Mapping: 363874</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWB4GCXX/">GWB4GCXX</a></code></td>
+                <td>Concentration of trans-2-butene {CAS 624-64-6} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368170/">Mapping: 368170</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWB5GCXX/">GWB5GCXX</a></code></td>
+                <td>Concentration of trans-2-pentene {CAS 646-04-8} per unit volume of the atmosphere [gaseous phase] by gas chromatography-flame ionisation detection</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/370994/">Mapping: 370994</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (58)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N4/">CF12N4</a></code></td>
+                <td>atmosphere_mass_content_of_alkenes</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166312/">Mapping: 166312</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N42/">CF12N42</a></code></td>
+                <td>atmosphere_mass_content_of_ethene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166313/">Mapping: 166313</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N43/">CF12N43</a></code></td>
+                <td>atmosphere_mass_content_of_ethyne</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166314/">Mapping: 166314</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N97/">CF12N97</a></code></td>
+                <td>atmosphere_mass_content_of_propene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166663/">Mapping: 166663</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N137/">CF12N137</a></code></td>
+                <td>atmosphere_moles_of_ethene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166315/">Mapping: 166315</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N138/">CF12N138</a></code></td>
+                <td>atmosphere_moles_of_ethyne</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166316/">Mapping: 166316</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N175/">CF12N175</a></code></td>
+                <td>atmosphere_moles_of_propene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166317/">Mapping: 166317</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N215/">CF12N215</a></code></td>
+                <td>mass_concentration_of_alkenes_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166504/">Mapping: 166504</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N255/">CF12N255</a></code></td>
+                <td>mass_concentration_of_ethene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166505/">Mapping: 166505</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N256/">CF12N256</a></code></td>
+                <td>mass_concentration_of_ethyne_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166506/">Mapping: 166506</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N314/">CF12N314</a></code></td>
+                <td>mass_concentration_of_propene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166507/">Mapping: 166507</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N329/">CF12N329</a></code></td>
+                <td>mass_fraction_of_alkenes_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167357/">Mapping: 167357</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N363/">CF12N363</a></code></td>
+                <td>mass_fraction_of_ethene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166508/">Mapping: 166508</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N364/">CF12N364</a></code></td>
+                <td>mass_fraction_of_ethyne_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166509/">Mapping: 166509</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N413/">CF12N413</a></code></td>
+                <td>mass_fraction_of_propene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/166510/">Mapping: 166510</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N454/">CF12N454</a></code></td>
+                <td>mole_concentration_of_ethene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167358/">Mapping: 167358</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N455/">CF12N455</a></code></td>
+                <td>mole_concentration_of_ethyne_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167359/">Mapping: 167359</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N504/">CF12N504</a></code></td>
+                <td>mole_concentration_of_propene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167360/">Mapping: 167360</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N49/">CFV7N49</a></code></td>
+                <td>mole_fraction_of_ethene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112196/">Mapping: 112196</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N50/">CFV7N50</a></code></td>
+                <td>mole_fraction_of_ethyne_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112197/">Mapping: 112197</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N54/">CFV7N54</a></code></td>
+                <td>mole_fraction_of_isoprene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112201/">Mapping: 112201</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV7N57/">CFV7N57</a></code></td>
+                <td>mole_fraction_of_propene_in_air</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/112204/">Mapping: 112204</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N623/">CF12N623</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167544/">Mapping: 167544</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HBAHJJBH/">HBAHJJBH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481832/">Mapping: 481832</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BDHCHBDD/">BDHCHBDD</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481733/">Mapping: 481733</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IDBDDICA/">IDBDDICA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481855/">Mapping: 481855</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DACCAIIA/">DACCAIIA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481772/">Mapping: 481772</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EAEIFADJ/">EAEIFADJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481790/">Mapping: 481790</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HEBBIGAB/">HEBBIGAB</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481839/">Mapping: 481839</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BEJAAADI/">BEJAAADI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_maritime_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481736/">Mapping: 481736</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HBHBHBBC/">HBHBHBBC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481834/">Mapping: 481834</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BFAFCGAF/">BFAFCGAF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481737/">Mapping: 481737</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AAAFJFAA/">AAAFJFAA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethene_due_to_emission_from_waste_treatment_and_disposal</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481706/">Mapping: 481706</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N624/">CF12N624</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167545/">Mapping: 167545</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AIIAIBBA/">AIIAIBBA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481722/">Mapping: 481722</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IGFJCJJI/">IGFJCJJI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481866/">Mapping: 481866</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BFBBBACD/">BFBBBACD</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481738/">Mapping: 481738</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IIBEJGFE/">IIBEJGFE</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481869/">Mapping: 481869</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FFHIAAAI/">FFHIAAAI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481811/">Mapping: 481811</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CAGCHGGC/">CAGCHGGC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481750/">Mapping: 481750</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HHBFHBHF/">HHBFHBHF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_maritime_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481844/">Mapping: 481844</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HADFHBHF/">HADFHBHF</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481831/">Mapping: 481831</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CBCIIABC/">CBCIIABC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481753/">Mapping: 481753</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IGIHFJCI/">IGIHFJCI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_ethyne_due_to_emission_from_waste_treatment_and_disposal</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481867/">Mapping: 481867</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N660/">CF12N660</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167281/">Mapping: 167281</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JHHGEJBH/">JHHGEJBH</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_agricultural_production</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481891/">Mapping: 481891</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JFFJFGGE/">JFFJFGGE</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_agricultural_waste_burning</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481889/">Mapping: 481889</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JBJJJDAB/">JBJJJDAB</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_energy_production_and_distribution</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481881/">Mapping: 481881</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AABAEAGJ/">AABAEAGJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_forest_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481707/">Mapping: 481707</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JJAABAAI/">JJAABAAI</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_industrial_processes_and_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481896/">Mapping: 481896</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FFAEFAIA/">FFAEFAIA</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_land_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481810/">Mapping: 481810</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCICGIDC/">CCICGIDC</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_maritime_transport</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481756/">Mapping: 481756</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GBIJIDDD/">GBIJIDDD</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_residential_and_commercial_combustion</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481817/">Mapping: 481817</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IBGGGIEJ/">IBGGGIEJ</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_savanna_and_grassland_fires</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481852/">Mapping: 481852</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IEDDBDED/">IEDDBDED</a></code></td>
+                <td>tendency_of_atmosphere_mass_content_of_propene_due_to_emission_from_waste_treatment_and_disposal</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/481858/">Mapping: 481858</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N701/">CF12N701</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_ethene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167282/">Mapping: 167282</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N702/">CF12N702</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_ethyne</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167283/">Mapping: 167283</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF12N739/">CF12N739</a></code></td>
+                <td>tendency_of_atmosphere_moles_of_propene</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/167284/">Mapping: 167284</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/AEYN/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

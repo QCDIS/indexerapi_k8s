@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Viezzoli Dino"
+  ],
+  "contributor": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "creator": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "description": [
+    "The EVOLINE project aims to study the coastal erosion acting in the Northern Adriatic area (along Bibione and Lignano coast). It is founded by Friuli-Venezia-Giulia Local Government to provide meteo-oceanographic conditions to Civil Protection Center in Palmanova (Udine). The complete experimental activity is based on a Datawell Directional Waverider (DWR), the meteo-oceanographic MAMBO2 buoy and the PAGODA instrumental set-up (the near-shore station). The meteo-oceanographic MAMBO2 buoy is fitted with a CTD profiler, casting every three hours by means of an electrical winch, and a meteorological station, with temperature sensor, anemometer, barometer and humidity sensor. All instruments are managed by controller mounted on the buoy. The MAMBO2 data are sent in real-time via GSM to OGS for data processing."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "OGS-EDMED-64"
+  ],
+  "instrument": [
+    "PH sensors; CTD; meteorological packages"
+  ],
+  "keywords": [
+    "Salinity of the water column; Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-05-17"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "center",
+    "strength",
+    "project",
+    "data",
+    "three",
+    "meteorological",
+    "buoy"
+  ],
+  "publication_year": [
+    "2 February 2003 - 2004"
+  ],
+  "publisher": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3920/"
+  ],
+  "spatial_coverage": [
+    "Trieste"
+  ],
+  "temporal_coverage": [
+    "From 2 February 2003 - 2004",
+    "2 February 2003 - 2004"
+  ],
+  "title": [
+    "Meteo-oceanographic data collected within EVOLINE project"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"X_area_fraction\" means the fraction of horizontal area occupied by X. A \"floating ice sheet\", sometimes called an \"ice shelf\", indicates where the ice sheet is flowing over sea water."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::U2HD33ZJ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-02"
+  ],
+  "potential_topics": [
+    "called",
+    "flowing",
+    "sometimes",
+    "ice",
+    "fraction",
+    "sheet",
+    "horizontal",
+    "sea",
+    "occupied",
+    "area"
+  ],
+  "publication_year": [
+    "2017-02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::U2HD33ZJ"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/U2HD33ZJ/2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "floating_ice_sheet_area_fraction"
+  ],
+  "version": [
+    null
+  ]
+}

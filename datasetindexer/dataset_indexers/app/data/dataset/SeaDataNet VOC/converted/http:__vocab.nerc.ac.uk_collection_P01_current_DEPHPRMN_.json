@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Measurement determined from an in-situ pressure sensor data averaged over a sampling event"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DEPHPRMN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-06-29T11:42:14"
+  ],
+  "potential_topics": [
+    "event",
+    "data",
+    "determined",
+    "averaged",
+    "sensor",
+    "pressure",
+    "measurement",
+    "sampling"
+  ],
+  "publication_year": [
+    "2006-06-29T11:42:14"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPHPRMN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPHPRMN/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mean depth below sea surface (during sampling event) by profiling pressure sensor and conversion to depth using unspecified algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "contact": [
+    "Milla Johansson"
+  ],
+  "contributor": [
+    "Finnish Meteorological Institute"
+  ],
+  "creator": [
+    "Finnish Meteorological Institute"
+  ],
+  "description": [
+    "Rawinsonde soundings have been made during several expeditions for atmospheric boundary layer structure studies."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "19001034"
+  ],
+  "instrument": [
+    "Radiosondes"
+  ],
+  "keywords": [
+    "Air pressure; Wind strength and direction; Air temperature"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "air",
+    "temperature",
+    "atmospheric",
+    "strength",
+    "several",
+    "wind"
+  ],
+  "publication_year": [
+    "1989-"
+  ],
+  "publisher": [
+    "Finnish Meteorological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2060/"
+  ],
+  "spatial_coverage": [
+    "the Denmark Strait",
+    "the Fram Strait",
+    "the Baltic Sea"
+  ],
+  "temporal_coverage": [
+    "1989-"
+  ],
+  "title": [
+    "Rawinsonde data (atmospheric soundings) from the Weddell Sea, Denmark Strait and Baltic Sea (1989-)"
+  ],
+  "version": [
+    null
+  ]
+}

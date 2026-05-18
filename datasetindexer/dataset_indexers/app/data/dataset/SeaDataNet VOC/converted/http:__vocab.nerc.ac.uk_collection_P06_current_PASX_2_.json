@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The derived unit of pressure or stress in the international System of Units (SI). It is defined as one newton per square metre."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P06::PASX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05"
+  ],
+  "potential_topics": [
+    "system",
+    "unit",
+    "international",
+    "stress",
+    "derived",
+    "defined",
+    "one",
+    "per",
+    "pressure",
+    "square",
+    "newton"
+  ],
+  "publication_year": [
+    "2019-05"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P06::PASX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P06/current/PASX/2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Pascals"
+  ],
+  "version": [
+    null
+  ]
+}

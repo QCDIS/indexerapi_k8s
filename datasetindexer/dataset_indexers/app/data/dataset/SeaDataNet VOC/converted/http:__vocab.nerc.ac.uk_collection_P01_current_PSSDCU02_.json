@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The square root of the average of the squares of deviations about the mean of a set of values of the specified measurement."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PSSDCU02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-08-19T16:35:5"
+  ],
+  "potential_topics": [
+    "mean",
+    "root",
+    "average",
+    "set",
+    "specified",
+    "square"
+  ],
+  "publication_year": [
+    "2024-08-19T16:35:5"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSSDCU02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSSDCU02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity standard deviation of the water body by CTD (second sensor) and computation using UNESCO 1983 algorithm and no calibration against independent measurements"
+  ],
+  "version": [
+    "7"
+  ]
+}

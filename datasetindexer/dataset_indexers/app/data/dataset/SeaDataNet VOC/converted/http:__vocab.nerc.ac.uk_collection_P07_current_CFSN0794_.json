@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mass fraction is used in the construction mass_fraction_of_X_in_Y, where X is a material constituent of Y. It means the ratio of the mass of X to the mass of Y (including X). \"Aerosol\" means the suspended liquid or solid particles in air (except cloud droplets). \"Pm1 aerosol\" is an air pollutant with an aerodynamic diameter of less than or equal to 1 micrometer. Aerosol takes up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the aerosol. To specify the relative humidity and temperature at which the particle size applies, provide scalar coordinate variables with the standard names of, respectively, \"relative_humidity\" and \"air_temperature\"."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0794"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07"
+  ],
+  "potential_topics": [
+    "air",
+    "humidity",
+    "pollutant",
+    "process",
+    "solid",
+    "aerosol",
+    "standard",
+    "mass",
+    "relative",
+    "particle"
+  ],
+  "publication_year": [
+    "2009-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0794"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0794/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_pm1_aerosol_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

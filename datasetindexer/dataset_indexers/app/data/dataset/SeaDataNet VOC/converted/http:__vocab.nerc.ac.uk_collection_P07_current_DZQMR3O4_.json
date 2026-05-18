@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The carbon mass per unit area that has been intentionally removed from the environment by e.g., biomass energy with carbon capture and storage (BECCS), and stored indefinitely long-term (i.e., geologic storage). \"Content\" indicates a quantity per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::DZQMR3O4"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-03"
+  ],
+  "potential_topics": [
+    "intentionally",
+    "removed",
+    "biomass",
+    "unit",
+    "stored",
+    "capture",
+    "carbon",
+    "energy",
+    "storage",
+    "per",
+    "area",
+    "indicates"
+  ],
+  "publication_year": [
+    "2025-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::DZQMR3O4"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/DZQMR3O4/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "carbon_mass_content_of_geological_storage"
+  ],
+  "version": [
+    "1"
+  ]
+}

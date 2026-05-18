@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Vector averaged wind speed from each reciever component of the sensor."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::AWSSOS10"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-02-19T17:04:52"
+  ],
+  "potential_topics": [
+    "wind",
+    "vector",
+    "speed",
+    "averaged",
+    "component"
+  ],
+  "publication_year": [
+    "2020-02-19T17:04:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::AWSSOS10"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/AWSSOS10/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed (3D resultant) of wind (at 10 metres) {wind speed} in the atmosphere by starboard-mounted sonic anemometer and correction for atmospheric stability and to a height of 10m"
+  ],
+  "version": [
+    "2"
+  ]
+}

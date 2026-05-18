@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum horizontal distance through the atmosphere estimated from the extinction coefficient measured by a scattering photometer. Only use this code to cover cases where there are two sensors of the same type contributing to the data set and referential integrity considerations prevent a usage of a single code."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::VISHOR02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-12-05T09:51:44"
+  ],
+  "potential_topics": [
+    "prevent",
+    "distance",
+    "integrity",
+    "coefficient",
+    "contributing",
+    "usage",
+    "data",
+    "code",
+    "horizontal",
+    "atmosphere",
+    "referential",
+    "set",
+    "scattering"
+  ],
+  "publication_year": [
+    "2022-12-05T09:51:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::VISHOR02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/VISHOR02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Horizontal visibility in the atmosphere by scattering photometer (second sensor)"
+  ],
+  "version": [
+    "2"
+  ]
+}

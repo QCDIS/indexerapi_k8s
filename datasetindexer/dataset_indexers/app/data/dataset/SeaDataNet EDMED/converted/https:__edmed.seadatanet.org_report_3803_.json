@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "Mori G."
+  ],
+  "contributor": [
+    "Laboratorio di"
+  ],
+  "creator": [
+    "Laboratorio di"
+  ],
+  "description": [
+    "Monthly samples at five stations were taken from March 1989 to January 1992 along the coast of the Parco della Maremma, including the estuarine area in front of the Ombrone River. The main scope was to check the marine coastal ecosystem from the point of view of phytoplanktonic algae, comparing the present data to a previous data set collected in 1975-76. Much attention has been paid to the impact of the Ombrone River, whose plume influences the coast of the Park with its waste water discharge.  The data set consists of monthly values of the measured parameters and constitutes a 3 year time series showing the seasonal cycle of phytoplankton and nutrients. Sampling at each station was performed at 0 and 2.5m in two stations, at 0, 2.5 and 5m in another two stations, and at 0, 2.5, 5, 10 and 15m in the last one. Measurements of hydrological parameters (T, O2, S, etc.) and underwater downwelling and upwelling irradiance were performed directly on board by multiparametric probe and light probe.  Chlorophyll analysis was carried out by spectrofluorimetric and spectrophotometric methods (Jeffrey and Humphrey, 1975, Biochem. Physiol. Plant. 167: 191-194; Lorenzen, 1967, Limnol. Oceanogr. 12: 343-346). Nutrient analysis (NO2, NO3, PO4, SiOH4, NH3) was carried out according to the methods described by Strickland and Parsons, 1972 (Bull. Fish. Res. Bd. Can., 167)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "macroalgal canopy cover and composition",
+    "hard coral cover and composition",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "OGS-EDMED-171"
+  ],
+  "instrument": [
+    "Fluorometers; radiometers; discrete water samplers; optical microscopes; spectrophotometers"
+  ],
+  "keywords": [
+    "Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Salinity of the water column; Temperature of the water column; Phytoplankton taxonomic abundance in water bodies; Density of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-10-20"
+  ],
+  "potential_topics": [
+    "water",
+    "station",
+    "park",
+    "phytoplankton",
+    "column",
+    "data",
+    "coast",
+    "along",
+    "concentration"
+  ],
+  "publication_year": [
+    "March 1989 to January 1992"
+  ],
+  "publisher": [
+    "Laboratorio di"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3803/"
+  ],
+  "spatial_coverage": [
+    "Tyrrhenian Sea",
+    "the Ombrone River",
+    "Grosseto"
+  ],
+  "temporal_coverage": [
+    "March 1989 to January 1992",
+    "From March 1989 to January 1992"
+  ],
+  "title": [
+    "Physical, chemical and biological oceanography off coast of Maremma Natural Park, Italy (N. Tyrrhenian Sea), 1989-92"
+  ],
+  "version": [
+    null
+  ]
+}

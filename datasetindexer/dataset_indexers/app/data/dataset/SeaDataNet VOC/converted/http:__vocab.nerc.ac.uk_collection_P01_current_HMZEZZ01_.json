@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Significant wave height approximated as four times the square root of the first moment of the wave power spectrum"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HMZEZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12"
+  ],
+  "potential_topics": [
+    "root",
+    "wave",
+    "significant",
+    "spectrum",
+    "four",
+    "moment",
+    "height",
+    "power",
+    "square",
+    "approximated",
+    "first"
+  ],
+  "publication_year": [
+    "2017-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HMZEZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HMZEZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral significant wave height of waves {Hm0} on the water body"
+  ],
+  "version": [
+    "2"
+  ]
+}

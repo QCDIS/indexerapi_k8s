@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the grain-size variability of the sediment by visual comparisons with definitions in the CGI Particle Sorting controlled vocabulary"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SRTCVIES"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "variability",
+    "describing",
+    "text",
+    "plus",
+    "sorting",
+    "term",
+    "visual",
+    "sediment",
+    "particle"
+  ],
+  "publication_year": [
+    "2010-10"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SRTCVIES"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SRTCVIES/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of grain-size sorting of sediment by visual estimation and classification to a term from the CGI Particle Sorting Vocabulary (urn:classifier:CGI:ParticleSorting)"
+  ],
+  "version": [
+    "1"
+  ]
+}

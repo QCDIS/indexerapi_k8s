@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The angular (haversine) distance of the route along which a sample was collected or an observation was made, such as a beach transect, the track of a sampling net through water, or the track of a benthic sampler along the seafloor. It can also include the angular (haversine) distance of the passage or transit between sampling or observation locations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LENSMTRK"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-11-28T14:55:08"
+  ],
+  "potential_topics": [
+    "collected",
+    "distance",
+    "angular",
+    "observation",
+    "passage",
+    "sample",
+    "along",
+    "transit",
+    "track",
+    "include",
+    "sampling"
+  ],
+  "publication_year": [
+    "2022-11-28T14:55:08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LENSMTRK"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LENSMTRK/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Length of sampling track by computation using the haversine formula"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "contact": [
+    "G. Assimakopoulou",
+    "K. Pagou"
+  ],
+  "contributor": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "creator": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "description": [
+    "The MATER-Phyto dataset is based on samples collected at 11 stations (spring 1997 and autumn 1997) and 6 stations in spring 1998 in the North and the South Aegean Sea. Samples were collected from standard depths (1, 5, 10, 20, 30, 40, 50, 75, 100, 120 m) in the euphotic zone. The dataset includes 260 samples of total chlorophyll, 260 samples of total primary production and 156 samples of phytoplankton species composition and abundance. Additionally, the dataset includes samples of size fractionated chlorophyll and primary production."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "6010032"
+  ],
+  "instrument": [
+    "Fluorometers; discrete water samplers; optical microscopes; liquid scintillation counters"
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Primary production in the water column; Phytoplankton taxonomic abundance in water bodies; Phytoplankton taxonomic biomass in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08-27"
+  ],
+  "potential_topics": [
+    "water",
+    "pigment",
+    "taxonomic",
+    "phytoplankton",
+    "total",
+    "primary",
+    "dataset",
+    "chlorophyll",
+    "production",
+    "north",
+    "collected",
+    "abundance",
+    "spring"
+  ],
+  "publication_year": [
+    "September 1997",
+    "March 1997",
+    "March 1998"
+  ],
+  "publisher": [
+    "Hellenic National Oceanographic Data Centre",
+    "Hellenic Centre for Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1266/"
+  ],
+  "spatial_coverage": [
+    "South Aegean Sea"
+  ],
+  "temporal_coverage": [
+    "September 1997",
+    "March 1997",
+    "March 1998",
+    "March 1997, September 1997, March 1998"
+  ],
+  "title": [
+    "MATER Project Phytoplankton"
+  ],
+  "version": [
+    null
+  ]
+}

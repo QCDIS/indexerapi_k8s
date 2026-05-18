@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The degree of hotness of the atmosphere at a height of two metres above the ground predicted by a numerical algorithm."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ATEMP2MM"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-07-06T13:02:42"
+  ],
+  "potential_topics": [
+    "ground",
+    "degree",
+    "hotness",
+    "atmosphere",
+    "numerical",
+    "height",
+    "predicted",
+    "two"
+  ],
+  "publication_year": [
+    "2016-07-06T13:02:42"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ATEMP2MM"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ATEMP2MM/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Absolute temperature (2m) of the atmosphere by model prediction"
+  ],
+  "version": [
+    "3"
+  ]
+}

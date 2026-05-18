@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Head of Department of Mathematical Modeling of Geophysical Processes",
+    "Kordzadze Avtandil"
+  ],
+  "contributor": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "creator": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "description": [
+    "There are presented prognostic atmospheric wind horizontal components on the height 10 m above the Black Sea (in units m/s) on grid with points 225x111 and with space step 5 km. Atmospheric wind components are calculated with use of WRF modeling system developed in the USA. Prognostic wind components are obtained with one-hour step within the time interval: 6.01.2010, 00:00 h - 9.01.2010, 00:00 h."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "IG-GAS-6"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-23"
+  ],
+  "potential_topics": [
+    "prognostic",
+    "step",
+    "atmospheric",
+    "black",
+    "sea",
+    "modeling",
+    "wind"
+  ],
+  "publication_year": [
+    "2010"
+  ],
+  "publisher": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5206/"
+  ],
+  "spatial_coverage": [
+    "the Black Sea"
+  ],
+  "temporal_coverage": [
+    "2010"
+  ],
+  "title": [
+    "Atmospheric wind above the Black Sea, 06-09 January 2010"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity with standard name drainage_amount_through_base_of_soil_model is the amount of water that drains through the bottom of a soil column extending from the surface to a specified depth. \"Drainage\" is the process of removal of excess water from soil by gravitational flow. \"Amount\" means mass per unit area. A vertical coordinate variable or scalar coordinate with standard name \"depth\" should be used to specify the depth to which the soil column extends."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::NAI0G6DC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-06T17:17:13"
+  ],
+  "potential_topics": [
+    "name",
+    "water",
+    "extending",
+    "vertical",
+    "standard",
+    "removal",
+    "soil",
+    "amount",
+    "specified",
+    "column",
+    "depth",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2023-02-06T17:17:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::NAI0G6DC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/NAI0G6DC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "drainage_amount_through_base_of_soil_model"
+  ],
+  "version": [
+    "1"
+  ]
+}

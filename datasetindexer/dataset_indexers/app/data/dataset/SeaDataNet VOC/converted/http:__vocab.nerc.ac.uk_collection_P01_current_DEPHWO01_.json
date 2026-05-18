@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The length of wire between the ship and an object being lowered from a winch, which is assumed or wire-angle corrected to be the vertical distance between the ship and the object."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::DEPHWO01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-27T13:49:56"
+  ],
+  "potential_topics": [
+    "object",
+    "distance",
+    "vertical",
+    "wire",
+    "corrected",
+    "assumed",
+    "ship",
+    "lowered",
+    "length"
+  ],
+  "publication_year": [
+    "2018-09-27T13:49:56"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPHWO01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPHWO01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth (spatial coordinate) relative to water surface in the water body by measurement of winch wire out"
+  ],
+  "version": [
+    "2"
+  ]
+}

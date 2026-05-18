@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mass fraction is used in the construction mass_fraction_of_X_in_Y, where X is a material constituent of Y. It means the ratio of the mass of X to the mass of Y (including X). \"Snow\" refers to the precipitating part of snow in the atmosphere - the cloud snow content is excluded."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFSN0543"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-02-03T16:02:3"
+  ],
+  "potential_topics": [
+    "refers",
+    "snow",
+    "ratio",
+    "content",
+    "constituent",
+    "fraction",
+    "cloud",
+    "part",
+    "mass",
+    "atmosphere",
+    "construction",
+    "material",
+    "precipitating",
+    "used"
+  ],
+  "publication_year": [
+    "2020-02-03T16:02:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0543"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0543/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_snow_in_air"
+  ],
+  "version": [
+    "3"
+  ]
+}

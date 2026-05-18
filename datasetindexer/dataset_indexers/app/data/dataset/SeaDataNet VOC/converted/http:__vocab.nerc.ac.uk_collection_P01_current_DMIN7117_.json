@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The minimum seafloor depth at which a biological entity specified elsewhere in the data schema was observed in a sample. The parameter is typically used in case of transect with different sub-samples collected at different depths."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DMIN7117"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-11"
+  ],
+  "potential_topics": [
+    "parameter",
+    "seafloor",
+    "entity",
+    "schema",
+    "case",
+    "different",
+    "observed",
+    "transect",
+    "minimum",
+    "specified",
+    "elsewhere",
+    "depth",
+    "used"
+  ],
+  "publication_year": [
+    "2018-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DMIN7117"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DMIN7117/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth minimum of biological entity specified elsewhere on the bed by epibenthic sampling"
+  ],
+  "version": [
+    "2"
+  ]
+}

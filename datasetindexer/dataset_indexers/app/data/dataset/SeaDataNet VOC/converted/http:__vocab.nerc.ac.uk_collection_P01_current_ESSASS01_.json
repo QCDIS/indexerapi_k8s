@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Duplicated term due to a poor decision in the past.  Whilst this code is in use, EWSBSS01 is used more commonly and should be considered the preferred choice"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::ESSASS01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-04-01T16:07:07"
+  ],
+  "potential_topics": [
+    "decision",
+    "duplicated",
+    "poor",
+    "choice",
+    "commonly",
+    "term",
+    "code",
+    "preferred",
+    "whilst",
+    "used",
+    "due",
+    "considered"
+  ],
+  "publication_year": [
+    "2014-04-01T16:07:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ESSASS01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ESSASS01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Wind speed in the atmosphere by in-situ anemometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

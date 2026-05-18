@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Sigma-T of the water body by computation from salinity and temperature using UNESCO algorithm"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "sea surface salinity",
+    "subsurface temperature",
+    "subsurface salinity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P09::SIGT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-04-19T14:06:35"
+  ],
+  "potential_topics": [
+    "computation",
+    "water",
+    "temperature",
+    "salinity",
+    "body",
+    "algorithm",
+    "using"
+  ],
+  "publication_year": [
+    "2023-04-19T14:06:35"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::SIGT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/SIGT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "DENSITY (Sigma-t)"
+  ],
+  "version": [
+    "1"
+  ]
+}

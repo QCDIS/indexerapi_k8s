@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Genetic marker and Western dot blot. Coding convention is 1=yes and 0=no."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::PSTSGMDP"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-08-31T14:46:48"
+  ],
+  "potential_topics": [
+    "western",
+    "genetic",
+    "marker",
+    "dot",
+    "convention",
+    "coding"
+  ],
+  "publication_year": [
+    "2012-08-31T14:46:48"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSTSGMDP"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSTSGMDP/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Expression of genes for PSTS of Prochlorococcus (ITIS: 610076: WoRMS 345515) [Subgroup: deep-adapted] by antibody doping and Western dot blot"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "Fonda Umani Serena"
+  ],
+  "contributor": [
+    "University of Trieste, Department of Biology"
+  ],
+  "creator": [
+    "University of Trieste, Department of Biology"
+  ],
+  "description": [
+    "28 sampling stations located at 200m, 500m, 1000m and 3000m from the coast along 8 transects were carried out monthly. Surface water samples were collected for chemical analyses."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "OGS-EDMED-94"
+  ],
+  "instrument": [
+    "Spectrophotometers"
+  ],
+  "keywords": [
+    "Nitrite concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-10-26"
+  ],
+  "potential_topics": [
+    "water",
+    "located",
+    "collected",
+    "transects",
+    "along"
+  ],
+  "publication_year": [
+    "January 1991",
+    "August 1992"
+  ],
+  "publisher": [
+    "University of Trieste, Department of Biology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3889/"
+  ],
+  "spatial_coverage": [
+    "the Gulf of Trieste",
+    "Northern Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "January 1991",
+    "From January 1991 to December 1992 (available data until August 1992)",
+    "August 1992"
+  ],
+  "title": [
+    "Coastal Marine Monitoring (CMM): nutrients in Gulf of Trieste (N Adriatic Sea) 1991-92"
+  ],
+  "version": [
+    null
+  ]
+}

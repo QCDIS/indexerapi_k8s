@@ -1,0 +1,74 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22OVYw8P9MNLujRdc649x_W9ieBv7rJzyY1uPlXkEnLAw%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Martina Schmidt",
+    "Frank Meinhardt",
+    "Antje Hoheisel"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CO2\nSchmidt, M., Hoheisel, A., Meinhardt, F. (2024). ICOS ATC CO2 Release, Schauinsland (12.0 m), 2021-01-29\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/OVYw8P9MNLujRdc649x_W9ie"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/OVYw8P9MNLujRdc649x_W9ie"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CO2",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/OVYw8P9MNLujRdc649x_W9ie"
+  ],
+  "spatial_coverage": [
+    "Germany"
+  ],
+  "temporal_coverage": [
+    "2021-01-29T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CO2 Release, Schauinsland (12.0 m), 2021-01-29\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

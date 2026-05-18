@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Mole fraction\" is used in the construction \"mole_fraction_of_X_in_Y\", where X is a material constituent of Y. A chemical species or biological group denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". The phrase \"in_dry_air\" means that the quantity is calculated as the number of particles of X divided by the number of dry air particles, i.e. the effect of water vapor is excluded. The chemical formula for nitrous oxide is N2O."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "nitrous oxide"
+  ],
+  "identifier": [
+    "SDN:P07::M8TGRULE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-01-18T09:01:44"
+  ],
+  "potential_topics": [
+    "air",
+    "water",
+    "chemical",
+    "described",
+    "divided",
+    "phrase",
+    "formula",
+    "number",
+    "used"
+  ],
+  "publication_year": [
+    "2024-01-18T09:01:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::M8TGRULE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/M8TGRULE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_nitrous_oxide_in_dry_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

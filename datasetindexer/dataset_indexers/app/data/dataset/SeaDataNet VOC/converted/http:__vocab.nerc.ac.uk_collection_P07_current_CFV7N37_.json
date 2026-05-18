@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time. \"Content\" indicates a quantity per unit area. \"Aerosol\" means the suspended liquid or solid particles in air (except cloud droplets). Aerosol takes up ambient water (a process known as hygroscopic growth) depending on the relative humidity and the composition of the aerosol. \"Dry aerosol\" means aerosol without water. \"Wet deposition\" means deposition by precipitation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P07::CFV7N37"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T15:23:09"
+  ],
+  "potential_topics": [
+    "liquid",
+    "water",
+    "composition",
+    "solid",
+    "aerosol",
+    "known",
+    "deposition"
+  ],
+  "publication_year": [
+    "2015-01-07T15:23:09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N37"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N37/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_dust_dry_aerosol_due_to_wet_deposition"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The output from an analogue to digital converter translating the output voltage from a linear-response phycoerythrin fluorometer (output voltage linearly proportional to the intensity of the fluorescent signal) deployed in a water body ('natural fluorescence')."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::FVLTPELS"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-03T19:04:33"
+  ],
+  "potential_topics": [
+    "deployed",
+    "fluorescent",
+    "water",
+    "translating",
+    "voltage",
+    "intensity",
+    "analogue",
+    "linearly",
+    "proportional",
+    "output"
+  ],
+  "publication_year": [
+    "2019-03-03T19:04:33"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FVLTPELS"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FVLTPELS/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output by in-situ linear-response phycoerythrin fluorometer"
+  ],
+  "version": [
+    "1"
+  ]
+}

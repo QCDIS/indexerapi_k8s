@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Y-component of the unit vector describing the direction from the sensor to a point of interest, relative to the sensor. \"y\" indicates a vector component along the grid y-axis, positive with increasing y."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::SP5SPAA0"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-05"
+  ],
+  "potential_topics": [
+    "increasing",
+    "vector",
+    "point",
+    "describing",
+    "positive",
+    "grid",
+    "sensor",
+    "direction",
+    "relative",
+    "indicates"
+  ],
+  "publication_year": [
+    "2025-05"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::SP5SPAA0"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/SP5SPAA0/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "y_component_of_unit_vector_away_from_instrument"
+  ],
+  "version": [
+    "1"
+  ]
+}

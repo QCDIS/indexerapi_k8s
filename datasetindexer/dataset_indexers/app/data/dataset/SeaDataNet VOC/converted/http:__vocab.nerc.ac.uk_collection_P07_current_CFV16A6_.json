@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Vegetation\" means any plants e.g. trees, shrubs, grass.  \"Litter\" is dead plant material in or above the soil. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV16A6"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10-11T13:13:32"
+  ],
+  "potential_topics": [
+    "called",
+    "dead",
+    "per",
+    "implies",
+    "plant",
+    "material",
+    "common",
+    "geophysical"
+  ],
+  "publication_year": [
+    "2010-10-11T13:13:32"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A6"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A6/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "carbon_mass_flux_into_soil_from_vegetation_excluding_litter"
+  ],
+  "version": [
+    "1"
+  ]
+}

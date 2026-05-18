@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Content the nutrients (nitrite, nitrate, phosphate, silicate, and ammonia) and dissolved oxygen data of the cruise FAX0899 carried out in waters of Canary Islands and near Africa coast on board the RV Hesperides in august 1999 and corresponding to the project CANIGO (UE-MAST)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "oxygen",
+    "microbe biomass and diversity",
+    "nutrients",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "8036197"
+  ],
+  "instrument": [
+    "Autoanalysers"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Silicate concentration parameters in the water column; Ammonium and ammonia concentration parameters in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-09"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "august",
+    "nitrate",
+    "oxygen",
+    "silicate",
+    "phosphate",
+    "nitrite",
+    "data",
+    "ammonia",
+    "near",
+    "concentration",
+    "canary"
+  ],
+  "publication_year": [
+    "August 1999"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2844/"
+  ],
+  "spatial_coverage": [
+    "West Africa",
+    "Canary Islands"
+  ],
+  "temporal_coverage": [
+    "August 1999"
+  ],
+  "title": [
+    "Nutrients and oxygen data of Canary islands waters (FAX0899)"
+  ],
+  "version": [
+    null
+  ]
+}

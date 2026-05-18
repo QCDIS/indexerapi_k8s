@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "This dataset comprises of hydrographic data from the Thwaites-Amundsen Regional Survey and Network (TARSAN) Integrating Atmosphere-Ice-Ocean Processes affecting the Sub-Ice-Shelf Environment project. CTD and glider data have been collected across a number of RV/IB Nathaniel B Palmer cruises in the Amundsen Sea during austral summer since 2018. The CTD data include conductivity (salinity), temperature and depth alongside auxiliary data including oxygen, fluorescence, transmission and PAR. Seagliders collected CTD, oxygen, fluorescence, PAR and microstructure data. The CTD data support data collected by gliders, ship-based surveys and autonomous underwater vehicles (AUVs). The data were collected to help identify how variations in oceanic conditions may influence the behaviour and stability of ice shelves in the region. The data were collected under the NERC grant NE/S006591/1 and in collaboration with the National Science Foundation in the United States."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "oxygen",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1048_TARSAN"
+  ],
+  "instrument": [
+    "Data loggers; CTD"
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column; Metadata parameters; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Visible waveband radiance and irradiance measurements in the water column; Electrical conductivity of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-07-07"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "survey",
+    "salinity",
+    "science",
+    "temperature",
+    "oxygen",
+    "column",
+    "data",
+    "collected",
+    "glider",
+    "united"
+  ],
+  "publication_year": [
+    "June 2024",
+    "between July 2018"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/7230/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "June 2024",
+    "Data collection taking place between July 2018 and June 2024",
+    "between July 2018"
+  ],
+  "title": [
+    "Thwaites-Amundsen Regional Survey and Network (TARSAN) Integrating Atmosphere-Ice-Ocean Processes affecting the Sub-Ice-Shelf Environment"
+  ],
+  "version": [
+    null
+  ]
+}

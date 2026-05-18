@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Net vector irradiance as energy of electromagnetic radiation (longwave + shortwave) {Net total radiation} in the atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::NRAD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-03T17:52:59"
+  ],
+  "potential_topics": [
+    "net",
+    "vector",
+    "energy",
+    "electromagnetic",
+    "total",
+    "radiation"
+  ],
+  "publication_year": [
+    "2019-05-03T17:52:59"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::NRAD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/NRAD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "NET TOTAL INCOMING RADIATION"
+  ],
+  "version": [
+    "1"
+  ]
+}

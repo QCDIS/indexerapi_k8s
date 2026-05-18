@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "Saint Ivan Rilski",
+    "University of Mining and Geology"
+  ],
+  "creator": [
+    "Saint Ivan Rilski",
+    "University of Mining and Geology"
+  ],
+  "description": [
+    "Borehole Thermograms; Temperature at a Depth of 500m; Temperature at a Depth of 1000m; Temperature at a Depth of 5000m; Temperature at a Depth of 10 km; Temperature at a Depth of 20 km; Temperature at a Depth of 30 km"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "BGUMGGeotherm2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-21"
+  ],
+  "potential_topics": [
+    "water",
+    "temperature",
+    "borehole",
+    "column",
+    "depth"
+  ],
+  "publication_year": [
+    "1967-2006"
+  ],
+  "publisher": [
+    "Saint Ivan Rilski",
+    "University of Mining and Geology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5398/"
+  ],
+  "spatial_coverage": [
+    "Black Sea"
+  ],
+  "temporal_coverage": [
+    "1967-2006"
+  ],
+  "title": [
+    "Geothermal characteristics of the Black Sea, 1967-2006"
+  ],
+  "version": [
+    null
+  ]
+}

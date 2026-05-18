@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The logarithmic conditional stability constant of the stronger dissolved iron-binding ligand (logK'FeL2) present in a water sample filtered through a 0.4 or 0.45 micron filter expressed with respect to Fe."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LOG4ECL2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-07-27T16:57:16"
+  ],
+  "potential_topics": [
+    "conditional",
+    "filtered",
+    "stability",
+    "water",
+    "logarithmic",
+    "respect",
+    "micron",
+    "constant",
+    "dissolved",
+    "filter",
+    "expressed",
+    "sample",
+    "stronger",
+    "present"
+  ],
+  "publication_year": [
+    "2017-07-27T16:57:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LOG4ECL2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LOG4ECL2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength of iron-complexing organic ligands (of the weaker dissolved iron-binding ligand (L2)) in the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "1"
+  ]
+}

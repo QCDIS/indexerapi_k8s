@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The effective radius of a size distribution of particles, such as aerosols, cloud droplets or ice crystals, is the area weighted mean radius of particle size. It is calculated as the ratio of the third to the second moment of the particle size distribution. The phrase \"convective_liquid_water_cloud_top\" refers to the top of the highest convective liquid water cloud. Convective cloud is that produced by the convection schemes in an atmosphere model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "sea ice"
+  ],
+  "identifier": [
+    "SDN:P07::S1CHM4XM"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-14T17:27:22"
+  ],
+  "potential_topics": [
+    "size",
+    "water",
+    "convective",
+    "distribution",
+    "ice",
+    "cloud",
+    "radius",
+    "top",
+    "particle"
+  ],
+  "publication_year": [
+    "2019-05-14T17:27:22"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::S1CHM4XM"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/S1CHM4XM/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "effective_radius_of_convective_cloud_liquid_water_particle_at_convective_liquid_water_cloud_top"
+  ],
+  "version": [
+    "2"
+  ]
+}

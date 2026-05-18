@@ -1,0 +1,76 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22iKm2xzshmH2dr5fvgifDtN3O3qm8nDzbtMrF1Gh6uiA%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Giulia Zazzeri",
+    "Francesco Apadula",
+    "Daniela Heltai"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nApadula, F., Heltai, D., Zazzeri, G. (2024). ICOS ATC CH4 Release, Plateau Rosa (10.0 m), 2020-11-06\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/iKm2xzshmH2dr5fvgifDtN3O"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/iKm2xzshmH2dr5fvgifDtN3O"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:36:30Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "plateau",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/iKm2xzshmH2dr5fvgifDtN3O"
+  ],
+  "spatial_coverage": [
+    "Italy"
+  ],
+  "temporal_coverage": [
+    "2020-11-06T00:00:00Z/2024-03-31T23:00:00Z",
+    "2020-11"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Plateau Rosa (10.0 m), 2020-11-06\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

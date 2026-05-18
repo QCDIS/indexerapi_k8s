@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Estimate of significant wave height from (m0)**0.5 of wave spectrum collected using an accelerometer mounted in a waverider buoy"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HMZEWV01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12"
+  ],
+  "potential_topics": [
+    "collected",
+    "wave",
+    "mounted",
+    "buoy",
+    "significant",
+    "estimate",
+    "spectrum",
+    "height",
+    "using"
+  ],
+  "publication_year": [
+    "2017-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HMZEWV01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HMZEWV01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral significant wave height of waves {Hm0} on the water body by waverider"
+  ],
+  "version": [
+    "2"
+  ]
+}

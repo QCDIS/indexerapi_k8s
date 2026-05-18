@@ -1,0 +1,104 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "The data correspond to the oceanographic cruise BIOCAN'97 carried in waters of the Canary island Sea in June-July 1997 with the aim to study the hydrographiuc  features in the zone and its relation to carbon production"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "stable carbon isotopes",
+    "sea surface currents",
+    "oxygen",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "8036182"
+  ],
+  "instrument": [
+    "Salinity sensor; autoanalysers; CTD"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Ammonium and ammonia concentration parameters in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-09"
+  ],
+  "potential_topics": [
+    "zone",
+    "water",
+    "dissolved",
+    "salinity",
+    "carbon",
+    "nitrate",
+    "aim",
+    "oceanographic",
+    "oxygen",
+    "nitrite",
+    "cruise",
+    "carried",
+    "data",
+    "sea",
+    "island",
+    "concentration",
+    "canary"
+  ],
+  "publication_year": [
+    "June 1997 - July 1997"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2831/"
+  ],
+  "spatial_coverage": [
+    "Canary Islands Sea"
+  ],
+  "temporal_coverage": [
+    "June 1997 - July 1997"
+  ],
+  "title": [
+    "Hydrographic data (CTD, nutrients and oxigen) of the Canary Islands Area. BIOCAN 97"
+  ],
+  "version": [
+    null
+  ]
+}

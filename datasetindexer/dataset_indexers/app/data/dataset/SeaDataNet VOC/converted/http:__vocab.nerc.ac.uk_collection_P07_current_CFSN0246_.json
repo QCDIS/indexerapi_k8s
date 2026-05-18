@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The height above the surface where the mean value of heat assumes its surface value when extrapolated along a logarithmic profile downward towards the surface. The surface called \"surface\" means the lower boundary of the atmosphere."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0246"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-01-18T16:23:44"
+  ],
+  "potential_topics": [
+    "value",
+    "surface",
+    "mean",
+    "logarithmic",
+    "boundary",
+    "profile",
+    "assumes",
+    "extrapolated",
+    "heat",
+    "towards",
+    "downward"
+  ],
+  "publication_year": [
+    "2021-01-18T16:23:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0246"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0246/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "surface_roughness_length_for_heat_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Kari Lehtinen",
+    "Ari Leskinen"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CO2\nLehtinen, K., Leskinen, A. (2024). ICOS ATC CO2 Release, Puijo (84.0 m), 2020-11-10\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/hYIHBKYb9e5zSLCts9_49ODJ"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/hYIHBKYb9e5zSLCts9_49ODJ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CO2",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:36:50Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/hYIHBKYb9e5zSLCts9_49ODJ"
+  ],
+  "spatial_coverage": [
+    "Finland"
+  ],
+  "temporal_coverage": [
+    "2020-11-10T00:00:00Z/2024-03-31T23:00:00Z",
+    "2020-11"
+  ],
+  "title": [
+    "ICOS ATC CO2 Release, Puijo (84.0 m), 2020-11-10\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

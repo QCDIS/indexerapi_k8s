@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Information pertaining to Earth Sciences.  Examples: geophysical features and processes; geology; minerals; sciences dealing with the composition, structure and origin of the earth's rocks; risks of earthquakes; volcanic activity; landslides; gravity information; soils; permafrost; hydrogeology; erosion."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "macroalgal canopy cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "SDN:P05::008"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2005-04-27T15:27:44"
+  ],
+  "potential_topics": [
+    "information",
+    "dealing",
+    "earth",
+    "volcanic"
+  ],
+  "publication_year": [
+    "2005-04-27T15:27:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P05::008"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P05/current/008/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "geoscientificInformation"
+  ],
+  "version": [
+    "1"
+  ]
+}

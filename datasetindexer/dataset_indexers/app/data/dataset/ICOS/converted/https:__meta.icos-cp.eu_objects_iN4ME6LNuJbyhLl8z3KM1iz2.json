@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Christian Pla\u00df-D\u00fclmer",
+    "Dagmar Kubistin",
+    "Sabrina Arnold",
+    "Marcus Schumacher",
+    "Jennifer M\u00fcller-Williams",
+    "Matthias Lindauer",
+    "Tobias Kneuer"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CO2\nKubistin, D., Pla\u00df-D\u00fclmer, C., Arnold, S., Kneuer, T., Lindauer, M., M\u00fcller-Williams, J., Schumacher, M. (2024). ICOS ATC CO2 Release, Karlsruhe (30.0 m), 2016-12-16\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/iN4ME6LNuJbyhLl8z3KM1iz2"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/iN4ME6LNuJbyhLl8z3KM1iz2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CO2",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:29:46Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/iN4ME6LNuJbyhLl8z3KM1iz2"
+  ],
+  "spatial_coverage": [
+    "Germany"
+  ],
+  "temporal_coverage": [
+    "2016-12-16T00:00:00Z/2024-03-31T23:00:00Z",
+    "2016-12"
+  ],
+  "title": [
+    "ICOS ATC CO2 Release, Karlsruhe (30.0 m), 2016-12-16\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

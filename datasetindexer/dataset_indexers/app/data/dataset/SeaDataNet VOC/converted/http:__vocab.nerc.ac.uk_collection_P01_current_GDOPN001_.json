@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The Dilution of Precision (DOP) or Geometric Dilution of Precision (GDOP) is the coefficient of the uncertainty which relates the uncertainties in radial and velocity vectors. It is a key index to optimize the configuration and to assess the positioning precision. First defined in Chapman et al, (1997) On the accuracy of HF radar surface current measurements: Intercomparisons with ship-based sensors. Journal of Geophysical Research Atmospheres 1021(C8):18737-18748."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::GDOPN001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-31T17:23:21"
+  ],
+  "potential_topics": [
+    "current",
+    "journal",
+    "positioning",
+    "research",
+    "dilution",
+    "assess",
+    "relates",
+    "uncertainty",
+    "precision",
+    "first"
+  ],
+  "publication_year": [
+    "2019-05-31T17:23:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GDOPN001"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GDOPN001/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Dilution of precision of position (latitude) {GDOP(N)}"
+  ],
+  "version": [
+    "2"
+  ]
+}

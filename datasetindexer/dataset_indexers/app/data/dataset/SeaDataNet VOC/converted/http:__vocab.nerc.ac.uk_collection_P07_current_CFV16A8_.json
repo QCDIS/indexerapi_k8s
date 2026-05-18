@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Time fraction\" means a fraction of a time interval. The interval in question must be specified by the values or bounds of the time coordinate variable associated with the data. \"X_time_fraction\" means the fraction of the time interval during which X occurs."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::CFV16A8"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-10-11T13:13:32"
+  ],
+  "potential_topics": [
+    "must",
+    "associated",
+    "variable",
+    "interval",
+    "fraction",
+    "time",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2010-10-11T13:13:32"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A8"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A8/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "convection_time_fraction"
+  ],
+  "version": [
+    "1"
+  ]
+}

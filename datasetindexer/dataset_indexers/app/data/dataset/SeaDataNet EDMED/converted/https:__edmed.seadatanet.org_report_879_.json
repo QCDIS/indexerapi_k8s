@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Public Enquiries Unit"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "The Environment Agency is designated as the responsible authority for monitoring and reporting under certain EC Directives: Dangerous Substances (76/464/EEC etc.), Titanium Dioxide (78/176/EEC etc.), Shellfish Waters (79/923/EEC), Bathing Water Quality (76/160/EEC).  Sample data and in some case yearly sample summaries are held.  The data consist largely of laboratory analysis of water quality samples taken at the frequencies determined by the Directives. Some biological data and observational data are also included."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "sea surface salinity",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1097003"
+  ],
+  "instrument": [
+    "Discrete water samplers; particulates samplers; salinity sensor; elemental analysers; autoanalysers; dissolved gas sensors"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Dissolved metal concentrations in the water column; Particulate metal concentrations in the water column; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Concentration of suspended particulate material in the water column; Nitrite concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-10"
+  ],
+  "potential_topics": [
+    "water",
+    "environment",
+    "dissolved",
+    "salinity",
+    "sample",
+    "agency",
+    "quality",
+    "column",
+    "metal",
+    "data",
+    "reporting",
+    "concentration",
+    "particulate"
+  ],
+  "publication_year": [
+    "mid-1980s"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/879/"
+  ],
+  "spatial_coverage": [
+    "Wales",
+    "England"
+  ],
+  "temporal_coverage": [
+    "mid-1980s",
+    "Varied, but many date back to the mid-1980s"
+  ],
+  "title": [
+    "EC Directives statutory reporting databases"
+  ],
+  "version": [
+    null
+  ]
+}

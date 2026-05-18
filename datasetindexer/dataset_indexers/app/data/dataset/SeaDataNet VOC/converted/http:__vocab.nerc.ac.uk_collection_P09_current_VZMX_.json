@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The largest peak to trough height determined by zero crossing analysis of the demeaned wave elevation recording burst"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::VZMX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-02-06T15:40:55"
+  ],
+  "potential_topics": [
+    "burst",
+    "wave",
+    "peak",
+    "trough",
+    "elevation",
+    "determined",
+    "zero",
+    "demeaned",
+    "recording",
+    "largest",
+    "height",
+    "crossing",
+    "analysis"
+  ],
+  "publication_year": [
+    "2008-02-06T15:40:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::VZMX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/VZMX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "MAXI ZERO CROSSING WAVE HEIGHT"
+  ],
+  "version": [
+    "3"
+  ]
+}

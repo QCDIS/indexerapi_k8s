@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Alpha spectroscopy on plated purified digestion"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::URATAPXT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-04-24T17:18:3"
+  ],
+  "potential_topics": [
+    "digestion",
+    "spectroscopy",
+    "purified",
+    "plated",
+    "alpha"
+  ],
+  "publication_year": [
+    "2006-04-24T17:18:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::URATAPXT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/URATAPXT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Activity ratio of uranium-234/uranium-238 {234U/238U} in the sediment by digestion, purification, plating and alpha spectroscopy"
+  ],
+  "version": [
+    "1"
+  ]
+}

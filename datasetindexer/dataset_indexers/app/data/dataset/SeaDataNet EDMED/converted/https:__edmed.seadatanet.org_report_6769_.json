@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "The RAPID-AMOC (Rapid Climate Change - Atlantic Meridional Overturning Circulation) data set consists of pressure, current velocities, temperature, salinity, density, oxygen, alkalinity, pH, PCO2 and inorganic carbon time series. Measurements are collected by moored instruments deployed in arrays across the Atlantic at approximately 26.5N for the Monitoring the Atlantic Meridional Overturning Circulation at 26.5N (MOC) project and the Atlantic BiogeoChemical Fluxes (ABC Fluxes) project. The data set also consists of conductivity- temperature-depth (CTD) profiles, and ships' underway monitoring system meteorology and surface hydrography collected during the mooring deployment and servicing cruises. The RAPID-AMOC data set follows on from the original Rapid Climate Change (RAPID) Programme oceanographic dataset and the RAPID-WATCH dataset. It spans data collected from 2015 to the present and is intended to continue to collect data until approximately 2020. The main aims of the RAPID-AMOC Programme are to provide oceanographic measurements that continue the long time series of the Atlantic Meridional Overturning Circulation to be derived for use in climate change research. The MOC and ABC Fluxes projects are led by scientists at the National Oceanography Centre in Southampton."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "subsurface temperature",
+    "surface currents"
+  ],
+  "identifier": [
+    "1048RAPID-AMOC"
+  ],
+  "instrument": [
+    "Sea level recorders; inverted echosounders; current profilers; salinity sensor; pH sensors; inorganic carbon analysers; CTD; discrete water samplers; current meters; water temperature sensor; dissolved gas sensors"
+  ],
+  "keywords": [
+    "Alkalinity, acidity and pH of the water column; Sea level; Vertical velocity of the water column (currents); Partial pressure (pCO2) and fugacity (fCO2) of carbon dioxide in the water column; Total dissolved inorganic carbon (TCO2) concentration in the water column; Salinity of the water column; Temperature of the water column; Dissolved oxygen parameters in the water column; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-07-26"
+  ],
+  "potential_topics": [
+    "dissolved",
+    "salinity",
+    "circulation",
+    "water",
+    "climate",
+    "change",
+    "oceanographic",
+    "column",
+    "collected",
+    "carbon",
+    "inorganic",
+    "data",
+    "oceanography",
+    "overturning",
+    "rapid",
+    "velocity",
+    "temperature",
+    "set",
+    "current"
+  ],
+  "publication_year": [
+    "2015"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6769/"
+  ],
+  "spatial_coverage": [
+    "the North Atlantic"
+  ],
+  "temporal_coverage": [
+    "2015",
+    "2015-onwards"
+  ],
+  "title": [
+    "Rapid Climate Change - Atlantic Meridional Overturning Circulation (RAPID-AMOC) Programme - oceanographic data set (2015 onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Fourier analysis on shipborne wave recorder data as defined by Goda (1970)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GSPKFB01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-08-23T13:14:4"
+  ],
+  "potential_topics": [
+    "wave",
+    "data",
+    "defined",
+    "analysis",
+    "recorder"
+  ],
+  "publication_year": [
+    "2017-08-23T13:14:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GSPKFB01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GSPKFB01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Spectral peakedness factor of waves on the water body by shipborne wave recorder and Fourier analysis after Goda (1970)"
+  ],
+  "version": [
+    "3"
+  ]
+}

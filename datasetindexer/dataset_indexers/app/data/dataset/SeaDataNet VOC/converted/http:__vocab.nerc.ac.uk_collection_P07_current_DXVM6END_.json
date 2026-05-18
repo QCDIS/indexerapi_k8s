@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Mass fraction\" is used in the construction \"mass_fraction_of_X_in_Y\", where X is a material constituent of Y. It means the ratio of the mass of X to the mass of Y (including X). A chemical species or biological group denoted by X may be described by a single term such as \"nitrogen\" or a phrase such as \"nox_expressed_as_nitrogen\". \"Layer\" means any layer with upper and lower boundaries that have constant values in some vertical coordinate. The root depth is maximum depth of soil reached by plant roots, from which they can extract moisture. Depth is the vertical distance below the surface. A coordinate variable or scalar coordinate variable with standard name root_depth can be used to specify the extent of the layer. \"Water\" means water in all phases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::DXVM6END"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-05"
+  ],
+  "potential_topics": [
+    "name",
+    "root",
+    "water",
+    "vertical",
+    "variable",
+    "standard",
+    "mass",
+    "layer",
+    "depth",
+    "used",
+    "coordinate"
+  ],
+  "publication_year": [
+    "2025-05"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::DXVM6END"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/DXVM6END/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_water_in_soil_layer_defined_by_root_depth"
+  ],
+  "version": [
+    "1"
+  ]
+}

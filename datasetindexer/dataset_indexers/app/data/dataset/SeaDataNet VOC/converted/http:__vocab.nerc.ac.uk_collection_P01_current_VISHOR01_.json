@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum horizontal distance through the atmosphere estimated from the extinction coefficient measured by a scattering photometer."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::VISHOR01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-12"
+  ],
+  "potential_topics": [
+    "distance",
+    "measured",
+    "coefficient",
+    "extinction",
+    "horizontal",
+    "estimated",
+    "atmosphere",
+    "maximum",
+    "scattering"
+  ],
+  "publication_year": [
+    "2022-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::VISHOR01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/VISHOR01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Horizontal visibility in the atmosphere by scattering photometer"
+  ],
+  "version": [
+    "3"
+  ]
+}

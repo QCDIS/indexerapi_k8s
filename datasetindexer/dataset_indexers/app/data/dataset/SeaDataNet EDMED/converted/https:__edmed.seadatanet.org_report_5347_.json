@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "MACZ",
+    "Lisovsky Richard"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "The maps contain three general types of information such as: 1. Classification of the coastal strip - type of coast ( structure, bias, grainulometric structure of deposits, etc.), ranking of the types of  substratum on a degree of oil penetration into the depth of deposits, energy loading (intensity of wave and tidal activity), natural stability to oil, ease of cleaning up;  2. Information on biological resources - biological productivity of coast site, specific structure of flora and fauna of the shore strip and sea water areas, sensitivity to oil pollution; areas of distribution, inhabiting, nesting and spawning; 3. Information on anthropogenous use - Areas of the coastal strip having the status of nature protection territories, places and objects of cultural, historical and archeological value, and also beaches, parks, water intakes, objects of household activities, etc."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "sea surface height"
+  ],
+  "identifier": [
+    "ESI_UA"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Contaminant fluxes between the terrestrial and marine environment; Fish behaviour; Fishery characterisation; Habitat characterisation; Habitat extent; Sediment grain size parameters; Zooplankton non taxonomy-related biomass expressed as carbon per unit volume of the water column; Coastal geomorphology; Pollution events; Bird reproduction; Reptile abundance"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-24"
+  ],
+  "potential_topics": [
+    "water",
+    "oil",
+    "pollution",
+    "grain",
+    "fish",
+    "type",
+    "habitat",
+    "marine",
+    "sea",
+    "strip",
+    "information",
+    "sensitivity",
+    "coastal",
+    "structure"
+  ],
+  "publication_year": [
+    "2005"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5347/"
+  ],
+  "spatial_coverage": [
+    "the Kerch strait",
+    "Danube delta"
+  ],
+  "temporal_coverage": [
+    "Within the framework of the (BSERP) Project  and under the order of the Permanent Secretariat of the Black Sea Commission in 2005 the Ukrainian Scientific Centre of Ecology of the Sea (UkrSCES)  prepared  ecological sensitivity maps of the Black Sea coastal zone of  Ukraine to oil pollution",
+    "2005"
+  ],
+  "title": [
+    "Maps of Environmental Sensitivity Index (ESI-maps)"
+  ],
+  "version": [
+    null
+  ]
+}

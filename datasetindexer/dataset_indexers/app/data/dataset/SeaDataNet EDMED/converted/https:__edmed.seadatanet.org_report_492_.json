@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Aldo Drago"
+  ],
+  "contributor": [
+    "Oceanography Malta Research Group",
+    "Department of Geosciences, University of Malta"
+  ],
+  "creator": [
+    "Oceanography Malta Research Group",
+    "Department of Geosciences, University of Malta"
+  ],
+  "description": [
+    "The survey on subsurface currents conducted in the Comino Channels was targeted to identify the general phenomenology of the sea currents regime in the channels with the potential scope of exploitation as a alternative source of energy.\nTwo current meters were deployed. One in mid-column position at 18.5m from bottom and the other close to the bottom at 5m from sea bed (in a total depth of 40.9m).\n\nThe upper meter was an Aanderaa RCM7 and measured current vector, water temperature and conductivity at 2min intervals from 6 - 20th January; the lower instrument was an Aanderaa RCM4 and measured current vector, water temperature and conductivity at 10min intervals from 6th January to 14th March. The latter measurements were taken together with those at the station in the North Comino Channel for the same period of time."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "45001006"
+  ],
+  "instrument": [
+    "Current meters; water body temperature sensor"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Raw current meter output parameters; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-03-17"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "close",
+    "station",
+    "raw",
+    "temperature",
+    "column",
+    "channel",
+    "meter",
+    "current"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Oceanography Malta Research Group",
+    "Department of Geosciences, University of Malta"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/492/"
+  ],
+  "spatial_coverage": [
+    "Comino",
+    "South Comino Station",
+    "Malta"
+  ],
+  "temporal_coverage": [
+    "06/01/1996 - 14/03/1996"
+  ],
+  "title": [
+    "South Comino Channel Station"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "contact": [
+    "Ingeborg de Boois"
+  ],
+  "contributor": [
+    "Wageningen Marine Research"
+  ],
+  "creator": [
+    "Wageningen Marine Research"
+  ],
+  "description": [
+    "The Dutch Sole Net Survey (SNS) is carried out annually in September-October in transects in the coastal zone of the south-eastern North Sea, stretching from Scheveningen (NL) up to Esbjerg (DK), using a beam trawl with 40 mm mesh in the cod-end. The SNS aims at monitoring the demersal fish fauna and epibenthos in coastal waters of the North Sea. All species are sorted from the catch, fish are measured and counted, other species are counted and weighed. For species of commercial interest biological information is collected following a stratification. The primary objective of the SNS is to provide fisheries-independent abundance indices for flatfish. These indices are used by the ICES Working Group on the Assessment of Demersal Stocks in the North Sea and Skagerrak (WGNSSK) for tuning the VPAs and for short-term stock and catch projections. The survey is part of the EU Data Collection Framework and internationally coordinated by the ICES working group on beam trawl surveys (WGBEAM)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "sea surface height"
+  ],
+  "identifier": [
+    "IMARES_5760008"
+  ],
+  "instrument": [
+    "Balances and scales; rulers; CTD; beam trawls"
+  ],
+  "keywords": [
+    "Fish morphology, age and physiology; Fish taxonomy-related abundance per unit area of the bed; Salinity of the water column; Temperature of the water column; Zoobenthos taxonomic abundance; Zoobenthos taxonomy-related counts; Fish taxonomy-related counts; Fish biomass in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-04-30"
+  ],
+  "potential_topics": [
+    "water",
+    "survey",
+    "area",
+    "fish",
+    "sea",
+    "net",
+    "north",
+    "dutch",
+    "transects",
+    "abundance",
+    "coastal"
+  ],
+  "publication_year": [
+    "September",
+    "April",
+    "1969",
+    "1969-1989",
+    "Yearly"
+  ],
+  "publisher": [
+    "Wageningen Marine Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4799/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "September",
+    "April",
+    "1969",
+    "Yearly sampling in September (1969-current) and April (1969-1989)",
+    "1969-1989",
+    "Yearly"
+  ],
+  "title": [
+    "Wageningen Marine Research, Sole Net Survey (SNS) (1969-)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics. 'Sinking' is the gravitational settling of particulate matter suspended in a liquid. A sinking flux is positive downwards and is calculated relative to the movement of the surrounding fluid. Particulate means suspended solids of all sizes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P07::P96OYQAT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-02-06T17:17:13"
+  ],
+  "potential_topics": [
+    "positive",
+    "sinking",
+    "flux",
+    "particulate",
+    "matter",
+    "implies",
+    "usage",
+    "downwards",
+    "settling",
+    "suspended",
+    "per"
+  ],
+  "publication_year": [
+    "2023-02-06T17:17:13"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::P96OYQAT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/P96OYQAT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sinking_mass_flux_of_particulate_phosphorus_in_sea_water"
+  ],
+  "version": [
+    "1"
+  ]
+}

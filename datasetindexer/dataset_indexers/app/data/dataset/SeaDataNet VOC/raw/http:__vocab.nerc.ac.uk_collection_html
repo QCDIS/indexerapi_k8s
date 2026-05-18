@@ -1,0 +1,3410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto;">
+    <div id="top-wrapper">
+      <div id="collection-heading" style="grid-column: 1; grid-row: 1;">
+        <h1>NVS Vocabularies</h1>
+        <dl>
+          <dt>URI</dt>
+          <dd><strong><a href="http://vocab.nerc.ac.uk/collection/">http://vocab.nerc.ac.uk/collection/</a></strong></dd>
+          <dt>Description</dt>
+          <dd>SKOS concept collections held in the NERC Vocabulary Server. A concept collection is useful where a group of concepts shares something in common, and it is convenient to group them under a common label. In the NVS, concept collections are synonymous with controlled vocabularies or code lists. Each collection is associated with its governance body. An external website link is displayed when applicable.</dd>
+        </dl>
+      </div>
+      <div id="alt-wrapper" style="grid-column: 2; grid-row: 1;">
+        <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+        <div id="filter">
+          <h4>Filter</h4>
+          <form method="get" action=""  style="display: inline-block;">
+            <input type="text" name="filter" value="" />
+            <button>Filter</button>
+          </form>
+          <form method="get" action="" style="display: inline-block;">
+            <button>Clear</button>
+          </form>
+          <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">A simple text matching filter of the list content to the left</span></span>
+        </div>
+      </div>
+    </div>
+    <div style="grid-column: 1/3; grid-row: 2;">
+      <h3>Vocabularies</h3>
+      <p><em>Sort by click on table headings, Filter using the search to the right.</em></p>
+      <table id="vocsort" class="vocs tablesorter">
+        <thead>
+          <tr>
+            <th style="width:50px;">ID <span class="arr">&uarr;</span></th>
+            <th style="width:100px; white-space: nowrap;">Title <span class="arr">&uarr;</span></th>
+            <th style="width:60px;">Version <span class="arr">&uarr;</span></th>
+            <th style="width:100px;">Version Date <span class="arr">&uarr;</span></th>
+            <th style="width:200px;">Description <span class="arr">&uarr;</span></th>
+            <th style="width:100px;">Governance <span class="arr">&uarr;</span></th>
+            <th style="width:100px;">External Link <span class="arr">&uarr;</span></th>
+          </tr>
+        </thead>
+        <tbody><tr>
+            <td><a href="/collection/C30/current/">C30</a></td>
+            <td>Active vocabulary content governance authorities</td>
+            <td>39</td>
+            <td>2024-01-09</td>
+            <td>Bodies responsible for the intellectual control of vocabularies served by the NDG/SeaDataNet vocabulary server.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C34/current/">C34</a></td>
+            <td>Activity purpose categories</td>
+            <td>4</td>
+            <td>2011-08-27</td>
+            <td>Terms used to specify why an activity was undertaken.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R20/current/">R20</a></td>
+            <td>Argo GROUNDED flags</td>
+            <td>2</td>
+            <td>2021-02-09</td>
+            <td>Codes to indicate the best estimate of whether the float touched the ground during a specific cycle. Argo netCDF variable GROUNDED in the Trajectory file is populated by R20 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R20">https://github.com/nvs-vocabs/R20</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R40/current/">R40</a></td>
+            <td>Argo Principal Investigator (PI) names</td>
+            <td>6</td>
+            <td>2025-07-01</td>
+            <td>List of Principal Investigator (PI) names in charge of Argo floats. Argo netCDF variable PI_NAME is populated by R40 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R19/current/">R19</a></td>
+            <td>Argo STATUS flags</td>
+            <td>1</td>
+            <td>2020-05-04</td>
+            <td>Flag scale for values in all Argo netCDF cycle timing variables. Argo netCDF cycle timing variables JULD_&lt;RTV&gt;_STATUS are populated by R19 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R19">https://github.com/nvs-vocabs/R19</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R18/current/">R18</a></td>
+            <td>Argo configuration parameter names</td>
+            <td>3</td>
+            <td>2025-06-10</td>
+            <td>List of float configuration settings selected by the float Principal Investigator (PI). Configuration parameters may or may not be reported by the float, and do not constitute float measurements. Configuration parameters selected for a float are stored in the float &#39;meta.nc&#39; file, under CONFIG_PARAMETER_NAME. Each configuration parameter name has an associated value, stored in CONFIG_PARAMETER_VALUE. Argo netCDF variable CONFIG_PARAMETER_NAME is populated by R18 prefLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R28/current/">R28</a></td>
+            <td>Argo controller board types and generations</td>
+            <td>1</td>
+            <td>2023-06-23</td>
+            <td>List of Argo floats controller board types and generations. Argo netCDF variables CONTROLLER_BOARD_TYPE_PRIMARY and, when needed, CONTROLLER_BOARD_TYPE_SECONDARY, are populated by R28 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R04/current/">R04</a></td>
+            <td>Argo data centres and institutions</td>
+            <td>1</td>
+            <td>2021-01-08</td>
+            <td>Codes for data centres and institutions handling or managing Argo data. Argo netCDF variable DATA_CENTRE is populated by R04 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R04">https://github.com/nvs-vocabs/R04</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R06/current/">R06</a></td>
+            <td>Argo data state indicators</td>
+            <td>0</td>
+            <td>2020-04-04</td>
+            <td>Processing stage of the data based on the concatenation of processing level and class indicators. Argo netCDF variable DATA_STATE_INDICATOR is populated by R06 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R06">https://github.com/nvs-vocabs/R06</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R01/current/">R01</a></td>
+            <td>Argo data type</td>
+            <td>4</td>
+            <td>2024-09-13</td>
+            <td>Terms describing the type of data contained in an Argo netCDF file. Argo netCDF variable DATA_TYPE is populated by R01 prefLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R01">https://github.com/nvs-vocabs/R01</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/RD2/current/">RD2</a></td>
+            <td>Argo delayed-mode quality control measurement flags</td>
+            <td>1</td>
+            <td>2024-04-19</td>
+            <td>Quality flag scale for delayed-mode measurements. Argo netCDF variables &lt;PARAMETER&gt;_ADJUSTED_QC in &#39;D&#39; mode are populated by RD2 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/RD2">https://github.com/nvs-vocabs/RD2</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/RTV/current/">RTV</a></td>
+            <td>Argo float cycle timing variables</td>
+            <td>1</td>
+            <td>2021-12-01</td>
+            <td>Timing variables representing stages of an Argo float profiling cycle, most of which are associated with a trajectory measurement code ID listed in NVS collection &#39;R15&#39;. Argo netCDF cycle timing variable names JULD_&lt;RTV&gt;_STATUS are constructed by RTV altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R07/current/">R07</a></td>
+            <td>Argo history action codes</td>
+            <td>1</td>
+            <td>2020-04-08</td>
+            <td>Coded history information for each action performed on each profile by a data centre. Argo netCDF variable HISTORY_ACTION is populated by R07 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R07">https://github.com/nvs-vocabs/R07</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R12/current/">R12</a></td>
+            <td>Argo history processing step codes</td>
+            <td>1</td>
+            <td>2020-04-08</td>
+            <td>Data processing step codes for history record. Argo netCDF variable TRANS_SYSTEM is populated by R12 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R12">https://github.com/nvs-vocabs/R12</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R08/current/">R08</a></td>
+            <td>Argo instrument types</td>
+            <td>10</td>
+            <td>2024-12-17</td>
+            <td>Subset of instrument type codes from the World Meteorological Organization (WMO) Common Code Table C-3 (CCT C-3) 1770, named &#39;Instrument make and type for water temperature profile measurement with fall rate equation coefficients&#39; and available here: https://library.wmo.int/doc_num.php?explnum_id=11283. Argo netCDF variable WMO_INST_TYPE is populated by R08 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R08">https://github.com/nvs-vocabs/R08</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/RMC/current/">RMC</a></td>
+            <td>Argo measurement code categories</td>
+            <td>2</td>
+            <td>2021-12-02</td>
+            <td>Categories of trajectory measurement codes listed in NVS collection &#39;R15&#39;</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R13/current/">R13</a></td>
+            <td>Argo ocean area codes and boundary definitions</td>
+            <td>2</td>
+            <td>2024-09-12</td>
+            <td>Ocean area codes assigned to each profile in the Metadata directory (index) file of the Argo Global Assembly Centre.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R13">https://github.com/nvs-vocabs/R13</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R03/current/">R03</a></td>
+            <td>Argo parameter codes</td>
+            <td>8</td>
+            <td>2024-12-12</td>
+            <td>Terms describing individual measured phenomena, used to mark up sets of data in Argo netCDF arrays. Argo netCDF variables PARAMETER and TRAJECTORY_PARAMETERS are populated by R03 altLabel; R03 altLabel is also used to name netCDF profile files parameter variables &lt;PARAMETER&gt;.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R03">https://github.com/nvs-vocabs/R03</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R22/current/">R22</a></td>
+            <td>Argo platform family</td>
+            <td>1</td>
+            <td>2020-05-04</td>
+            <td>List of platform family/category of Argo floats. Argo netCDF variable PLATFORM_FAMILY is populated by R22 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R22">https://github.com/nvs-vocabs/R22</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R24/current/">R24</a></td>
+            <td>Argo platform maker</td>
+            <td>6</td>
+            <td>2024-11-12</td>
+            <td>List of Argo float manufacturers. Argo netCDF variable PLATFORM_MAKER is populated by R24 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R24">https://github.com/nvs-vocabs/R24</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R23/current/">R23</a></td>
+            <td>Argo platform type</td>
+            <td>9</td>
+            <td>2024-10-25</td>
+            <td>List of Argo float types. Argo netCDF variable PLATFORM_TYPE is populated by R23 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R23">https://github.com/nvs-vocabs/R23</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R05/current/">R05</a></td>
+            <td>Argo position accuracy</td>
+            <td>1</td>
+            <td>2024-09-13</td>
+            <td>Accuracy in latitude and longitude measurements received from the positioning system, grouped by location accuracy classes.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R05">https://github.com/nvs-vocabs/R05</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R09/current/">R09</a></td>
+            <td>Argo positioning system</td>
+            <td>1</td>
+            <td>2020-04-08</td>
+            <td>List of float location measuring systems. Argo netCDF variable POSITIONING_SYSTEM is populated by R09 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R09">https://github.com/nvs-vocabs/R09</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/RP2/current/">RP2</a></td>
+            <td>Argo profile quality control flags</td>
+            <td>0</td>
+            <td>2020-04-04</td>
+            <td>Quality control flag scale for whole profiles. Argo netCDF variables PROFILE_&lt;PARAMETER&gt;_QC are populated by RP2 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/RP2">https://github.com/nvs-vocabs/RP2</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/RR2/current/">RR2</a></td>
+            <td>Argo real-time quality control measurement flags</td>
+            <td>1</td>
+            <td>2024-04-19</td>
+            <td>Quality flag scale for real-time measurements. Argo netCDF variables &lt;PARAMETER&gt;_QC in &#39;R&#39; mode and &lt;PARAMETER&gt;_ADJUSTED_QC in &#39;A&#39; mode are populated by RR2 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/RR2">https://github.com/nvs-vocabs/RR2</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R11/current/">R11</a></td>
+            <td>Argo real-time quality-control test identifiers</td>
+            <td>4</td>
+            <td>2025-03-07</td>
+            <td>List of real-time quality-control tests and corresponding binary identifiers, used as reference to populate the Argo netCDF HISTORY_QCTEST variable.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R11">https://github.com/nvs-vocabs/R11</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R26/current/">R26</a></td>
+            <td>Argo sensor manufacturers</td>
+            <td>5</td>
+            <td>2025-06-06</td>
+            <td>Terms describing developers and manufacturers of sensors mounted on Argo floats. Argo netCDF variable SENSOR_MAKER is populated by R26 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R26">https://github.com/nvs-vocabs/R26</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R27/current/">R27</a></td>
+            <td>Argo sensor models</td>
+            <td>17</td>
+            <td>2025-04-04</td>
+            <td>Terms listing models of sensors mounted on Argo floats. Note: avoid using the manufacturer name and sensor firmware version in new entries when possible. Argo netCDF variable SENSOR_MODEL is populated by R27 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R27">https://github.com/nvs-vocabs/R27</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R25/current/">R25</a></td>
+            <td>Argo sensor types</td>
+            <td>3</td>
+            <td>2023-11-25</td>
+            <td>Terms describing sensor types mounted on Argo floats. Argo netCDF variable SENSOR is populated by R25 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R25">https://github.com/nvs-vocabs/R25</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R21/current/">R21</a></td>
+            <td>Argo status flag on the Representative Park Pressure (RPP)</td>
+            <td>1</td>
+            <td>2020-05-04</td>
+            <td>Argo status flag on the Representative Park Pressure (RPP). Argo netCDF variable REPRESENTATIVE_PARK_PRESSURE_STATUS in the Trajectory file is populated by R21 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R21">https://github.com/nvs-vocabs/R21</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R14/current/">R14</a></td>
+            <td>Argo technical parameter names</td>
+            <td>1</td>
+            <td>2023-04-29</td>
+            <td>List of technical parameters reported by a float at every cycle. Technical parameter names follow a naming convention to indicate what is being reported (category), where or when (descriptor), and in what units, delimited by an underscore. They are stored in the float &#39;tech.nc&#39; file, under TECHNICAL_PARAMETER_NAME. Each technical parameter name has an associated value, stored in TECHNICAL_PARAMTER_VALUE. Argo netCDF variable TECHNICAL_PARAMETER_NAME is populated by R14 prefLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R15/current/">R15</a></td>
+            <td>Argo trajectory measurement code identifiers</td>
+            <td>1</td>
+            <td>2021-12-01</td>
+            <td>Measurement code IDs used in Argo Trajectory netCDF files. Argo netCDF variable MEASUREMENT_CODE is populated by R15 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R10/current/">R10</a></td>
+            <td>Argo transmission systems</td>
+            <td>2</td>
+            <td>2024-11-12</td>
+            <td>List of telecommunication systems. Argo netCDF variable TRANS_SYSTEM is populated by R10 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R10">https://github.com/nvs-vocabs/R10</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/R16/current/">R16</a></td>
+            <td>Argo vertical sampling schemes</td>
+            <td>1</td>
+            <td>2020-05-04</td>
+            <td>Profile sampling schemes and sampling methods. Argo netCDF variable VERTICAL_SAMPLING_SCHEME is populated by R16 altLabel.</td>
+            <td>Argo Data Management Team</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/R16">https://github.com/nvs-vocabs/R16</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/A05/current/">A05</a></td>
+            <td>AtlantOS Essential Variables</td>
+            <td>4</td>
+            <td>2019-03-29</td>
+            <td>Collection of terms used to group key measurements into a set of Essential Variables (EV) and their associated units as part of the AtlantOS Atlantic Ocean dataset</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GXM/current/">GXM</a></td>
+            <td>BODC I18n term usage</td>
+            <td>1</td>
+            <td>2015-08-21</td>
+            <td>The purpose, such as an application, for which a given BODC I18n term in the GBX controlled vocabulary is used.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C75/current/">C75</a></td>
+            <td>BODC Organisation Histories</td>
+            <td>514</td>
+            <td>2025-08-05</td>
+            <td>Concepts used to populate &#39;organisation&#39; fields in BODC metadata schemas. When used in conjunction with the C75PK group of functions (NMNOW, NMTHEN, NMALL)they provide access to past organisation names. For example, the C75 code &#39;ISB&#39; translates to &#39;Proudman Oceanographic Laboratory&#39; for a date in 1995, but to &#39;National Oceanography Centre, Liverpool&#39; for a date in 2015.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B75/current/">B75</a></td>
+            <td>BODC Organisations</td>
+            <td>320</td>
+            <td>2025-08-14</td>
+            <td>Up-to-date names and addresses for organisational entities referenced in BODC systems.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P01/current/">P01</a></td>
+            <td>BODC Parameter Usage Vocabulary</td>
+            <td>1308</td>
+            <td>2025-08-14</td>
+            <td>Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC&#39;s systems but external users can use any appropriate units.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P01">https://github.com/nvs-vocabs/P01</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B76/current/">B76</a></td>
+            <td>BODC Platform Models</td>
+            <td>20</td>
+            <td>2025-04-10</td>
+            <td>Terms used to describe designs or versions of platforms.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C00/current/">C00</a></td>
+            <td>BODC Seafloor Depth Data Sources</td>
+            <td>9</td>
+            <td>2024-09-13</td>
+            <td>Terms used to describe the provenance of a water depth included in BODC metadata</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B11/current/">B11</a></td>
+            <td>BODC Standard Operating Procedures and Protocols for environmental observations</td>
+            <td>1</td>
+            <td>2016-11-12</td>
+            <td>Procedures or protocols that have been adopted by communities to ensure consistent and comparable methods are used when making observations from the environment. This also includes derivation and quality assurance practices.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C62/current/">C62</a></td>
+            <td>BODC administrative region names</td>
+            <td>85</td>
+            <td>2025-03-08</td>
+            <td>Labels used by BODC to populate &#39;county&#39; metadata fields.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C88/current/">C88</a></td>
+            <td>BODC asset access right roles</td>
+            <td>65</td>
+            <td>2024-07-04</td>
+            <td>Terms used by BODC to describe roles specifying access rights to assets, which include data objects, web pages, services and vocabulary lists.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C72/current/">C72</a></td>
+            <td>BODC core failure codes</td>
+            <td>0</td>
+            <td>2012-03-08</td>
+            <td>Concepts that describe sediment corer deployment operational issues.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B06/current/">B06</a></td>
+            <td>BODC data and metadata integrity checks</td>
+            <td>22</td>
+            <td>2025-05-10</td>
+            <td>Terms describing automated integrity checks applied to data and metadata during BODC quality control.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C96/current/">C96</a></td>
+            <td>BODC data model spatial objects</td>
+            <td>1</td>
+            <td>2012-10-04</td>
+            <td>Entities in the BODC data model that may be associated with a spatial coverage in the real world</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C89/current/">C89</a></td>
+            <td>BODC dataset roles</td>
+            <td>0</td>
+            <td>2011-12-13</td>
+            <td>Terms used by BODC for roles that describe the relationship between a person or organisation with a specific dataset.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B05/current/">B05</a></td>
+            <td>BODC governance roles</td>
+            <td>3</td>
+            <td>2014-07-24</td>
+            <td>Terms used by BODC to describe roles that may be given to people within a governance structure.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C41/current/">C41</a></td>
+            <td>BODC marine pollution sources</td>
+            <td>2</td>
+            <td>2011-08-27</td>
+            <td>Terms developed by BODC to provide a standard classification of pollution sources to be used in UK pollution reports filed under the Bonn Agreement.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B12/current/">B12</a></td>
+            <td>BODC measurement numeric attribute types</td>
+            <td>1</td>
+            <td>2018-01-16</td>
+            <td>Terms used by BODC to define measurement attributes described by numbers associated with data held in its repositories.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C43/current/">C43</a></td>
+            <td>BODC oilspill quantity</td>
+            <td>1</td>
+            <td>2010-01-27</td>
+            <td>Terms developed by BODC to classify the magnitude of a discharge of oil into the marine environment</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C71/current/">C71</a></td>
+            <td>BODC organisation categories</td>
+            <td>0</td>
+            <td>2011-11-12</td>
+            <td>Terms used by BODC to classify the organisation entities with which it deals.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C59/current/">C59</a></td>
+            <td>BODC organisation roles within activities and projects</td>
+            <td>4</td>
+            <td>2013-05-16</td>
+            <td>Generic terms used by BODC to describe the relationship between organisations and projects or data collection activities such as cruises</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S04/current/">S04</a></td>
+            <td>BODC parameter semantic model analytical method entity descriptions</td>
+            <td>161</td>
+            <td>2025-08-08</td>
+            <td>Controlled vocabulary defining the terms that may be used for an analytical method entity (part of the how theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S04">https://github.com/nvs-vocabs/S04</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S15/current/">S15</a></td>
+            <td>BODC parameter semantic model biological entity colour terms</td>
+            <td>4</td>
+            <td>2023-08-26</td>
+            <td>Controlled vocabulary defining the terms that may be used for colour or optical appearance of a biological entity (component of the what theme)  in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S15">https://github.com/nvs-vocabs/S15</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S11/current/">S11</a></td>
+            <td>BODC parameter semantic model biological entity development stage terms</td>
+            <td>37</td>
+            <td>2025-06-28</td>
+            <td>Controlled vocabulary defining the terms that may be used to specify the development or life cycle stage of a biological entity (part of the &#39;what&#39; theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S11">https://github.com/nvs-vocabs/S11</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S14/current/">S14</a></td>
+            <td>BODC parameter semantic model biological entity morphology terms</td>
+            <td>11</td>
+            <td>2023-08-26</td>
+            <td>Controlled vocabulary defining the terms that may be used for morphology of a biological entity (component of the what theme)  in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S14">https://github.com/nvs-vocabs/S14</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S25/current/">S25</a></td>
+            <td>BODC parameter semantic model biological entity names</td>
+            <td>188</td>
+            <td>2025-08-08</td>
+            <td>Terms used to describe biological entities (organisms or parts thereof) in the BODC Parameter Usage Vocabulary</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S25">https://github.com/nvs-vocabs/S25</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S10/current/">S10</a></td>
+            <td>BODC parameter semantic model biological entity sex category terms</td>
+            <td>3</td>
+            <td>2023-08-26</td>
+            <td>Controlled vocabulary defining terms used to refer to a biological entity sex category (part of the what theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S10">https://github.com/nvs-vocabs/S10</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S09/current/">S09</a></td>
+            <td>BODC parameter semantic model biological entity size terms</td>
+            <td>21</td>
+            <td>2025-03-11</td>
+            <td>Controlled vocabulary defining the terms that may be used for biological entity size (part of the what theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S09">https://github.com/nvs-vocabs/S09</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S12/current/">S12</a></td>
+            <td>BODC parameter semantic model biological entity subcomponent terms</td>
+            <td>34</td>
+            <td>2025-08-08</td>
+            <td>Controlled vocabulary defining the terms that may be used for biological entity (component of the what theme) plant or animal parts in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S12">https://github.com/nvs-vocabs/S12</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S13/current/">S13</a></td>
+            <td>BODC parameter semantic model biological entity subgroup terms</td>
+            <td>34</td>
+            <td>2023-08-26</td>
+            <td>Controlled vocabulary defining the terms that may be used for ad-hoc qualification of a biological entity (component of the what theme)  in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S13">https://github.com/nvs-vocabs/S13</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S27/current/">S27</a></td>
+            <td>BODC parameter semantic model chemical substances</td>
+            <td>184</td>
+            <td>2025-06-10</td>
+            <td>Terms for chemicals whose quantity in a matrix is determined to generate measurements in the BODC parameter usage vocabulary semantic model. Includes elements, compounds, isotopes and mixtures.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S27">https://github.com/nvs-vocabs/S27</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S01/current/">S01</a></td>
+            <td>BODC parameter semantic model component names</td>
+            <td>6</td>
+            <td>2018-10-16</td>
+            <td>Terms used to describe the information entities that are combined in the BODC semantic model to produce a phenomenon description.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S05/current/">S05</a></td>
+            <td>BODC parameter semantic model data processing entity descriptions</td>
+            <td>83</td>
+            <td>2025-08-14</td>
+            <td>Controlled vocabulary defining the terms that may be used for data processing description (part of the how theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S05">https://github.com/nvs-vocabs/S05</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S26/current/">S26</a></td>
+            <td>BODC parameter semantic model matrices</td>
+            <td>40</td>
+            <td>2025-04-04</td>
+            <td>Terms used to describe the medium in which a measurement was made in the semantic model that underpins the BODC parameter discovery vocabulary</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S26">https://github.com/nvs-vocabs/S26</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S06/current/">S06</a></td>
+            <td>BODC parameter semantic model parameter entity names</td>
+            <td>163</td>
+            <td>2025-07-23</td>
+            <td>Controlled vocabulary defining the terms that may be used to specify the property element of a parameter (part of the &#39;what&#39; theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S06">https://github.com/nvs-vocabs/S06</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S07/current/">S07</a></td>
+            <td>BODC parameter semantic model parameter statistic</td>
+            <td>16</td>
+            <td>2025-02-06</td>
+            <td>Controlled vocabulary defining the terms that may be used for a parameter statistic (part of the what theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S07">https://github.com/nvs-vocabs/S07</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S29/current/">S29</a></td>
+            <td>BODC parameter semantic model physical entity compound names</td>
+            <td>106</td>
+            <td>2025-07-08</td>
+            <td>Terms used to describe physical entities in the BODC Parameter Usage Vocabulary</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S29">https://github.com/nvs-vocabs/S29</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S20/current/">S20</a></td>
+            <td>BODC parameter semantic model physical entity datum names</td>
+            <td>16</td>
+            <td>2024-11-06</td>
+            <td>Controlled vocabulary defining the terms that may be used to describe the reference with respect to which a physical entity (part of the what theme) in the BODC parameter. semantic model is specified.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S20">https://github.com/nvs-vocabs/S20</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S18/current/">S18</a></td>
+            <td>BODC parameter semantic model physical entity names</td>
+            <td>70</td>
+            <td>2025-07-02</td>
+            <td>Controlled vocabulary defining the terms that may be used for a physical entity (part of the what theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S18">https://github.com/nvs-vocabs/S18</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S19/current/">S19</a></td>
+            <td>BODC parameter semantic model physical entity subgroup names</td>
+            <td>36</td>
+            <td>2025-04-03</td>
+            <td>Controlled vocabulary defining the terms that may be used to qualify a generic physical entity (part of the what theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S19">https://github.com/nvs-vocabs/S19</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S30/current/">S30</a></td>
+            <td>BODC parameter semantic model relationships between biological entities</td>
+            <td>4</td>
+            <td>2022-06-14</td>
+            <td>Controlled vocabulary defining the relationship between two biological entities in the BODC parameter semantic model for biological parameters related to e.g. predator-prey interactions.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S02/current/">S02</a></td>
+            <td>BODC parameter semantic model relationships between what theme and where theme</td>
+            <td>24</td>
+            <td>2025-07-11</td>
+            <td>Terms used to describe the relationship between the &#39;where theme&#39; and the &#39;what theme&#39; in the BODC semantic model for measured phenomena descriptions.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S02">https://github.com/nvs-vocabs/S02</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S03/current/">S03</a></td>
+            <td>BODC parameter semantic model sample preparation entity descriptions</td>
+            <td>87</td>
+            <td>2025-07-11</td>
+            <td>Controlled vocabulary defining the terms that may be used for a sample preparation entity (part of the how theme) in the BODC parameter semantic model.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S03">https://github.com/nvs-vocabs/S03</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S21/current/">S21</a></td>
+            <td>BODC parameter semantic model sphere names</td>
+            <td>14</td>
+            <td>2025-04-04</td>
+            <td>Controlled vocabulary defining the terms that may be used to describe the sphere (SWEET EarthRealm) in the BODC parameter semantic model. Part of the where theme.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S22/current/">S22</a></td>
+            <td>BODC parameter semantic model sphere subgroup names</td>
+            <td>13</td>
+            <td>2025-02-06</td>
+            <td>Controlled vocabulary defining the terms that may be used to describe subgroupings of the sphere (SWEET EarthRealm) in the BODC parameter semantic model. Part of the where theme.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S22">https://github.com/nvs-vocabs/S22</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B04/current/">B04</a></td>
+            <td>BODC people titles</td>
+            <td>4</td>
+            <td>2024-05-31</td>
+            <td>Terms used to populate the title field in the BODC address book.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C61/current/">C61</a></td>
+            <td>BODC post town names</td>
+            <td>291</td>
+            <td>2025-08-14</td>
+            <td>Labels used by BODC to populate &#39;city&#39; or &#39;post town&#39; metadata fields.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C87/current/">C87</a></td>
+            <td>BODC project roles</td>
+            <td>0</td>
+            <td>2011-12-13</td>
+            <td>Terms used by BODC to describe roles associated with scientific projects.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S23/current/">S23</a></td>
+            <td>BODC semantic model sphere phase names</td>
+            <td>7</td>
+            <td>2019-11-01</td>
+            <td>Controlled vocabulary defining the terms for phase (dissolved, particulate etc.) within a sphere (SWEET EarthRealm) in the BODC parameter semantic model. Part of the where theme.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S23">https://github.com/nvs-vocabs/S23</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S24/current/">S24</a></td>
+            <td>BODC semantic model sphere phase subgroup names</td>
+            <td>25</td>
+            <td>2024-01-04</td>
+            <td>Concepts describing physical or logical (i.e. categories) subdivisions of a phase (i.e. subcomponent) of a sphere (SWEET EarthRealm) in the BODC parameter semantic model. Part of the where theme.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/S24">https://github.com/nvs-vocabs/S24</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C10/current/">C10</a></td>
+            <td>BODC series feature types</td>
+            <td>12</td>
+            <td>2018-09-21</td>
+            <td>Terms that describe groups of BODC series with common independent variable characteristics.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C67/current/">C67</a></td>
+            <td>BODC series parameter collection names</td>
+            <td>8</td>
+            <td>2023-07-22</td>
+            <td>Terms used by BODC to describe groups of related parameters brought together to form a series from the sample schema. Each term maps to multiple BODC parameter sets.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C22/current/">C22</a></td>
+            <td>BODC water sample qualification flags</td>
+            <td>5</td>
+            <td>2012-09-12</td>
+            <td>Terms and associated codes used by BODC to attach standardised qualifying information to individual water samples in the BODC sample schema.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B02/current/">B02</a></td>
+            <td>BODC-annotated certified reference materials</td>
+            <td>3</td>
+            <td>2014-03-27</td>
+            <td>Internationally registered materials used to assess the accuracy of analyses and for laboratory intercomparability studies with unique identifiers assigned by BODC.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B03/current/">B03</a></td>
+            <td>BODC-annotated reference material classifiers</td>
+            <td>2</td>
+            <td>2014-03-27</td>
+            <td>Terms used to classify the type of reference material used by laboratories in the verification of analytical techniques in terms of consistency, accuracy and precision</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P06/current/">P06</a></td>
+            <td>BODC-approved data storage units</td>
+            <td>149</td>
+            <td>2025-08-12</td>
+            <td>Terms approved for use by BODC to describe the measurement units for data held in its repositories.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P06">https://github.com/nvs-vocabs/P06</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C40/current/">C40</a></td>
+            <td>Bonn Agreement pollution report accuracy</td>
+            <td>1</td>
+            <td>2009-09-30</td>
+            <td>Terms used to classify the accuracy and reliablity of pollution reports filed under the Bonn Agreement.</td>
+            <td>Bonn Agreement</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/T01/current/">T01</a></td>
+            <td>British Antarctic Survey research topics</td>
+            <td>1</td>
+            <td>2020-05-06</td>
+            <td>Standardised list of major research areas within the British Antarctic Survey for classifying materials and activities.</td>
+            <td>UK Polar Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G01/current/">G01</a></td>
+            <td>CI_DateTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Identification of when a given event occurred</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G02/current/">G02</a></td>
+            <td>CI_OnlineFunctionCode</td>
+            <td>3</td>
+            <td>2013-05-21</td>
+            <td>Function performed by the resource</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G03/current/">G03</a></td>
+            <td>CI_PresentationFormCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Mode in which the data are represented</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G04/current/">G04</a></td>
+            <td>CI_RoleCode</td>
+            <td>2</td>
+            <td>2018-09-05</td>
+            <td>Function performed by the responsible party</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P28/current/">P28</a></td>
+            <td>Cedre pollution site cleanup operational stati</td>
+            <td>1</td>
+            <td>2012-07-21</td>
+            <td>Terms used to describe the operational stati of pollution cleanup sites in the Cedre cleanup site service.</td>
+            <td>Centre de documentation de recherche et d&#39;expérimentations sur les pollutions accidentelles des eaux</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B09/current/">B09</a></td>
+            <td>Celtic Seas Partnership data owner nations bordering MSFD Celtic Seas Marine Region</td>
+            <td>2</td>
+            <td>2016-09-27</td>
+            <td>Terms used to describe single and multiple nations who own datasets (and are part of the Celtic Seas Partnership) bounding the Celtic Seas Marine Region as designated by the Marine Strategy Framework Directive (MSFD)</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B22/current/">B22</a></td>
+            <td>Celtic Seas Partnership governance mechanisms</td>
+            <td>1</td>
+            <td>2016-09-30</td>
+            <td>Terms used by the Celtic Seas Partnership to describe the transboundary nature of a project, programme or initiative.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B21/current/">B21</a></td>
+            <td>Celtic Seas Partnership scale</td>
+            <td>1</td>
+            <td>2016-09-30</td>
+            <td>Terms used by the Celtic Seas Partnership to broadly describe the spatial area of influence of a project, programme or initiative.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B20/current/">B20</a></td>
+            <td>Celtic Seas Partnership stakeholder sectors</td>
+            <td>2</td>
+            <td>2016-11-11</td>
+            <td>Terms used by the Celtic Seas Partnership to categorise stakeholders according to the marine areas within which they operate.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N03/current/">N03</a></td>
+            <td>Climate Science Modelling Language supported feature types</td>
+            <td>1</td>
+            <td>2007-01-10</td>
+            <td>Terms used to specify the feature types available for coverages in the Climate Science Modelling Language (CSML).</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P29/current/">P29</a></td>
+            <td>Climate and Forecast Area Types</td>
+            <td>13</td>
+            <td>2025-03-20</td>
+            <td>Terms used to describe the characteristics of regions of the Earth&#39;s Surface or their representation in a numerical simulation in the CF metadata conventions for data stored in NetCDF.</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P31/current/">P31</a></td>
+            <td>Climate and Forecast Attribute Names</td>
+            <td>1</td>
+            <td>2023-03-15</td>
+            <td>Terms used to define the recognised metadata attributes for the description of CF-compliant data stored in NetCDF files.</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P37/current/">P37</a></td>
+            <td>Climate and Forecast Calendars</td>
+            <td>1</td>
+            <td>2015-02-19</td>
+            <td>Terms used by the CF community to describe the calendar systems used for time co-ordinates in CF-compliant data files</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P15/current/">P15</a></td>
+            <td>Climate and Forecast Cell Methods</td>
+            <td>1</td>
+            <td>2007-05-18</td>
+            <td>Terms used to describe measured phenomena derivation algorithms in the CF conventions (a content standard for data stored in NetCDF), primarily targeted at statistical parameters.</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P07/current/">P07</a></td>
+            <td>Climate and Forecast Standard Names</td>
+            <td>92</td>
+            <td>2025-07-24</td>
+            <td>Terms used for definitive but not necessarily comprehensive descriptions of measured phenomena in the CF conventions (a content standard for data stored in NetCDF).</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            <a href="https://github.com/cf-convention/discuss/issues">https://github.com/cf-convention/discuss/issues</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P30/current/">P30</a></td>
+            <td>Climate and Forecast Standardized Region Names</td>
+            <td>5</td>
+            <td>2024-11-12</td>
+            <td>Terms used to label regions of the Earth&#39;s Surface or their representation in a numerical simulation in the CF metadata conventions for data stored in NetCDF.</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P38/current/">P38</a></td>
+            <td>Climate and Forecast Vertical Co-ordinate Coverages</td>
+            <td>1</td>
+            <td>2015-02-19</td>
+            <td>Terms used by the CF community to describe the data coverage over the vertical (z) co-ordinate. This is used to describe the Earth Realm in the CF Standard Name semantic model.</td>
+            <td>Climate and Forecast Standard Names Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/EXV/current/">EXV</a></td>
+            <td>Collection of terms used for Essential Variable concepts across the environmental domain</td>
+            <td>2</td>
+            <td>2024-10-16</td>
+            <td>Terms used to identify Essential Variable concepts in domain such as Climate, Ocean and Biodiversity sciences. This collection is created to support the use of these terms in applications built on semantic mappings. It should not be taken as the authoritative source for these terms. It replaces &#39;A05&#39; for all but the AtlantOS project applications.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/EXV">https://github.com/nvs-vocabs/EXV</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/D01/current/">D01</a></td>
+            <td>DCAT Themes for Linked Data Representation of the SeaDataNet EDMED Catalogue</td>
+            <td>1</td>
+            <td>2017-11-11</td>
+            <td>A vocabulary of SKOS top concepts for use as entry points to a SKOS scheme defining the DCAT theme keywords for use in linked data representations of the SeaDataNet EDMED catalogue.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G05/current/">G05</a></td>
+            <td>DQ_EvaluationMethodTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Type or method for evaluating an identified data quality measure</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G06/current/">G06</a></td>
+            <td>DS_AssociationTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Justification for the correlation of two datasets</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G07/current/">G07</a></td>
+            <td>DS_InitiativeTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Type of aggregation activity in which datasets are related</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L26/current/">L26</a></td>
+            <td>EDIOS permitted sampling interval units</td>
+            <td>1</td>
+            <td>2014-05-07</td>
+            <td>Units of measure (P06 subset) that may be used for sampling intervals in the EDIOS metadata schema. Required to prevent times with units of kilograms!</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/BQ1/current/">BQ1</a></td>
+            <td>EMODnet Bathymetry Quality Indicators of horizontal accuracy (QI_Horizontal)</td>
+            <td>1</td>
+            <td>2023-07-15</td>
+            <td>Terms used by the EMODnet Bathymetry Lot to define the estimated horizontal accuracy of bathymetric data (QI_Horizontal).</td>
+            <td>EMODnet Bathymetry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/BQ3/current/">BQ3</a></td>
+            <td>EMODnet Bathymetry Quality Indicators of survey purpose (QI_Purpose)</td>
+            <td>1</td>
+            <td>2023-07-15</td>
+            <td>Terms used by the EMODnet Bathymetry Lot to define the purpose of the bathymetry survey (QI_Purpose).</td>
+            <td>EMODnet Bathymetry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/BQ2/current/">BQ2</a></td>
+            <td>EMODnet Bathymetry Quality Indicators of vertical accuracy (QI_Vertical)</td>
+            <td>1</td>
+            <td>2023-07-15</td>
+            <td>Terms used by the EMODnet Bathymetry Lot to define the estimated vertical accuracy of bathymetric data (QI_Vertical).</td>
+            <td>EMODnet Bathymetry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P35/current/">P35</a></td>
+            <td>EMODnet Chemistry aggregated parameter names</td>
+            <td>23</td>
+            <td>2025-07-29</td>
+            <td>Labels used for aggregated parameters in the EMODNET chemistry lot</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P36/current/">P36</a></td>
+            <td>EMODnet Chemistry chemical groups</td>
+            <td>9</td>
+            <td>2025-08-02</td>
+            <td>Terms based on the Call for tenders issued by CINEA for the continued funding of EMODnet and used by the EMODnet Chemistry lot to report KPIs on data and data products based on coarse granularity groupings of chemical parameters.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P36">https://github.com/nvs-vocabs/P36</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P33/current/">P33</a></td>
+            <td>EMODnet Physics data collection aggregated parameter names</td>
+            <td>5</td>
+            <td>2024-05-21</td>
+            <td>Terms used by EMODnet physics to group parameters into coarser categories to be used at the data discovery and at the data aggregation product levels.</td>
+            <td>EMODnet Physics</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P33">https://github.com/nvs-vocabs/P33</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/EF1/current/">EF1</a></td>
+            <td>EMODnet Seabed Habitats Essential Fish Habitat (EFH) vocabulary</td>
+            <td>1</td>
+            <td>2023-09-06</td>
+            <td>Terms used by the EMODnet Seabed Habitats Lot to define a list of habitats identified as essential to the ecological and biological requirements for critical life history stages of exploited fish species.</td>
+            <td>EMODnet Seabed Habitats Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/HA2/current/">HA2</a></td>
+            <td>EMODnet human activity categories</td>
+            <td>3</td>
+            <td>2018-11-02</td>
+            <td>Terms agreed within the EU EMODnet Human Activities community to describe categories of human activities, structures or organisational boundaries in or near the marine environment.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H04/current/">H04</a></td>
+            <td>EMODnet micro-litter colour classes</td>
+            <td>7</td>
+            <td>2022-01-19</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle colour classes in the EMODnet Chemistry data reporting system.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/H04">https://github.com/nvs-vocabs/H04</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H05/current/">H05</a></td>
+            <td>EMODnet micro-litter material or polymer type</td>
+            <td>5</td>
+            <td>2025-01-25</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle characterisation according to the type of non-plastic material or the type of plastic polymer in the EMODnet Chemistry data reporting system.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/H05">https://github.com/nvs-vocabs/H05</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H02/current/">H02</a></td>
+            <td>EMODnet micro-litter shapes</td>
+            <td>2</td>
+            <td>2018-02-14</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle shapes in the EMODnet Chemistry data reporting system.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/H02">https://github.com/nvs-vocabs/H02</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H03/current/">H03</a></td>
+            <td>EMODnet micro-litter size classes</td>
+            <td>9</td>
+            <td>2025-04-05</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle size classes in the EMODnet Chemistry data reporting system.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H06/current/">H06</a></td>
+            <td>EMODnet micro-litter transparency classes</td>
+            <td>2</td>
+            <td>2021-04-26</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle transparency categories in the EMODnet Chemistry data reporting format.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/H01/current/">H01</a></td>
+            <td>EMODnet micro-litter types</td>
+            <td>10</td>
+            <td>2023-07-25</td>
+            <td>Controlled vocabulary defining the terms that may be used for micro-litter particle types in the EMODnet Chemistry data reporting system. The categories only reflect types based on morphological criteria (e.g. pellets, fragments, etc.) and all reference to the material they were made of was removed from this vocabulary as agreed in https://nvs-vocabs/EMODnetChemVocabs#19.</td>
+            <td>EMODNet Chemistry Lot</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/H01">https://github.com/nvs-vocabs/H01</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/E01/current/">E01</a></td>
+            <td>ESEAS active tide gauge sites</td>
+            <td>7</td>
+            <td>2014-06-25</td>
+            <td>Names of stations providing sea level data into the ESEAS network.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C35/current/">C35</a></td>
+            <td>European Nature Information System Level 3 Habitats</td>
+            <td>1</td>
+            <td>2010-02-19</td>
+            <td>Medium-granularity (hierarchical level 3 of 5) terms  describing the environment associated with an activity from a biological perspective.</td>
+            <td>European Environment Agency</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GGS/current/">GGS</a></td>
+            <td>GEBCO 30-second grid data sources</td>
+            <td>7</td>
+            <td>2017-08-11</td>
+            <td>Provenance attributes of data source files used in the production of the GEBCO 30-second grid.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GGT/current/">GGT</a></td>
+            <td>GEBCO Grid Source Data Type Identifier</td>
+            <td>1</td>
+            <td>2019-11-15</td>
+            <td>Source data type information for the data sets used in the generation of the GEBCO Global Grid.</td>
+            <td>Nippon Foundation-GEBCO Seabed 2030 Project Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GGB/current/">GGB</a></td>
+            <td>GEBCO_2019 Grid source data types</td>
+            <td>2</td>
+            <td>2019-03-27</td>
+            <td>Source data type information for the data sets used in the generation of the GEBCO_2019 Grid.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P22/current/">P22</a></td>
+            <td>GEMET - INSPIRE themes, version 1.0</td>
+            <td>1</td>
+            <td>2009-07-31</td>
+            <td>Groupings of spatial data according to Annex I, II and III of the INSPIRE Directive [DS-D2.5]</td>
+            <td>European Commission</td>
+            <td>
+            
+            <a href="https://www.eionet.europa.eu/gemet/en/inspire-themes/">https://www.eionet.europa.eu/gemet/en/inspire-themes/</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I02/current/">I02</a></td>
+            <td>GRIB Table 4.201 (Precipitation type)</td>
+            <td>1</td>
+            <td>2012-11-14</td>
+            <td>World Meteorological Organisation GRIB2 Table 4.201: precipitation type.</td>
+            <td>World Meteorological Organisation</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GSA/current/">GSA</a></td>
+            <td>Geo-Seas Seismic Data Product Types</td>
+            <td>1</td>
+            <td>2011-01-29</td>
+            <td>Concepts that describe standard types of data product produced in the geophysical discipline of seismics</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS8/current/">GS8</a></td>
+            <td>Geo-Seas Seismic Methods</td>
+            <td>1</td>
+            <td>2011-01-29</td>
+            <td>Concepts that describe techniques used in fieldwork in the geophysical discipline of seismics</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GSB/current/">GSB</a></td>
+            <td>Geo-Seas Seismic Receiver Types</td>
+            <td>1</td>
+            <td>2011-01-29</td>
+            <td>Concepts that describe instrument types used to measure reflected and refracted acoustic signals in the geophysical discipline of seismics</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS9/current/">GS9</a></td>
+            <td>Geo-Seas Seismic Survey Dimensionality</td>
+            <td>1</td>
+            <td>2011-01-29</td>
+            <td>Concepts that describe dimensionality of field surveys in the geophysical discipline of seismics</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS3/current/">GS3</a></td>
+            <td>Geo-Seas adjusted Folk sediment lithology classes</td>
+            <td>1</td>
+            <td>2010-10-15</td>
+            <td>Terms used to categorise sedimentary rocks and sediments in terms of the proportion of gravel, sand and mud.  Initial terms proposed by Folk (1954) but subsequently revised by BGS and Flemming (2000).</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L31/current/">L31</a></td>
+            <td>Geo-Seas data object quality flags</td>
+            <td>1</td>
+            <td>2010-09-22</td>
+            <td>Flags representing concepts used to specify quality of Geo-Seas data objects. These are a subset of SeaDataNet measurand qualifier flags.</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS1/current/">GS1</a></td>
+            <td>Geo-Seas features of interest</td>
+            <td>2</td>
+            <td>2015-12-11</td>
+            <td>Terms used to populate the featureOfInterest name field in the Geo-Seas data object Observations and Measurments documents.</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS4/current/">GS4</a></td>
+            <td>Geo-Seas geological sample colours</td>
+            <td>3</td>
+            <td>2011-03-09</td>
+            <td>Terms used to describe rock and sediment colour in Geo-Seas based on the CGI GeologicUnitExposureColorTerms (https://www.seegrid.csiro.au/wiki/pub/CGIModel/GeologicUnitExposureColorTerms/Color.xls).</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS2/current/">GS2</a></td>
+            <td>Geo-Seas observed properties</td>
+            <td>3</td>
+            <td>2024-08-10</td>
+            <td>Terms used to populate the observedProperty name field in the Geo-Seas data object Observations and Measurments documents.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS6/current/">GS6</a></td>
+            <td>Geo-Seas sediment grain-size kurtosis descriptors</td>
+            <td>1</td>
+            <td>2010-10-15</td>
+            <td>Terms used to describe sediment grain-size kurtosis coefficients in the Geo-Seas project.</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GS5/current/">GS5</a></td>
+            <td>Geo-Seas sediment grain-size skewness descriptors</td>
+            <td>1</td>
+            <td>2010-10-15</td>
+            <td>Terms used to describe sediment grain-size skewness coefficients in the Geo-Seas project.</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M25/current/">M25</a></td>
+            <td>Geospatial discovery metadata standards, specifications and profiles recognised by MEDIN</td>
+            <td>4</td>
+            <td>2022-04-28</td>
+            <td>Terms that define standards recognised by MEDIN as being used to generate metadata records with the aim of enabling the discovery of geospatial data through online resources such as portals. Standard in this definition also covers specifications and profiles. Terms include both international and UK standards.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P18/current/">P18</a></td>
+            <td>Global Change Master Directory Chronostratigraphic Units</td>
+            <td>1</td>
+            <td>2005-08-22</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Chronostratigraphic unit terms from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P10/current/">P10</a></td>
+            <td>Global Change Master Directory Instrument Keywords</td>
+            <td>3</td>
+            <td>2008-01-22</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Terms used to describe sensors, instruments and other pieces of scientific equipment in the NASA Global Change Master Directory metadatabase.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P11/current/">P11</a></td>
+            <td>Global Change Master Directory Science Keyword categories</td>
+            <td>4</td>
+            <td>2007-04-18</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Category level terms from the Science Keywords from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P13/current/">P13</a></td>
+            <td>Global Change Master Directory Science Keyword terms</td>
+            <td>4</td>
+            <td>2007-04-18</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Term level terms from the Science Keywords from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P12/current/">P12</a></td>
+            <td>Global Change Master Directory Science Keyword topics</td>
+            <td>4</td>
+            <td>2007-04-18</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Topic level terms from the Science Keywords from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P14/current/">P14</a></td>
+            <td>Global Change Master Directory Science Keyword variables</td>
+            <td>4</td>
+            <td>2007-04-18</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Variable level terms from the Science Keywords from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P04/current/">P04</a></td>
+            <td>Global Change Master Directory Science Keywords V5</td>
+            <td>4</td>
+            <td>2007-04-18</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Concatenated category, topic, term and variable separated by &#39;&gt;&#39;. From Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P64/current/">P64</a></td>
+            <td>Global Change Master Directory Science Keywords V6</td>
+            <td>1</td>
+            <td>2013-12-17</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Concatenated category, topic, term and variable separated by &#39;&gt;&#39;. From Olsen L.M. et. al (2007) NASA/GCMD Earth Science Keywords Version 6.0.0.0).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P20/current/">P20</a></td>
+            <td>Global Change Master Directory URL content types</td>
+            <td>1</td>
+            <td>2006-10-05</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Terms used in NASA&#39;s GCMD to describe the function of related URLs embedded in DIF metadata records.  Also used for NERC DataGrid service bindings.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P19/current/">P19</a></td>
+            <td>Global Change Master Directory platforms</td>
+            <td>1</td>
+            <td>2008-02-05</td>
+            <td>This collection is no longer maintained. It is an old version of the GCMD science keywords set up when GCMD keywords did not have stable URIs. Please use the URIs published on https://gcmd.earthdata.nasa.gov/ (definition was: Terms used to describe sensor-bearing platforms from Olsen L.M. et. al (2006) NASA/GCMD Earth Science Keywords Version 5.3.3.).</td>
+            <td>Global Change Master Directory</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M23/current/">M23</a></td>
+            <td>HELCOM &#39;HUB&#39; Underwater Biotope and Habitat Classification System</td>
+            <td>1</td>
+            <td>2019-01-22</td>
+            <td>The HELCOM Underwater biotope and habitat classification system (HELCOM HUB) provides a framework for defining biotopes in the whole Baltic Sea. Defining biotopes by the same split-rules, enables comparison of the biotopes in different regions of the Baltic Sea (see http://www.helcom.fi/baltic-sea-trends/biodiversity/helcom-hub).</td>
+            <td>Baltic Marine Environment Protection Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GBX/current/">GBX</a></td>
+            <td>I18n system English (UK) language terms</td>
+            <td>113</td>
+            <td>2024-12-12</td>
+            <td>System used to control text displayed on BODC web pages on dynamic applications.  The text stored in the description field is displayed in response to a CODVAL instance in the application code.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C17/current/">C17</a></td>
+            <td>ICES Platform Codes</td>
+            <td>1170</td>
+            <td>2025-08-14</td>
+            <td>Identifiers and metadata for platform instances (combinations of names and physical entities such as hulls or airframes).</td>
+            <td>International Council for the Exploration of the Sea</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I11/current/">I11</a></td>
+            <td>INSPIRE Management and Reporting Control Type</td>
+            <td>1</td>
+            <td>2012-05-04</td>
+            <td>Types of control used to manage activities within a Management Area, Restriction or Regulation Zone.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I14/current/">I14</a></td>
+            <td>INSPIRE Management and Reporting Controlled Activity Type</td>
+            <td>1</td>
+            <td>2012-05-04</td>
+            <td>Classification of the types of activities controlled within a Management Area, Restriction or Regulation Zone.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I12/current/">I12</a></td>
+            <td>INSPIRE Management and Reporting Day Type</td>
+            <td>1</td>
+            <td>2012-05-04</td>
+            <td>Terms used to describe temporal periods within which an activity is scheduled to be controlled.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I13/current/">I13</a></td>
+            <td>INSPIRE Management and Reporting Environmental Domain Area</td>
+            <td>1</td>
+            <td>2012-05-04</td>
+            <td>Environmental domain area within which a Management Area, Restriction or Regulation Zone was established.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I15/current/">I15</a></td>
+            <td>INSPIRE Management and Reporting Zone Type</td>
+            <td>1</td>
+            <td>2012-05-04</td>
+            <td>High-level classification defining the type of Management Area, Restriction or Regulation Zone.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I10/current/">I10</a></td>
+            <td>INSPIRE service types</td>
+            <td>1</td>
+            <td>2015-08-26</td>
+            <td>Terms used in the INSPIRE infrastructure to tell a client what type of service to expect at the other end of a URL.</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L34/current/">L34</a></td>
+            <td>IODE Primary Level quality flags</td>
+            <td>1</td>
+            <td>2016-03-05</td>
+            <td>Quality flags used for the primary level of the IODE Quality Flag Scheme for the Exchange of Oceanographic and Marine Meteorological Data, IODE Manuals and Guides 54, Vol. 3.</td>
+            <td>International Oceanographic Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P26/current/">P26</a></td>
+            <td>ISO19119 geographic services taxonomy</td>
+            <td>1</td>
+            <td>2012-05-31</td>
+            <td>A collection of categories and sub-categories developed by ISO to classify services that display or process spatial data</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C18/current/">C18</a></td>
+            <td>Intergovernmental Oceanographic Commission countries</td>
+            <td>6</td>
+            <td>2008-10-03</td>
+            <td>Country names published by ICES on behalf of IOC as part of their RNODC (formats) responsibility.  Maintained until 2003.</td>
+            <td>International Council for the Exploration of the Sea</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/A01/current/">A01</a></td>
+            <td>International Coastal Atlas Network Coastal Erosion Global Thesaurus</td>
+            <td>1</td>
+            <td>2011-08-16</td>
+            <td>Terms used at all hierarchical levels in the ICAN global thesaurus for coastal erosion.  Terms used to populate drop-down lists in discovery portals.</td>
+            <td>International Coastal Atlas Network</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P05/current/">P05</a></td>
+            <td>International Standards Organisation ISO19115 Topic Categories</td>
+            <td>0</td>
+            <td>2005-04-28</td>
+            <td>Terms defined by ISO describing data themes.  Used to populate the mandatory ISO19115 topic category field.</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C32/current/">C32</a></td>
+            <td>International Standards Organisation countries</td>
+            <td>10</td>
+            <td>2020-11-18</td>
+            <td>ISO country codes from ISO3166-1 and ISO3166-3 lists taken from www.iso.org on 16/08/2011 plus OGC terms for missing values and the ISO 3166 Maintenance Agency (ISO3166/MA) Exceptionally Reserved code for the European Union.</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M12/current/">M12</a></td>
+            <td>JNCC categories of human activity in the marine environment</td>
+            <td>3</td>
+            <td>2015-09-29</td>
+            <td>Categories of activity carried out by humans which exert an impact on the marine environment, as defined by the Joint Nature Conservation Committee (JNCC) </td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M13/current/">M13</a></td>
+            <td>JNCC standard list of human activities in the marine environment</td>
+            <td>3</td>
+            <td>2025-01-07</td>
+            <td>The standard list activities carried out by humans to manage the coastal environment, as defined by the Joint Nature Conservation Committee  (JNCC)</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G08/current/">G08</a></td>
+            <td>MD_CellGeometryCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Code indicating whether grid data are points or area</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G09/current/">G09</a></td>
+            <td>MD_CharacterSetCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Name of the character coding standard used in the resource</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G10/current/">G10</a></td>
+            <td>MD_ClassificationCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Name of the handling restrictions on the dataset</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G11/current/">G11</a></td>
+            <td>MD_CoverageContentTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Specific type of information represented in the cell</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G12/current/">G12</a></td>
+            <td>MD_DatatypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Datatype of element or entity</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G13/current/">G13</a></td>
+            <td>MD_DimensionNameTypeCode </td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Name of the dimension</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G14/current/">G14</a></td>
+            <td>MD_GeometricObjectTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Name of point or vector objects used to locate zero-, one-, two-, or three-dimensional spatial locations in the dataset</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G15/current/">G15</a></td>
+            <td>MD_ImagingConditionCode </td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Code which indicates conditions which may affect the image</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G17/current/">G17</a></td>
+            <td>MD_MaintenanceFrequencyCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Frequency with which modifications and deletions are made to the data after they are first produced</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G18/current/">G18</a></td>
+            <td>MD_MediumFormatCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Method used to write to the medium</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G20/current/">G20</a></td>
+            <td>MD_ObligationCode</td>
+            <td>1</td>
+            <td>2012-07-06</td>
+            <td>Obligation of the element or entity</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G21/current/">G21</a></td>
+            <td>MD_PixelOrientationCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Point in a pixel corresponding to the Earth location of the pixel</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G22/current/">G22</a></td>
+            <td>MD_ProgressCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Status of the dataset or progress of a review</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G23/current/">G23</a></td>
+            <td>MD_RestrictionCode</td>
+            <td>2</td>
+            <td>2018-11-30</td>
+            <td>Limitation(s) placed upon the access or use of the data</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G25/current/">G25</a></td>
+            <td>MD_ScopeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Class of information to which the referencing entity applies</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G26/current/">G26</a></td>
+            <td>MD_SpatialRepresentationTypeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Terms used to represent geographic information in a dataset; 
+ISO codelist extracted from &#39;Codelists for description of metadata datasets compliant with ISO/TC 211 19115:2003 and 19139&#39; at http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml; last checked on 24Sep2018.</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G30/current/">G30</a></td>
+            <td>MD_SpatialRepresentationTypeCode (DO NOT USE - use G26 instead)</td>
+            <td>1</td>
+            <td>2018-09-27</td>
+            <td>Terms used to represent geographic information in a dataset; ISO codelist extracted from &#39;Codelists for description of metadata datasets compliant with ISO/TC 211 19115:2003 and 19139&#39; at http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml. on 24Sep2018.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G28/current/">G28</a></td>
+            <td>MD_TopologyLevelCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Degree of complexity of the spatial relationships</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L30/current/">L30</a></td>
+            <td>MEDATLAS Data Centres</td>
+            <td>6</td>
+            <td>2023-10-31</td>
+            <td>Organisations supplying or holding data concerned with the EU MEDATLAS project.</td>
+            <td>Systèmes d&#39;Informations Scientifiques pour la Mer</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P09/current/">P09</a></td>
+            <td>MEDATLAS Parameter Usage Vocabulary</td>
+            <td>77</td>
+            <td>2024-12-12</td>
+            <td>Terms under the content governance of SISMER used to describe measured phenomena within the MEDATLAS project.</td>
+            <td>Systèmes d&#39;Informations Scientifiques pour la Mer</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C48/current/">C48</a></td>
+            <td>MEDIN Data Guidelines</td>
+            <td>8</td>
+            <td>2023-05-12</td>
+            <td>Documents produced by the Marine Environmental Data and Information Network specifying information content standards for the collection of specific types of marine data</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P23/current/">P23</a></td>
+            <td>MEDIN Parameter Discipline Keywords</td>
+            <td>3</td>
+            <td>2012-06-09</td>
+            <td>Coarse grained grouping terms designed by MEDIN to provide the top level for a parameter discovery thesaurus.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M01/current/">M01</a></td>
+            <td>MEDIN data format categories</td>
+            <td>3</td>
+            <td>2016-06-02</td>
+            <td>Terms describing what types of data formats exist in a data set so a human can identify if the data is likely to be of use and select a tool to interrogate that data.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M11/current/">M11</a></td>
+            <td>MEDIN ecosystem service types</td>
+            <td>3</td>
+            <td>2025-01-07</td>
+            <td>Terms used to classify the conditions and processes through which natural ecosystems sustain and fulfil human life.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M09/current/">M09</a></td>
+            <td>MEDIN ecosystem valuation method types</td>
+            <td>1</td>
+            <td>2013-11-15</td>
+            <td>Terms used to classify techniques used to assess the socio-economic value of an ecosystem.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M10/current/">M10</a></td>
+            <td>MEDIN ecosystem valuation methods</td>
+            <td>2</td>
+            <td>2025-01-07</td>
+            <td>Terms used to describe techniques used to assess the socio-economic value of an ecosystem.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N01/current/">N01</a></td>
+            <td>MEDIN metadata record availability</td>
+            <td>4</td>
+            <td>2012-01-11</td>
+            <td>Terms used to describe portals to which a MEDIN discovery metadata record carrying the keyword should be made available.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M06/current/">M06</a></td>
+            <td>MEDIN monitoring activity categories</td>
+            <td>1</td>
+            <td>2013-08-23</td>
+            <td>Categories in a classification of the purpose of activities in which the state of something at different times is determined.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M05/current/">M05</a></td>
+            <td>MEDIN socio-economic governance objective categories</td>
+            <td>1</td>
+            <td>2013-08-23</td>
+            <td>Categories in a classification of the purpose and anticipated outcome of activities by governing bodies.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/GSC/current/">GSC</a></td>
+            <td>MGD77 Bathymetry Sound Velocity Correction Codes</td>
+            <td>1</td>
+            <td>2011-03-05</td>
+            <td>Terms used to describe sound velocity correction applied to bathymetric data in the MGD77 format</td>
+            <td>Geo-Seas</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/A04/current/">A04</a></td>
+            <td>MIDA Coastal Erosion Thesaurus</td>
+            <td>1</td>
+            <td>2012-06-28</td>
+            <td>A collection of terms used by the Irish Marine Data Atlas in association with the topic of coastal erosion</td>
+            <td>Coastal and Marine resources Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/G29/current/">G29</a></td>
+            <td>MX_ScopeCode</td>
+            <td>1</td>
+            <td>2012-07-05</td>
+            <td>Extension of MD_ScopeCode for the needs of GMX application schemas and in the context of a transfer</td>
+            <td>International Organization for Standardization</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M20/current/">M20</a></td>
+            <td>Marine Habitat Classification for Britain and Ireland Version 04.05</td>
+            <td>1</td>
+            <td>2018-02-14</td>
+            <td>Version 04.05 of the Marine Habitat Classification for Britain and Ireland (Connor et al. 2004), a hierarchical standard list of seabed habitats occurring within the marine, coastal and estuarine waters of Britain and Ireland. Connor, D.W., J.H. Allen, N.Golding, K.L.Howell, L.M. Lieberknecht, K.O. Northen And J.B. Reker (2004) The Marine Habitat Classification for Britain and Ireland Version 04.05. ISBN 1 861 07561 8.</td>
+            <td>Joint Nature Conservation Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M21/current/">M21</a></td>
+            <td>Marine Habitat Classification for Britain and Ireland Version 15.03</td>
+            <td>2</td>
+            <td>2022-04-28</td>
+            <td>Version 15.03 of the Marine Habitat Classification for Britain and Ireland (JNCC 2015), a hierarchical standard list of seabed habitats occurring within the marine, coastal and estuarine waters of Britain and Ireland. JNCC (2015) The Marine Habitat Classification for Britain and Ireland Version 15.03 [Online].</td>
+            <td>Joint Nature Conservation Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M24/current/">M24</a></td>
+            <td>Marine Habitat Classification for Britain and Ireland Version 97.06</td>
+            <td>1</td>
+            <td>2019-11-27</td>
+            <td>Version 97.07 of the Marine Habitat Classification for Britain and Ireland (Connor et al, 1997), a hierarchical standard list of seabed habitats occurring within the marine, coastal and estuarine waters of Britain and Ireland. Volume 1 (JNCC Report No 229) and Volume 2 (JNCC Report No 230).</td>
+            <td>Joint Nature Conservation Committee</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/F02/current/">F02</a></td>
+            <td>Marine Microbial Flow Cytometry Standardised Group Names</td>
+            <td>8</td>
+            <td>2022-11-14</td>
+            <td>Terms recommended by an international consortium of marine microbial flow cytometry experts to standardise the naming and definition of groups derived from flow cytometry analysis of marine samples.</td>
+            <td>Marine Flow Cytometry Vocabulary Governance</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/F02">https://github.com/nvs-vocabs/F02</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C46/current/">C46</a></td>
+            <td>Marine Strategy Framework Directive criteria 2010/477/EU</td>
+            <td>1</td>
+            <td>2010-11-11</td>
+            <td>Concepts specified as criteria to be used to measure good environmental status as defined by the Marine Strategy Framework Directive as published in 2010/477/EU: Commission Decision of 1 September 2010 on criteria and methodological standards on good environmental status of marine waters (notified under document C(2010) 5956).</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C45/current/">C45</a></td>
+            <td>Marine Strategy Framework Directive descriptors 2010/477/EU</td>
+            <td>3</td>
+            <td>2017-02-25</td>
+            <td>Concepts specified as descriptors of good environmental status as defined by the Marine Strategy Framework Directive as published in 2010/477/EU: Commission Decision of 1 September 2010 on criteria and methodological standards on good environmental status of marine waters (notified under document C(2010) 5956).</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C47/current/">C47</a></td>
+            <td>Marine Strategy Framework Directive indicators 2010/477/EU</td>
+            <td>1</td>
+            <td>2010-11-11</td>
+            <td>Concepts specified as indicators to be used to measure good environmental status as defined by the Marine Strategy Framework Directive as published in 2010/477/EU: Commission Decision of 1 September 2010 on criteria and methodological standards on good environmental status of marine waters (notified under document C(2010) 5956).</td>
+            <td>European Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P21/current/">P21</a></td>
+            <td>Marisaurus Thesaurus</td>
+            <td>31</td>
+            <td>2017-06-02</td>
+            <td>Base terms (all hierarchical levels) interlinked by a relationship network to build the Marisaurus thesaurus.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L04/current/">L04</a></td>
+            <td>Matrix Categories</td>
+            <td>1</td>
+            <td>2016-04-09</td>
+            <td>Terms used to group features or objects (sometimes called features of interest) in which measurements or observations may be made or of which samples may be collected.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C36/current/">C36</a></td>
+            <td>Monitoring activity legislative drivers</td>
+            <td>10</td>
+            <td>2022-04-28</td>
+            <td>Legislative acts, agreements and treaties that have provided the impetus for monitoring activities to be undertaken.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/MVB/current/">MVB</a></td>
+            <td>Movebank Attribute Dictionary</td>
+            <td>10</td>
+            <td>2024-10-15</td>
+            <td>Terms used to describe on-animal sensor data stored in the Movebank database (movebank.org), including individual measurements (events), reference data (animals, tags, deployments) and studies.</td>
+            <td>Max Planck Institute of Animal Behavior</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N02/current/">N02</a></td>
+            <td>NERC DataGrid Recognised Formats</td>
+            <td>3</td>
+            <td>2017-08-11</td>
+            <td>Formats recognised by NDG, where this may allow conditional treatment. See also http://proj.badc.rl.ac.uk/ndg/browser/TI07-MOLES/trunk/Documents/NDG_MOLES_Instructions_for_Creation.doc</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C33/current/">C33</a></td>
+            <td>NERC DataGrid data production tool category</td>
+            <td>0</td>
+            <td>2006-02-17</td>
+            <td>Abbreviated terms used to specify categories of data production tools in the NERC DataGrid MOLES metadata schema.</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N04/current/">N04</a></td>
+            <td>NERC DataGrid on-line reference types</td>
+            <td>3</td>
+            <td>2007-08-18</td>
+            <td>Terms describing types of on-line references in NERC DataGrid service bindings</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C60/current/">C60</a></td>
+            <td>NERC DataGrid vocabulary term relationships</td>
+            <td>12</td>
+            <td>2023-06-27</td>
+            <td>Terms used in the NDG project to describe the relationship between subjects and objects in RDF triples, including vocabulary term mappings.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N06/current/">N06</a></td>
+            <td>NERC Environmental Data Centres DataCite General Resource Types</td>
+            <td>1</td>
+            <td>2021-05-26</td>
+            <td>Controlled list of terms used by the NERC Environmnetal Data Centres for submission of DOI metadata records to DataCite. The list is used to populate 
+http://purl.org/spar/datacite/hasGeneralResourceType from the EDC&#39;s GEMINI profiles.</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/N05/current/">N05</a></td>
+            <td>NERC data discovery service input metadata document standards</td>
+            <td>3</td>
+            <td>2017-05-05</td>
+            <td>Terms used to describe the standard, profile and version number of XML documents that may be uploaded to the NERC DDS.</td>
+            <td>Natural Environment Research Council</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P25/current/">P25</a></td>
+            <td>NETMAR aggregation parameters</td>
+            <td>5</td>
+            <td>2012-07-26</td>
+            <td>Terms used to describe phenomena within the NETMAR project at a granularity level suitable for labelling data aggregations or assessing whether the parameter is appropriate as an input to a given WPS.</td>
+            <td>NETMAR Ontology Governance Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B39/current/">B39</a></td>
+            <td>NMF-SS Research Vessel underway variable NetCDF vocabulary</td>
+            <td>3</td>
+            <td>2016-03-17</td>
+            <td>Names of variables recorded into NetCDF files by the underway monitoring system on National Marine Facilities Sea Systems (NMF-SS) research vessels such as the RRS James Cook and RRS Discovery. Variables are from meteorological, hydrographic and navigational instruments.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/Q01/current/">Q01</a></td>
+            <td>OBIS sampling instruments and methods attributes</td>
+            <td>5</td>
+            <td>2024-04-27</td>
+            <td>!!MOTHBALLED!! Concepts from this collection have all been deprecated and replaced by equivalent P01 codes (follow the sameAs mapping link). Was previously defined as: Collection of terms used by the Ocean Biogeographic Information System to standardise attributes related to sampling instruments and methods.</td>
+            <td>Ocean Biogeographic Information System</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/Q01">https://github.com/nvs-vocabs/Q01</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/OD1/current/">OD1</a></td>
+            <td>ODATIS aggregation parameters and Essential Variable names</td>
+            <td>8</td>
+            <td>2024-06-07</td>
+            <td>Collection of terms used within the French Ocean Data and Services Cluster ODATIS for data discovery and product or dataset aggregation. Whenever applicable, Essential Variable terms are linked to the authoritative source of Essential Climate Ocean and Biodiversity Variable definitions maintained by the Global Observing System for Climate (GCOS), the Global Ocean Observing System (GOOS) and the Group on Earth Observations Biodiversity Observation Network (GEO BON).</td>
+            <td>ODATIS vocabulary governance</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M22/current/">M22</a></td>
+            <td>OSPAR List of Threatened and/or Declining Species and Habitats</td>
+            <td>2</td>
+            <td>2021-12-07</td>
+            <td>List of species and habitats that are considered to be priorities for protection by the OSPAR Commission (see https://www.ospar.org/work-areas/bdc/species-habitats/list-of-threatened-declining-species-habitats)</td>
+            <td>OSPAR Commission</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M14/current/">M14</a></td>
+            <td>OSPAR list of defined pressures on the marine environment</td>
+            <td>4</td>
+            <td>2025-01-07</td>
+            <td>List of defined pressures (stated by the Joint Nature Conservation Committee (JNCC) to be the mechanisms through which activities impact the marine environment) as specified by the Convention for the Protection of the Marine Environment for the North-East Atlantic (OSPAR) International Correspondence Group on Cumulative Effects (ICG-C) and distributed by the Joint Nature Conservation Committee </td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M15/current/">M15</a></td>
+            <td>OSPAR list of themes of defined pressures on the marine environment</td>
+            <td>3</td>
+            <td>2025-01-07</td>
+            <td>Themes under which defined pressures in M14 are categorised by the Convention for the Protection of the Marine Environment for the North-East Atlantic (OSPAR) International Correspondence Group on Cumulative Effects (ICG-C) and distributed by the Joint Nature Conservation Committee (JNCC) </td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/OG1/current/">OG1</a></td>
+            <td>OceanGliders Parameter Usage Vocabulary</td>
+            <td>28</td>
+            <td>2025-07-08</td>
+            <td>Terms in this vocabulary are under the content governance of the OceanGliders Data Management Task Team (OGDMTT) on behalf of the OceanGliders community. Terms describe measured phenomena within the OceanGliders format.</td>
+            <td>OceanGliders Data Management Task Team</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P27/current/">P27</a></td>
+            <td>Oil spill spillet location</td>
+            <td>1</td>
+            <td>2012-07-21</td>
+            <td>Terms used to describe the environmental spatial location of an aliquot of a simulated oil spill by the METEO France MOTHY model.</td>
+            <td>METEO FRANCE</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/A03/current/">A03</a></td>
+            <td>Oregon Coastal Atlas Coastal Erosion Thesaurus discovery terms</td>
+            <td>1</td>
+            <td>2011-08-20</td>
+            <td>Terms used at all hierarchical levels in the Oregon Coastal Atlas for categorisation and discovery, but not for layer or dataset markup.</td>
+            <td>Oregon State Coastal Management Program</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/A02/current/">A02</a></td>
+            <td>Oregon Coastal Atlas Coastal Erosion Thesaurus markup terms</td>
+            <td>4</td>
+            <td>2016-01-14</td>
+            <td>Terms used at all hierarchical levels in the Oregon Coastal Atlas for coastal erosion layers, datasets and discovery.</td>
+            <td>Oregon State Coastal Management Program</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P17/current/">P17</a></td>
+            <td>Partnership for Observation of the Global Ocean ships of interest</td>
+            <td>55</td>
+            <td>2025-07-03</td>
+            <td>Research vessels deemed to be of interest to POGO.  &#39;Of interest&#39; is defined as active ocean-going research vessels greater than 60m in length</td>
+            <td>Partnership for Observation of the Global Oceans</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/E02/current/">E02</a></td>
+            <td>Processing Levels for Earth Observing System Standard Data Products</td>
+            <td>2</td>
+            <td>2016-02-02</td>
+            <td>The standard states of processed data defined by the Earth Observing System Data and Information Ssytem (EOSDIS) Data Panel, which are also consistent with the Committee on Data Management, Archiving,
+and Computing (CODMAC) definitions.</td>
+            <td>National Aeronautics and Space Administration</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M29/current/">M29</a></td>
+            <td>Ramsar Classification System for Wetland Type</td>
+            <td>1</td>
+            <td>2022-08-19</td>
+            <td>A collection of terms used to classify wetland habitat types, as specified by the Ramsar Convention&#39;s (Ramsar, Iran, 1971) Classification System for Wetland Type, approved by Recommendation 4.7 and amended by Resolutions VI.5 and VII.11 of the Conference of the Contracting Parties.</td>
+            <td>Ramsar Convention on Wetlands vocabulary governance</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M28/current/">M28</a></td>
+            <td>Ramsar Classification System for Wetland Type upper categories</td>
+            <td>1</td>
+            <td>2022-08-19</td>
+            <td>A collection of terms used to group wetland habitats into three upper-category types, as specified by the Ramsar Convention&#39;s (Ramsar, Iran, 1971) Classification System for Wetland Type, approved by Recommendation 4.7 and amended by Resolutions VI.5 and VII.11 of the Conference of the Contracting Parties.</td>
+            <td>Ramsar Convention on Wetlands vocabulary governance</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/B07/current/">B07</a></td>
+            <td>Sampling net gear deployment vocabulary</td>
+            <td>1</td>
+            <td>2014-10-15</td>
+            <td>A catalogue of deployment methods of sampling net gears for the collection of mainly plankton, micronekton, and neuston organisms based on Wiebe P.H. et al. (2014)</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L14/current/">L14</a></td>
+            <td>SeaDataNet Activity Operational Stati</td>
+            <td>3</td>
+            <td>2022-11-25</td>
+            <td>Terms used to describe the operational status of data collection activities within the SeaDataNet project.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P03/current/">P03</a></td>
+            <td>SeaDataNet Agreed Parameter Groups</td>
+            <td>25</td>
+            <td>2023-07-04</td>
+            <td>Terms agreed within the EU SeaDataNet community to describe coarse-grained groupings of related measurement phenomena.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P03">https://github.com/nvs-vocabs/P03</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/V22/current/">V22</a></td>
+            <td>SeaDataNet CDI/CSR ISO Code List collections</td>
+            <td>5</td>
+            <td>2021-07-20</td>
+            <td>Concept collections used within ISO Code List representations for ISO19139 encoding of SeaDataNet CDIs and CSRs</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C77/current/">C77</a></td>
+            <td>SeaDataNet Cruise Summary Report data categories</td>
+            <td>4</td>
+            <td>2022-09-27</td>
+            <td>Terms used to describe shipboard activities (sometimes inaccurately described as parameters) by SeaDataNet in Cruise Summary Report (formerly known as ROSCOP) metadata.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L18/current/">L18</a></td>
+            <td>SeaDataNet Cruise Summary Report quantification units</td>
+            <td>1</td>
+            <td>2007-11-14</td>
+            <td>Terms used as units in the quantification of what was collected or measured in a Cruise Summary Report (ROSCOP) record.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L08/current/">L08</a></td>
+            <td>SeaDataNet Data Access Restriction Policies</td>
+            <td>5</td>
+            <td>2021-05-05</td>
+            <td>Terms used to represent and classify data access policies in operation in the SeaDataNet project.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/V23/current/">V23</a></td>
+            <td>SeaDataNet GMX and imported ISO Code List collections</td>
+            <td>3</td>
+            <td>2020-02-05</td>
+            <td>Concept collections used within ISOTC211/19115 namespace of ISO Code List representations for ISO19139 encoding of SeaDataNet CDIs and CSRs</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L02/current/">L02</a></td>
+            <td>SeaDataNet Geospatial Feature Types</td>
+            <td>2</td>
+            <td>2014-03-28</td>
+            <td>SeaDataNet profile of ISO MD_GeometricObjectTypeCodeTerms code list.  Known in SEA-SEARCH as &#39;Library 2&#39;  or cdi_measurement_codes.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L03/current/">L03</a></td>
+            <td>SeaDataNet Measurement Periodicity Categories</td>
+            <td>3</td>
+            <td>2011-08-27</td>
+            <td>Terms used to express a classification of measurement periodicity in the SeaDataNet project.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P08/current/">P08</a></td>
+            <td>SeaDataNet Parameter Disciplines</td>
+            <td>5</td>
+            <td>2017-02-03</td>
+            <td>Terms used to classify SeaDataNet Agreed Parameter Groups to provide topic/theme level terms in a hierarchical parameter discovery interface.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P08">https://github.com/nvs-vocabs/P08</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P02/current/">P02</a></td>
+            <td>SeaDataNet Parameter Discovery Vocabulary</td>
+            <td>127</td>
+            <td>2023-12-12</td>
+            <td>Terms describing fine-grained related groups of measurement phenomena designed to be used in dataset discovery interfaces.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/P02">https://github.com/nvs-vocabs/P02</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C38/current/">C38</a></td>
+            <td>SeaDataNet Ports Gazetteer</td>
+            <td>90</td>
+            <td>2025-07-29</td>
+            <td>Names of a geographic location at which a cruise may begin or end. Used by SeaDataNet to populate Cruise Summary Report metadata.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W02/current/">W02</a></td>
+            <td>SeaDataNet Sensor Web Enablement and SensorML sub-type vocabulary</td>
+            <td>0</td>
+            <td>2015-01-05</td>
+            <td>Vocabulary in support of SeaDataNet&#39;s (SDN) implementation of OGC Sensor Web Enablement (SWE). This is the lower level SDN SEW specific vocabulary.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W01/current/">W01</a></td>
+            <td>SeaDataNet Sensor Web Enablement and SensorML type vocabulary</td>
+            <td>0</td>
+            <td>2015-01-05</td>
+            <td>Vocabulary in support of SeaDataNet&#39;s implementation of OGC Sensor Web Enablement. This is the top level vocabulary with many narrower concepts from other vocabularies.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/V12/current/">V12</a></td>
+            <td>SeaDataNet Vocabularies</td>
+            <td>35</td>
+            <td>2024-07-16</td>
+            <td>Controlled vocabularies deemed to be of interest to the SeaDataNet project or users of its standards</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C86/current/">C86</a></td>
+            <td>SeaDataNet contact and security access roles</td>
+            <td>5</td>
+            <td>2018-04-26</td>
+            <td>SeaDataNet terms to describe roles associated with access rights to data, metadata and project information or the responsibilities for a contact within an activity, project or dataset.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L07/current/">L07</a></td>
+            <td>SeaDataNet data access mechanisms</td>
+            <td>3</td>
+            <td>2015-09-11</td>
+            <td>Terms for mechanisms by which data objects described by SeaDataNet Central Data Index (CDI) records may be obtained before SeaDataNet is fully implemented.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L24/current/">L24</a></td>
+            <td>SeaDataNet data transport formats</td>
+            <td>10</td>
+            <td>2021-03-05</td>
+            <td>Formats used for data delivery by SeaDataNet.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L11/current/">L11</a></td>
+            <td>SeaDataNet depth measurement reference planes</td>
+            <td>11</td>
+            <td>2024-01-26</td>
+            <td>Terms used to describe the zero point for vertical co-ordinate reference systems (datums).</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L05/current/">L05</a></td>
+            <td>SeaDataNet device categories</td>
+            <td>94</td>
+            <td>2025-08-02</td>
+            <td>Terms used to classify groups of sensors, instruments, sources of algorithmically computed data (numerical models) or samplers (collectors of water, SPM, sediment, rock, air or biota samples).</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/L05">https://github.com/nvs-vocabs/L05</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L21/current/">L21</a></td>
+            <td>SeaDataNet device category types</td>
+            <td>5</td>
+            <td>2012-07-17</td>
+            <td>High-level classification of devices based on function and mode of deployment.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L10/current/">L10</a></td>
+            <td>SeaDataNet geographic co-ordinate reference frames</td>
+            <td>3</td>
+            <td>2011-03-03</td>
+            <td>Co-ordinate reference systems used for positions (latitude/longitude or grid references) in SeaDataNet metadata. May include 3D co-ordinate systems, but not vertical elevation datums like OD Newlyn.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L19/current/">L19</a></td>
+            <td>SeaDataNet keyword types</td>
+            <td>4</td>
+            <td>2021-07-07</td>
+            <td>Terms used in SeaDataNet metadata to describe the purpose of a keyword.  An extension of the ISO19115 KeywordTypeCode codelist.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L20/current/">L20</a></td>
+            <td>SeaDataNet measurand qualifier flags</td>
+            <td>8</td>
+            <td>2022-05-14</td>
+            <td>Flags used to provide additional information, usually referring to data quality, about data values in SeaDataNet data files.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/L20">https://github.com/nvs-vocabs/L20</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L23/current/">L23</a></td>
+            <td>SeaDataNet metadata entities</td>
+            <td>10</td>
+            <td>2024-11-06</td>
+            <td>Types of metadata record in the SeaDataNet metadata catalogue repositories</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L12/current/">L12</a></td>
+            <td>SeaDataNet parameter quality control procedures</td>
+            <td>2</td>
+            <td>2010-02-13</td>
+            <td>Terms that are used to describe quality control procedures applied to data parameters.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L15/current/">L15</a></td>
+            <td>SeaDataNet quality management system accreditations</td>
+            <td>3</td>
+            <td>2021-03-15</td>
+            <td>Terms used to by SeaDataNet to describe formally recognised standards for data acquisition and handling procedures.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C16/current/">C16</a></td>
+            <td>SeaDataNet sea areas</td>
+            <td>9</td>
+            <td>2012-11-07</td>
+            <td>Sea area terms from the IHB(1953) list plus additional terms added under SeaDataNet governance.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L22/current/">L22</a></td>
+            <td>SeaVoX Device Catalogue</td>
+            <td>781</td>
+            <td>2025-08-14</td>
+            <td>Terms for distinct sampling or measuring devices that may be identified in the real world in terms of manufacturer and model number.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/L22">https://github.com/nvs-vocabs/L22</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L06/current/">L06</a></td>
+            <td>SeaVoX Platform Categories</td>
+            <td>19</td>
+            <td>2025-07-01</td>
+            <td>2-level grouping term hierarchy used for vehicles, structures or organisms capable of bearing instruments or tools for the collection of physical, chemical, geological or biological samples or data.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/L06">https://github.com/nvs-vocabs/L06</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/EL1/current/">EL1</a></td>
+            <td>SeaVoX Sampling and Observation Platform Event Actions</td>
+            <td>2</td>
+            <td>2022-12-17</td>
+            <td>Terms used to identify actions performed on sampling and observation platforms. This vocabulary is the result of an harmonisation exercise between the Eurofleets Automatic Reporting System (EARS) ontology and the Rolling Deck to Repository (R2R) project, for research vessel event logs. The terms it contains should be applicable to any sampling or observation platforms.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/EL1">https://github.com/nvs-vocabs/EL1</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/EL2/current/">EL2</a></td>
+            <td>SeaVoX Sampling and Observation Platform Event Processes</td>
+            <td>1</td>
+            <td>2022-12-15</td>
+            <td>Terms used to identify processes performed on sampling and observation platforms. This vocabulary is the result of an harmonisation exercise between the Eurofleets Automatic Reporting System (EARS) ontology and the Rolling Deck to Repository (R2R) project, for research vessel event logs. The terms it contains should be applicable to any sampling or observation platforms.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/EL2">https://github.com/nvs-vocabs/EL2</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L13/current/">L13</a></td>
+            <td>SeaVoX Vertical Co-ordinate Coverages</td>
+            <td>5</td>
+            <td>2020-05-21</td>
+            <td>Terms used to describe data coverage over the vertical (z) co-ordinate.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L27/current/">L27</a></td>
+            <td>SeaVoX data quality control flagging conventions</td>
+            <td>3</td>
+            <td>2025-01-24</td>
+            <td>A catalogue including standardised labels of encoding schemes used for data value qualifying information such as data quality </td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C19/current/">C19</a></td>
+            <td>SeaVoX salt and fresh water body gazetteer</td>
+            <td>26</td>
+            <td>2025-08-07</td>
+            <td>Terms specified by the SeaVoX vocabulary governance to describe coherent regions of the hydrosphere. Includes land masses enclosing freshwater bodies.</td>
+            <td>SeaDataNet and MarineXML Vocabulary Content Governance Group</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/C19">https://github.com/nvs-vocabs/C19</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/S28/current/">S28</a></td>
+            <td>Seaglider Guidance and Control Phase Settings</td>
+            <td>1</td>
+            <td>2016-11-12</td>
+            <td>The six encoded modes of operation for a deployed Seaglider.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L35/current/">L35</a></td>
+            <td>SenseOcean device developers and manufacturers</td>
+            <td>218</td>
+            <td>2025-08-14</td>
+            <td>A collection of terms which denote the manufacturers or developers of devices (includes manufacturer and/or developer collaborations).</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/L35">https://github.com/nvs-vocabs/L35</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W09/current/">W09</a></td>
+            <td>Sensor Web Enablement Observations and Measurements Section Terms</td>
+            <td>0</td>
+            <td>2017-07-27</td>
+            <td>Terms used in SWE Observations and Measurements that describe the measurements made by an observing system and the features involved in this process.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W04/current/">W04</a></td>
+            <td>SensorML Capability Section Terms</td>
+            <td>2</td>
+            <td>2017-12-09</td>
+            <td>Terms used in SensorML to describe properties of an observation system that further qualify or quantify its output values.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W05/current/">W05</a></td>
+            <td>SensorML Characteristic Section Terms</td>
+            <td>3</td>
+            <td>2017-12-09</td>
+            <td>Terms used in SensorML to describe properties of an observation system that do not further qualify or quantify its output values.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W06/current/">W06</a></td>
+            <td>SensorML Classification Section Terms</td>
+            <td>1</td>
+            <td>2016-07-21</td>
+            <td>Terms used in SensorML to describe aspects of an observation system (e.g. the type of process, the type of sensor, or its intended applications).</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/W06">https://github.com/nvs-vocabs/W06</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W08/current/">W08</a></td>
+            <td>SensorML Contact Section Terms</td>
+            <td>3</td>
+            <td>2023-06-06</td>
+            <td>Terms used in SensorML to describe the role and contact information for an observation system.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W11/current/">W11</a></td>
+            <td>SensorML Event Classification Terms</td>
+            <td>1</td>
+            <td>2020-11-05</td>
+            <td>Terms used in SensorML to describe aspects of an Event.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/W11">https://github.com/nvs-vocabs/W11</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W03/current/">W03</a></td>
+            <td>SensorML History Event Types</td>
+            <td>2</td>
+            <td>2020-11-11</td>
+            <td>Terms used to describe events or operations that have taken place during the life of an observation system (e.g. a sensor, a platform, an instrument, a network).</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/W03">https://github.com/nvs-vocabs/W03</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W07/current/">W07</a></td>
+            <td>SensorML Identification Section Terms</td>
+            <td>4</td>
+            <td>2022-05-23</td>
+            <td>Terms used in SensorML to identify an observation system.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            <a href="https://github.com/nvs-vocabs/W07">https://github.com/nvs-vocabs/W07</a>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/W10/current/">W10</a></td>
+            <td>SensorML Output Section Data Interface Terms</td>
+            <td>0</td>
+            <td>2017-07-27</td>
+            <td>Terms used in SensorML to describe the software interactions with an observing system. The terms are typically used in the SensorML Outputs section.</td>
+            <td>Sensor Web Enablement Marine Profiles</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I01/current/">I01</a></td>
+            <td>Subset of GRIB Table 4.2 - Parameter number by product discipline and parameter category</td>
+            <td>1</td>
+            <td>2012-11-14</td>
+            <td>Extract of definitions from World Meteorological Organisation GRIB2 Table 4.2: meteorological parameter number by product discipline and parameter category.</td>
+            <td>World Meteorological Organisation</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C37/current/">C37</a></td>
+            <td>Ten-degree Marsden Squares</td>
+            <td>3</td>
+            <td>2009-01-09</td>
+            <td>Labels applied to areas of ten degrees latitude by ten degrees longitude in the Marsden Square system.</td>
+            <td>SeaDataNet</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M03/current/">M03</a></td>
+            <td>The Crown Estate Renewable Energy Development Areas</td>
+            <td>1</td>
+            <td>2012-05-15</td>
+            <td>Terms used to describe different areas within an offshore renewable energy development.</td>
+            <td>The Crown Estate</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M04/current/">M04</a></td>
+            <td>The Crown Estate Renewable Energy Development Phases</td>
+            <td>1</td>
+            <td>2012-05-15</td>
+            <td>Terms used to describe different development phases of an offshore renewable energy development.</td>
+            <td>The Crown Estate</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M27/current/">M27</a></td>
+            <td>The Crown Estate Seabed Development Areas</td>
+            <td>0</td>
+            <td>2020-03-13</td>
+            <td>Terms used to describe different areas within an offshore development or seabed activity site.</td>
+            <td>The Crown Estate</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M26/current/">M26</a></td>
+            <td>The Crown Estate Seabed Development Phases</td>
+            <td>0</td>
+            <td>2020-03-13</td>
+            <td>Terms used to describe different phases within an offshore development or seabed activity.</td>
+            <td>The Crown Estate</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M18/current/">M18</a></td>
+            <td>Type of container used to hold a physical sample collected during a geotechnical site investigation</td>
+            <td>1</td>
+            <td>2016-06-01</td>
+            <td>Terms used to classify types of container used by marine engineers to store physical specimens collected during marine geotechnical site investigations.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M16/current/">M16</a></td>
+            <td>Type of geotechnical investigation carried out at a site</td>
+            <td>1</td>
+            <td>2016-06-01</td>
+            <td>Terms used to describe techniques used by marine engineers to investigate marine earth materials. Used in the MEDIN Geotechnical Data Guideline to categorise what type of investigations are carried out at a particular location of interest.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/M17/current/">M17</a></td>
+            <td>Type of sample collected during a geotechnical investigation</td>
+            <td>1</td>
+            <td>2016-06-01</td>
+            <td>Terms used to classify types of samples collected by marine engineers during geotechnical site investigations in the marine environment.</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C64/current/">C64</a></td>
+            <td>United Kingdom Charting Progress 2 sea regions</td>
+            <td>1</td>
+            <td>2011-06-07</td>
+            <td>Terms used specify regions of the seas around the UK based on bio-geographical features rather than administrative boundaries</td>
+            <td>MEDIN Standards Group</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/P24/current/">P24</a></td>
+            <td>Units of measure dimensions</td>
+            <td>21</td>
+            <td>2025-08-05</td>
+            <td>Classification concepts for units of measure based upon the fundamental SI quantities upon which they are based.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C98/current/">C98</a></td>
+            <td>Vocabulary Server list subject categories</td>
+            <td>11</td>
+            <td>2020-04-05</td>
+            <td>Terms used to classify the lists held in the Vocabulary Server (formerly known as code tables) by the subject of their contents.</td>
+            <td>British Oceanographic Data Centre</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/L33/current/">L33</a></td>
+            <td>WMO C3 vocabulary of XBT data types</td>
+            <td>3</td>
+            <td>2017-08-11</td>
+            <td>Terms specified by WMO to label XBT data with the type of probe used and the algorithm used to compute depth.</td>
+            <td>World Meteorological Organisation</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/I03/current/">I03</a></td>
+            <td>Wisconsin Coastal Atlas Vocabulary</td>
+            <td>1</td>
+            <td>2013-06-19</td>
+            <td>Controlled vocabulary terms used within the Wisconsin Coastal Atlas.</td>
+            <td>University of Wisconsin Sea Grant Institute</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C39/current/">C39</a></td>
+            <td>World Meteorological Organisation sea states</td>
+            <td>1</td>
+            <td>2009-09-30</td>
+            <td>Codes and terms developed from the Douglas wind sea states to describe the general condition of the surface of a large water body.</td>
+            <td>World Meteorological Organisation</td>
+            <td>
+            
+            </td>
+          </tr><tr>
+            <td><a href="/collection/C31/current/">C31</a></td>
+            <td>World Meteorological Organisation voluntary observing ship category</td>
+            <td>0</td>
+            <td>2005-12-31</td>
+            <td>WMO ship type codes used to classify voluntary observing ships. Source: [WMO No.47 - International List of Selected, Supplementary and Auxiliary Ships](http://www.wmo.int/pages/prog/www/ois/pub47/pub47-home.htm).</td>
+            <td>World Meteorological Organisation</td>
+            <td>
+            
+            </td>
+          </tr></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="/static/jquery.tablesorter.min.js"></script>
+  <script>
+      $(function() {
+        $("#vocsort").tablesorter();
+      });
+
+      $("#vocsort thead tr th").click(function(event) {
+        if ($(this).find(".arr").html() == "↓") {
+          $(".arr").html("&uarr;")
+        } else {
+          $(".arr").html("&uarr;")
+          $(this).find(".arr").html("&darr;")
+        }
+      });
+    </script>
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

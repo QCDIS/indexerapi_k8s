@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Paul McArdle"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Dye tracing studies 1992: a number of dye tracing surveys have been undertaken in Ballycastle (Co. Antrim), Larne (Co. Antrim) and Buncrana (Co. Donegal). Surveys investigated tidal movements permitting validation and calibration of computerised hydrodynamic and water quality models.  Carlingford Lough, Northern Ireland, 1991: current meter and water quality survey and rhodamine B dye release experiments (discrete and continuous) in connection with the siting of sewage outfalls.  Carlingford Lough, Ireland 1992: continuous rhodamine B dye release, to validate a computer model, in connection with the siting of a sewage outfall."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1074002"
+  ],
+  "instrument": [
+    "Optical backscatter sensors; discrete water samplers; salinity sensor"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Vertical velocity of the water column (currents); Optical backscatter; Salinity of the water column; Quantity of material dumped; Horizontal velocity of the water column (currents); Secchi disk depth; Temperature of the water column; Transmittance and attenuance of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "survey",
+    "salinity",
+    "tracing",
+    "velocity",
+    "dye",
+    "optical",
+    "column",
+    "northern",
+    "current"
+  ],
+  "publication_year": [
+    "1991",
+    "1992"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/815/"
+  ],
+  "spatial_coverage": [
+    "Buncrana",
+    "Larne",
+    "Northern Ireland",
+    "Ballycastle"
+  ],
+  "temporal_coverage": [
+    "1991",
+    "Surveys in 1991 and 1992",
+    "1992"
+  ],
+  "title": [
+    "Dye tracing studies at four sites on the coast of Northern Ireland (1991 and 1992)"
+  ],
+  "version": [
+    null
+  ]
+}

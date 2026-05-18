@@ -1,0 +1,96 @@
+{
+  "contact": [
+    "INFOMAR Programme",
+    "Sean Cullen"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Geochemistry is the science that uses the tools and principles of chemistry to explain the mechanisms behind major geological systems such as the Earths crust and its oceans. INFOMAR geochemical sample stations represent locations where samples have been taken and analysed by a survey geologist for geochemistry properties. Geochemistry sampling coverage includes the greater North Atlantic Ocean, Celtic Sea and Irish Sea. Geochemical data has been generated from sediment sampling data collections under the INFOMAR programme and previously under the Irish National Seabed Survey (INSS) since 2000. Geochemical data collection under INFOMAR follows the general guidelines for sample acquisition, storage, pre-treatment, analytical methodology and reporting of results for samples collected toward geochemical testing. The OSPAR Joint Assessment and Monitoring Programme (JAMP) Guidelines is the recognised guidance for sampling and storage of sediments. Geochemical seabed samples have been used to support mapping of the Irish marine resource and understanding of the seabed properties. Geochemical data collection managed by the survey chief scientist and analysis managed by the geologist within the Geological Survey of Ireland. Geochemical sample data coverage more than 50% complete for the Currently Designated Irish Continental Shelf. Incomplete coverage is mainly the shallower waters of the North Atlantic Ocean west of Ireland, the Celtic Sea to the south of Ireland and the Irish Sea and Saint George\u00e2\u0080\u0099s Channel between Ireland and Great Britain."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "ocean sound",
+    "invertebrate abundance and distribution",
+    "ocean colour",
+    "sea surface height"
+  ],
+  "identifier": [
+    "GE.IE.GSI.INFOMAR.SamplePreliminaryAnalysisStation"
+  ],
+  "instrument": [
+    "Sediment grabs; sediment dredges"
+  ],
+  "keywords": [
+    "Date and time; Sediment grain size parameters; Sediment age; Sedimentary structure; Horizontal spatial co-ordinates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12-04"
+  ],
+  "potential_topics": [
+    "sediment",
+    "survey",
+    "collection",
+    "designated",
+    "grain",
+    "sampling",
+    "currently",
+    "geochemistry",
+    "sedimentary",
+    "horizontal",
+    "sample",
+    "continental",
+    "data",
+    "spatial",
+    "seabed",
+    "geological",
+    "sea",
+    "ocean",
+    "coverage"
+  ],
+  "publication_year": [
+    "2000"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6509/"
+  ],
+  "spatial_coverage": [
+    "Irish Territorial Sea",
+    "Irish Contiguous Zone"
+  ],
+  "temporal_coverage": [
+    "2000",
+    "From 2000 onwards"
+  ],
+  "title": [
+    "INFOMAR (Seabed Survey) Geochemical Sample Stations around Ireland"
+  ],
+  "version": [
+    null
+  ]
+}

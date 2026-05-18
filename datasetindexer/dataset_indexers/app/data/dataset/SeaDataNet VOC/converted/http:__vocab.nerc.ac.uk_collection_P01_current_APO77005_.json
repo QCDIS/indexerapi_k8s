@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Isotope activity ratio of dissolved polonium-210 over dissolved lead-210 in a sample from any body of fresh or salt water after removal of particles larger than 0.4/0.45um."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P01::APO77005"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-10-18T12:15:16"
+  ],
+  "potential_topics": [
+    "water",
+    "salt",
+    "ratio",
+    "activity",
+    "fresh",
+    "removal",
+    "dissolved",
+    "sample",
+    "body",
+    "isotope"
+  ],
+  "publication_year": [
+    "2016-10-18T12:15:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::APO77005"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/APO77005/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Activity ratio of polonium-210/lead-210 {210Po/210Pb} in the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration, acidification and alpha spectroscopy"
+  ],
+  "version": [
+    "1"
+  ]
+}

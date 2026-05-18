@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Relative vorticity is the upward component of the relative vorticity vector i.e. the component which arises from horizontal velocity."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::3H8T3GRY"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-04-05T15:08:52"
+  ],
+  "potential_topics": [
+    "upward",
+    "vector",
+    "arises",
+    "horizontal",
+    "component",
+    "relative"
+  ],
+  "publication_year": [
+    "2016-04-05T15:08:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::3H8T3GRY"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/3H8T3GRY/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ocean_relative_vorticity"
+  ],
+  "version": [
+    "1"
+  ]
+}

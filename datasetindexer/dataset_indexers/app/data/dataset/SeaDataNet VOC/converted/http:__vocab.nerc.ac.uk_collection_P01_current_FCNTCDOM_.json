@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The output from an analogue to digital converter translating the output voltage from a linear-response fluorometer designed to detect chromophoric (or coloured) dissolved organic matter (CDOM)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P01::FCNTCDOM"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-07-30T15:44:38"
+  ],
+  "potential_topics": [
+    "organic",
+    "detect",
+    "translating",
+    "voltage",
+    "matter",
+    "designed",
+    "dissolved",
+    "analogue",
+    "converter",
+    "output",
+    "digital"
+  ],
+  "publication_year": [
+    "2019-07-30T15:44:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FCNTCDOM"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FCNTCDOM/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output by linear-response CDOM fluorometer"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "contact": [
+    "Scory Serge"
+  ],
+  "contributor": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "creator": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "description": [
+    "Results for heavy metals and organic contaminants on dredged material are obtained in the frame of compliance monitoring, on demand of MUMM.  The analyses are done by different laboratories and the results are sent to MUMM.  Results for organic contaminants are available since 1997."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "inorganic carbon",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "11009017"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Concentration of other organic contaminants in sediment samples; Inorganic chemical composition of sediment or rocks"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-02"
+  ],
+  "potential_topics": [
+    "sediment",
+    "composition",
+    "inorganic",
+    "concentration",
+    "material",
+    "organic",
+    "compliance",
+    "chemical",
+    "since"
+  ],
+  "publication_year": [
+    "1993"
+  ],
+  "publisher": [
+    "Belgian Marine Data Centre",
+    "Royal Belgian Institute of Natural Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/984/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "From 1993 onwards.",
+    "1993"
+  ],
+  "title": [
+    "DREDGE IMPACT - Compliance monitoring of dregded material (since 1993)"
+  ],
+  "version": [
+    null
+  ]
+}

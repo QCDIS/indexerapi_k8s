@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Thickness\" means the vertical extent of a layer. The ocean mixed layer is the upper part of the ocean, regarded as being well-mixed. Diffusivity is also sometimes known as the coefficient of diffusion. Diffusion occurs as a result of a gradient in the spatial distribution of mass concentration, temperature or momentum. The diffusivity may be very different in the vertical and horizontal directions. The diffusivity threshold should be specified by associating a coordinate variable or scalar coordinate variable with the data variable and giving the coordinate variable a standard name of ocean_vertical_tracer_diffusivity."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "SDN:P07::NT1WKENH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-04-24T13:12:14"
+  ],
+  "potential_topics": [
+    "name",
+    "vertical",
+    "variable",
+    "diffusion",
+    "standard",
+    "different",
+    "layer",
+    "ocean",
+    "may",
+    "coordinate",
+    "diffusivity"
+  ],
+  "publication_year": [
+    "2017-04-24T13:12:14"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::NT1WKENH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/NT1WKENH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ocean_mixed_layer_thickness_defined_by_vertical_tracer_diffusivity_threshold"
+  ],
+  "version": [
+    "1"
+  ]
+}

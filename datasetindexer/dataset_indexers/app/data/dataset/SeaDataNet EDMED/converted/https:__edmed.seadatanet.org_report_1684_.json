@@ -1,0 +1,116 @@
+{
+  "contact": [
+    "Marcin Wichorowski",
+    "the Computer Centre and Data Bank"
+  ],
+  "contributor": [
+    "Polish Academy of Sciences",
+    "Institute of Oceanology"
+  ],
+  "creator": [
+    "Polish Academy of Sciences",
+    "Institute of Oceanology"
+  ],
+  "description": [
+    "The data set comprises measurements (depth, temperature, conductivity, salinity) at several stations in the South Baltic Sea, between longitudes 14\u00b0 20'E - 19\u00b0 30'E and latitudes 54\u00b0 N - 55\u00b0 50'N. The data were collected during charter cruises as part of a biological programme of the Sea Fisheries Institute, Gdynia, Poland.\n\nThe data set includes:\n1991 - 50 stations in March, 54 stations in May, 56 stations in September;\n1992 - 64 stations in May and June, 45 stations in July, 31 stations in\nSeptember, 41 stations in August."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "21009004"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-08"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "electrical",
+    "salinity",
+    "temperature",
+    "several",
+    "south",
+    "column",
+    "set",
+    "data",
+    "sea",
+    "may"
+  ],
+  "publication_year": [
+    "25 May to 01 June",
+    "12 October",
+    "1992",
+    "1991",
+    "01 to 10 August",
+    "16 to 25 March",
+    "16 July",
+    "27 May to 06 June",
+    "08",
+    "05 October"
+  ],
+  "publisher": [
+    "Polish Academy of Sciences",
+    "Institute of Oceanology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1684/"
+  ],
+  "spatial_coverage": [
+    "Baltic Sea"
+  ],
+  "temporal_coverage": [
+    "25 May to 01 June",
+    "12 October",
+    "1992",
+    "1991",
+    "1991 (16 to 25 March, 25 May to 01 June, 01 to 10 August); 1992 (27 May to 06 June, 08 to 16 July, 05 October to 12 October)",
+    "01 to 10 August",
+    "16 to 25 March",
+    "16 July",
+    "27 May to 06 June",
+    "08",
+    "05 October"
+  ],
+  "title": [
+    "Hydrological data from the south Baltic Sea (1991-92)"
+  ],
+  "version": [
+    null
+  ]
+}

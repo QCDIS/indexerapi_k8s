@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Parameters quantifying heat exchange between any body of water and the atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P02::HFLX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2007-02-23T14:49:48"
+  ],
+  "potential_topics": [
+    "exchange",
+    "water",
+    "atmosphere",
+    "body",
+    "heat",
+    "quantifying"
+  ],
+  "publication_year": [
+    "2007-02-23T14:49:48"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P02::HFLX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P02/current/HFLX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Heat fluxes between the water column and the atmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

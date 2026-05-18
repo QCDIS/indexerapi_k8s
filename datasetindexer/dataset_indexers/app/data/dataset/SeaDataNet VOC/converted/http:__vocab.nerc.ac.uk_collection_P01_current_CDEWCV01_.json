@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Computed from air temperature and relative humidity data"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::CDEWCV01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-11-15T10:42:35"
+  ],
+  "potential_topics": [
+    "air",
+    "humidity",
+    "temperature",
+    "data",
+    "computed",
+    "relative"
+  ],
+  "publication_year": [
+    "2004-11-15T10:42:35"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CDEWCV01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CDEWCV01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Dew point temperature of the atmosphere by computation from air temperature and relative humidity data"
+  ],
+  "version": [
+    "1"
+  ]
+}

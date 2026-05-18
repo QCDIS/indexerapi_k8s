@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This code used to specify Fourier analysis - a term now considered vague and possibly inaccurate - leaving us with duplicate codes. Use GTDHTD01 as the preferred alternative (based on the toss of a coin)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::GTDHFP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-04-16T12:24:31"
+  ],
+  "potential_topics": [
+    "specify",
+    "vague",
+    "leaving",
+    "possibly",
+    "term",
+    "use",
+    "code",
+    "preferred",
+    "toss",
+    "duplicate",
+    "used",
+    "considered"
+  ],
+  "publication_year": [
+    "2014-04-16T12:24:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GTDHFP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GTDHFP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant height of waves {Hs} on the water body by fixed in-situ pressure sensor"
+  ],
+  "version": [
+    "2"
+  ]
+}

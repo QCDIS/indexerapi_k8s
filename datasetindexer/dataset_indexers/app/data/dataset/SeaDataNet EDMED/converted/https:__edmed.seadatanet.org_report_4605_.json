@@ -1,0 +1,82 @@
+{
+  "contact": [
+    "BELIN"
+  ],
+  "contributor": [
+    "Phycotoxines",
+    "Ifremer, Environment, Microbiology"
+  ],
+  "creator": [
+    "Phycotoxines",
+    "Ifremer, Environment, Microbiology"
+  ],
+  "description": [
+    "National Phytoplankton and Phycotoxins monitoring network for French coastal waters (REPHY)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "REPH01"
+  ],
+  "instrument": [
+    "Plankton nets; discrete water samplers"
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nutrient concentrations in sediment pore waters; Salinity of the water column; Concentration of phycotoxins in biota; Temperature of the water column; Concentration of suspended particulate material in the water column; Phaeopigment concentrations in the water column; Phytoplankton taxonomic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-01-24"
+  ],
+  "potential_topics": [
+    "water",
+    "phytoplankton",
+    "network",
+    "concentration",
+    "monitoring",
+    "coastal",
+    "french"
+  ],
+  "publication_year": [
+    "1987"
+  ],
+  "publisher": [
+    "Phycotoxines",
+    "Ifremer, Environment, Microbiology"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4605/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1987"
+  ],
+  "title": [
+    "PHYTOPLANKTON AND PHYCOTOXIN MONITORING NETWORK"
+  ],
+  "version": [
+    null
+  ]
+}

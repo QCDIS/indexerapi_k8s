@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The Dilution of Precision (DOP) or Geometric Dilution of Precision (GDOP) is the coefficient of the uncertainty which relates the uncertainties in radial and velocity vectors. It is a key index to optimize the configuration and to assess the positioning precision. First defined in Chapman et al, (1997) On the accuracy of HF radar surface current measurements: Intercomparisons with ship-based sensors. Journal of Geophysical Research Atmospheres 1021(C8):18737-18748."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "seagrass cover and composition",
+    "sea surface height",
+    "mangrove cover and composition",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "macroalgal canopy cover and composition",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::GDOPE001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-31T17:23:21"
+  ],
+  "potential_topics": [
+    "surface",
+    "current",
+    "uncertainty",
+    "index",
+    "research",
+    "dilution",
+    "assess",
+    "geophysical",
+    "radar",
+    "precision"
+  ],
+  "publication_year": [
+    "2019-05-31T17:23:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GDOPE001"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GDOPE001/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Dilution of precision of position (longitude) {GDOP(E)}"
+  ],
+  "version": [
+    "2"
+  ]
+}

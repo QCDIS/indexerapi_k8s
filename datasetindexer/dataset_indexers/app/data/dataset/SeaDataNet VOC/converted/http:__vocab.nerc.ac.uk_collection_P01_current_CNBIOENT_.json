@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The carbon to nitrogen mass ratio associated with a biological entity identified elsewhere in the metadata."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P01::CNBIOENT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-03-23T08:14:39"
+  ],
+  "potential_topics": [
+    "ratio",
+    "associated",
+    "entity",
+    "identified",
+    "carbon",
+    "biological",
+    "mass",
+    "elsewhere",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2022-03-23T08:14:39"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNBIOENT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNBIOENT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mass ratio of carbon/nitrogen in biota {biological entity specified elsewhere}"
+  ],
+  "version": [
+    "1"
+  ]
+}

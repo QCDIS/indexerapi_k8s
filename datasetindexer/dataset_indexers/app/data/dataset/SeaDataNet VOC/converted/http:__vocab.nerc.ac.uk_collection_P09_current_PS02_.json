@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Practical salinity of the water body by conductivity cell (second sensor) and computation using UNESCO 1983 algorithm."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "sea surface salinity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P09::PS02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-11"
+  ],
+  "potential_topics": [
+    "computation",
+    "conductivity",
+    "water",
+    "practical",
+    "salinity",
+    "cell",
+    "body",
+    "using"
+  ],
+  "publication_year": [
+    "2020-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::PS02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/PS02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "PRACTICAL SALINITY 2"
+  ],
+  "version": [
+    "1"
+  ]
+}

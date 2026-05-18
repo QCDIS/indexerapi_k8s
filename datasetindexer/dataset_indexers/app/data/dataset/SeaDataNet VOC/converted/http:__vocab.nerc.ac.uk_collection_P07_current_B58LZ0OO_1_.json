@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"X_area_fraction\" means the fraction of horizontal area occupied by X. A \"floating ice shelf\", sometimes called a \"floating ice sheet\", indicates where an ice sheet extending from a land area flows over sea water."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "B58LZ0OO"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "called",
+    "extending",
+    "ice",
+    "none",
+    "fraction",
+    "land",
+    "sheet",
+    "horizontal",
+    "occupied",
+    "area",
+    "indicates"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "B58LZ0OO"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/B58LZ0OO/1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "floating_ice_shelf_area_fraction"
+  ],
+  "version": [
+    null
+  ]
+}

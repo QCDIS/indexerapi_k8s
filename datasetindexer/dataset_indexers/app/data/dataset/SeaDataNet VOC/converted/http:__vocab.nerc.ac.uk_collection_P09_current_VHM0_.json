@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Significant wave height approximated as four times the square root of the first moment of the wave power spectrum"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::VHM0"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-03"
+  ],
+  "potential_topics": [
+    "root",
+    "wave",
+    "significant",
+    "spectrum",
+    "four",
+    "moment",
+    "height",
+    "power",
+    "square",
+    "approximated",
+    "first"
+  ],
+  "publication_year": [
+    "2008-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::VHM0"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/VHM0/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "SPECTRAL SIGNIFICANT WAVE HEIGHT HM0"
+  ],
+  "version": [
+    "1"
+  ]
+}

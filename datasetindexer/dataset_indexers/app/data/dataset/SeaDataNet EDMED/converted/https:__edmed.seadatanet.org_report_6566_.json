@@ -1,0 +1,102 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "The Western Core Box dataset comprises measurements of physical oceanographic parameters and complementary meteorological data collected as part of the British Antarctic Survey Long Term and Monitoring Survey Program. Data collection covers the sea area around South Georgia Island and spans from 2006 to the present day. Data collection has a roughly annual frequency and is done through hydrographic surveys with a Conductivity-Temperature-Depth (CTD) and via the ships' underway monitoring system. Measurements include water temperature, conductivity, photosynthetically active radiation (PAR), transmittance, fluorescence and oxygen concentrations, as well as air temperature, humidity, atmospheric pressure, total incidence radiation (TIR), wind speed and direction. The Western Core Box survey has been implemented to measure the change and variability in the Earth system and monitoring of long-term processes. It also provides valuable information on the status of the marine ecosystem in this area. All data are collected by the British Antarctic Survey.  The data are subject to a two year organisational moratorium from collection after which they become publicaly available."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1048WesternCoreBoxdataset"
+  ],
+  "instrument": [
+    "Anemometers; lowered current profilers; bathythermographs; thermosalinographs; salinity sensor; flow meters; Global Navigation Satellite System receivers; water pressure sensors; CTD; transmissometers; water temperature sensor; expendable CTDs; meteorological packages"
+  ],
+  "keywords": [
+    "Vertical spatial coordinates; Air pressure; Atmospheric humidity; Salinity of the water column; Temperature of the water column; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Horizontal spatial co-ordinates; Platform or instrument orientation; Visible waveband radiance and irradiance measurements in the atmosphere; Visible waveband radiance and irradiance measurements in the water column; Electrical conductivity of the water column; Transmittance and attenuance of the water column; Air temperature; Density of the water column; Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-02-19"
+  ],
+  "potential_topics": [
+    "water",
+    "survey",
+    "salinity",
+    "air",
+    "western",
+    "collection",
+    "area",
+    "core",
+    "box",
+    "temperature",
+    "oceanographic",
+    "south",
+    "around",
+    "data",
+    "sea",
+    "waveband",
+    "physical",
+    "monitoring"
+  ],
+  "publication_year": [
+    "2006"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6566/"
+  ],
+  "spatial_coverage": [
+    "Southern Ocean",
+    "Scotia Sea",
+    "Weddel Sea",
+    "South Georgia"
+  ],
+  "temporal_coverage": [
+    "2006",
+    "Dataset covers BAS core projects from 2006 onwards"
+  ],
+  "title": [
+    "Physical Oceanography Datasets generated in the Western Core Box Area around South Georgia (2006 - onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

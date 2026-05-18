@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The standard error of the mean (defined as the standard deviation divided by the square root of the sample size) of multiple determinations of the specified phenomenon."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ACNH4SE2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:33:52"
+  ],
+  "potential_topics": [
+    "multiple",
+    "mean",
+    "root",
+    "standard",
+    "divided",
+    "sample",
+    "deviation",
+    "specified",
+    "square",
+    "error"
+  ],
+  "publication_year": [
+    "2019-06-04T17:33:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ACNH4SE2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ACNH4SE2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration standard error of ammonium {NH4+ CAS 14798-03-9} per unit volume of the atmosphere [aerosol >1um phase] by filtration and ion chromatography"
+  ],
+  "version": [
+    "5"
+  ]
+}

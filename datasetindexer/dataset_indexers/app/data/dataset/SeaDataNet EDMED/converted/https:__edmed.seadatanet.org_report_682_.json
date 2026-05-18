@@ -1,0 +1,99 @@
+{
+  "contact": [],
+  "contributor": [
+    "Plymouth Marine Laboratory"
+  ],
+  "creator": [
+    "Plymouth Marine Laboratory"
+  ],
+  "description": [
+    "The project was initiated in March 1987, as a collaborative study between the Fisheries Laboratory, Lowestoft and the NERC Institute for Marine Environmental Research (which became the Plymouth Marine Laboratory in 1988). The scientific problem studied concerned the differences that occur in fish yields per unit area between the Irish and North Seas; the Irish Sea has consistently yielded a lower catch per unit area than the North Sea. The aim was to study the productivity of both phytoplankton and zooplankton, in relation to the survival of fish larvae, and to investigate how differences in ecosystem structure might influence the availability of food and successful recruitment of fish, and to determine if these were critical factors which might explain the differences between these two seas."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "fish abundace",
+    "inorganic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1053001"
+  ],
+  "instrument": [
+    "Fluorometers; nutrient analysers; plankton recorders; plankton nets; CTD undulators; CTD; plankton categorisers and counters"
+  ],
+  "keywords": [
+    "Suspended particulate material aggregates; Zooplankton and zoobenthos morphological parameters; Electrical conductivity of the water column; Chlorophyll pigment concentrations in water bodies; Zooplankton growth rates; Suspended particulate material setting velocity parameters; Zooplankton reproduction rate parameters; Salinity of the water column; Temperature of the water column; Zooplankton taxonomy-related abundance per unit volume of the water column; Zooplankton taxonomy-related biomass expressed as carbon per unit volume of the water column; Phytoplankton growth; Concentration of suspended particulate material in the water column; Zooplankton and zoobenthos development stage parameters; Zooplankton egg hatch proportion; Phytoplankton taxonomic abundance in water bodies; Zooplankton feeding"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "water",
+    "zooplankton",
+    "suspended",
+    "area",
+    "fish",
+    "material",
+    "project",
+    "laboratory",
+    "marine",
+    "might",
+    "sea",
+    "north",
+    "unit",
+    "abundance",
+    "per",
+    "particulate"
+  ],
+  "publication_year": [
+    "1987 to 1991"
+  ],
+  "publisher": [
+    "Plymouth Marine Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/682/"
+  ],
+  "spatial_coverage": [
+    "Irish Sea"
+  ],
+  "temporal_coverage": [
+    "From 1987 to 1991",
+    "1987 to 1991"
+  ],
+  "title": [
+    "PML Irish Sea Project Data Set (1987-1991)"
+  ],
+  "version": [
+    null
+  ]
+}

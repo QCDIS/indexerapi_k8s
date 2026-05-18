@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Raw output from an autoranging fluorometer - generally a Turner Designs - with corrections applied to reduce the data to a common scale throughout the record.  Data are in arbitrary units that have no absolute meaning without calibration."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::FVLTTDZC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-09T11:38:17"
+  ],
+  "potential_topics": [
+    "scale",
+    "throughout",
+    "raw",
+    "absolute",
+    "data",
+    "meaning",
+    "turner",
+    "without",
+    "generally",
+    "reduce",
+    "arbitrary"
+  ],
+  "publication_year": [
+    "2018-07-09T11:38:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FVLTTDZC"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FVLTTDZC/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (arbitrary scale) of instrument output by autoranging chlorophyll fluorometer and correction to a common scale"
+  ],
+  "version": [
+    "2"
+  ]
+}

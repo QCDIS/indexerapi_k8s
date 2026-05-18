@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Includes data from the oceanographic cruises IBIZA-90, IBIZA-391 and IBIZA-791 which were carried out between the years 1990 and 1991. This project is still being worked on. The strategy of the expeditions is based on a fast sampling of the required parameters. A network of 54 hydrographic stations, 24 of them also recorded other parameters such as dissolved oxygen, photosynthetic pigments and took samples of zooplankton. This data supports the study of the microscale, fronts, cyclonic and anticyclonic variations, upwelled waters and currents in the area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "oxygen",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "8036021"
+  ],
+  "instrument": [
+    "CTD; plankton nets; autoanalysers; current meters"
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Salinity of the water column; Silicate concentration parameters in the water column; Temperature of the water column; Zooplankton non taxonomy-related abundance per unit volume of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-13"
+  ],
+  "potential_topics": [
+    "water",
+    "pigment",
+    "dissolved",
+    "zooplankton",
+    "also",
+    "oceanographic",
+    "oxygen",
+    "column",
+    "chlorophyll",
+    "data",
+    "concentration",
+    "unit"
+  ],
+  "publication_year": [
+    "November 1990 to July 1991"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2669/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "November 1990 to July 1991",
+    "From November 1990 to July 1991"
+  ],
+  "title": [
+    "Hydrographic stations (CTDs, nutrients, chlorophyll and zooplankton) in the Channel of Ibiza, Balearic Islands, Spain. IBIZA (90-91)"
+  ],
+  "version": [
+    null
+  ]
+}

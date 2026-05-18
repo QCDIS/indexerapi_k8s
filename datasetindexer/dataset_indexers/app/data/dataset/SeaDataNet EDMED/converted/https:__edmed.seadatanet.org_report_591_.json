@@ -1,0 +1,90 @@
+{
+  "contact": [
+    "Marine Conservation Branch Data Systems"
+  ],
+  "contributor": [
+    "Marine Conservation Branch",
+    "Joint Nature Conservation Committee"
+  ],
+  "creator": [
+    "Marine Conservation Branch",
+    "Joint Nature Conservation Committee"
+  ],
+  "description": [
+    "A range of data sets are combined into a single module, including national inventories of sand dunes, saltmarshes, estuaries, cliffs, shingle sites; also a map derived data set of the areas and lengths of 'coastal resources' by 10km square. Some of the data are still in the course of validation and the data sets are being remodelled into a new structure. Data can be downloaded into the UK Digital Marine Atlas (UKDMA). Data were collected in a variety of projects from 1982 (saltmarsh survey and 'coastal resources') up to 1992 (sand dunes) under contract to NCC (now JNCC). These give an overall picture of GB coastal habitat distribution, although quality and parameters of data sets vary."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "phytoplankton biomass and diversity",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "1034002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Land vegetation; Transport activity; Industrial activity; Coastal geomorphology"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-02"
+  ],
+  "potential_topics": [
+    "survey",
+    "including",
+    "sand",
+    "land",
+    "set",
+    "transport",
+    "marine",
+    "data",
+    "industrial",
+    "coastal"
+  ],
+  "publication_year": [
+    "1982"
+  ],
+  "publisher": [
+    "Marine Conservation Branch",
+    "Joint Nature Conservation Committee"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/591/"
+  ],
+  "spatial_coverage": [
+    "Great Britain",
+    "Northern Ireland"
+  ],
+  "temporal_coverage": [
+    "From 1982 onwards",
+    "1982"
+  ],
+  "title": [
+    "JNCC Integrated Coastal Database (1982-)"
+  ],
+  "version": [
+    null
+  ]
+}

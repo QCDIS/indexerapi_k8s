@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Ratio of downwelling PAR irradiance at depth divided by downwelling PAR irradiance just below the surface determined from downwelling PAR in air using the protocol of Morel (1978) (https://doi.org/10.1016/0146-6291(78)90623-9) expressed as percentage."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::DWIRRRAT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-04-14T09:50:59"
+  ],
+  "potential_topics": [
+    "surface",
+    "air",
+    "ratio",
+    "determined",
+    "divided",
+    "morel",
+    "expressed",
+    "protocol",
+    "using",
+    "depth",
+    "par"
+  ],
+  "publication_year": [
+    "2021-04-14T09:50:59"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DWIRRRAT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DWIRRRAT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Proportion of sub-surface irradiance (PAR wavelengths) by cosine-collector radiometer and sub-surface irradiance computed from surface irradiance after Morel (1978)"
+  ],
+  "version": [
+    "3"
+  ]
+}

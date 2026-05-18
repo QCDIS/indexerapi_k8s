@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Neutral labels for the sampling bins of instruments such as ADCPs using a convention of monotonic integers starting at 1 for the bin nearest to the instrument"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::BINNUMBR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04"
+  ],
+  "potential_topics": [
+    "neutral",
+    "starting",
+    "convention",
+    "nearest",
+    "instrument",
+    "using",
+    "sampling",
+    "monotonic",
+    "bin"
+  ],
+  "publication_year": [
+    "2010-04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BINNUMBR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BINNUMBR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Bin number"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "J. Claessens"
+  ],
+  "contributor": [
+    "Maritime Access",
+    "Maritime Affairs Administration"
+  ],
+  "creator": [
+    "Maritime Access",
+    "Maritime Affairs Administration"
+  ],
+  "description": [
+    "The water flow at the boundaries of the tidal region is determined as follows:\n\na) Scheldt at Melle: acoustic flowmeter since 1987; calibration graphs before.\nb) Dender at Denderbelle: calibration graphs will be in use up to 1993;\nthereafter: Dender at Dendermonde: acoustic flowmeter.\nc) Zenne at Eppegem: correlation water level/flow.\nd) Dijle at Haacht: correlation water level/flow.\ne) Grote Nete at Itegem: correlation water level/flow.\nf) Kleine Nete at Grobbendonk: correlation water level/flow.\n\nThe data are published annually as daily, 10-day, monthly and annual averages\n('De afvoer van de Schelde')."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "11015004"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "River flow and discharge"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-08-11"
+  ],
+  "potential_topics": [
+    "water",
+    "flow",
+    "calibration",
+    "discharge",
+    "river",
+    "region",
+    "data",
+    "tidal",
+    "correlation",
+    "acoustic"
+  ],
+  "publication_year": [
+    "1949"
+  ],
+  "publisher": [
+    "Maritime Access",
+    "Maritime Affairs Administration"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1025/"
+  ],
+  "spatial_coverage": [
+    "Belgium",
+    "Scheldt"
+  ],
+  "temporal_coverage": [
+    "From 1949 onwards",
+    "1949"
+  ],
+  "title": [
+    "River flow in river Scheldt and tributaries (Belgium) from 1949 onwards"
+  ],
+  "version": [
+    null
+  ]
+}

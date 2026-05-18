@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Moored instrument depth",
+    "Dissolved oxygen parameters in the water column",
+    "Temperature of the water column",
+    "Salinity of the water column"
+  ],
+  "discipline": [
+    "Physical oceanography",
+    "Administration and dimensions",
+    "Chemical oceanography"
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "oxygen",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    null
+  ],
+  "instrument": [
+    "discrete water samplers"
+  ],
+  "keywords": [
+    "Administration and dimensions",
+    "Dissolved gases",
+    "Water column temperature and salinity"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-10"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "salinity",
+    "temperature",
+    "oxygen",
+    "column",
+    "administration",
+    "depth",
+    "instrument",
+    "moored"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    "Creative Commons Attribution 4.0 International"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://cdi.seadatanet.org/report/240/json"
+  ],
+  "spatial_coverage": [
+    "mediterranean sea",
+    "mediterranean"
+  ],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "RNODC_Bottle_14712"
+  ],
+  "version": [
+    null
+  ]
+}

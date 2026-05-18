@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Wouter Peters",
+    "Ingrid Luijkx",
+    "Remco de Kok"
+  ],
+  "description": [
+    "This file contains annual mean fluxes between 2001-2022 aggregated over combinations of TRANSCOM regions for the various components of the CarbonTracker Europe data assimilation system, for the inversions performed for the GCB2023.\n\nPrior biosphere fluxes are calculated using the SiB4 model (Haynes et al., 2019, https://doi.org/10.1029/2018MS001540). Prior ocean fluxes are taken from Jena Carboscope v2022 (Roedenbeck et al., 2013, https://doi.org/10.5194/os-9-193-2013). Imposed fire fluxes are taken from GFAS (di Giuseppe et al., 2018, https://doi.org/10.5194/acp-18-5359-2018). Imposed fossil fuel fluxes are taken from GridFED v2023.1 (Jones et al., 2021, https://doi.org/10.1038/s41597-020-00779-6).\n\nPlease cite the paper of Friedlingstein et al., (2023, https://doi.org/10.5194/essd-15-5301-2023) for the fluxes used. Please cite the paper of van der Laan-Luijkx et al., (2017, https://doi.org/10.5194/gmd-10-2785-2017) for the data assimilation system used.\nde Kok, R., Luijkx, I., Peters, W. (2023). Global CO2 fluxes from the CarbonTracker Europe inversion in GCB2023, aggregated over combinations of TRANSCOM regions., Miscellaneous, https://hdl.handle.net/11676/GXDUIFAHMyKZIZbqp0Yly3or"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "carbon dioxide"
+  ],
+  "identifier": [
+    "https://hdl.handle.net/11676/GXDUIFAHMyKZIZbqp0Yly3or"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "co2",
+    "global carbon project",
+    "atmospheric inversions",
+    "carbontracker europe"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2023-12-05T11:00:00Z"
+  ],
+  "potential_topics": [
+    "global",
+    "europe",
+    "carbon",
+    "atmospheric",
+    "carbontracker",
+    "project",
+    "inversion",
+    "aggregated"
+  ],
+  "publication_year": [
+    "2023-12-21"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/GXDUIFAHMyKZIZbqp0Yly3or"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "2001-07-01T00:00:00Z/2022-07-01T00:00:00Z"
+  ],
+  "title": [
+    "Global CO2 fluxes from the CarbonTracker Europe inversion in GCB2023, aggregated over combinations of TRANSCOM regions."
+  ],
+  "version": [
+    null
+  ]
+}

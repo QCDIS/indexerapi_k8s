@@ -1,0 +1,88 @@
+{
+  "contact": [],
+  "contributor": [
+    "Space Research Institute of RAS"
+  ],
+  "creator": [
+    "Space Research Institute of RAS"
+  ],
+  "description": [
+    "The dataset comprises 70 images manifesting various atmospheric and oceanic phenomena accompanied with datatake parameters, in-situ hydrometeorological data, weather maps, images from other sensors."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "seagrass cover and composition",
+    "invertebrate abundance and distribution",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition"
+  ],
+  "identifier": [
+    "35007003"
+  ],
+  "instrument": [
+    "Radar altimeters"
+  ],
+  "keywords": [
+    "Radar backscatter"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-27"
+  ],
+  "potential_topics": [
+    "radar",
+    "atmospheric",
+    "oceanic",
+    "accompanied",
+    "manifesting"
+  ],
+  "publication_year": [
+    "16 July 1992",
+    "16 August 2002"
+  ],
+  "publisher": [
+    "Space Research Institute of RAS"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2485/"
+  ],
+  "spatial_coverage": [
+    "North East Black Sea",
+    "Galapagos",
+    "Strait of Gibraltar",
+    "Okhotsk Sea",
+    "Barents Sea",
+    "The Bering Strait",
+    "South China Sea",
+    "Japan Sea",
+    "New York Bight",
+    "South East"
+  ],
+  "temporal_coverage": [
+    "From 16 July 1992 to 16 August 2002",
+    "16 July 1992",
+    "16 August 2002"
+  ],
+  "title": [
+    "ADIDAS - Advanced Detection and Interpretation of Oceanic and Atmospheric Signatures in Dual Polarization Airborne and Spaceborne Radar Imagery"
+  ],
+  "version": [
+    null
+  ]
+}

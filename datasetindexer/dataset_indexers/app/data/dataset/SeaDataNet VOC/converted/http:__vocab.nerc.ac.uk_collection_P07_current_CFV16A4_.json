@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area.  \"products_of_anthropogenic_land_use_change\" means the different end-products of wood which has been removed from the environment by deforestation. Examples are paper, cardboard, furniture and timber for construction. Models that simulate land use changes have one or more pools of carbon that represent these products in order to conserve carbon and allow its eventual release into the atmosphere, for example, when the products decompose in landfill sites. \"Anthropogenic\" means influenced, caused, or created by human activity."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "seagrass cover and composition",
+    "mangrove cover and composition",
+    "inorganic carbon",
+    "stable carbon isotopes",
+    "phytoplankton biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFV16A4"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-12"
+  ],
+  "potential_topics": [
+    "timber",
+    "carbon",
+    "quantity",
+    "different",
+    "decompose",
+    "environment"
+  ],
+  "publication_year": [
+    "2016-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A4"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A4/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "carbon_content_of_products_of_anthropogenic_land_use_change"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "contact": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Temperature of the water column",
+    " acidity and pH of the water column",
+    "Ammonium and ammonia concentration parameters in water bodies",
+    "Salinity of the water column",
+    "Dissolved total or organic phosphorus concentration in the water column",
+    "Phosphate concentration parameters in the water column",
+    "Silicate concentration parameters in the water column",
+    "Alkalinity",
+    "Dissolved oxygen parameters in the water column",
+    "Nitrite concentration parameters in the water column",
+    "Nitrate concentration parameters in the water column",
+    "Vertical spatial coordinates"
+  ],
+  "discipline": [
+    "Physical oceanography",
+    "Administration and dimensions",
+    "Chemical oceanography"
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "oxygen",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "nutrients",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    null
+  ],
+  "instrument": [
+    "discrete water samplers"
+  ],
+  "keywords": [
+    "Nutrients",
+    "Water column temperature and salinity",
+    "Dissolved gases",
+    "Carbonate system",
+    "Administration and dimensions",
+    "Carbon, nitrogen and phosphorus"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-10-05"
+  ],
+  "potential_topics": [
+    "carbonate",
+    "water",
+    "dissolved",
+    "salinity",
+    "temperature",
+    "column",
+    "administration",
+    "vertical",
+    "system",
+    "spatial",
+    "concentration",
+    "ammonia",
+    "alkalinity",
+    "phosphorus"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Council",
+    "the European Parliament",
+    "EU"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    "Creative Commons Attribution 4.0 International"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://cdi.seadatanet.org/report/18/json"
+  ],
+  "spatial_coverage": [
+    "mediterranean"
+  ],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "RNODC_Bottle_10855"
+  ],
+  "version": [
+    null
+  ]
+}

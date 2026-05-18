@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statement of whether the specified taxon (Bivalvia larvae) are present (boolean true) or absent (boolean false) in a sample based on detection of taxon DNA by PCR"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::Z510MPCR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-06-27T16:01:02"
+  ],
+  "potential_topics": [
+    "whether",
+    "statement",
+    "based",
+    "taxon",
+    "detection",
+    "sample",
+    "present",
+    "specified",
+    "absent"
+  ],
+  "publication_year": [
+    "2025-06-27T16:01:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::Z510MPCR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/Z510MPCR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Presence or absence of Bivalvia (ITIS: 79118: WoRMS 105) [Stage: larva] in the water body by filtration, DNA extraction and polymerase chain reaction"
+  ],
+  "version": [
+    "4"
+  ]
+}

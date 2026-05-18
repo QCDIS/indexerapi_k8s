@@ -1,0 +1,100 @@
+{
+  "contact": [
+    "Dalila Carvalho"
+  ],
+  "contributor": [
+    "Fisheries Laboratory"
+  ],
+  "creator": [
+    "Fisheries Laboratory"
+  ],
+  "description": [
+    "The main objective is the study of environmental conditions that can influence tuna fish migrations. Tuna are the most important commercial species landed in Madeira. Sea surface temperatures (SST) are recorded. This programme is based on remote sensing - visual observations of fish schools and SST records are carried out with the help of a plane from the Portuguese Air Force."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "seagrass cover and composition",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "15030002"
+  ],
+  "instrument": [
+    "Fluorometers; synthetic aperture radars; salinity sensor; observers; dissolved gas sensors"
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Fish morphology, age and physiology; Fish taxonomy-related abundance per unit area of the bed; Fish taxonomy-related counts; Fish behaviour; Salinity of the water column; Temperature of the water column; Skin temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-10-30"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "salinity",
+    "surface",
+    "help",
+    "temperature",
+    "area",
+    "fish",
+    "column",
+    "remote",
+    "tuna",
+    "sea"
+  ],
+  "publication_year": [
+    "1981"
+  ],
+  "publisher": [
+    "Fisheries Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2263/"
+  ],
+  "spatial_coverage": [
+    "Madeira"
+  ],
+  "temporal_coverage": [
+    "1981",
+    "From 1981 onwards"
+  ],
+  "title": [
+    "Sea surface temperatures and the tuna fishery of Madeira (1981 onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

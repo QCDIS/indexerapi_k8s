@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "Hydrographic Data Services",
+    "Edward Hosken"
+  ],
+  "contributor": [
+    "United Kingdom Hydrographic Office"
+  ],
+  "creator": [
+    "United Kingdom Hydrographic Office"
+  ],
+  "description": [
+    "Twenty atlases show diagrammatically, with the use of arrows, the tidal streams in\nparts of north-west Europe at hourly intervals. Each diagram is referred to the time of\nhigh water at a selected standard port, and a method is included for interpolating or\nextrapolating the rate of the stream according to the range of the tide at the standard\nport. The atlases are drawn using all the available tidal stream data. They refer only\nto the upper ten metres of the water column, and are thus intended to show the likely\neffect of the tidal streams on a typical sea-going vessel. The data are the same as the\ntidal stream data given on large-scale Admiralty charts, but the diagrammatic display\nshows the general movement of the water more effectively."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1027021"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Sea level"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "level",
+    "admiralty",
+    "standard",
+    "using",
+    "data",
+    "sea",
+    "tidal",
+    "stream",
+    "show"
+  ],
+  "publication_year": [
+    "1973 to 2005"
+  ],
+  "publisher": [
+    "United Kingdom Hydrographic Office"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/572/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1973 to 2005",
+    "1973 to 2005 (publication dates)"
+  ],
+  "title": [
+    "UK Admiralty Tidal Stream Atlases around the British Isles (1973-2005)"
+  ],
+  "version": [
+    null
+  ]
+}

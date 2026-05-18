@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Contains the data reported by the State Department for the Politics of Water and Environment within the National Program of Pollution Monitoring of the Mediterranean included in the Long Term Programme for Pollution Monitoring and Research in the Mediterranean (MED-POL II) of the Mediterranean Action Plan."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "fish abundace",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "8036163"
+  ],
+  "instrument": [
+    "Gas chromatographs; atomic absorption spectrometers"
+  ],
+  "keywords": [
+    "Date and time; Fish taxonomy-related ash-free dry weight biomass per unit area of the bed; Fish non taxonomy-related morphology; Metadata parameters; Metal concentrations in biota"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-09"
+  ],
+  "potential_topics": [
+    "weight",
+    "water",
+    "pollution",
+    "area",
+    "dry",
+    "fish",
+    "unit",
+    "monitoring"
+  ],
+  "publication_year": [
+    "14 November 1990",
+    "12 January 1988"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2812/"
+  ],
+  "spatial_coverage": [
+    "Mediterranean"
+  ],
+  "temporal_coverage": [
+    "14 November 1990",
+    "From 12 January 1988 to 14 November 1990",
+    "12 January 1988"
+  ],
+  "title": [
+    "MED-POL II monitoring of contaminants in biota of Mediterranean waters around Spain 88-90"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Martina Schmidt",
+    "Frank Meinhardt",
+    "Antje Hoheisel"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nSchmidt, M., Hoheisel, A., Meinhardt, F. (2024). ICOS ATC CH4 Release, Schauinsland (12.0 m), 2021-01-29\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/j4_cN3zNq32jNqgkCllLQnRU"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/j4_cN3zNq32jNqgkCllLQnRU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/j4_cN3zNq32jNqgkCllLQnRU"
+  ],
+  "spatial_coverage": [
+    "Germany"
+  ],
+  "temporal_coverage": [
+    "2021-01-29T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Schauinsland (12.0 m), 2021-01-29\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

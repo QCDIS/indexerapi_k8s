@@ -1,0 +1,94 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "Scottish Association for Marine Science"
+  ],
+  "creator": [
+    "Scottish Association for Marine Science"
+  ],
+  "description": [
+    "A monitoring survey to assess the comparative condition of the sediments and fauna in the area of the grounds where 1.5x10**6 wet tonnes of sewage sludge are dumped annually. The data collected are used to assess the year on year changes in the physio-chemical conditions and faunal populations in the sediments and bottom waters. The sampling grid is designed to allow comparison of conditions in the centre of the dump site with those at distances of up to 6km N, E, S and W of the centre and at a reference site 10km NE of the centre. The dump site is in an area of relatively low current speed, thus dispersal of the sludge is minimal and strong gradients of effect are discernable in all parameters as distance to the centre decreases. Comparisons over 14 years have shown only minor fluctuations in overall conditions in the area suggesting that carbon inputs are in gross equilibrium with degradation rates in the long term."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "stable carbon isotopes",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "1049018"
+  ],
+  "instrument": [
+    "Pelagic trawl nets; sediment grabs; unconsolidated sediment corers"
+  ],
+  "keywords": [
+    "Bacteria taxonomic abundance in water bodies; Particulate inorganic carbon concentrations in the water column; Particulate total and organic carbon concentrations in the water column; Dissolved organic carbon concentration in the water column; Dissolved oxygen parameters in the water column; Fish morphology, age and physiology; Fish taxonomy-related abundance per unit area of the bed; Insect and earthworm taxonomy-related abundance per unit area of the bed; Concentration of polychlorobiphenyls (PCBs) in the water column; Salinity of the water column; Redox potential in sediment; Concentration of other organic contaminants in sediment samples; Temperature of the water column; Zoobenthos taxonomic abundance; Concentration of polychlorobiphenyls (PCBs) in sediment samples; Bacteria taxonomic abundance in sediment; Alkalinity, acidity and pH of the water column; Concentration of other organic contaminants in the water column; Carbon concentrations in sediment; Fauna abundance per unit area of the bed; Fish disease and parasites; Inorganic chemical composition of sediment or rocks"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-11-22"
+  ],
+  "potential_topics": [
+    "water",
+    "sediment",
+    "survey",
+    "taxonomic",
+    "carbon",
+    "area",
+    "sludge",
+    "site",
+    "condition",
+    "data",
+    "organic",
+    "concentration",
+    "abundance",
+    "year",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1979"
+  ],
+  "publisher": [
+    "Scottish Association for Marine Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/657/"
+  ],
+  "spatial_coverage": [
+    "west coast",
+    "Scotland",
+    "Clyde"
+  ],
+  "temporal_coverage": [
+    "1979",
+    "From 1979 onwards"
+  ],
+  "title": [
+    "Garroch Head Survey (environmental monitoring), Firth of Clyde (1979-)"
+  ],
+  "version": [
+    null
+  ]
+}

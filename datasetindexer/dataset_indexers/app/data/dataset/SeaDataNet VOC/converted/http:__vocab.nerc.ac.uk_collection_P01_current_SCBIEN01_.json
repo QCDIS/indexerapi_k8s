@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A biological object which constitutes a part (e.g. remains, body parts, organs, intra and extra cellular products or structures, specific molecular constituents, etc.) of a biological organism identified elsewhere in the data schema."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SCBIEN01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-07-11T10:53:54"
+  ],
+  "potential_topics": [
+    "object",
+    "constitutes",
+    "organism",
+    "identified",
+    "data",
+    "biological",
+    "part",
+    "extra",
+    "specific"
+  ],
+  "publication_year": [
+    "2025-07-11T10:53:54"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SCBIEN01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SCBIEN01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Subcomponent of biological entity specified elsewhere {Subcomponent}"
+  ],
+  "version": [
+    "3"
+  ]
+}

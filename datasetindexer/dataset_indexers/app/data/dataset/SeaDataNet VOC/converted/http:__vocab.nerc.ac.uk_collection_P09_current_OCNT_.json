@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of an identified biological object described elsewhere in the metadata in the sample or observation."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::OCNT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-27T17:43:33"
+  ],
+  "potential_topics": [
+    "object",
+    "described",
+    "identified",
+    "metadata",
+    "biological",
+    "sample",
+    "elsewhere",
+    "number"
+  ],
+  "publication_year": [
+    "2017-03-27T17:43:33"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::OCNT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/OCNT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "COUNT OF BIOLOGICAL ENTITY"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of different species conforming to the biological entity reference observed in the sample"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SPRCHALL"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-08-04T14:38:31"
+  ],
+  "potential_topics": [
+    "entity",
+    "reference",
+    "biological",
+    "different",
+    "observed",
+    "sample",
+    "number",
+    "conforming"
+  ],
+  "publication_year": [
+    "2011-08-04T14:38:31"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SPRCHALL"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SPRCHALL/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Species richness of macrofauna [Size: >500um] on the bed by sieving and picking under an optical microscope"
+  ],
+  "version": [
+    "1"
+  ]
+}

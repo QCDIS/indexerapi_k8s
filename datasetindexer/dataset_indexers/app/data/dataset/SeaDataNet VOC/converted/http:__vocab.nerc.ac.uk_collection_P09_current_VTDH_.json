@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Significant wave height as estimated by the Tucker Draper method (Draper L. (1963) Proc. Instn> Civ. Engnrs. 26 291-304."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::VTDH"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-14T09:36:47"
+  ],
+  "potential_topics": [
+    "wave",
+    "method",
+    "significant",
+    "draper",
+    "tucker",
+    "estimated",
+    "height"
+  ],
+  "publication_year": [
+    "2009-04-14T09:36:47"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::VTDH"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/VTDH/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "SIGNIFICANT WAVE HEIGHT"
+  ],
+  "version": [
+    "5"
+  ]
+}

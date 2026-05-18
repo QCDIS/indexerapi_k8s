@@ -1,0 +1,89 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Residual surface elevation of the water body, also referred to as the non-tidal residual, meteorological residual, or surge, i.e. the part of the observed sea level due to weather effects and not due to tidal forces. Measured by a fourth tidal height sensor and subtraction of the predicted tidal value."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ASLVR401"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-08-06T11:05"
+  ],
+  "potential_topics": [
+    "residual",
+    "surface",
+    "also",
+    "weather",
+    "subtraction",
+    "due",
+    "fourth",
+    "sea",
+    "meteorological",
+    "level",
+    "tidal"
+  ],
+  "publication_year": [
+    "2024-08-06T11:05"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ASLVR401"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ASLVR401/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Surface elevation residual of the water body by tidal height sensor4 and subtraction of value predicted by tidal analysis"
+  ],
+  "version": [
+    "1"
+  ]
+}

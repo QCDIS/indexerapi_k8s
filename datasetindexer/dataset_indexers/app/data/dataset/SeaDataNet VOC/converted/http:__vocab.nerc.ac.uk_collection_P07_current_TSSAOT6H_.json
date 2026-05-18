@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The flux of carbon from biomass that is intentionally stored in long-term geological reservoirs as a carbon dioxide removal process. This is most closely related to the quantity with standard name mass_flux_of_carbon_into_forestry_and_agricultural_products_due_to_crop_harvesting which represents the flux due to product pools. For the purpose of simulations that include intentional carbon dioxide removal from biomass (e.g., biomass energy with carbon capture and storage (BECCS)), it is necessary to be able to separate the fluxes to indefinitely long-term (i.e. geologic storage) pools from shorter- and medium-term cycling product pools. In accordance with common usage in geophysical disciplines, \"flux\" implies per unit area, called \"flux density\" in physics."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::TSSAOT6H"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-03-19T08:31:34"
+  ],
+  "potential_topics": [
+    "name",
+    "biomass",
+    "dioxide",
+    "called",
+    "flux",
+    "carbon",
+    "standard",
+    "product",
+    "removal",
+    "storage"
+  ],
+  "publication_year": [
+    "2025-03-19T08:31:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::TSSAOT6H"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/TSSAOT6H/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_flux_of_carbon_from_biomass_into_geological_storage"
+  ],
+  "version": [
+    "1"
+  ]
+}

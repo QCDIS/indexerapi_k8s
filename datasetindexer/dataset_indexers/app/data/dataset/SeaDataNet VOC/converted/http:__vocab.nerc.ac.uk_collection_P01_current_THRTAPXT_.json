@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Alpha spectroscopy on plated purified digestion"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::THRTAPXT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2006-04-24T17:18:3"
+  ],
+  "potential_topics": [
+    "digestion",
+    "spectroscopy",
+    "alpha",
+    "plated",
+    "purified"
+  ],
+  "publication_year": [
+    "2006-04-24T17:18:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::THRTAPXT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/THRTAPXT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Activity ratio of thorium-230/thorium-232 {230Th/232Th} in the sediment by digestion, purification, plating and alpha spectroscopy"
+  ],
+  "version": [
+    "1"
+  ]
+}

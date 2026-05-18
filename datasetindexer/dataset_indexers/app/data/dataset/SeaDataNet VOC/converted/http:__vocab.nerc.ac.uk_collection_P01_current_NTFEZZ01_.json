@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "An expression of the goodness of fit of the least squares regression of the meaured NO3 absorption spectrum against the calibration spectrum."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NTFEZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08-27T09:10:3"
+  ],
+  "potential_topics": [
+    "absorption",
+    "fit",
+    "goodness",
+    "least",
+    "regression",
+    "spectrum",
+    "calibration",
+    "expression"
+  ],
+  "publication_year": [
+    "2015-08-27T09:10:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NTFEZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NTFEZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Calibration fit error of nitrate {NO3- CAS 14797-55-8} in the water body"
+  ],
+  "version": [
+    "2"
+  ]
+}

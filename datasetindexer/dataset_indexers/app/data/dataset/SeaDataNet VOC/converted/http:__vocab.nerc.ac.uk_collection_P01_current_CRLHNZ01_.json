@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The minimum instantaneous humidity observed during a recording period of one hour"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CRLHNZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-06-13T19:34:03"
+  ],
+  "potential_topics": [
+    "humidity",
+    "instantaneous",
+    "hour",
+    "observed",
+    "recording",
+    "period",
+    "minimum",
+    "one"
+  ],
+  "publication_year": [
+    "2024-06-13T19:34:03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CRLHNZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CRLHNZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Relative humidity hourly minimum of the atmosphere"
+  ],
+  "version": [
+    "2"
+  ]
+}

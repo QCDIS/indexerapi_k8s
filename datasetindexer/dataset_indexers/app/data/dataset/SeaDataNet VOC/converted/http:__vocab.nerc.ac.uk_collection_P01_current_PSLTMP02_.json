@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity of dissolved ions (predominantly salt in sediment pore water) expressed on a scale (PSS-78) as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PSLTMP02"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-05-24T15:07:46"
+  ],
+  "potential_topics": [
+    "scale",
+    "salt",
+    "pore",
+    "dissolved",
+    "quantity",
+    "expressed",
+    "numerical",
+    "predicted",
+    "sediment"
+  ],
+  "publication_year": [
+    "2022-05-24T15:07:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PSLTMP02"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PSLTMP02/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Practical salinity of the sediment pore water by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

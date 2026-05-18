@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The logarithmic conditional stability constant of the Fe-binding ligands (log K' FeL) expressed with respect to Fe3+."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::LTM00330"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-04-10T22:41:51"
+  ],
+  "potential_topics": [
+    "conditional",
+    "stability",
+    "logarithmic",
+    "respect",
+    "constant",
+    "expressed"
+  ],
+  "publication_year": [
+    "2019-04-10T22:41:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LTM00330"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LTM00330/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength of iron-complexing organic ligands {Fe_org_ligands} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration, pH adjusted to 8.05 and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "1"
+  ]
+}

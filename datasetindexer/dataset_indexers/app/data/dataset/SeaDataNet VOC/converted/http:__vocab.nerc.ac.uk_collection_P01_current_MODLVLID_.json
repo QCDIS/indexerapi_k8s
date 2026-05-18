@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A dimensionless label applied to a layer in a 3-D grid of data.  For oceanographic models a layer represents the spatial coverage for a range of depths in the water body."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MODLVLID"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-06-04T15:37:47"
+  ],
+  "potential_topics": [
+    "water",
+    "dimensionless",
+    "represents",
+    "coverage",
+    "spatial",
+    "layer",
+    "grid",
+    "oceanographic",
+    "label",
+    "applied",
+    "range"
+  ],
+  "publication_year": [
+    "2013-06-04T15:37:47"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MODLVLID"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MODLVLID/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Model level number"
+  ],
+  "version": [
+    "1"
+  ]
+}

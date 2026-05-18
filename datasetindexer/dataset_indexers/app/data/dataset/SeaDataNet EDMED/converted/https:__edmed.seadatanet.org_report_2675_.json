@@ -1,0 +1,96 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Includes data obtained in the course of 17 oceanographic cruises performed between  1984 and 1993. A total of 1450 CTD stations have been carried out which covered the shelf to the Northwest of the Iberian Peninsula down to a depth of 500 m. In the course of the expedition carried out in 1992, the samplings were repeated three times in order to study the possible variations."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "oxygen",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "8036027"
+  ],
+  "instrument": [
+    "Fluorometers; CTD"
+  ],
+  "keywords": [
+    "Variable fluorescence parameters; Dissolved oxygen parameters in the water column; Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-02"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "salinity",
+    "peninsula",
+    "course",
+    "possible",
+    "fluorescence",
+    "study",
+    "temperature",
+    "oceanographic",
+    "oxygen",
+    "column",
+    "repeated",
+    "carried",
+    "shelf"
+  ],
+  "publication_year": [
+    "27 July 1984 - 1993"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2675/"
+  ],
+  "spatial_coverage": [
+    "the Iberian Peninsula",
+    "Cantabric Sea",
+    "Galicia"
+  ],
+  "temporal_coverage": [
+    "27 July 1984 - 1993",
+    "From 27 July 1984 - 1993"
+  ],
+  "title": [
+    "Hydrographic stations on the continental shelf N - NW of Spain (1984-1993)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CF12N387"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-04T17:29:46"
+  ],
+  "potential_topics": [
+    "name",
+    "inorganic",
+    "chemical",
+    "term",
+    "standard",
+    "bromine",
+    "mass",
+    "used",
+    "family"
+  ],
+  "publication_year": [
+    "2019-03-04T17:29:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12N387"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12N387/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_fraction_of_inorganic_bromine_in_air"
+  ],
+  "version": [
+    "2"
+  ]
+}

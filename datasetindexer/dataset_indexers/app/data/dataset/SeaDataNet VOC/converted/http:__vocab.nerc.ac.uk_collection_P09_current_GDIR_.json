@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The direction from which a gust event (generally regarded as an increase over sustained speed of more than 5 m/s lasting less than 20 seconds) is blowing"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::GDIR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-03"
+  ],
+  "potential_topics": [
+    "gust",
+    "increase",
+    "speed",
+    "less",
+    "regarded",
+    "lasting",
+    "sustained",
+    "blowing",
+    "event",
+    "direction"
+  ],
+  "publication_year": [
+    "2010-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::GDIR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/GDIR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "GUST WIND DIRECTION"
+  ],
+  "version": [
+    "1"
+  ]
+}

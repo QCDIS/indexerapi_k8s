@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter",
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CF14N61"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-12"
+  ],
+  "potential_topics": [
+    "organic",
+    "sinking",
+    "flux",
+    "solid",
+    "particulate",
+    "term",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2018-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N61"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N61/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "sinking_mole_flux_of_particulate_organic_nitrogen_in_sea_water"
+  ],
+  "version": [
+    "3"
+  ]
+}

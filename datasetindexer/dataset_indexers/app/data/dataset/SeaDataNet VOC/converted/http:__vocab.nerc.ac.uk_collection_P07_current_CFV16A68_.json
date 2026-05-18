@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area.  \"Wood debris\" means dead organic matter composed of coarse wood.  It is distinct from litter."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P07::CFV16A68"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T15:20:51"
+  ],
+  "potential_topics": [
+    "coarse",
+    "dead",
+    "unit",
+    "composed",
+    "organic",
+    "matter",
+    "distinct",
+    "quantity",
+    "per",
+    "indicates"
+  ],
+  "publication_year": [
+    "2018-04-16T15:20:51"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A68"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A68/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "wood_debris_carbon_content"
+  ],
+  "version": [
+    "2"
+  ]
+}

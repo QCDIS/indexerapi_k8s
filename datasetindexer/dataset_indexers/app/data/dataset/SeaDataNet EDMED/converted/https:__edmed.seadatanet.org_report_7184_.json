@@ -1,0 +1,90 @@
+{
+  "contact": [
+    "Magnus Wenzer"
+  ],
+  "contributor": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "creator": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "description": [
+    "Using satellite data and coastal High Frequency Radar (HFR) to map and validate sea surface currents and to detect ships in Skagerrak Currents as recorded by HFR (CODAR Ocean Sensors) for the V\u00c3\u00a4der\u00c3\u00b6arna area, 2014 - 2015."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "ocean sound",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition",
+    "ocean colour"
+  ],
+  "identifier": [
+    "HFR data from VADE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-02-03"
+  ],
+  "potential_topics": [
+    "water",
+    "radar",
+    "satellite",
+    "horizontal",
+    "velocity",
+    "column",
+    "frequency",
+    "high",
+    "data",
+    "map",
+    "ocean",
+    "coastal"
+  ],
+  "publication_year": [
+    "2014 - 2015"
+  ],
+  "publisher": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/7184/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "2014 - 2015"
+  ],
+  "title": [
+    "High Frequency Radar from Vaderoarna, Sweden (2014 - 2015)"
+  ],
+  "version": [
+    null
+  ]
+}

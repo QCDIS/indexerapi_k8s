@@ -1,0 +1,77 @@
+{
+  "contact": [
+    "Alexander Danilov"
+  ],
+  "contributor": [
+    "Antarctic Research Institute"
+  ],
+  "creator": [
+    "Antarctic Research Institute"
+  ],
+  "description": [
+    "The data set contains ice observations made by Russian research vessels (50 cruises). \nThe data are checked visually, syntactically and for limiting values."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "35004005"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Bathymetry and Elevation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "ice",
+    "research",
+    "syntactically",
+    "set",
+    "limiting",
+    "made",
+    "data",
+    "contains"
+  ],
+  "publication_year": [
+    "1893 - 1993"
+  ],
+  "publisher": [
+    "Antarctic Research Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2472/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1893 - 1993"
+  ],
+  "title": [
+    "Data base of thermohaline characteristics over Arctic Ocean"
+  ],
+  "version": [
+    null
+  ]
+}

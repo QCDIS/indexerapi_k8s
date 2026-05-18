@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Net primary productivity is the excess of gross_primary_productivity (rate of synthesis of biomass per unit area from inorganic precursors by autotrophs, or \"producers\", especially by photosynthesising plants using sunlight for energy) over the rate at which they themselves respire some of this biomass (plant_respiration, assuming all producers to be plants).  \"Productivity of carbon\" refers to the production of biomass expressed as the mass of carbon which it contains. \"Productivity\" means production per unit area."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "inorganic carbon",
+    "stable carbon isotopes",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "SDN:P07::CFV16A24"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-11"
+  ],
+  "potential_topics": [
+    "productivity",
+    "production",
+    "biomass",
+    "unit",
+    "rate",
+    "carbon",
+    "per",
+    "area"
+  ],
+  "publication_year": [
+    "2013-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV16A24"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV16A24/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "net_primary_productivity_of_carbon_accumulated_in_wood"
+  ],
+  "version": [
+    "3"
+  ]
+}

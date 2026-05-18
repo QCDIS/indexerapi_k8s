@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "External Business",
+    "Ross Brown",
+    "Nigel Shillabeer"
+  ],
+  "contributor": [
+    "Brixham Environmental Laboratory",
+    "AstraZeneca"
+  ],
+  "creator": [
+    "Brixham Environmental Laboratory",
+    "AstraZeneca"
+  ],
+  "description": [
+    "The data available is limited to a single dataset around a single industrial discharge."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1090012"
+  ],
+  "instrument": [
+    "Benthos samplers; in-situ particle sizers"
+  ],
+  "keywords": [
+    "Fauna abundance per unit area of the bed; Insect and earthworm taxonomy-related abundance per unit area of the littoral zone; Insect and earthworm taxonomy-related abundance per unit area of the bed; Zoobenthos taxonomy-related abundance per unit area of the littoral zone; Sediment grain size parameters; Zoobenthos taxonomic abundance; Zoobenthos taxonomy-related counts"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "area",
+    "data",
+    "insect",
+    "littoral",
+    "industrial",
+    "unit",
+    "earthworm",
+    "abundance",
+    "per"
+  ],
+  "publication_year": [
+    "1985 to 1989"
+  ],
+  "publisher": [
+    "Brixham Environmental Laboratory",
+    "AstraZeneca"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/866/"
+  ],
+  "spatial_coverage": [
+    "Humber",
+    "England",
+    "North Ferriby"
+  ],
+  "temporal_coverage": [
+    "From 1985 to 1989",
+    "1985 to 1989"
+  ],
+  "title": [
+    "Industrial discharge surveys, Humber, east coast of England (1985-1989)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,2900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Becquerels per square metre</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P06/current/BQSM/">http://vocab.nerc.ac.uk/collection/P06/current/BQSM/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P06/current/">BODC-approved data storage units</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Bq/m^2
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">One radioactive disintegration per second per SI unit area.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2015-03-26T14:48:06</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P06::BQSM</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P06/current/BQSM/1/">1</a></td>
+            </tr>
+          
+        
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">1</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+						
+							<td>
+								QUDT concepts 
+							</td>
+							<td colspan="1"><a href="http://qudt.org/vocab/unit/BQ-PER-M2">http://qudt.org/vocab/unit/BQ-PER-M2</a></td><td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/E/391182/">Mapping: 391182</a></td>
+						
+							</td>
+						
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/X210XINV/">X210XINV</a></code></td>
+                <td>Excess activity inventory of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/549546/">Mapping: 549546</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/X210EINV/">X210EINV</a></code></td>
+                <td>Excess activity inventory standard error of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/549550/">Mapping: 549550</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (363)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FKH485EY/">FKH485EY</a></code></td>
+                <td>surface_radioactivity_content</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439207/">Mapping: 1439207</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q3H382LX/">Q3H382LX</a></code></td>
+                <td>surface_radioactivity_content_of_101Mo</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439291/">Mapping: 1439291</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MMUG7PMI/">MMUG7PMI</a></code></td>
+                <td>surface_radioactivity_content_of_101Tc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439563/">Mapping: 1439563</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JRYRLENJ/">JRYRLENJ</a></code></td>
+                <td>surface_radioactivity_content_of_102Mo</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439566/">Mapping: 1439566</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CTNNMI6G/">CTNNMI6G</a></code></td>
+                <td>surface_radioactivity_content_of_102mTc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439562/">Mapping: 1439562</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J9O9W6EG/">J9O9W6EG</a></code></td>
+                <td>surface_radioactivity_content_of_102Tc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439561/">Mapping: 1439561</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H9MX26ME/">H9MX26ME</a></code></td>
+                <td>surface_radioactivity_content_of_103mRh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439771/">Mapping: 1439771</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/34XXBP6R/">34XXBP6R</a></code></td>
+                <td>surface_radioactivity_content_of_103Ru</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439774/">Mapping: 1439774</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QPKERA6T/">QPKERA6T</a></code></td>
+                <td>surface_radioactivity_content_of_104Tc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439560/">Mapping: 1439560</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CCNLNIHM/">CCNLNIHM</a></code></td>
+                <td>surface_radioactivity_content_of_105mRh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439770/">Mapping: 1439770</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZXDAMK75/">ZXDAMK75</a></code></td>
+                <td>surface_radioactivity_content_of_105Rh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439769/">Mapping: 1439769</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F4EUFP48/">F4EUFP48</a></code></td>
+                <td>surface_radioactivity_content_of_105Ru</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439773/">Mapping: 1439773</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WB4QAY2N/">WB4QAY2N</a></code></td>
+                <td>surface_radioactivity_content_of_106mRh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439768/">Mapping: 1439768</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NAHAICWP/">NAHAICWP</a></code></td>
+                <td>surface_radioactivity_content_of_106Rh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439767/">Mapping: 1439767</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X51E8GMP/">X51E8GMP</a></code></td>
+                <td>surface_radioactivity_content_of_106Ru</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439772/">Mapping: 1439772</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F9CVXWYZ/">F9CVXWYZ</a></code></td>
+                <td>surface_radioactivity_content_of_107mPd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439612/">Mapping: 1439612</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D1NHU6H5/">D1NHU6H5</a></code></td>
+                <td>surface_radioactivity_content_of_107Pd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439611/">Mapping: 1439611</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3YPXA7VJ/">3YPXA7VJ</a></code></td>
+                <td>surface_radioactivity_content_of_107Rh</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439613/">Mapping: 1439613</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5HV8F33O/">5HV8F33O</a></code></td>
+                <td>surface_radioactivity_content_of_109mAg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439782/">Mapping: 1439782</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/52IUWBLO/">52IUWBLO</a></code></td>
+                <td>surface_radioactivity_content_of_109Pd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439288/">Mapping: 1439288</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZOTJCWUJ/">ZOTJCWUJ</a></code></td>
+                <td>surface_radioactivity_content_of_110mAg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439608/">Mapping: 1439608</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5WHTCL3T/">5WHTCL3T</a></code></td>
+                <td>surface_radioactivity_content_of_111Ag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439606/">Mapping: 1439606</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T0FQXBIC/">T0FQXBIC</a></code></td>
+                <td>surface_radioactivity_content_of_111mAg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439607/">Mapping: 1439607</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AN92DWEC/">AN92DWEC</a></code></td>
+                <td>surface_radioactivity_content_of_111mCd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439864/">Mapping: 1439864</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A1Q03958/">A1Q03958</a></code></td>
+                <td>surface_radioactivity_content_of_111mPd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439610/">Mapping: 1439610</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8GBSQ1PS/">8GBSQ1PS</a></code></td>
+                <td>surface_radioactivity_content_of_111Pd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439609/">Mapping: 1439609</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J57FPBOP/">J57FPBOP</a></code></td>
+                <td>surface_radioactivity_content_of_112Ag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439781/">Mapping: 1439781</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YDDTEOU5/">YDDTEOU5</a></code></td>
+                <td>surface_radioactivity_content_of_112Pd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439783/">Mapping: 1439783</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/06QUDWX0/">06QUDWX0</a></code></td>
+                <td>surface_radioactivity_content_of_113Ag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439779/">Mapping: 1439779</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SENVDGRH/">SENVDGRH</a></code></td>
+                <td>surface_radioactivity_content_of_113Cd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439862/">Mapping: 1439862</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U2SI4T3U/">U2SI4T3U</a></code></td>
+                <td>surface_radioactivity_content_of_113mAg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439780/">Mapping: 1439780</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RT0WIZ5D/">RT0WIZ5D</a></code></td>
+                <td>surface_radioactivity_content_of_113mCd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439863/">Mapping: 1439863</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XFWO8ES1/">XFWO8ES1</a></code></td>
+                <td>surface_radioactivity_content_of_113mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439758/">Mapping: 1439758</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6YJGL585/">6YJGL585</a></code></td>
+                <td>surface_radioactivity_content_of_115Ag</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439777/">Mapping: 1439777</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/18GSR3VF/">18GSR3VF</a></code></td>
+                <td>surface_radioactivity_content_of_115Cd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439762/">Mapping: 1439762</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YVCZHRK1/">YVCZHRK1</a></code></td>
+                <td>surface_radioactivity_content_of_115In</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439756/">Mapping: 1439756</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V6L18VRV/">V6L18VRV</a></code></td>
+                <td>surface_radioactivity_content_of_115mAg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439778/">Mapping: 1439778</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G4OS42JH/">G4OS42JH</a></code></td>
+                <td>surface_radioactivity_content_of_115mCd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439285/">Mapping: 1439285</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FY914OE0/">FY914OE0</a></code></td>
+                <td>surface_radioactivity_content_of_115mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439757/">Mapping: 1439757</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7CQEXEJE/">7CQEXEJE</a></code></td>
+                <td>surface_radioactivity_content_of_116In</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439754/">Mapping: 1439754</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ILBKWZFP/">ILBKWZFP</a></code></td>
+                <td>surface_radioactivity_content_of_116mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439755/">Mapping: 1439755</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BTKWOTWW/">BTKWOTWW</a></code></td>
+                <td>surface_radioactivity_content_of_117Cd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439760/">Mapping: 1439760</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/45XGD9AU/">45XGD9AU</a></code></td>
+                <td>surface_radioactivity_content_of_117In</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439752/">Mapping: 1439752</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S9E6COR5/">S9E6COR5</a></code></td>
+                <td>surface_radioactivity_content_of_117mCd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439761/">Mapping: 1439761</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U6CGJGJG/">U6CGJGJG</a></code></td>
+                <td>surface_radioactivity_content_of_117mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439753/">Mapping: 1439753</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FXPOMWE7/">FXPOMWE7</a></code></td>
+                <td>surface_radioactivity_content_of_117mSn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439601/">Mapping: 1439601</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YKMLLS0Y/">YKMLLS0Y</a></code></td>
+                <td>surface_radioactivity_content_of_118Cd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439759/">Mapping: 1439759</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KGVWERQV/">KGVWERQV</a></code></td>
+                <td>surface_radioactivity_content_of_118In</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439604/">Mapping: 1439604</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KPQLEFKJ/">KPQLEFKJ</a></code></td>
+                <td>surface_radioactivity_content_of_118mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439605/">Mapping: 1439605</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D4AEX5R2/">D4AEX5R2</a></code></td>
+                <td>surface_radioactivity_content_of_119In</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439602/">Mapping: 1439602</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/69RPFHOR/">69RPFHOR</a></code></td>
+                <td>surface_radioactivity_content_of_119mIn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439603/">Mapping: 1439603</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MK63AMH2/">MK63AMH2</a></code></td>
+                <td>surface_radioactivity_content_of_119mSn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439600/">Mapping: 1439600</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8YU5J8HW/">8YU5J8HW</a></code></td>
+                <td>surface_radioactivity_content_of_11C</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439653/">Mapping: 1439653</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1HQVJE57/">1HQVJE57</a></code></td>
+                <td>surface_radioactivity_content_of_121mSn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439697/">Mapping: 1439697</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LZ2INFDX/">LZ2INFDX</a></code></td>
+                <td>surface_radioactivity_content_of_121Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439282/">Mapping: 1439282</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZBSIHW1O/">ZBSIHW1O</a></code></td>
+                <td>surface_radioactivity_content_of_123mSn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439599/">Mapping: 1439599</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AA7RJCCX/">AA7RJCCX</a></code></td>
+                <td>surface_radioactivity_content_of_123Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439598/">Mapping: 1439598</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2W7BHXI3/">2W7BHXI3</a></code></td>
+                <td>surface_radioactivity_content_of_124mSb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439856/">Mapping: 1439856</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8XNUBJ60/">8XNUBJ60</a></code></td>
+                <td>surface_radioactivity_content_of_124Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439855/">Mapping: 1439855</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K8KBEXRC/">K8KBEXRC</a></code></td>
+                <td>surface_radioactivity_content_of_125mTe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439849/">Mapping: 1439849</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0L7JO278/">0L7JO278</a></code></td>
+                <td>surface_radioactivity_content_of_125Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439751/">Mapping: 1439751</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VILM01EW/">VILM01EW</a></code></td>
+                <td>surface_radioactivity_content_of_125Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439861/">Mapping: 1439861</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4CZT4K85/">4CZT4K85</a></code></td>
+                <td>surface_radioactivity_content_of_126mSb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439597/">Mapping: 1439597</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZRPY4AMP/">ZRPY4AMP</a></code></td>
+                <td>surface_radioactivity_content_of_126Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439596/">Mapping: 1439596</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O9ZTBNCK/">O9ZTBNCK</a></code></td>
+                <td>surface_radioactivity_content_of_126Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439860/">Mapping: 1439860</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UYLGXAPN/">UYLGXAPN</a></code></td>
+                <td>surface_radioactivity_content_of_127mTe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439848/">Mapping: 1439848</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6SJDYZME/">6SJDYZME</a></code></td>
+                <td>surface_radioactivity_content_of_127Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439854/">Mapping: 1439854</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UDFA4QV0/">UDFA4QV0</a></code></td>
+                <td>surface_radioactivity_content_of_127Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439859/">Mapping: 1439859</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XNJ2MBE6/">XNJ2MBE6</a></code></td>
+                <td>surface_radioactivity_content_of_127Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439847/">Mapping: 1439847</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FDEUBXYJ/">FDEUBXYJ</a></code></td>
+                <td>surface_radioactivity_content_of_128mSb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439853/">Mapping: 1439853</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3ULRAZF7/">3ULRAZF7</a></code></td>
+                <td>surface_radioactivity_content_of_128Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439852/">Mapping: 1439852</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YXJF61PR/">YXJF61PR</a></code></td>
+                <td>surface_radioactivity_content_of_128Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439858/">Mapping: 1439858</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SFP3I3Q6/">SFP3I3Q6</a></code></td>
+                <td>surface_radioactivity_content_of_129I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439743/">Mapping: 1439743</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/H0NK3B90/">H0NK3B90</a></code></td>
+                <td>surface_radioactivity_content_of_129mTe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439846/">Mapping: 1439846</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/41DS5UVP/">41DS5UVP</a></code></td>
+                <td>surface_radioactivity_content_of_129mXe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439843/">Mapping: 1439843</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RFG9S0U3/">RFG9S0U3</a></code></td>
+                <td>surface_radioactivity_content_of_129Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439279/">Mapping: 1439279</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4O9B7F67/">4O9B7F67</a></code></td>
+                <td>surface_radioactivity_content_of_129Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439750/">Mapping: 1439750</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TBK8EI6R/">TBK8EI6R</a></code></td>
+                <td>surface_radioactivity_content_of_130I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439741/">Mapping: 1439741</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M0FPGP81/">M0FPGP81</a></code></td>
+                <td>surface_radioactivity_content_of_130mI</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439742/">Mapping: 1439742</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6Q586TEA/">6Q586TEA</a></code></td>
+                <td>surface_radioactivity_content_of_130mSb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439548/">Mapping: 1439548</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A7U2L9A8/">A7U2L9A8</a></code></td>
+                <td>surface_radioactivity_content_of_130Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439851/">Mapping: 1439851</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DZLG2A78/">DZLG2A78</a></code></td>
+                <td>surface_radioactivity_content_of_130Sn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439857/">Mapping: 1439857</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZF05JOPG/">ZF05JOPG</a></code></td>
+                <td>surface_radioactivity_content_of_131I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439740/">Mapping: 1439740</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NA7CGUTJ/">NA7CGUTJ</a></code></td>
+                <td>surface_radioactivity_content_of_131mTe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439749/">Mapping: 1439749</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CWV3HDDQ/">CWV3HDDQ</a></code></td>
+                <td>surface_radioactivity_content_of_131mXe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439842/">Mapping: 1439842</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/28WV1HCW/">28WV1HCW</a></code></td>
+                <td>surface_radioactivity_content_of_131Sb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439850/">Mapping: 1439850</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HSKA3WJU/">HSKA3WJU</a></code></td>
+                <td>surface_radioactivity_content_of_131Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439748/">Mapping: 1439748</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WQNRZQG1/">WQNRZQG1</a></code></td>
+                <td>surface_radioactivity_content_of_132I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439276/">Mapping: 1439276</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4UJ0X79G/">4UJ0X79G</a></code></td>
+                <td>surface_radioactivity_content_of_132Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439747/">Mapping: 1439747</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQQTA1XU/">PQQTA1XU</a></code></td>
+                <td>surface_radioactivity_content_of_133I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439738/">Mapping: 1439738</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X2UNXGGP/">X2UNXGGP</a></code></td>
+                <td>surface_radioactivity_content_of_133mI</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439739/">Mapping: 1439739</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9463AFMD/">9463AFMD</a></code></td>
+                <td>surface_radioactivity_content_of_133mTe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439746/">Mapping: 1439746</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I93Q99NX/">I93Q99NX</a></code></td>
+                <td>surface_radioactivity_content_of_133mXe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439841/">Mapping: 1439841</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PKNTEJP8/">PKNTEJP8</a></code></td>
+                <td>surface_radioactivity_content_of_133Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439745/">Mapping: 1439745</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q484Y0FK/">Q484Y0FK</a></code></td>
+                <td>surface_radioactivity_content_of_133Xe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439840/">Mapping: 1439840</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NIHUDHJO/">NIHUDHJO</a></code></td>
+                <td>surface_radioactivity_content_of_134Cs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439093/">Mapping: 1439093</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/II55MZMS/">II55MZMS</a></code></td>
+                <td>surface_radioactivity_content_of_134I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439844/">Mapping: 1439844</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MZFOLS4X/">MZFOLS4X</a></code></td>
+                <td>surface_radioactivity_content_of_134mCs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439835/">Mapping: 1439835</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/82BHCZEX/">82BHCZEX</a></code></td>
+                <td>surface_radioactivity_content_of_134mI</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439845/">Mapping: 1439845</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2S0BBV0F/">2S0BBV0F</a></code></td>
+                <td>surface_radioactivity_content_of_134mXe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439776/">Mapping: 1439776</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4MODYAJ8/">4MODYAJ8</a></code></td>
+                <td>surface_radioactivity_content_of_134Te</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439744/">Mapping: 1439744</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0WLLW4O2/">0WLLW4O2</a></code></td>
+                <td>surface_radioactivity_content_of_135Cs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439833/">Mapping: 1439833</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AFZN3MEY/">AFZN3MEY</a></code></td>
+                <td>surface_radioactivity_content_of_135I</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439737/">Mapping: 1439737</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GIPYF1PK/">GIPYF1PK</a></code></td>
+                <td>surface_radioactivity_content_of_135mBa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439547/">Mapping: 1439547</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N5S4NYBR/">N5S4NYBR</a></code></td>
+                <td>surface_radioactivity_content_of_135mCs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439834/">Mapping: 1439834</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I5BH1IZU/">I5BH1IZU</a></code></td>
+                <td>surface_radioactivity_content_of_135mXe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439839/">Mapping: 1439839</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UN1IWRKL/">UN1IWRKL</a></code></td>
+                <td>surface_radioactivity_content_of_135Xe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439838/">Mapping: 1439838</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TGJ2HA3H/">TGJ2HA3H</a></code></td>
+                <td>surface_radioactivity_content_of_136Cs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439832/">Mapping: 1439832</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JQ5TP0V3/">JQ5TP0V3</a></code></td>
+                <td>surface_radioactivity_content_of_137Cs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439831/">Mapping: 1439831</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TXVBVX0A/">TXVBVX0A</a></code></td>
+                <td>surface_radioactivity_content_of_137mBa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439736/">Mapping: 1439736</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A9G0MM0M/">A9G0MM0M</a></code></td>
+                <td>surface_radioactivity_content_of_137Xe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439837/">Mapping: 1439837</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RPPL9QNU/">RPPL9QNU</a></code></td>
+                <td>surface_radioactivity_content_of_138Cs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439830/">Mapping: 1439830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1VVUYJ1Q/">1VVUYJ1Q</a></code></td>
+                <td>surface_radioactivity_content_of_138Xe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439836/">Mapping: 1439836</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UPTR5U8R/">UPTR5U8R</a></code></td>
+                <td>surface_radioactivity_content_of_139Ba</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439546/">Mapping: 1439546</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZNSX059Q/">ZNSX059Q</a></code></td>
+                <td>surface_radioactivity_content_of_13N</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439763/">Mapping: 1439763</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MJY958BB/">MJY958BB</a></code></td>
+                <td>surface_radioactivity_content_of_140Ba</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439545/">Mapping: 1439545</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BEKZTG9T/">BEKZTG9T</a></code></td>
+                <td>surface_radioactivity_content_of_140La</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439544/">Mapping: 1439544</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/13WGHAZA/">13WGHAZA</a></code></td>
+                <td>surface_radioactivity_content_of_141Ce</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439540/">Mapping: 1439540</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YVK6FU3E/">YVK6FU3E</a></code></td>
+                <td>surface_radioactivity_content_of_141La</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439543/">Mapping: 1439543</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DW35XFAS/">DW35XFAS</a></code></td>
+                <td>surface_radioactivity_content_of_142Ce</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439539/">Mapping: 1439539</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WFVHWGY0/">WFVHWGY0</a></code></td>
+                <td>surface_radioactivity_content_of_142La</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439542/">Mapping: 1439542</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YX0IMWLX/">YX0IMWLX</a></code></td>
+                <td>surface_radioactivity_content_of_142mPr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438960/">Mapping: 1438960</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EIWG7BTQ/">EIWG7BTQ</a></code></td>
+                <td>surface_radioactivity_content_of_142Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439535/">Mapping: 1439535</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1A1V7S87/">1A1V7S87</a></code></td>
+                <td>surface_radioactivity_content_of_143Ce</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439538/">Mapping: 1439538</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VLDHLPQT/">VLDHLPQT</a></code></td>
+                <td>surface_radioactivity_content_of_143La</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439541/">Mapping: 1439541</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P88KQPO4/">P88KQPO4</a></code></td>
+                <td>surface_radioactivity_content_of_143Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439534/">Mapping: 1439534</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NX8YMUKU/">NX8YMUKU</a></code></td>
+                <td>surface_radioactivity_content_of_144Ce</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439537/">Mapping: 1439537</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FWUOG935/">FWUOG935</a></code></td>
+                <td>surface_radioactivity_content_of_144mPr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439533/">Mapping: 1439533</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P20CK1W9/">P20CK1W9</a></code></td>
+                <td>surface_radioactivity_content_of_144Nd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439478/">Mapping: 1439478</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QTWB5ITO/">QTWB5ITO</a></code></td>
+                <td>surface_radioactivity_content_of_144Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439479/">Mapping: 1439479</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZJ9UT8HS/">ZJ9UT8HS</a></code></td>
+                <td>surface_radioactivity_content_of_145Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439532/">Mapping: 1439532</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VGXTAJQ9/">VGXTAJQ9</a></code></td>
+                <td>surface_radioactivity_content_of_146Ce</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439536/">Mapping: 1439536</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZIQR6M5K/">ZIQR6M5K</a></code></td>
+                <td>surface_radioactivity_content_of_146Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439531/">Mapping: 1439531</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HGUX3KLT/">HGUX3KLT</a></code></td>
+                <td>surface_radioactivity_content_of_147Nd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439477/">Mapping: 1439477</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IZ5VGXQQ/">IZ5VGXQQ</a></code></td>
+                <td>surface_radioactivity_content_of_147Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439474/">Mapping: 1439474</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/68E18PKZ/">68E18PKZ</a></code></td>
+                <td>surface_radioactivity_content_of_147Pr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439530/">Mapping: 1439530</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AZJK9NMQ/">AZJK9NMQ</a></code></td>
+                <td>surface_radioactivity_content_of_147Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439524/">Mapping: 1439524</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9F59UO5F/">9F59UO5F</a></code></td>
+                <td>surface_radioactivity_content_of_148mPm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439829/">Mapping: 1439829</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M0QBPPGA/">M0QBPPGA</a></code></td>
+                <td>surface_radioactivity_content_of_148Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439528/">Mapping: 1439528</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4KYNIHSD/">4KYNIHSD</a></code></td>
+                <td>surface_radioactivity_content_of_148Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439523/">Mapping: 1439523</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HMIY85S5/">HMIY85S5</a></code></td>
+                <td>surface_radioactivity_content_of_149Nd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439529/">Mapping: 1439529</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/E1RI752Z/">E1RI752Z</a></code></td>
+                <td>surface_radioactivity_content_of_149Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438959/">Mapping: 1438959</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WRCKLU9K/">WRCKLU9K</a></code></td>
+                <td>surface_radioactivity_content_of_149Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439827/">Mapping: 1439827</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1RFM07BV/">1RFM07BV</a></code></td>
+                <td>surface_radioactivity_content_of_150Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439527/">Mapping: 1439527</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1WRX8EPL/">1WRX8EPL</a></code></td>
+                <td>surface_radioactivity_content_of_151Nd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439476/">Mapping: 1439476</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1IY2MG8V/">1IY2MG8V</a></code></td>
+                <td>surface_radioactivity_content_of_151Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439526/">Mapping: 1439526</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V48ALS3P/">V48ALS3P</a></code></td>
+                <td>surface_radioactivity_content_of_151Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439826/">Mapping: 1439826</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O119RLKY/">O119RLKY</a></code></td>
+                <td>surface_radioactivity_content_of_152mPm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439828/">Mapping: 1439828</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/K3QWPGJ4/">K3QWPGJ4</a></code></td>
+                <td>surface_radioactivity_content_of_152Nd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439475/">Mapping: 1439475</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/D22YYKEJ/">D22YYKEJ</a></code></td>
+                <td>surface_radioactivity_content_of_152Pm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439525/">Mapping: 1439525</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/504FSRM3/">504FSRM3</a></code></td>
+                <td>surface_radioactivity_content_of_153Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439825/">Mapping: 1439825</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NBXJTY14/">NBXJTY14</a></code></td>
+                <td>surface_radioactivity_content_of_154Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439822/">Mapping: 1439822</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RVR8AJ1G/">RVR8AJ1G</a></code></td>
+                <td>surface_radioactivity_content_of_155Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439821/">Mapping: 1439821</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CTAIH36C/">CTAIH36C</a></code></td>
+                <td>surface_radioactivity_content_of_155Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439824/">Mapping: 1439824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BHE49LO4/">BHE49LO4</a></code></td>
+                <td>surface_radioactivity_content_of_156Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439820/">Mapping: 1439820</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9DJWC2S1/">9DJWC2S1</a></code></td>
+                <td>surface_radioactivity_content_of_156Sm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439823/">Mapping: 1439823</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/L1031JZR/">L1031JZR</a></code></td>
+                <td>surface_radioactivity_content_of_157Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439595/">Mapping: 1439595</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/62CID062/">62CID062</a></code></td>
+                <td>surface_radioactivity_content_of_158Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439594/">Mapping: 1439594</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IKCO2MFI/">IKCO2MFI</a></code></td>
+                <td>surface_radioactivity_content_of_159Eu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439593/">Mapping: 1439593</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VP4DAED6/">VP4DAED6</a></code></td>
+                <td>surface_radioactivity_content_of_159Gd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439592/">Mapping: 1439592</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CS1ZO1OS/">CS1ZO1OS</a></code></td>
+                <td>surface_radioactivity_content_of_15O</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439559/">Mapping: 1439559</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FGZVIH2X/">FGZVIH2X</a></code></td>
+                <td>surface_radioactivity_content_of_160Tb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439696/">Mapping: 1439696</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HB6SWC57/">HB6SWC57</a></code></td>
+                <td>surface_radioactivity_content_of_161Tb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439695/">Mapping: 1439695</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IJI9WH1M/">IJI9WH1M</a></code></td>
+                <td>surface_radioactivity_content_of_162Gd</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438957/">Mapping: 1438957</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1S2IV51Z/">1S2IV51Z</a></code></td>
+                <td>surface_radioactivity_content_of_162mTb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439590/">Mapping: 1439590</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BKVJGRWK/">BKVJGRWK</a></code></td>
+                <td>surface_radioactivity_content_of_162Tb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439522/">Mapping: 1439522</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4HYC9MDK/">4HYC9MDK</a></code></td>
+                <td>surface_radioactivity_content_of_163Tb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439521/">Mapping: 1439521</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z31MNO6Q/">Z31MNO6Q</a></code></td>
+                <td>surface_radioactivity_content_of_165Dy</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439520/">Mapping: 1439520</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N6TBQ5BU/">N6TBQ5BU</a></code></td>
+                <td>surface_radioactivity_content_of_18F</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439558/">Mapping: 1439558</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EZPJN11Z/">EZPJN11Z</a></code></td>
+                <td>surface_radioactivity_content_of_206Hg</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439819/">Mapping: 1439819</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UDRWK681/">UDRWK681</a></code></td>
+                <td>surface_radioactivity_content_of_206Tl</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439818/">Mapping: 1439818</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2AI7HE2F/">2AI7HE2F</a></code></td>
+                <td>surface_radioactivity_content_of_207mPb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439813/">Mapping: 1439813</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F90UYJIP/">F90UYJIP</a></code></td>
+                <td>surface_radioactivity_content_of_207Tl</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439817/">Mapping: 1439817</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9NLB8450/">9NLB8450</a></code></td>
+                <td>surface_radioactivity_content_of_208Tl</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439816/">Mapping: 1439816</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/1R3TWUI7/">1R3TWUI7</a></code></td>
+                <td>surface_radioactivity_content_of_209Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439691/">Mapping: 1439691</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Y63F4I2Q/">Y63F4I2Q</a></code></td>
+                <td>surface_radioactivity_content_of_209Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439812/">Mapping: 1439812</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V3ON2UDA/">V3ON2UDA</a></code></td>
+                <td>surface_radioactivity_content_of_209Tl</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439815/">Mapping: 1439815</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3EA1SMPO/">3EA1SMPO</a></code></td>
+                <td>surface_radioactivity_content_of_210Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439588/">Mapping: 1439588</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GHUC3LDE/">GHUC3LDE</a></code></td>
+                <td>surface_radioactivity_content_of_210Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439694/">Mapping: 1439694</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KKOZPKWO/">KKOZPKWO</a></code></td>
+                <td>surface_radioactivity_content_of_210Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439810/">Mapping: 1439810</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/L1ZLJUHD/">L1ZLJUHD</a></code></td>
+                <td>surface_radioactivity_content_of_210Tl</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439814/">Mapping: 1439814</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/N4AII95X/">N4AII95X</a></code></td>
+                <td>surface_radioactivity_content_of_211Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439690/">Mapping: 1439690</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7M8RPACU/">7M8RPACU</a></code></td>
+                <td>surface_radioactivity_content_of_211Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438954/">Mapping: 1438954</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QCFSIK8E/">QCFSIK8E</a></code></td>
+                <td>surface_radioactivity_content_of_211Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439809/">Mapping: 1439809</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6YCFS72W/">6YCFS72W</a></code></td>
+                <td>surface_radioactivity_content_of_212Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439587/">Mapping: 1439587</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PM8QT92Y/">PM8QT92Y</a></code></td>
+                <td>surface_radioactivity_content_of_212Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439693/">Mapping: 1439693</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWDW5COF/">JWDW5COF</a></code></td>
+                <td>surface_radioactivity_content_of_212Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439808/">Mapping: 1439808</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NDZ0FTXT/">NDZ0FTXT</a></code></td>
+                <td>surface_radioactivity_content_of_213Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439586/">Mapping: 1439586</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VCNNO7VH/">VCNNO7VH</a></code></td>
+                <td>surface_radioactivity_content_of_213Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439692/">Mapping: 1439692</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FM5V7JV8/">FM5V7JV8</a></code></td>
+                <td>surface_radioactivity_content_of_213Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439807/">Mapping: 1439807</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8XAUWCJF/">8XAUWCJF</a></code></td>
+                <td>surface_radioactivity_content_of_214Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439689/">Mapping: 1439689</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/HWAWCA76/">HWAWCA76</a></code></td>
+                <td>surface_radioactivity_content_of_214Pb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439589/">Mapping: 1439589</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XG6OFMY6/">XG6OFMY6</a></code></td>
+                <td>surface_radioactivity_content_of_214Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439591/">Mapping: 1439591</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IPSPJ5QW/">IPSPJ5QW</a></code></td>
+                <td>surface_radioactivity_content_of_215At</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439805/">Mapping: 1439805</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UWKRSRXF/">UWKRSRXF</a></code></td>
+                <td>surface_radioactivity_content_of_215Bi</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439811/">Mapping: 1439811</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WWDGLOT3/">WWDGLOT3</a></code></td>
+                <td>surface_radioactivity_content_of_215Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439806/">Mapping: 1439806</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DWPJP8AY/">DWPJP8AY</a></code></td>
+                <td>surface_radioactivity_content_of_216At</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439804/">Mapping: 1439804</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B02T5FC0/">B02T5FC0</a></code></td>
+                <td>surface_radioactivity_content_of_216Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439688/">Mapping: 1439688</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9OWOYYHF/">9OWOYYHF</a></code></td>
+                <td>surface_radioactivity_content_of_217At</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439803/">Mapping: 1439803</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9XIUMYGE/">9XIUMYGE</a></code></td>
+                <td>surface_radioactivity_content_of_217Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439735/">Mapping: 1439735</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EPEHJBCO/">EPEHJBCO</a></code></td>
+                <td>surface_radioactivity_content_of_218At</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439687/">Mapping: 1439687</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/P40R70T2/">P40R70T2</a></code></td>
+                <td>surface_radioactivity_content_of_218Po</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439089/">Mapping: 1439089</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CI25EOUL/">CI25EOUL</a></code></td>
+                <td>surface_radioactivity_content_of_218Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439721/">Mapping: 1439721</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TSM7P267/">TSM7P267</a></code></td>
+                <td>surface_radioactivity_content_of_219At</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439802/">Mapping: 1439802</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VSZ67C2K/">VSZ67C2K</a></code></td>
+                <td>surface_radioactivity_content_of_219Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439734/">Mapping: 1439734</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OBBY8201/">OBBY8201</a></code></td>
+                <td>surface_radioactivity_content_of_220Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439720/">Mapping: 1439720</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A9AD51BZ/">A9AD51BZ</a></code></td>
+                <td>surface_radioactivity_content_of_221Fr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439733/">Mapping: 1439733</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GLV35O6U/">GLV35O6U</a></code></td>
+                <td>surface_radioactivity_content_of_221Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439719/">Mapping: 1439719</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AHOA80OD/">AHOA80OD</a></code></td>
+                <td>surface_radioactivity_content_of_222Fr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439732/">Mapping: 1439732</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/97AN18NH/">97AN18NH</a></code></td>
+                <td>surface_radioactivity_content_of_222Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439684/">Mapping: 1439684</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2YHO1NVH/">2YHO1NVH</a></code></td>
+                <td>surface_radioactivity_content_of_222Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439801/">Mapping: 1439801</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CD12V8PY/">CD12V8PY</a></code></td>
+                <td>surface_radioactivity_content_of_223Fr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439800/">Mapping: 1439800</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M7661BKO/">M7661BKO</a></code></td>
+                <td>surface_radioactivity_content_of_223Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439086/">Mapping: 1439086</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9NN2YOQ0/">9NN2YOQ0</a></code></td>
+                <td>surface_radioactivity_content_of_223Rn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439685/">Mapping: 1439685</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V2ANACEJ/">V2ANACEJ</a></code></td>
+                <td>surface_radioactivity_content_of_224Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439683/">Mapping: 1439683</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CHXE3LOX/">CHXE3LOX</a></code></td>
+                <td>surface_radioactivity_content_of_225Ac</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439681/">Mapping: 1439681</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0GPAPD4P/">0GPAPD4P</a></code></td>
+                <td>surface_radioactivity_content_of_225Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439682/">Mapping: 1439682</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F07IYNBF/">F07IYNBF</a></code></td>
+                <td>surface_radioactivity_content_of_226Ac</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439798/">Mapping: 1439798</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CF7JHMBE/">CF7JHMBE</a></code></td>
+                <td>surface_radioactivity_content_of_226Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439799/">Mapping: 1439799</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MPWU7SAM/">MPWU7SAM</a></code></td>
+                <td>surface_radioactivity_content_of_226Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439796/">Mapping: 1439796</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NMEKQ8AR/">NMEKQ8AR</a></code></td>
+                <td>surface_radioactivity_content_of_227Ac</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439686/">Mapping: 1439686</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/X9K9MYK0/">X9K9MYK0</a></code></td>
+                <td>surface_radioactivity_content_of_227Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439585/">Mapping: 1439585</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YLZAJFVS/">YLZAJFVS</a></code></td>
+                <td>surface_radioactivity_content_of_227Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439581/">Mapping: 1439581</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/R175YF3G/">R175YF3G</a></code></td>
+                <td>surface_radioactivity_content_of_228Ac</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439582/">Mapping: 1439582</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7ZC0ORUD/">7ZC0ORUD</a></code></td>
+                <td>surface_radioactivity_content_of_228Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439584/">Mapping: 1439584</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7AG9LEE7/">7AG9LEE7</a></code></td>
+                <td>surface_radioactivity_content_of_228Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439795/">Mapping: 1439795</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5OXHKUYV/">5OXHKUYV</a></code></td>
+                <td>surface_radioactivity_content_of_229Ac</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439797/">Mapping: 1439797</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3LHWCHI3/">3LHWCHI3</a></code></td>
+                <td>surface_radioactivity_content_of_229Ra</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439583/">Mapping: 1439583</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VN4RFRYC/">VN4RFRYC</a></code></td>
+                <td>surface_radioactivity_content_of_229Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439580/">Mapping: 1439580</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YMC52OKZ/">YMC52OKZ</a></code></td>
+                <td>surface_radioactivity_content_of_230Pa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439791/">Mapping: 1439791</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QR1UX2GN/">QR1UX2GN</a></code></td>
+                <td>surface_radioactivity_content_of_230Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439794/">Mapping: 1439794</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T811AIWV/">T811AIWV</a></code></td>
+                <td>surface_radioactivity_content_of_230U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439470/">Mapping: 1439470</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ARXW0V2G/">ARXW0V2G</a></code></td>
+                <td>surface_radioactivity_content_of_231Pa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439790/">Mapping: 1439790</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FMTSIANA/">FMTSIANA</a></code></td>
+                <td>surface_radioactivity_content_of_231Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439793/">Mapping: 1439793</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PNGZN8J0/">PNGZN8J0</a></code></td>
+                <td>surface_radioactivity_content_of_231U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439579/">Mapping: 1439579</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0R0JQ51G/">0R0JQ51G</a></code></td>
+                <td>surface_radioactivity_content_of_232Pa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439577/">Mapping: 1439577</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9WCH2TYI/">9WCH2TYI</a></code></td>
+                <td>surface_radioactivity_content_of_232Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439792/">Mapping: 1439792</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWQBZPI1/">JWQBZPI1</a></code></td>
+                <td>surface_radioactivity_content_of_232U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439468/">Mapping: 1439468</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7MW01FJO/">7MW01FJO</a></code></td>
+                <td>surface_radioactivity_content_of_233Pa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439473/">Mapping: 1439473</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FG81BOOD/">FG81BOOD</a></code></td>
+                <td>surface_radioactivity_content_of_233Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439083/">Mapping: 1439083</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BIE3CBV8/">BIE3CBV8</a></code></td>
+                <td>surface_radioactivity_content_of_233U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439469/">Mapping: 1439469</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FP2I9GLN/">FP2I9GLN</a></code></td>
+                <td>surface_radioactivity_content_of_234mPa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439472/">Mapping: 1439472</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I3AB2KO0/">I3AB2KO0</a></code></td>
+                <td>surface_radioactivity_content_of_234Pa</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439471/">Mapping: 1439471</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQXR77PL/">PQXR77PL</a></code></td>
+                <td>surface_radioactivity_content_of_234Th</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439578/">Mapping: 1439578</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/49GDOO4E/">49GDOO4E</a></code></td>
+                <td>surface_radioactivity_content_of_234U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439680/">Mapping: 1439680</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F98HS0G2/">F98HS0G2</a></code></td>
+                <td>surface_radioactivity_content_of_235Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439669/">Mapping: 1439669</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IW2DFFIF/">IW2DFFIF</a></code></td>
+                <td>surface_radioactivity_content_of_235Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439661/">Mapping: 1439661</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F27CKCMR/">F27CKCMR</a></code></td>
+                <td>surface_radioactivity_content_of_235U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439679/">Mapping: 1439679</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I1VAIV72/">I1VAIV72</a></code></td>
+                <td>surface_radioactivity_content_of_236mNp</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439668/">Mapping: 1439668</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ID3BIPJG/">ID3BIPJG</a></code></td>
+                <td>surface_radioactivity_content_of_236Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439667/">Mapping: 1439667</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/43VJT7LA/">43VJT7LA</a></code></td>
+                <td>surface_radioactivity_content_of_236Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439660/">Mapping: 1439660</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M44P5VTI/">M44P5VTI</a></code></td>
+                <td>surface_radioactivity_content_of_236U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439678/">Mapping: 1439678</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/S3Q3QGLP/">S3Q3QGLP</a></code></td>
+                <td>surface_radioactivity_content_of_237Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439666/">Mapping: 1439666</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U4VRC5YM/">U4VRC5YM</a></code></td>
+                <td>surface_radioactivity_content_of_237Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439659/">Mapping: 1439659</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/26GYM40I/">26GYM40I</a></code></td>
+                <td>surface_radioactivity_content_of_237U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439731/">Mapping: 1439731</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OY29U2IY/">OY29U2IY</a></code></td>
+                <td>surface_radioactivity_content_of_238Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439665/">Mapping: 1439665</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/O1K82YP2/">O1K82YP2</a></code></td>
+                <td>surface_radioactivity_content_of_238Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439658/">Mapping: 1439658</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OVUXFB9E/">OVUXFB9E</a></code></td>
+                <td>surface_radioactivity_content_of_238U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439212/">Mapping: 1439212</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XB0COWOW/">XB0COWOW</a></code></td>
+                <td>surface_radioactivity_content_of_239Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439664/">Mapping: 1439664</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/DHILJQAV/">DHILJQAV</a></code></td>
+                <td>surface_radioactivity_content_of_239Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439657/">Mapping: 1439657</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BZ8DI4F8/">BZ8DI4F8</a></code></td>
+                <td>surface_radioactivity_content_of_239U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439671/">Mapping: 1439671</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/AF5D9DF1/">AF5D9DF1</a></code></td>
+                <td>surface_radioactivity_content_of_240Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439244/">Mapping: 1439244</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G353241Q/">G353241Q</a></code></td>
+                <td>surface_radioactivity_content_of_240mNp</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439663/">Mapping: 1439663</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VRJUGCOK/">VRJUGCOK</a></code></td>
+                <td>surface_radioactivity_content_of_240Np</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439662/">Mapping: 1439662</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OLT6NITX/">OLT6NITX</a></code></td>
+                <td>surface_radioactivity_content_of_240Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439656/">Mapping: 1439656</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8Q4YTB8I/">8Q4YTB8I</a></code></td>
+                <td>surface_radioactivity_content_of_240U</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439670/">Mapping: 1439670</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MEOEZD1P/">MEOEZD1P</a></code></td>
+                <td>surface_radioactivity_content_of_241Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439456/">Mapping: 1439456</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ALE90AK9/">ALE90AK9</a></code></td>
+                <td>surface_radioactivity_content_of_241Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439452/">Mapping: 1439452</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BD1BYXBS/">BD1BYXBS</a></code></td>
+                <td>surface_radioactivity_content_of_241Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439655/">Mapping: 1439655</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8DR10NYJ/">8DR10NYJ</a></code></td>
+                <td>surface_radioactivity_content_of_242Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439453/">Mapping: 1439453</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/65JVZ0FI/">65JVZ0FI</a></code></td>
+                <td>surface_radioactivity_content_of_242Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439451/">Mapping: 1439451</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QFF3TGC5/">QFF3TGC5</a></code></td>
+                <td>surface_radioactivity_content_of_242m1Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439454/">Mapping: 1439454</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/M5NMRUCB/">M5NMRUCB</a></code></td>
+                <td>surface_radioactivity_content_of_242m2Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439455/">Mapping: 1439455</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FY2794F4/">FY2794F4</a></code></td>
+                <td>surface_radioactivity_content_of_242Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439654/">Mapping: 1439654</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MRLV12DF/">MRLV12DF</a></code></td>
+                <td>surface_radioactivity_content_of_243Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439243/">Mapping: 1439243</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3S7T5900/">3S7T5900</a></code></td>
+                <td>surface_radioactivity_content_of_243Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439450/">Mapping: 1439450</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PQAKJ77P/">PQAKJ77P</a></code></td>
+                <td>surface_radioactivity_content_of_243Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438952/">Mapping: 1438952</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3DRRRLUX/">3DRRRLUX</a></code></td>
+                <td>surface_radioactivity_content_of_244Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439241/">Mapping: 1439241</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U7273GKS/">U7273GKS</a></code></td>
+                <td>surface_radioactivity_content_of_244Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439449/">Mapping: 1439449</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V2C3911E/">V2C3911E</a></code></td>
+                <td>surface_radioactivity_content_of_244mAm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439242/">Mapping: 1439242</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/G2BG2SUA/">G2BG2SUA</a></code></td>
+                <td>surface_radioactivity_content_of_244Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439246/">Mapping: 1439246</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/A3UU43L4/">A3UU43L4</a></code></td>
+                <td>surface_radioactivity_content_of_245Am</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439240/">Mapping: 1439240</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2NFVC6YY/">2NFVC6YY</a></code></td>
+                <td>surface_radioactivity_content_of_245Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439209/">Mapping: 1439209</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6JN2NYE5/">6JN2NYE5</a></code></td>
+                <td>surface_radioactivity_content_of_245Pu</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439245/">Mapping: 1439245</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TK4NKFF6/">TK4NKFF6</a></code></td>
+                <td>surface_radioactivity_content_of_246Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439448/">Mapping: 1439448</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/TO4N1RUJ/">TO4N1RUJ</a></code></td>
+                <td>surface_radioactivity_content_of_247Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439447/">Mapping: 1439447</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/67OPLRFZ/">67OPLRFZ</a></code></td>
+                <td>surface_radioactivity_content_of_248Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439446/">Mapping: 1439446</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JLQR80ZZ/">JLQR80ZZ</a></code></td>
+                <td>surface_radioactivity_content_of_249Bk</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439443/">Mapping: 1439443</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FG46O9VT/">FG46O9VT</a></code></td>
+                <td>surface_radioactivity_content_of_249Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439441/">Mapping: 1439441</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UZSIMDMC/">UZSIMDMC</a></code></td>
+                <td>surface_radioactivity_content_of_249Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439445/">Mapping: 1439445</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7QJF2D3M/">7QJF2D3M</a></code></td>
+                <td>surface_radioactivity_content_of_24Na</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439503/">Mapping: 1439503</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5VM2D78P/">5VM2D78P</a></code></td>
+                <td>surface_radioactivity_content_of_250Bk</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439442/">Mapping: 1439442</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T3GXY9EZ/">T3GXY9EZ</a></code></td>
+                <td>surface_radioactivity_content_of_250Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439440/">Mapping: 1439440</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/BDD8PD4T/">BDD8PD4T</a></code></td>
+                <td>surface_radioactivity_content_of_250Cm</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439444/">Mapping: 1439444</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4CV1GR1P/">4CV1GR1P</a></code></td>
+                <td>surface_radioactivity_content_of_251Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439439/">Mapping: 1439439</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0P3VPY5U/">0P3VPY5U</a></code></td>
+                <td>surface_radioactivity_content_of_252Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439438/">Mapping: 1439438</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q8Q00FU7/">Q8Q00FU7</a></code></td>
+                <td>surface_radioactivity_content_of_253Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439437/">Mapping: 1439437</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0PILY4M8/">0PILY4M8</a></code></td>
+                <td>surface_radioactivity_content_of_253Es</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439435/">Mapping: 1439435</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/J75IEBXU/">J75IEBXU</a></code></td>
+                <td>surface_radioactivity_content_of_254Cf</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439436/">Mapping: 1439436</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UUR1LV7Z/">UUR1LV7Z</a></code></td>
+                <td>surface_radioactivity_content_of_254Es</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439433/">Mapping: 1439433</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/0EPCHOFP/">0EPCHOFP</a></code></td>
+                <td>surface_radioactivity_content_of_254mEs</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439434/">Mapping: 1439434</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/6ZOFSSTT/">6ZOFSSTT</a></code></td>
+                <td>surface_radioactivity_content_of_255Es</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439239/">Mapping: 1439239</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/PXP1ROOC/">PXP1ROOC</a></code></td>
+                <td>surface_radioactivity_content_of_3H</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439788/">Mapping: 1439788</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/96Q65MFL/">96Q65MFL</a></code></td>
+                <td>surface_radioactivity_content_of_41Ar</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439208/">Mapping: 1439208</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/ZTSF1S3U/">ZTSF1S3U</a></code></td>
+                <td>surface_radioactivity_content_of_54Mn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439557/">Mapping: 1439557</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JL4KSLR0/">JL4KSLR0</a></code></td>
+                <td>surface_radioactivity_content_of_58Co</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439325/">Mapping: 1439325</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EJBCPR0O/">EJBCPR0O</a></code></td>
+                <td>surface_radioactivity_content_of_60Co</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439322/">Mapping: 1439322</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RZUGHTXR/">RZUGHTXR</a></code></td>
+                <td>surface_radioactivity_content_of_72Ga</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439320/">Mapping: 1439320</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/874Y3LT7/">874Y3LT7</a></code></td>
+                <td>surface_radioactivity_content_of_72Zn</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439321/">Mapping: 1439321</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/LHHQBDOU/">LHHQBDOU</a></code></td>
+                <td>surface_radioactivity_content_of_73Ga</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439319/">Mapping: 1439319</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/RXTM5BXP/">RXTM5BXP</a></code></td>
+                <td>surface_radioactivity_content_of_75Ge</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439318/">Mapping: 1439318</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NWIISQRD/">NWIISQRD</a></code></td>
+                <td>surface_radioactivity_content_of_77As</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439651/">Mapping: 1439651</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4FH5X1PP/">4FH5X1PP</a></code></td>
+                <td>surface_radioactivity_content_of_77Ge</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439300/">Mapping: 1439300</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/03FMQBY3/">03FMQBY3</a></code></td>
+                <td>surface_radioactivity_content_of_77mGe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438967/">Mapping: 1438967</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7QH58ZUH/">7QH58ZUH</a></code></td>
+                <td>surface_radioactivity_content_of_78As</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439650/">Mapping: 1439650</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/XXHUNNNO/">XXHUNNNO</a></code></td>
+                <td>surface_radioactivity_content_of_78Ge</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438966/">Mapping: 1438966</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QHCOUCAE/">QHCOUCAE</a></code></td>
+                <td>surface_radioactivity_content_of_79Se</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439649/">Mapping: 1439649</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/18MIS90F/">18MIS90F</a></code></td>
+                <td>surface_radioactivity_content_of_81mSe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439648/">Mapping: 1439648</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VB9QKVUA/">VB9QKVUA</a></code></td>
+                <td>surface_radioactivity_content_of_81Se</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439647/">Mapping: 1439647</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/POVWZ994/">POVWZ994</a></code></td>
+                <td>surface_radioactivity_content_of_82Br</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439644/">Mapping: 1439644</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/98UTVHR9/">98UTVHR9</a></code></td>
+                <td>surface_radioactivity_content_of_82mBr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439645/">Mapping: 1439645</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8SA46BW3/">8SA46BW3</a></code></td>
+                <td>surface_radioactivity_content_of_83Br</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439643/">Mapping: 1439643</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/375EQNVW/">375EQNVW</a></code></td>
+                <td>surface_radioactivity_content_of_83mKr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439299/">Mapping: 1439299</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3H3VKAS4/">3H3VKAS4</a></code></td>
+                <td>surface_radioactivity_content_of_83mSe</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439646/">Mapping: 1439646</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/77HZPQ9W/">77HZPQ9W</a></code></td>
+                <td>surface_radioactivity_content_of_83Se</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1438965/">Mapping: 1438965</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/T461DVJ6/">T461DVJ6</a></code></td>
+                <td>surface_radioactivity_content_of_84Br</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439518/">Mapping: 1439518</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8WRYPCHA/">8WRYPCHA</a></code></td>
+                <td>surface_radioactivity_content_of_84mBr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439519/">Mapping: 1439519</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/GUBBSJFU/">GUBBSJFU</a></code></td>
+                <td>surface_radioactivity_content_of_85Kr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439515/">Mapping: 1439515</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/9XGKSWGP/">9XGKSWGP</a></code></td>
+                <td>surface_radioactivity_content_of_85mKr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439516/">Mapping: 1439516</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SKKKZ5IE/">SKKKZ5IE</a></code></td>
+                <td>surface_radioactivity_content_of_86mRb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439511/">Mapping: 1439511</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/7C77XSHW/">7C77XSHW</a></code></td>
+                <td>surface_radioactivity_content_of_86Rb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439510/">Mapping: 1439510</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/U48Z3Y2P/">U48Z3Y2P</a></code></td>
+                <td>surface_radioactivity_content_of_87Kr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439514/">Mapping: 1439514</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/MYUMPYYS/">MYUMPYYS</a></code></td>
+                <td>surface_radioactivity_content_of_87Rb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439509/">Mapping: 1439509</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YWNYLGDI/">YWNYLGDI</a></code></td>
+                <td>surface_radioactivity_content_of_88Kr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439513/">Mapping: 1439513</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CRE7341A/">CRE7341A</a></code></td>
+                <td>surface_radioactivity_content_of_88Rb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439710/">Mapping: 1439710</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B45DROCM/">B45DROCM</a></code></td>
+                <td>surface_radioactivity_content_of_89Kr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439512/">Mapping: 1439512</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Z6UQIWEV/">Z6UQIWEV</a></code></td>
+                <td>surface_radioactivity_content_of_89Rb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439709/">Mapping: 1439709</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/Q5QPK27S/">Q5QPK27S</a></code></td>
+                <td>surface_radioactivity_content_of_89Sr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439708/">Mapping: 1439708</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/NVBWR9J7/">NVBWR9J7</a></code></td>
+                <td>surface_radioactivity_content_of_90mY</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439295/">Mapping: 1439295</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/95SAHUOK/">95SAHUOK</a></code></td>
+                <td>surface_radioactivity_content_of_90Sr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439707/">Mapping: 1439707</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/72AC4SVU/">72AC4SVU</a></code></td>
+                <td>surface_radioactivity_content_of_90Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439506/">Mapping: 1439506</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V8RX87UP/">V8RX87UP</a></code></td>
+                <td>surface_radioactivity_content_of_91mY</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439505/">Mapping: 1439505</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/EOCDL5SK/">EOCDL5SK</a></code></td>
+                <td>surface_radioactivity_content_of_91Sr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439297/">Mapping: 1439297</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/F6RQV0NZ/">F6RQV0NZ</a></code></td>
+                <td>surface_radioactivity_content_of_91Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439504/">Mapping: 1439504</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OFDA9BTU/">OFDA9BTU</a></code></td>
+                <td>surface_radioactivity_content_of_92Sr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439508/">Mapping: 1439508</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5S5FYXPN/">5S5FYXPN</a></code></td>
+                <td>surface_radioactivity_content_of_92Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439294/">Mapping: 1439294</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/KO6KB659/">KO6KB659</a></code></td>
+                <td>surface_radioactivity_content_of_93Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439501/">Mapping: 1439501</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/2370TTAP/">2370TTAP</a></code></td>
+                <td>surface_radioactivity_content_of_93Zr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439498/">Mapping: 1439498</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/IWH4JHDZ/">IWH4JHDZ</a></code></td>
+                <td>surface_radioactivity_content_of_94mNb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439496/">Mapping: 1439496</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWYYSR0R/">JWYYSR0R</a></code></td>
+                <td>surface_radioactivity_content_of_94Nb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439495/">Mapping: 1439495</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/5QBGU843/">5QBGU843</a></code></td>
+                <td>surface_radioactivity_content_of_94Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439500/">Mapping: 1439500</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/VU3W1K35/">VU3W1K35</a></code></td>
+                <td>surface_radioactivity_content_of_95mNb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439494/">Mapping: 1439494</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/8NN5EBV8/">8NN5EBV8</a></code></td>
+                <td>surface_radioactivity_content_of_95Nb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439571/">Mapping: 1439571</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/3RM538QU/">3RM538QU</a></code></td>
+                <td>surface_radioactivity_content_of_95Y</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439499/">Mapping: 1439499</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JWJHG5UA/">JWJHG5UA</a></code></td>
+                <td>surface_radioactivity_content_of_95Zr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439497/">Mapping: 1439497</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/YA3JXPLK/">YA3JXPLK</a></code></td>
+                <td>surface_radioactivity_content_of_96Nb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439502/">Mapping: 1439502</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/B03TCG3X/">B03TCG3X</a></code></td>
+                <td>surface_radioactivity_content_of_97mNb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439570/">Mapping: 1439570</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/I7SWJGSJ/">I7SWJGSJ</a></code></td>
+                <td>surface_radioactivity_content_of_97Nb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439569/">Mapping: 1439569</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/4OAWFAP7/">4OAWFAP7</a></code></td>
+                <td>surface_radioactivity_content_of_97Zr</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439572/">Mapping: 1439572</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/FK88QDQ8/">FK88QDQ8</a></code></td>
+                <td>surface_radioactivity_content_of_98Nb</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439568/">Mapping: 1439568</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/93HBBA6H/">93HBBA6H</a></code></td>
+                <td>surface_radioactivity_content_of_99Mo</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439567/">Mapping: 1439567</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/V6MFWA18/">V6MFWA18</a></code></td>
+                <td>surface_radioactivity_content_of_99mTc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439565/">Mapping: 1439565</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/QRTL68ET/">QRTL68ET</a></code></td>
+                <td>surface_radioactivity_content_of_99Tc</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1439564/">Mapping: 1439564</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P06/current/BQSM/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

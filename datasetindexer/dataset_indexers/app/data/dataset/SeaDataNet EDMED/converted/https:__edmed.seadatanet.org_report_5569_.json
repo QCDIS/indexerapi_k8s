@@ -1,0 +1,89 @@
+{
+  "contact": [],
+  "contributor": [
+    "Flanders Marine Institute"
+  ],
+  "creator": [
+    "Flanders Marine Institute"
+  ],
+  "description": [
+    "Density, species richness and diversity of epifauna and demersal fish is being monitored on the Belgian Part of the North Sea since 1979."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1043"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Zoobenthos taxonomic abundance"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-05-06"
+  ],
+  "potential_topics": [
+    "richness",
+    "diversity",
+    "taxonomic",
+    "monitored",
+    "part",
+    "fish",
+    "sea",
+    "north",
+    "abundance",
+    "since"
+  ],
+  "publication_year": [
+    "1979"
+  ],
+  "publisher": [
+    "Flanders Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5569/"
+  ],
+  "spatial_coverage": [
+    "Belgium"
+  ],
+  "temporal_coverage": [
+    "1979",
+    "1979 onwards"
+  ],
+  "title": [
+    "ILVO macrofauna data: macrofauna monitoring on the Belgian Part of the North Sea since 1979"
+  ],
+  "version": [
+    null
+  ]
+}

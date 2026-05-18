@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The normalised y component of the measure of the total magnetic field relative to the instrument frame, corrected for instrument pitch and roll. These values can be used to determine instrument heading and correct directional measurements relative to magnetic north."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MAGNMY01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-11-05T14:29:06"
+  ],
+  "potential_topics": [
+    "directional",
+    "field",
+    "corrected",
+    "magnetic",
+    "correct",
+    "total",
+    "measure",
+    "instrument",
+    "relative",
+    "pitch"
+  ],
+  "publication_year": [
+    "2024-11-05T14:29:06"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MAGNMY01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MAGNMY01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Magnetic flux (y component) relative to instrument frame {MY} by triaxial fluxgate compass and normalisation and correction for pitch and roll"
+  ],
+  "version": [
+    "1"
+  ]
+}

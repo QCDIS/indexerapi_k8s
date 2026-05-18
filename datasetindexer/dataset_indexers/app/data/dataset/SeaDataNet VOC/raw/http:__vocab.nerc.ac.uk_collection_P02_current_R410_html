@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Ocean colour and earth-leaving visible waveband spectral radiation</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/P02/current/R410/">http://vocab.nerc.ac.uk/collection/P02/current/R410/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/P02/current/">SeaDataNet Parameter Discovery Vocabulary</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Ocean_clr
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">Parameters associated with the measurement of ocean colour, including visible waveband satellite spectral radiometer measurements, their calibration measurements (spectral water-leaving radiance and reflectance) and chart colour estimates.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2006-06-05T14:11:44</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:P02::R410</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/P02/current/R410/2/">2</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/P02/current/R410/1/">1</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">2</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#inScheme">inScheme</a></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/">http://vocab.nerc.ac.uk/scheme/NETOC_PARAM/current/</a></td>
+            </tr>
+          
+            <tr>
+              <th></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/">http://vocab.nerc.ac.uk/scheme/NETMAR_OCEAN/current/</a></td>
+            </tr>
+          
+            <tr>
+              <th></th>
+              <td colspan="2"><a href="http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/">http://vocab.nerc.ac.uk/scheme/EDMED_DCAT_THEMES/current/</a></td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#broader">Broader</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P05/current/">P05</a>:<a href="/collection/P05/current/014/">014</a></code></td>
+                <td>oceans</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/33177/">Mapping: 33177</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P03/current/">P03</a>:<a href="/collection/P03/current/D015/">D015</a></code></td>
+                <td>Optical properties</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/2035/">Mapping: 2035</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/D01/current/">D01</a>:<a href="/collection/D01/current/D0100001/">D0100001</a></code></td>
+                <td>Parameters</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1392696/">Mapping: 1392696</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/L19/current/">L19</a>:<a href="/collection/L19/current/005/">005</a></code></td>
+                <td>theme</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/207021/">Mapping: 207021</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P22 GEMET - INSPIRE themes, version 1.0 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/28/">28</a></code></td>
+                <td>Oceanographic geographical features</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172693/">Mapping: 172693</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P22/current/">P22</a>:<a href="/collection/P22/current/12/">12</a></code></td>
+                <td>Orthoimagery</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/172694/">Mapping: 172694</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G948/">G948</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Ocean Color</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/851/">Mapping: 851</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G948/">G948</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Ocean Color</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502457/">Mapping: 502457</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					
+						<tr>
+						<td >
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/COLOUR/">COLOUR</a></code></td>
+                <td>Ocean colour</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1760000/">Mapping: 1760000</a></td>
+					</td>
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WEHO2P23/">WEHO2P23</a></code></td>
+                <td>surface_upwelling_radiance_per_unit_wavelength_in_air_emerging_from_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489750/">Mapping: 489750</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/105YAXZ4/">105YAXZ4</a></code></td>
+                <td>surface_upwelling_radiance_per_unit_wavelength_in_air_reflected_by_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/489727/">Mapping: 489727</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (64)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/COLCOPT1/">COLCOPT1</a></code></td>
+                <td>Colour (Pt/Co scale) of water in the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1743886/">Mapping: 1743886</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/CLFORULE/">CLFORULE</a></code></td>
+                <td>Colour of the water body by visual estimation and conversion to a number on the Forel-Ule scale</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/439330/">Mapping: 439330</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/412NRXXX/">412NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (412nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368570/">Mapping: 368570</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/443NRXXX/">443NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (443nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368574/">Mapping: 368574</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/490NRXXX/">490NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (490nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368578/">Mapping: 368578</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/510NRXXX/">510NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (510nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368582/">Mapping: 368582</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/555NRXXX/">555NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (555nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368586/">Mapping: 368586</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/670NRXXX/">670NRXXX</a></code></td>
+                <td>Normalised water-leaving radiance (670nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/368590/">Mapping: 368590</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX412N/">RXXX412N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (412nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423462/">Mapping: 423462</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX413N/">RXXX413N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (413nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469402/">Mapping: 469402</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX443N/">RXXX443N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (443nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423646/">Mapping: 423646</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX488N/">RXXX488N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (488nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469406/">Mapping: 469406</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX490N/">RXXX490N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (490nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423678/">Mapping: 423678</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX510N/">RXXX510N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (510nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/423854/">Mapping: 423854</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX531N/">RXXX531N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (531nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469410/">Mapping: 469410</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX551N/">RXXX551N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (551nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469414/">Mapping: 469414</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX555N/">RXXX555N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (555nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424042/">Mapping: 424042</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX560N/">RXXX560N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (560nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469418/">Mapping: 469418</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX619N/">RXXX619N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (619nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469422/">Mapping: 469422</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX667N/">RXXX667N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (667nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/469426/">Mapping: 469426</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RXXX670N/">RXXX670N</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (670nm wavelength) from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/424250/">Mapping: 424250</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/NRWLRCR1/">NRWLRCR1</a></code></td>
+                <td>Normalised water-leaving radiance of electromagnetic radiation (unspecified single wavelength) from the water body by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/433110/">Mapping: 433110</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R410PP01/">R410PP01</a></code></td>
+                <td>Reflectance (410nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360954/">Mapping: 360954</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R450PP01/">R450PP01</a></code></td>
+                <td>Reflectance (450nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360958/">Mapping: 360958</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R490PP01/">R490PP01</a></code></td>
+                <td>Reflectance (490nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360962/">Mapping: 360962</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R520PP01/">R520PP01</a></code></td>
+                <td>Reflectance (520nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360966/">Mapping: 360966</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R550PP01/">R550PP01</a></code></td>
+                <td>Reflectance (550nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360970/">Mapping: 360970</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/R632PP01/">R632PP01</a></code></td>
+                <td>Reflectance (632nm wavelength) in the water body by 2-pi scalar radiometer and division of upwelling irradiance by downwelling irradiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/360974/">Mapping: 360974</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP32/">RRSWMP32</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (400nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1718850/">Mapping: 1718850</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP01/">RRSWMP01</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (410nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717748/">Mapping: 1717748</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP02/">RRSWMP02</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (412nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717752/">Mapping: 1717752</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP03/">RRSWMP03</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (443nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717756/">Mapping: 1717756</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP04/">RRSWMP04</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (470nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717760/">Mapping: 1717760</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP05/">RRSWMP05</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (486nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717764/">Mapping: 1717764</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP06/">RRSWMP06</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (488nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717768/">Mapping: 1717768</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP07/">RRSWMP07</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (490nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717772/">Mapping: 1717772</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP08/">RRSWMP08</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (510nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717776/">Mapping: 1717776</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP09/">RRSWMP09</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (531nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717780/">Mapping: 1717780</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP10/">RRSWMP10</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (547nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717796/">Mapping: 1717796</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP11/">RRSWMP11</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (551nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717800/">Mapping: 1717800</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP12/">RRSWMP12</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (555nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717784/">Mapping: 1717784</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP13/">RRSWMP13</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (560nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717788/">Mapping: 1717788</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP14/">RRSWMP14</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (590nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717792/">Mapping: 1717792</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP15/">RRSWMP15</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (620nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717808/">Mapping: 1717808</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP16/">RRSWMP16</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (640nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717812/">Mapping: 1717812</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP17/">RRSWMP17</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (645nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717816/">Mapping: 1717816</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP18/">RRSWMP18</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (665nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717820/">Mapping: 1717820</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP19/">RRSWMP19</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (667nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717824/">Mapping: 1717824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP20/">RRSWMP20</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (671nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717828/">Mapping: 1717828</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP21/">RRSWMP21</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (673nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717832/">Mapping: 1717832</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP22/">RRSWMP22</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (678nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717836/">Mapping: 1717836</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP23/">RRSWMP23</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (681nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717840/">Mapping: 1717840</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP24/">RRSWMP24</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (709nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717844/">Mapping: 1717844</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP25/">RRSWMP25</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (745nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717848/">Mapping: 1717848</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP26/">RRSWMP26</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (748nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717852/">Mapping: 1717852</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP27/">RRSWMP27</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (754nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717856/">Mapping: 1717856</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP28/">RRSWMP28</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (761nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717804/">Mapping: 1717804</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP29/">RRSWMP29</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (764nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717860/">Mapping: 1717860</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP30/">RRSWMP30</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (767nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717864/">Mapping: 1717864</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSWMP31/">RRSWMP31</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (778nm wavelength) {Rrs} from the water body by model prediction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1717868/">Mapping: 1717868</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RRSPSTR1/">RRSPSTR1</a></code></td>
+                <td>Remote sensing reflectance of electromagnetic radiation (unspecified single wavelength) {Rrs} from the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1711326/">Mapping: 1711326</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/SKYIRR01/">SKYIRR01</a></code></td>
+                <td>Sky radiance as energy of electromagnetic radiation (unspecified single wavelength) in the atmosphere by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/432906/">Mapping: 432906</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/TTWTIR01/">TTWTIR01</a></code></td>
+                <td>Total water radiance of electromagnetic radiation (unspecified single wavelength) from the water body by radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/432962/">Mapping: 432962</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/RWLRCCR1/">RWLRCCR1</a></code></td>
+                <td>Water-leaving radiance of electromagnetic radiation (unspecified single wavelength) from the water body by cosine-collector radiometer</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/433434/">Mapping: 433434</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P04 Global Change Master Directory Science Keywords V5 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G950/">G950</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Photosynthetically Active Radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/852/">Mapping: 852</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P04/current/">P04</a>:<a href="/collection/P04/current/G956/">G956</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Water-leaving Radiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/859/">Mapping: 859</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P64 Global Change Master Directory Science Keywords V6 - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G950/">G950</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Photosynthetically Active Radiation</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/502458/">Mapping: 502458</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P64/current/">P64</a>:<a href="/collection/P64/current/G956/">G956</a></code></td>
+                <td>EARTH SCIENCE &gt; Oceans &gt; Ocean Optics &gt; Water-leaving Radiance</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/504582/">Mapping: 504582</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (2)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0219/">CFSN0219</a></code></td>
+                <td>surface_upwelling_spectral_radiance_in_air_emerging_from_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32284/">Mapping: 32284</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0220/">CFSN0220</a></code></td>
+                <td>surface_upwelling_spectral_radiance_in_air_reflected_by_sea_water</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/32285/">Mapping: 32285</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/P02/current/R410/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

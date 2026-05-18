@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::HBLPLTWJ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-05-29T16:57:01"
+  ],
+  "potential_topics": [
+    "name",
+    "called",
+    "constituent",
+    "chemical",
+    "standard",
+    "quantity",
+    "per",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2018-05-29T16:57:01"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::HBLPLTWJ"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/HBLPLTWJ/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mass_flux_of_nitrogen_compounds_expressed_as_nitrogen_into_sea_from_rivers"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statement of whether a biological entity (identified elsewhere in the data or metadata) is present (P) or absent/not-present (N)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::PRESABS2"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-28T09:23:41"
+  ],
+  "potential_topics": [
+    "whether",
+    "statement",
+    "entity",
+    "data",
+    "biological",
+    "present",
+    "elsewhere"
+  ],
+  "publication_year": [
+    "2018-09-28T09:23:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::PRESABS2"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/PRESABS2/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Presence or absence of biological entity specified elsewhere by using P or N binary classification"
+  ],
+  "version": [
+    "3"
+  ]
+}

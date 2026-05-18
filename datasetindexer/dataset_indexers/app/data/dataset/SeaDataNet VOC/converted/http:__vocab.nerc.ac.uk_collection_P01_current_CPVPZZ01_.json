@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The pressure that the water vapour component of an atmosphere sample would have if it alone occupied the same volume at the same temperature as the sample"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::CPVPZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-08-19T15:07:47"
+  ],
+  "potential_topics": [
+    "water",
+    "temperature",
+    "volume",
+    "component",
+    "atmosphere",
+    "occupied",
+    "sample",
+    "alone",
+    "pressure",
+    "would"
+  ],
+  "publication_year": [
+    "2009-08-19T15:07:47"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CPVPZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CPVPZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Partial pressure of water vapour in the atmosphere"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "This project was a third stage of Supsa Terminal Monitoring program, started in 2001. For collection of investigated material were used the cutter \u00e2\u0080\u009cAsmati\u00e2\u0080\u009d, appurtenant of Supsa oil terminal. Objectives of cruise were the collection and analyze of water and sediment samples from r. Supsa, offshore zone of Oil Terminal and river delta, with purpose the evaluation of Terminal impact in marine environment. Concentration of Total Petroleum Hydrocarbons in sea water is determined by gas-chromatographic method after extraction with hexane."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "sea surface height"
+  ],
+  "identifier": [
+    "GAMMA_61S_09"
+  ],
+  "instrument": [
+    "Discrete water samplers; gas chromatographs"
+  ],
+  "keywords": [
+    "Concentration of other organic contaminants in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-22"
+  ],
+  "potential_topics": [
+    "zone",
+    "sediment",
+    "water",
+    "oil",
+    "terminal",
+    "total",
+    "river",
+    "collection",
+    "column",
+    "organic",
+    "sea",
+    "monitoring",
+    "petroleum"
+  ],
+  "publication_year": [
+    "2009"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5250/"
+  ],
+  "spatial_coverage": [
+    "Rv",
+    "Black Sea"
+  ],
+  "temporal_coverage": [
+    "2009"
+  ],
+  "title": [
+    "Total Petroleum Hydrocarbons in sea water of Riv. Supsa mouth area, Georgia-2009"
+  ],
+  "version": [
+    null
+  ]
+}

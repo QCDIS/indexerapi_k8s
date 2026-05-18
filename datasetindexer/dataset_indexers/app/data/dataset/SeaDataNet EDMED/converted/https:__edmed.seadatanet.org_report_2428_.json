@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Svetlana M. Somova"
+  ],
+  "contributor": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "creator": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "description": [
+    "The dataset contains marine meteorological observations covering the world ocean.\nThe frequency is from 4 - 8 obs/day.\nThe data set is systematized by 39 geographical regions:\ninside a region - 10 \u00b0 Trapeziums; \ninside 10 \u00b0 trapezium - 1 \u00b0 Trapezium;\ninside 1 \u00b0 trapezium - time sequence. \nThe data are checked visually, syntactically and for limiting values.\nInitial dates of a period are different for each tape."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "35001009"
+  ],
+  "instrument": [
+    "Anemometers"
+  ],
+  "keywords": [
+    "Air pressure; Cloud cover height and extent; Cloud type; Wind stress and shear; Atmospheric visibility and transparency; Air temperature; Wind strength and direction"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-03-15"
+  ],
+  "potential_topics": [
+    "height",
+    "air",
+    "cover",
+    "region",
+    "strength",
+    "world",
+    "cloud",
+    "trapezium",
+    "data",
+    "stress",
+    "wind"
+  ],
+  "publication_year": [
+    "1888-1990"
+  ],
+  "publisher": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2428/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1888-1990"
+  ],
+  "title": [
+    "Marine Meteorological Observations (Square to Square) over World Ocean.  MORMET.1888-1990."
+  ],
+  "version": [
+    null
+  ]
+}

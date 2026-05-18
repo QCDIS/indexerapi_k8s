@@ -1,0 +1,105 @@
+{
+  "contact": [
+    "Harri Kankaanpaa"
+  ],
+  "contributor": [
+    "Finnish Environment Institute"
+  ],
+  "creator": [
+    "Finnish Environment Institute"
+  ],
+  "description": [
+    "The data set consists of sediment analyses carried out by the Finnish Institute of Marine Research from onboard R/V Aranda in 1993-1994. Sediment samples were collected using gravity corers and sliced into 1 cm subsamples. For EOX analysis, the samples were extracted with cyclohexane-isopropanol solution, washed with nitrate and finally concentrated and combusted in Euroglas 2000 microcoulometric analyser. The AOX analysis was based on adsorption of organic compounds to activated carbon and burning of the sediment and the activated carbon. Standard deviation of replicate measurements was calculated. Vertical EOX distributions have been studied in 1994, otherwise only surficial sediments have been analysed. In the studies carried out in 1993, AOX concentrations were analysed from the sediment surface also in the Gulf of Finland. The areas in the Gulf of Finland include the Eastern Gulf of Finland area, the open sea area and coastal areas near the cities of St. Petersburg, Tallinn, Kotka, Vyborg and Sovetskiy. The results give a comprehensive picture of the coverage of total organohalogens in Gulf of Finland sediments, both near paper and pulp factories and in the open sea area. The vertical distributions observed near the point sources reveal trends in the pollution history. Results from the ICES-HELCOM sediment baseline study cover some areas in the Bothnian Bay. Most of the data from open sea can be used for estimating natural background EOX levels."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "inorganic carbon",
+    "sea ice",
+    "stable carbon isotopes",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "microbe biomass and diversity",
+    "sea state",
+    "marine habitat properties",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "seagrass cover and composition",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "19001023"
+  ],
+  "instrument": [
+    "Unconsolidated sediment corers"
+  ],
+  "keywords": [
+    "Inorganic chemical composition of sediment or rocks"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-11-22"
+  ],
+  "potential_topics": [
+    "sediment",
+    "composition",
+    "carbon",
+    "area",
+    "research",
+    "study",
+    "inorganic",
+    "gulf",
+    "analysis",
+    "marine",
+    "institute",
+    "organic",
+    "sea",
+    "finland",
+    "open",
+    "chemical",
+    "near"
+  ],
+  "publication_year": [
+    "1993-1994"
+  ],
+  "publisher": [
+    "Finnish Environment Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2057/"
+  ],
+  "spatial_coverage": [
+    "The Bothnian Bay",
+    "The Gulf of Finland"
+  ],
+  "temporal_coverage": [
+    "1993-1994"
+  ],
+  "title": [
+    "Extractable and adsorbable organic halogens in the Baltic Sea (1993-1994)"
+  ],
+  "version": [
+    null
+  ]
+}

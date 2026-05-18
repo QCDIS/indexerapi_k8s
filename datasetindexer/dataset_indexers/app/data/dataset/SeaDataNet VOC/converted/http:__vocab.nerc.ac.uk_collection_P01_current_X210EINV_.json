@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Standard error of an integration over a specified depth range of the difference between unsupported 210Pb activity and supported 210Pb activity"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::X210EINV"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08"
+  ],
+  "potential_topics": [
+    "unsupported",
+    "depth",
+    "range",
+    "activity",
+    "standard",
+    "difference",
+    "supported",
+    "error",
+    "specified",
+    "integration"
+  ],
+  "publication_year": [
+    "2015-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::X210EINV"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/X210EINV/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Excess activity inventory standard error of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy"
+  ],
+  "version": [
+    "2"
+  ]
+}

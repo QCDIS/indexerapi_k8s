@@ -1,0 +1,103 @@
+{
+  "contact": [
+    "Hans Polet"
+  ],
+  "contributor": [
+    "Animal Sciences Unit",
+    "Institute for Agricultural and Fisheries Research"
+  ],
+  "creator": [
+    "Animal Sciences Unit",
+    "Institute for Agricultural and Fisheries Research"
+  ],
+  "description": [
+    "The data collected as part of the ICES assessment of commercial fish stocks. Data are collected on a random basis at the three Belgian fishing harbours Zeebrugge, Oostende and Nieuwpoort and at sea on research cruises directed on juveniles and adults (only in the Southern Bight of the North Sea). Data are quarterly processed as population assessments. Individuals per stock samples are as follows: about 1000 per stock for ageing and about 4000 per stock for measuring (survey data not included). Data are processed annually in the appropriate ICES Working Groups."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "sea state",
+    "hard coral cover and composition",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "seagrass cover and composition",
+    "sea surface height"
+  ],
+  "identifier": [
+    "11013003"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Fishery characterisation; Fishing by-catch; Fish and shellfish catch statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-02"
+  ],
+  "potential_topics": [
+    "stock",
+    "research",
+    "processed",
+    "fish",
+    "assessment",
+    "catch",
+    "data",
+    "sea",
+    "north",
+    "shellfish",
+    "collected",
+    "fishing",
+    "fishery",
+    "per"
+  ],
+  "publication_year": [
+    "1970"
+  ],
+  "publisher": [
+    "Animal Sciences Unit",
+    "Institute for Agricultural and Fisheries Research"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1012/"
+  ],
+  "spatial_coverage": [
+    "Irish Sea",
+    "North Sea",
+    "Celtic Sea"
+  ],
+  "temporal_coverage": [
+    "1970",
+    "From 1970 onwards"
+  ],
+  "title": [
+    "Belgian estimates of various demersal fish stocks in North Sea, English Channel, Celtic Sea and Irish Sea (1970 onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

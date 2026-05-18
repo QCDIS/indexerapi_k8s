@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "creator": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "description": [
+    "From 1902 to 1967, the data set is approximately compatible with that held by the World Data Centres, so far as the ICES Member Countries are concerned. In this period most serial station data were published in ICES publications such as the Bulletin Hydrographique. The 1991 US data archaeology project served to identify and fill gaps in this data series.\n\nConsequently it is fairly safe to say that the vast majority of (civilian) serial stations worked during this period by the European member countries of ICES are included. Following the introduction of National Data Centres in the 1960s, ICES no longer was required to obtain data direct from national institutes, that being the new responsibility of these centres. However such an arrangement did not stand the test of time, and now 95% of station data is obtained by ICES direct from institutes/individuals. As it has responsibilities as national data centre for Denmark and Iceland, data from these countries are passed onto the World Data Centres.\n\nICES now acquires about 20,000 stations annually and this is added to the 400,000 stations currently in its data bank. All received data is carefully screened and quality controlled, and, if relevant, compared with data collected by other countries/institutes if collected near the same place and time. This ensures that undue reliance does not have to be placed on comparisons with climatological mean data which only serves to isolate data of the poorest quality. All suspect data is discussed with the originator, partly as a service to the originator, and partly to acquire the best possible alternative to the suspect data.\n\nAll quality control procedures are available as PC software as well as PC data entry schemes."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "7001005"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-19"
+  ],
+  "potential_topics": [
+    "water",
+    "station",
+    "salinity",
+    "serial",
+    "direct",
+    "temperature",
+    "quality",
+    "world",
+    "column",
+    "data",
+    "denmark",
+    "national"
+  ],
+  "publication_year": [
+    "1896"
+  ],
+  "publisher": [
+    "International Council for the Exploration of the Sea"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1424/"
+  ],
+  "spatial_coverage": [
+    "North Atlantic"
+  ],
+  "temporal_coverage": [
+    "From 1896 onwards",
+    "1896"
+  ],
+  "title": [
+    "Oceanographic profile data from the North Atlantic and adjacent seas"
+  ],
+  "version": [
+    null
+  ]
+}

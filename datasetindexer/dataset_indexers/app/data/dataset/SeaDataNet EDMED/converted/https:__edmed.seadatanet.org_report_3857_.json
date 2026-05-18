@@ -1,0 +1,92 @@
+{
+  "contact": [
+    "Astraldi Mario"
+  ],
+  "contributor": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "creator": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "description": [
+    "RCM4 Aanderaa current meters provided measurements of pressure, temperature, and speed and direction of the water flow in the coastal area off La Spezia, Italy. The sampling rate was 10 minutes.  Spurious and/or degraded data were detected and eliminated. Interpolations were performed to fill in the gaps in the data caused by their removal. The measurements were carried out at different times in the periods November 1977 to April 1978 and September 1978 to July 1979. In all, 30 time series of both current velocity and temperature were obtained at shallow depths (10-130 meters) and for variable time periods."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "sea surface temperature"
+  ],
+  "identifier": [
+    "OGS-EDMED-126"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-08-31"
+  ],
+  "potential_topics": [
+    "water",
+    "temperature",
+    "area",
+    "time",
+    "column",
+    "data",
+    "current",
+    "coastal"
+  ],
+  "publication_year": [
+    "November 1977",
+    "April 1978",
+    "September 1978 to July 1979"
+  ],
+  "publisher": [
+    "Lerici",
+    "CNR",
+    "Institute of Marine Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3857/"
+  ],
+  "spatial_coverage": [
+    "Eastern Ligurian Sea",
+    "La Spezia",
+    "Italy"
+  ],
+  "temporal_coverage": [
+    "November 1977",
+    "From November 1977 to April 1978; (also September 1978 to July 1979)",
+    "April 1978",
+    "September 1978 to July 1979"
+  ],
+  "title": [
+    "Current meter data on continental shelf of E Ligurian Sea (1977-79)"
+  ],
+  "version": [
+    null
+  ]
+}

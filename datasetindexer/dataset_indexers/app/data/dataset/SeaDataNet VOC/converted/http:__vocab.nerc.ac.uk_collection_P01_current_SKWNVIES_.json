@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A text term plus URI describing the grain-size distribution skewness of the sediment by visual comparisons with definitions in theGeo-Seas Particle Size Skewness controlled vocabulary"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SKWNVIES"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-08-20T11:10:46"
+  ],
+  "potential_topics": [
+    "controlled",
+    "vocabulary",
+    "size",
+    "describing",
+    "distribution",
+    "text",
+    "plus",
+    "term",
+    "visual",
+    "sediment",
+    "particle"
+  ],
+  "publication_year": [
+    "2018-08-20T11:10:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SKWNVIES"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SKWNVIES/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of grain-size skewness of sediment by classification to a term from the Geo-Seas Particle Size Skewness Vocabulary (SDN:GS5::)"
+  ],
+  "version": [
+    "2"
+  ]
+}

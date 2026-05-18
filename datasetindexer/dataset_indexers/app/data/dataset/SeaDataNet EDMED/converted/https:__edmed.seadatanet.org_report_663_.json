@@ -1,0 +1,98 @@
+{
+  "contact": [
+    "Data Information",
+    "Steven J Gontarek"
+  ],
+  "contributor": [
+    "Scottish Association for Marine Science"
+  ],
+  "creator": [
+    "Scottish Association for Marine Science"
+  ],
+  "description": [
+    "Twelve satellite tracked drifting buoys were deployed at three different times in the Rockall Trough. The buoys were drogued at varying depths and carried thermistors to report sea surface temperature."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1049024"
+  ],
+  "instrument": [
+    "Current meters; satellite tracking system; water body temperature sensor"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "water",
+    "satellite",
+    "horizontal",
+    "velocity",
+    "different",
+    "twelve",
+    "temperature",
+    "column",
+    "vertical",
+    "carried",
+    "sea",
+    "three",
+    "tracked",
+    "report"
+  ],
+  "publication_year": [
+    "May 1983",
+    "February 1985"
+  ],
+  "publisher": [
+    "Scottish Association for Marine Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/663/"
+  ],
+  "spatial_coverage": [
+    "North east Atlantic"
+  ],
+  "temporal_coverage": [
+    "From May 1983 to February 1985",
+    "May 1983",
+    "February 1985"
+  ],
+  "title": [
+    "SAMS/DML North East Atlantic drifters (May 1983 - February 1985)"
+  ],
+  "version": [
+    null
+  ]
+}

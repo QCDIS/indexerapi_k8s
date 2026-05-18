@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Numerical reference to the sub-section of a long sediment core which has been sectioned for storage purposes only. The term does not refer to a sample segment of a core vertical profile."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CRSECTID"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-09-18T10:14:04"
+  ],
+  "potential_topics": [
+    "long",
+    "refer",
+    "vertical",
+    "segment",
+    "reference",
+    "core",
+    "term",
+    "numerical",
+    "sample",
+    "sectioned",
+    "storage",
+    "sediment"
+  ],
+  "publication_year": [
+    "2013-09-18T10:14:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CRSECTID"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CRSECTID/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Core section identifier"
+  ],
+  "version": [
+    "1"
+  ]
+}

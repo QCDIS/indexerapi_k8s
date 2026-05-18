@@ -1,0 +1,84 @@
+{
+  "contact": [
+    "Luminita Buga"
+  ],
+  "contributor": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "creator": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "description": [
+    "The data set consists of physical and chemical data collected twice a year between 1977 and 1980, on 6 W-E transects in front of Danube mouths, sampling at the standard depths. The data are stored by cruises, each oceanographic station header giving the date, time, position and station code. For each standard depth, the values of physical and chemical parameters are given."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "41001070"
+  ],
+  "instrument": [
+    "Discrete water samplers; spectrophotometers; discrete air samplers"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Secchi disk depth; Silicate concentration parameters in the water column; Temperature of the water column; Air temperature; Density of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-22"
+  ],
+  "potential_topics": [
+    "front",
+    "water",
+    "station",
+    "air",
+    "nitrate",
+    "temperature",
+    "concentration",
+    "column",
+    "standard",
+    "data",
+    "position",
+    "chemical",
+    "physical"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "Grigore Antipa",
+    "National Institute for Marine Research and Development"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2409/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "22/04/1977 - 02/09/1980"
+  ],
+  "title": [
+    "Marine hydrology - Danube mouths 1977 - 1980"
+  ],
+  "version": [
+    null
+  ]
+}

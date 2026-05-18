@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Downwelling radiation is radiation from above. It does not mean \"net downward\". The sign convention is that \"upwelling\" is positive upwards and \"downwelling\" is positive downwards. Spherical irradiance is the radiation incident on unit area of a hemispherical (or \"2-pi\") collector. It is sometimes called \"scalar irradiance\". The direction (up/downwelling) is specified. Radiation incident on a 4-pi collector has standard names of \"omnidirectional spherical irradiance\". A coordinate variable for radiation wavelength should be given the standard name radiation_wavelength."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::17G027ST"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07"
+  ],
+  "potential_topics": [
+    "name",
+    "collector",
+    "incident",
+    "positive",
+    "variable",
+    "standard",
+    "radiation",
+    "coordinate",
+    "spherical"
+  ],
+  "publication_year": [
+    "2018-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::17G027ST"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/17G027ST/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "downwelling_spherical_irradiance_per_unit_wavelength_in_sea_water"
+  ],
+  "version": [
+    "2"
+  ]
+}

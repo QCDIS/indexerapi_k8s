@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "Cardin Vanessa"
+  ],
+  "contributor": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "creator": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "description": [
+    "This dataset combines meteorological records (air pressure, temperature, relative humidity and wind speed/direction) with concurrent oceanographic measurements (current/sound velocities, temperature/conductivity/salinity/dissolved oxygen and water column transparency) as collected by the E2M3A data buoy in the South Adriatic Sea."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "subsurface temperature",
+    "sea surface temperature",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "1408"
+  ],
+  "instrument": [
+    "Current profilers; CTD; transmissometers; current meters; thermistor chains; dissolved gas sensors; meteorological packages"
+  ],
+  "keywords": [
+    "Air pressure; Atmospheric humidity; Vertical velocity of the water column (currents); Concentration of suspended particulate material in the water column; Salinity of the water column; Temperature of the water column; Dissolved oxygen parameters in the water column; Sound velocity and travel time in the water column; Electrical conductivity of the water column; Transmittance and attenuance of the water column; Air temperature; Wind strength and direction; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-06-10"
+  ],
+  "potential_topics": [
+    "water",
+    "velocity",
+    "air",
+    "temperature",
+    "oceanographic",
+    "south",
+    "column",
+    "meteorological"
+  ],
+  "publication_year": [
+    "September 2002"
+  ],
+  "publisher": [
+    "National Institute of Oceanography and Applied Geophysics - OGS",
+    "Division of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6135/"
+  ],
+  "spatial_coverage": [
+    "South Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "September 2002",
+    "From September 2002 onwards"
+  ],
+  "title": [
+    "Meteorological and oceanographic datasets collected by the E2M3A buoy in the South Adriatic Sea between 2002 onwards"
+  ],
+  "version": [
+    null
+  ]
+}

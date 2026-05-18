@@ -1,0 +1,88 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Ten cruises were carried out by R/V 'Agamenon' between the coast of Tenerife and the island of La Gomera. Temperature and salinity data were taken down to a depth of 1,000 metres. With a total of 158 stations, the first 109 focused on the influence the different hydrographic parameters had on tuna fishing. The remaining stations studied the hydrography and the currents off the western coast of Tenerife."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature",
+    "surface currents"
+  ],
+  "identifier": [
+    "8036008"
+  ],
+  "instrument": [
+    "Salinity sensor; current meters"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-12"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "velocity",
+    "temperature",
+    "different",
+    "column",
+    "influence",
+    "data",
+    "coast",
+    "island"
+  ],
+  "publication_year": [
+    "April 1979 to January 1983"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2656/"
+  ],
+  "spatial_coverage": [
+    "Canary Islands"
+  ],
+  "temporal_coverage": [
+    "From April 1979 to January 1983",
+    "April 1979 to January 1983"
+  ],
+  "title": [
+    "Current meter and hydrographic station data between Tenerife and Gomera in 1979/83"
+  ],
+  "version": [
+    null
+  ]
+}

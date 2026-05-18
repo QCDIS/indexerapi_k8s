@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"tendency_of_X\" means derivative of X with respect to time.  The construction \"troposphere_moles_of_X\" means the total number of moles of X in the troposphere, i.e. summed over that part of the atmospheric column and over the entire globe. The chemical formula of carbon monoxide is CO."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "stable carbon isotopes",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CF12S61"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T16:21:17"
+  ],
+  "potential_topics": [
+    "chemical",
+    "derivative",
+    "carbon",
+    "atmospheric",
+    "part",
+    "entire",
+    "formula",
+    "construction",
+    "total",
+    "column",
+    "number"
+  ],
+  "publication_year": [
+    "2009-07-06T16:21:17"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF12S61"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF12S61/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_troposphere_moles_of_carbon_monoxide"
+  ],
+  "version": [
+    "1"
+  ]
+}

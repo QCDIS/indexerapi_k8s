@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cosine-collector radiometer. Code with leading digit to be AVOIDED as it upsets NetCDF conventions.  Use available alternative with identical full_title."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::443ERXUD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-03-26T14:20:4"
+  ],
+  "potential_topics": [
+    "leading",
+    "alternative",
+    "code",
+    "identical",
+    "avoided",
+    "digit",
+    "available",
+    "use"
+  ],
+  "publication_year": [
+    "2014-03-26T14:20:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::443ERXUD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/443ERXUD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Downwelling vector irradiance as energy (443nm wavelength) in the water body by cosine-collector radiometer"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Poorly-characterised unprocessed output from turbidity sensors mounted on IFREMER landers in the OMEX project.  Absolute values have no significant meaning."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NEPHIF01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-04-16T18:50:46"
+  ],
+  "potential_topics": [
+    "absolute",
+    "mounted",
+    "significant",
+    "turbidity",
+    "unprocessed",
+    "output"
+  ],
+  "publication_year": [
+    "2018-04-16T18:50:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NEPHIF01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NEPHIF01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Turbidity of water in the water body by in-situ nephelometer"
+  ],
+  "version": [
+    "3"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::GIHGIFHF"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-09-19T14:08:4"
+  ],
+  "potential_topics": [
+    "climate",
+    "name",
+    "ether",
+    "emission",
+    "source",
+    "term",
+    "standard",
+    "quantity",
+    "used",
+    "group"
+  ],
+  "publication_year": [
+    "2012-09-19T14:08:4"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::GIHGIFHF"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/GIHGIFHF/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_atmosphere_mass_content_of_ethers_due_to_emission_from_forest_fires"
+  ],
+  "version": [
+    "1"
+  ]
+}

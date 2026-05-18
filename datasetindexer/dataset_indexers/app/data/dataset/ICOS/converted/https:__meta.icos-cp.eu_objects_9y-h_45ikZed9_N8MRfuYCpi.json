@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Denis Loustau",
+    "Christophe Chipeaux",
+    "Cyriane Garrigou",
+    "Jean-Luc Denou",
+    "Christelle Aluome",
+    "Alain Kruszewski",
+    "Sebastien Lafont"
+  ],
+  "description": [
+    "Eddy covariance raw data archive (10 or 20Hz) from gas analyser and sonic anemometer, please consult ICOS ETC and station PI before using this data\nLoustau, D., Aluome, C., Chipeaux, C., Denou, J., Garrigou, C., Kruszewski, A., Lafont, S. (2023). ICOS ETC Eddy Flux Raw ASCII daily archive, Bilos, 2023-04-27, ICOS RI, https://hdl.handle.net/11676/9y-h_45ikZed9_N8MRfuYCpi"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/9y-h_45ikZed9_N8MRfuYCpi"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-11"
+  ],
+  "potential_topics": [
+    "icos",
+    "raw",
+    "archive",
+    "flux",
+    "etc",
+    "eddy",
+    "daily"
+  ],
+  "publication_year": [
+    "2024-11-04"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/9y-h_45ikZed9_N8MRfuYCpi"
+  ],
+  "spatial_coverage": [
+    "France"
+  ],
+  "temporal_coverage": [
+    "2023-04-26T23:00:00Z/2023-04-27T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ETC Eddy Flux Raw ASCII daily archive, Bilos, 2023-04-27"
+  ],
+  "version": [
+    null
+  ]
+}

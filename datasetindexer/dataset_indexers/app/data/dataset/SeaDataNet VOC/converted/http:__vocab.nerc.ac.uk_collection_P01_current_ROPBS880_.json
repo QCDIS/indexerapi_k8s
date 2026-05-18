@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The output from an analogue to digital converter translating the output voltage from an optical backscatter sensor at 880 nm wavelength."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ROPBS880"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-07-29T14:25:49"
+  ],
+  "potential_topics": [
+    "translating",
+    "voltage",
+    "analogue",
+    "optical",
+    "converter",
+    "sensor",
+    "output",
+    "digital"
+  ],
+  "publication_year": [
+    "2019-07-29T14:25:49"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ROPBS880"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ROPBS880/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Raw signal (counts) of instrument output (880nm wavelength) by in-situ optical backscatter measurement"
+  ],
+  "version": [
+    "1"
+  ]
+}

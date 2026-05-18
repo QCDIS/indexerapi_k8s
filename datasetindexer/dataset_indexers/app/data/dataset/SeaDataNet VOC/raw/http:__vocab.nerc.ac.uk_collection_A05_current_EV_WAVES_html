@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+  <meta charset="UTF-8">
+  <title>NVS</title>
+  <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/static/favicon.ico">
+  <link rel="stylesheet" href="/static/nvs_vocprez.css">
+  <style> .group-row.hidden-row { display: none; } </style>
+</head>
+<body>
+  <div id="vocprez">
+    made by <a href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;
+    <a id="versionlink" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+  </div>
+  <div id="header" style="grid-column:2; display:grid; grid-template-rows: 140px 50px;">
+    <div id="header-logos" style="grid-row:1;">
+      <a href="https://eds.ukri.org/"><img src="/static/eds.svg" alt="UK RI logo" style="height:110px; float:left ;" /></a>
+      <a href="https://www.bodc.ac.uk/"><img src="/static/bodc-bw.svg" alt="BODC logo" style="height:110px; float:right ;" /></a>
+    </div>
+    <div id="header-title" style="grid-row:2;">
+    
+      <span>The NERC Vocabulary Server (NVS)</span>
+      <a href="https://sdc.ui.argo.grnet.gr/sdc/dashboard/Critical/VOCABULARY">Service Status</a>
+    </div>
+    <div>
+    
+    </div>
+
+  </div><!-- #header -->
+  <div id="mainmenu" style="grid-column:2;">
+        <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+  </div>
+  <div id="content" style="grid-column:2;">
+      
+  <div style="display:grid; grid-template-columns: 80% auto; word-break:break-word">
+    <div style="grid-column: 1;">
+      <h1>Concept</h1>
+      <h2>Waves</h2>
+      <table class="metadata concept">
+        <tr>
+          <th>URI</th>
+          <td colspan="2"><a href="http://vocab.nerc.ac.uk/collection/A05/current/EV_WAVES/">http://vocab.nerc.ac.uk/collection/A05/current/EV_WAVES/</a></td>
+        </tr>
+        <tr>
+          <th>Within Vocab</th>
+          <td colspan="2"><a href="/collection/A05/current/">AtlantOS Essential Variables</a></td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#altLabel">Alternative Labels</a></th>
+          <td colspan="2">
+            
+              Sea waves
+            
+          </td>
+        </tr>
+        
+        <tr>
+          <th><a href="http://www.w3.org/2004/02/skos/core#definition">Definition</a></th>
+          <td colspan="2">The properties (wave height, maximum wave height, significant wave height, wave period, wave direction, wave steepness and wave spectrum energy) of sea waves.</td>
+        </tr>
+        <tr>
+          <th><a href="http://purl.org/dc/terms/date">Date</a></th>
+          <td colspan="2">2017-01-13T17:14:23</td>
+        </tr>
+        
+        
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#notation">Identifier</a></th>
+              <td colspan="2">SDN:A05::EV_WAVES</td>
+            </tr>
+          
+            <tr>
+              <th><a href="http://www.w3.org/2004/02/skos/core#note">Note</a></th>
+              <td colspan="2">accepted</td>
+            </tr>
+          
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/hasCurrentVersion">Has Current Version</a></th>
+              <td colspan="2"><a href="/collection/A05/current/EV_WAVES/2/">2</a></td>
+            </tr>
+          
+        
+        
+        <tr>
+          <th><a href="http://purl.org/pav/hasVersion">Version</a></th>
+          <td>
+            
+              <a href="/collection/A05/current/EV_WAVES/1/">1</a>
+              
+          
+          </td>
+        </tr>
+        
+        
+        
+          
+            <tr>
+              <th><a href="http://purl.org/pav/version">version</a></th>
+              <td colspan="2">2</td>
+            </tr>
+          
+        
+        
+        
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2002/07/owl#sameAs">Same As</a>
+            </th>
+			
+
+				
+					
+					
+                <td style="white-space: nowrap;"><code><a href="/collection/OD1/current/">OD1</a>:<a href="/collection/OD1/current/WAVES/">WAVES</a></code></td>
+                <td>Waves</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1759995/">Mapping: 1759995</a></td>
+					</td>
+				
+
+				
+					</td>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#narrower">Narrower</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P07 Climate and Forecast Standard Names - (13)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/62Q37UQE/">62Q37UQE</a></code></td>
+                <td>sea_surface_primary_swell_wave_significant_height</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391861/">Mapping: 1391861</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/WHOJ1OG4/">WHOJ1OG4</a></code></td>
+                <td>sea_surface_secondary_swell_wave_significant_height</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391849/">Mapping: 1391849</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0384/">CFSN0384</a></code></td>
+                <td>sea_surface_wave_from_direction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865068/">Mapping: 865068</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/JNQS0CMX/">JNQS0CMX</a></code></td>
+                <td>sea_surface_wave_maximum_height</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391853/">Mapping: 1391853</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N74/">CFV8N74</a></code></td>
+                <td>sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391855/">Mapping: 1391855</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV8N75/">CFV8N75</a></code></td>
+                <td>sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391854/">Mapping: 1391854</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFV13N31/">CFV13N31</a></code></td>
+                <td>sea_surface_wave_period_at_variance_spectral_density_maximum</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391857/">Mapping: 1391857</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0385/">CFSN0385</a></code></td>
+                <td>sea_surface_wave_significant_height</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865066/">Mapping: 865066</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/OW7KJRXV/">OW7KJRXV</a></code></td>
+                <td>sea_surface_wave_stokes_drift_x_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391852/">Mapping: 1391852</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/UPGWHKDY/">UPGWHKDY</a></code></td>
+                <td>sea_surface_wave_stokes_drift_y_velocity</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391850/">Mapping: 1391850</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0388/">CFSN0388</a></code></td>
+                <td>sea_surface_wave_zero_upcrossing_period</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865067/">Mapping: 865067</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/SXTKCAH2/">SXTKCAH2</a></code></td>
+                <td>sea_surface_wind_wave_from_direction</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391851/">Mapping: 1391851</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P07/current/">P07</a>:<a href="/collection/P07/current/CFSN0390/">CFSN0390</a></code></td>
+                <td>sea_surface_wind_wave_significant_height</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391858/">Mapping: 1391858</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P01 BODC Parameter Usage Vocabulary - (28)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GDPXXX01/">GDPXXX01</a></code></td>
+                <td>Direction (from) at spectral maximum of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391834/">Mapping: 1391834</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GSD1SW01/">GSD1SW01</a></code></td>
+                <td>Direction (from) of waves (swell first component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391832/">Mapping: 1391832</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GSD2SW01/">GSD2SW01</a></code></td>
+                <td>Direction (from) of waves (swell second component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391831/">Mapping: 1391831</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWDRWW01/">GWDRWW01</a></code></td>
+                <td>Direction (from) of waves (wind sea) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391819/">Mapping: 1391819</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GWDRZZ01/">GWDRZZ01</a></code></td>
+                <td>Direction (from) of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865011/">Mapping: 865011</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/LCEWST01/">LCEWST01</a></code></td>
+                <td>Eastward Stokes drift velocity of water current in the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391814/">Mapping: 1391814</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GEPKZZ01/">GEPKZZ01</a></code></td>
+                <td>Highest energy value in spectrum of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391833/">Mapping: 1391833</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/LCNSST01/">LCNSST01</a></code></td>
+                <td>Northward Stokes drift velocity of water current in the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391813/">Mapping: 1391813</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAM1S1/">GTZAM1S1</a></code></td>
+                <td>Period at first spectral moment of waves (swell first component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391827/">Mapping: 1391827</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAM1S2/">GTZAM1S2</a></code></td>
+                <td>Period at first spectral moment of waves (swell second component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391826/">Mapping: 1391826</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAM1WW/">GTZAM1WW</a></code></td>
+                <td>Period at first spectral moment of waves (wind sea) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391825/">Mapping: 1391825</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAM1ZZ/">GTZAM1ZZ</a></code></td>
+                <td>Period at first spectral moment of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391824/">Mapping: 1391824</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTHMXX01/">GTHMXX01</a></code></td>
+                <td>Period at maximum recorded height of waves {THmax} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391829/">Mapping: 1391829</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAM2ZZ/">GTZAM2ZZ</a></code></td>
+                <td>Period at second spectral moment of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391823/">Mapping: 1391823</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTPKZZ01/">GTPKZZ01</a></code></td>
+                <td>Period at spectral maximum of waves {peak period Tp} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391828/">Mapping: 1391828</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTAMZZ01/">GTAMZZ01</a></code></td>
+                <td>Period mean of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391830/">Mapping: 1391830</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTDHZZ01/">GTDHZZ01</a></code></td>
+                <td>Significant wave height of waves {Hs} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865009/">Mapping: 865009</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HMZESWFT/">HMZESWFT</a></code></td>
+                <td>Spectral significant wave height of waves (swell first component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391818/">Mapping: 1391818</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HMZESWSC/">HMZESWSC</a></code></td>
+                <td>Spectral significant wave height of waves (swell second component) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391817/">Mapping: 1391817</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HMZEWW01/">HMZEWW01</a></code></td>
+                <td>Spectral significant wave height of waves (wind sea) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391816/">Mapping: 1391816</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/HMZEZZ01/">HMZEZZ01</a></code></td>
+                <td>Spectral significant wave height of waves {Hm0} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391815/">Mapping: 1391815</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GCMXZZ01/">GCMXZZ01</a></code></td>
+                <td>Wave height maximum of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391835/">Mapping: 1391835</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GAVHZZ01/">GAVHZZ01</a></code></td>
+                <td>Wave height mean of waves (highest one third) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391836/">Mapping: 1391836</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/WVSTZZ01/">WVSTZZ01</a></code></td>
+                <td>Wave steepness maximum of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391799/">Mapping: 1391799</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZMZZ01/">GTZMZZ01</a></code></td>
+                <td>Zero-crossing period maximum of waves on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391820/">Mapping: 1391820</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZHTN01/">GTZHTN01</a></code></td>
+                <td>Zero-crossing period of waves (highest one tenth) on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391822/">Mapping: 1391822</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZHZZ01/">GTZHZZ01</a></code></td>
+                <td>Zero-crossing period of waves (highest one third) {significant wave period Ts} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/1391821/">Mapping: 1391821</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P01/current/">P01</a>:<a href="/collection/P01/current/GTZAZZ01/">GTZAZZ01</a></code></td>
+                <td>Zero-crossing period of waves {Tz} on the water body</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865010/">Mapping: 865010</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+						</tr>
+				
+			
+        
+            <tr>
+            <th>
+              <a href="http://www.w3.org/2004/02/skos/core#related">Related</a>
+            </th>
+			
+
+				
+					<tr class="group-header header">
+						<th></th>
+						<th colspan="3" style="color:#007dbb;font-size:12px;cursor: pointer">
+						P06 BODC-approved data storage units - (5)
+						<span class="toggle-icon">[+]</span>
+						</th>
+					</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/UABB/">UABB</a></code></td>
+                <td>Degrees True</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865101/">Mapping: 865101</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/UUUU/">UUUU</a></code></td>
+                <td>Dimensionless</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/878283/">Mapping: 878283</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/ULAA/">ULAA</a></code></td>
+                <td>Metres</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865099/">Mapping: 865099</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/UTBB/">UTBB</a></code></td>
+                <td>Seconds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/865100/">Mapping: 865100</a></td></td>
+						</tr>
+					
+						<tr class="group-row hidden-row">
+							<td>
+                <td style="white-space: nowrap;"><code><a href="/collection/P06/current/">P06</a>:<a href="/collection/P06/current/M2SX/">M2SX</a></code></td>
+                <td>Square metre seconds</td>
+            <td><a class="format-button" href="http://vocab.nerc.ac.uk/mapping/I/878282/">Mapping: 878282</a></td></td>
+						</tr>
+					
+				
+
+				
+					</td>
+				
+			
+        
+		</tr>
+      
+      </table>
+    </div>
+    <div style="grid-column: 2; grid-row: 1;">
+      <div class="altprof" style="grid-column: 2;">
+    <h3>Alternate Formats</h3>
+    <p id="ptext">Other formats for this page:</p>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/rdf+xml">RDF/XML</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=text/turtle">Turtle</a>
+    <a class="format-button" href="?_profile=nvs&_mediatype=application/ld+json">JSON-LD</a>
+    <h3>Alternate Profiles</h3>
+    <p>Other views of this page:</p>
+        <p>
+            <a class="format-button" style="width:200px;" href="?_profile=alt">Alternate Profiles</a>
+            <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">Different Media Types (HTML, text, RDF, JSON etc.) and different information model views, <em>profiles</em>, are available for this resource.</span></span>
+        </p>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+let loc=document.location.href;
+if(loc.endsWith('/P01/current/')) 
+  $('#ptext').text('Download other formats for this page:');
+</script>
+
+      
+        <div>
+          <p>
+            <a  
+              class=format-button_active 
+              style="width:200px;" 
+              href="/collection/A05/current/EV_WAVES/">NVS html view</a>
+            <span class="tooltip" style="font-weight:bold;">?
+              <span class="tooltiptext">Default NVS html view.</span>
+            </span>
+          </p>
+          
+              
+                
+                <p>
+                  <a  
+                    class=format-button 
+                    style="width:200px;" href="?_profile=iop&_mediatype=text/html">I-ADOPT html view</a>
+                  <span class="tooltip" style="font-weight:bold;">?<span class="tooltiptext">I-ADOPT html view.</span></span>
+                </p>
+              
+          
+      </div>
+      
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.group-header').click(function(){
+        $(this).nextUntil('.group-header').toggleClass('hidden-row');
+        const span = $(this).find('span');
+        span.text(span.text() === '[+]' ? '[-]' : '[+]');
+      });
+    });
+    </script>
+
+
+  </div><!-- #content -->
+  <div id="footer" style="grid-column:1/4;">
+    <div id="footer-top">
+          <style>
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown > a {
+            cursor: default;
+            text-decoration: none;
+        }
+        .dropdown-child {
+            display: none;
+            position: absolute;
+            left:-7px;
+            transition: all 0.5s ease;
+            background-color: rgb(19, 50, 77);
+            min-width: 220px;
+            text-align: left;
+            padding-top: 10px;
+        }
+        .dropdown-child a {
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-child a:hover {
+            text-decoration: underline;
+        }
+        .dropdown:hover .dropdown-child {
+            display: block;
+        }
+        .dropdown-child:hover {
+            display: block;
+        }
+        /* for the bottom main menu */
+        #footer-top > .dropdown > .dropdown-child {
+            background-color: rgb(53, 80, 119);
+            top: -248px;
+            min-width: 270px;
+        }
+    </style>
+    <a href="/">NVS Home</a> |
+    <a href="/collection/">Vocabularies</a> |
+    <a href="/scheme/">Thesauri</a> |
+    <a href="/search_nvs/">Search NVS</a> |
+    <a href="/sparql">SPARQL</a> |
+    <div class="dropdown">
+      <a>Other Tools</a>
+      <div class="dropdown-child">
+        <a href="/editor/">Vocab Editor</a>
+        <a href="https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/" target="_blank">Vocab Builder</a>
+        <a href="https://vocab.seadatanet.org/p01-facet-search" target="_blank">P01 Facet Search</a>
+        <a href="https://vocab.seadatanet.org/search" target="_blank">SeaDataNet Search UI</a>
+        <a href="https://semantics.bodc.ac.uk/" target="_blank" title="Explore term matches and mappings using the Semantic Analyser">Semantic Analyser</a>
+      </div>
+    </div> |
+    <a href="/about">About NVS</a>
+    </div>
+    <div id="footer-bottom">
+      <a href="https://noc.ac.uk" style="background-color: none; padding: 0px; border: none; margin-left: 0px;">
+        <img src="/static/noc.svg" alt="NOC logo" style="height:80px; float:left;" />
+      </a>
+      <a href="https://noc.ac.uk/disclaimer">Disclaimer</a>
+      <!-- https://www.bodc.ac.uk/resources/help_and_hints/using_this_web_site/disclaimer/ -->
+      <p class="copyright">&copy; National Oceanography Centre, 2023</p>
+    </div>
+    <div id="vocprez2">
+      <span>made by</span> <a id="bottom-vocprez" href="http://github.com/rdflib/VocPrez">VocPrez</a>&nbsp;<a id="versionlink2" href="https://github.com/surroundaustralia/NvsVocPrez/releases/tag/1.0.0">for NVS</a>
+    </div>
+    <div id="footer-bottom-border"></div>
+  </div><!-- #footer -->
+</body>
+</html>

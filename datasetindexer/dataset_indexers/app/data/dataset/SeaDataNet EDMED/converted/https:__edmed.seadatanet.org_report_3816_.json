@@ -1,0 +1,86 @@
+{
+  "contact": [
+    "Borzelli G."
+  ],
+  "contributor": [
+    "Telespazio s.p.a.",
+    "Earth Observation Division"
+  ],
+  "creator": [
+    "Telespazio s.p.a.",
+    "Earth Observation Division"
+  ],
+  "description": [
+    "Five satellite-tracked drifting undrougued buoys were used in order to map the surface circulation in the Northern Adriatic Sea. Three buoys were deployed on 25 August 1990 in the Gulf of Venice at (12.999\u00b0 E, 45.414\u00b0 N), (12.995\u00b0 E, 45.415\u00b0 N) and (13.005\u00b0 E, 45.414\u00b0 N).  Two other buoys of the same type, were deployed on 15 September 1990 off Rimini at (12.694\u00b0 E, 45.562\u00b0 N), (12.456\u00b0 E, 44.437\u00b0 N). *REFERENCE: Nuovo Cimento, 1992, 15C (3), p. 265-274"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "sea surface currents",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "OGS-EDMED-159"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-10-14"
+  ],
+  "potential_topics": [
+    "august",
+    "deployed",
+    "circulation",
+    "map",
+    "northern",
+    "drifting",
+    "order"
+  ],
+  "publication_year": [
+    "25 August to 15 October 1990"
+  ],
+  "publisher": [
+    "Telespazio s.p.a.",
+    "Earth Observation Division"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3816/"
+  ],
+  "spatial_coverage": [
+    "Northern Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "From 25 August to 15 October 1990",
+    "25 August to 15 October 1990"
+  ],
+  "title": [
+    "Drifting buoy data in N Adriatic Sea (1990)"
+  ],
+  "version": [
+    null
+  ]
+}

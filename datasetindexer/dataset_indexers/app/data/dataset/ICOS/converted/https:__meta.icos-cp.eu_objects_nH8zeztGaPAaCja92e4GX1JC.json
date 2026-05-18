@@ -1,0 +1,77 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22nH8zeztGaPAaCja92e4GX1JCTZE1Zg-tLPVQzi0M0Bo%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Janne Levula",
+    "Teemu Matilainen",
+    "Aino Korrensalo",
+    "Eeva-Stiina",
+    "Kolari",
+    "Ivan Mammarella",
+    "Timo Vesala",
+    "Heikki Laakso"
+  ],
+  "description": [
+    "Raw data measurement from air or soil meteorological sensors, please consult ICOS ETC and station PI before using this data\nTuittila, E., Kolari, P., Korrensalo, A., Laakso, H., Levula, J., Mammarella, I., Matilainen, T., Vesala, T. (2018). ICOS ETC Bio Meteo Raw ASCII, Siikaneva, 2018-02-03, ICOS RI, https://hdl.handle.net/11676/nH8zeztGaPAaCja92e4GX1JC"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/nH8zeztGaPAaCja92e4GX1JC"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2018-02"
+  ],
+  "potential_topics": [
+    "icos",
+    "raw",
+    "etc",
+    "bio"
+  ],
+  "publication_year": [
+    "2018-02-04"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/nH8zeztGaPAaCja92e4GX1JC"
+  ],
+  "spatial_coverage": [
+    "Finland"
+  ],
+  "temporal_coverage": [
+    "2018-02-02T22:00:00Z/2018-02-03T22:00:00Z",
+    "2018-02-02T22:00:00Z/2018-02"
+  ],
+  "title": [
+    "ICOS ETC Bio Meteo Raw ASCII, Siikaneva, 2018-02-03"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [],
+  "description": [
+    "Sea surface currents recorded by High Frequency Radar located on the tip of Brittany (France) since 2006 and operated by Shom"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "HFR-IROISE-CURRENTS"
+  ],
+  "instrument": [
+    "Surface current radars"
+  ],
+  "keywords": [
+    "Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-05-07"
+  ],
+  "potential_topics": [
+    "radar",
+    "surface",
+    "recorded",
+    "located",
+    "frequency",
+    "tip",
+    "sea",
+    "operated",
+    "since"
+  ],
+  "publication_year": [
+    "2006"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6944/"
+  ],
+  "spatial_coverage": [
+    "Coastal Iroise Sea",
+    "Brittany",
+    "Celtic Sea",
+    "France"
+  ],
+  "temporal_coverage": [
+    "2006",
+    "Since 2006"
+  ],
+  "title": [
+    "HFR surface currents in the Iroise Sea"
+  ],
+  "version": [
+    null
+  ]
+}

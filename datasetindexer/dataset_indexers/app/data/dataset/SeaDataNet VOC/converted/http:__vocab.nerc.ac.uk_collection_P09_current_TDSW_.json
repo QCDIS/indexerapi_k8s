@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The mass of solid material obtained by evaporating the filtrate of a given volume of any body of fresh or salt water to dryness after filtration through a 1.5um filter."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::TDSW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-08"
+  ],
+  "potential_topics": [
+    "water",
+    "salt",
+    "dryness",
+    "fresh",
+    "solid",
+    "obtained",
+    "given",
+    "filtrate",
+    "volume",
+    "material",
+    "mass",
+    "filtration",
+    "body",
+    "evaporating"
+  ],
+  "publication_year": [
+    "2017-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::TDSW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/TDSW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "TOTAL DISSOLVED SOLID"
+  ],
+  "version": [
+    "1"
+  ]
+}

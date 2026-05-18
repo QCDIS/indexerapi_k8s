@@ -1,0 +1,96 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "47 hydrographic stations were sampled in two campaigns on board the 'Agamenon' in the channel separating Gran Canaria from Tenerife. Temperature and salinity were measured from the surface down to 600m. Drifters for the study of surface currents were launched from some of the stations. Two 24-hour trail stations using Aanderaa current meters were established off the coast of Gran Canaria."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface salinity",
+    "ocean surface heat flux",
+    "sea surface currents",
+    "subsurface salinity",
+    "subsurface temperature",
+    "sea surface height",
+    "surface currents"
+  ],
+  "identifier": [
+    "8036006"
+  ],
+  "instrument": [
+    "Salinity sensor; current meters"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-13"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "surface",
+    "horizontal",
+    "velocity",
+    "temperature",
+    "gran",
+    "column",
+    "vertical",
+    "current",
+    "two"
+  ],
+  "publication_year": [
+    "November 1977",
+    "October 1976"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2654/"
+  ],
+  "spatial_coverage": [
+    "Canary Islands"
+  ],
+  "temporal_coverage": [
+    "November 1977",
+    "From October 1976 to November 1977",
+    "October 1976"
+  ],
+  "title": [
+    "Hydrographic station data between Tenerife and Gran Canaria in 1976/77"
+  ],
+  "version": [
+    null
+  ]
+}

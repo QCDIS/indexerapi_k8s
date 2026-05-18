@@ -1,0 +1,80 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric value specifying the correction applied to bathymetry data to allow for sound velocity variation as a function of water density.  Codes defined in vocabulary SDN:GSC0::"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound"
+  ],
+  "identifier": [
+    "SDN:P01::BATHYCOR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03"
+  ],
+  "potential_topics": [
+    "value",
+    "vocabulary",
+    "correction",
+    "sound",
+    "water",
+    "velocity",
+    "function",
+    "variation",
+    "data",
+    "numeric",
+    "specifying",
+    "defined",
+    "allow",
+    "applied"
+  ],
+  "publication_year": [
+    "2011-03"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::BATHYCOR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/BATHYCOR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Bathymetry correction (sound velocity GSC0)"
+  ],
+  "version": [
+    "1"
+  ]
+}

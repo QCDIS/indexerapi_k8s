@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Martin Steinbacher",
+    "Lukas Emmenegger",
+    "Markus Leuenberger"
+  ],
+  "description": [
+    "Emmenegger, L., Leuenberger, M., Steinbacher, M. (2024). ICOS ATC NRT N2O growing time series, Jungfraujoch (13.9 m), 2023-04-01\u20132024-04-22, ICOS RI, https://hdl.handle.net/11676/7CjJsM6ORx8BR_FBIo3DE0Sk"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/7CjJsM6ORx8BR_FBIo3DE0Sk"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "ICOS",
+    "N2O"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-04"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "time",
+    "dry",
+    "growing",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-04-23"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/7CjJsM6ORx8BR_FBIo3DE0Sk"
+  ],
+  "spatial_coverage": [
+    "Switzerland"
+  ],
+  "temporal_coverage": [
+    "2023-04",
+    "2023-04-01T00:00:00Z/2024-04-22T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC NRT N2O growing time series, Jungfraujoch (13.9 m), 2023-04-01\u20132024-04-22"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "contact": [
+    "Enrique"
+  ],
+  "contributor": [
+    "Physical Environment Department",
+    "Harbours Authority"
+  ],
+  "creator": [
+    "Physical Environment Department",
+    "Harbours Authority"
+  ],
+  "description": [
+    "Contains wave data from the measuring network of Puertos del Estado. The buoys REMRO are located at depth below 100m, the buoys EMOD and RAYO are located in deep waters."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "8037001"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Wave direction; Wave height and period statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-09-02"
+  ],
+  "potential_topics": [
+    "height",
+    "network",
+    "located",
+    "deep",
+    "period",
+    "data",
+    "wave"
+  ],
+  "publication_year": [
+    "1981"
+  ],
+  "publisher": [
+    "Physical Environment Department",
+    "Harbours Authority"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2863/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1981",
+    "1981 onwards"
+  ],
+  "title": [
+    "Wave data from Spanish waters (since 1981)"
+  ],
+  "version": [
+    null
+  ]
+}

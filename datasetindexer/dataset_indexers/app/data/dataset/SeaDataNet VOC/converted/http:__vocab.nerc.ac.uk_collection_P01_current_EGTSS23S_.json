@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Maximum speed of the wind (distance moved per unit time by a parcel of air) parallel to the ground during a gust event (generally regarded as an increase over sustained speed of more than 5 m/s) lasting less than 3 seconds, measured by a second in-situ anemometer."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::EGTSS23S"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-01-30T15:19:41"
+  ],
+  "potential_topics": [
+    "wind",
+    "second",
+    "ground",
+    "unit",
+    "measured",
+    "increase",
+    "speed",
+    "moved",
+    "regarded",
+    "sustained",
+    "event",
+    "gust",
+    "per"
+  ],
+  "publication_year": [
+    "2018-01-30T15:19:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::EGTSS23S"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/EGTSS23S/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Speed of wind (gust >3 second duration) {wind speed} in the atmosphere by in-situ anemometer (second sensor)"
+  ],
+  "version": [
+    "3"
+  ]
+}

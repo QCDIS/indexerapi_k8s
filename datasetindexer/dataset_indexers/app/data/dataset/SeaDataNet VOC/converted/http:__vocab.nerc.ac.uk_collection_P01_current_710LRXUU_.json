@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Radiance collector. Code with leading digit to be AVOIDED as it upsets NetCDF conventions.  Use available alternative with identical full_title."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::710LRXUU"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-02-04T15:49:44"
+  ],
+  "potential_topics": [
+    "leading",
+    "alternative",
+    "code",
+    "identical",
+    "avoided",
+    "digit",
+    "available",
+    "radiance",
+    "use"
+  ],
+  "publication_year": [
+    "2014-02-04T15:49:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::710LRXUU"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/710LRXUU/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Upwelling radiance as energy (710nm wavelength) in the water body by radiance sensor"
+  ],
+  "version": [
+    "2"
+  ]
+}

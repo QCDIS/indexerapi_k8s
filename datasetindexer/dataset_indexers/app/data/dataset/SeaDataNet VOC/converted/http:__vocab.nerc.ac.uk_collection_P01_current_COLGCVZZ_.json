@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The logarithmic conditional stability constant of the Co-binding ligands (log K' CoL) expressed with respect to Co."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::COLGCVZZ"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-12"
+  ],
+  "potential_topics": [
+    "conditional",
+    "stability",
+    "logarithmic",
+    "respect",
+    "constant",
+    "expressed"
+  ],
+  "publication_year": [
+    "2024-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::COLGCVZZ"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/COLGCVZZ/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Log ligand binding strength of cobalt-complexing organic ligands {Co_org_ligands} in the water body [dissolved plus reactive particulate <0.2um phase] by filtration and cathodic stripping voltammetry"
+  ],
+  "version": [
+    "4"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cartesian y co-ordinate of a point relative to the Ordnance Survey Great Britain 1936 datum measured using a Trimble 5800 GPS System"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NRTHOSTR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-11T12:04:29"
+  ],
+  "potential_topics": [
+    "survey",
+    "point",
+    "system",
+    "datum",
+    "measured",
+    "ordnance",
+    "great",
+    "using",
+    "relative"
+  ],
+  "publication_year": [
+    "2019-02-11T12:04:29"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NRTHOSTR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NRTHOSTR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Northing relative to OSGB36 by Trimble 5800 GPS System"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation of the type of micro-litter particles observed in a water sample within categories defined in the EMODnet chemistry micro-litter reporting protocol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MLITTYPW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-11-25T22:39:3"
+  ],
+  "potential_topics": [
+    "water",
+    "text",
+    "reporting",
+    "observed",
+    "within",
+    "chemistry",
+    "sample",
+    "defined",
+    "type"
+  ],
+  "publication_year": [
+    "2017-11-25T22:39:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITTYPW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITTYPW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Type class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "1"
+  ]
+}

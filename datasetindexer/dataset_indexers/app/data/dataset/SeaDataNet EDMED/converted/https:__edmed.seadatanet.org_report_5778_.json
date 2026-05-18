@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "The dataset comprises current profiles and temperature data from 9 half-day survey cruises in the Pentland Firth during April, June, July and October 2009. The data were collected using an acoustic Doppler current profiler (ADCP) mounted on the Aurora, the Environmental Research Institute (ERI) survey vessel, and have been fully processed and calibrated by Dr Lonneke Goddijn-Murphy from the Environmental Research Institute, University of the Highlands and Islands prior to submission to the British Oceanographic Data Centre (BODC). The circulation patterns of the inner sound, Pentland Firth were studied. The purpose of the study was to improve knowledge and capabilities for understanding wave and tidal renewable energy devices and predicting environmental impacts of renewable energy development. The data are available on request from BODC."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "1048PENTLANDADCP"
+  ],
+  "instrument": [
+    "Current profilers"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Temperature of the water column; Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-03-02"
+  ],
+  "potential_topics": [
+    "water",
+    "firth",
+    "survey",
+    "velocity",
+    "inner",
+    "research",
+    "environmental",
+    "oceanographic",
+    "request",
+    "column",
+    "institute",
+    "data",
+    "university",
+    "energy",
+    "current"
+  ],
+  "publication_year": [
+    "Oct 2009",
+    "April, June, July"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5778/"
+  ],
+  "spatial_coverage": [
+    "Inner Sound"
+  ],
+  "temporal_coverage": [
+    "Oct 2009",
+    "April, June, July",
+    "April, June, July, Oct 2009"
+  ],
+  "title": [
+    "Underway Acoustic Doppler Current Profiler (ADCP) data from Pentland Firth, April to October 2009"
+  ],
+  "version": [
+    null
+  ]
+}

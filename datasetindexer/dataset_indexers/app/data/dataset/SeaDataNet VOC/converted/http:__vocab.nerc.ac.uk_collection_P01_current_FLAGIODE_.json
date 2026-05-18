@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Single byte data value qualifier encoded as specified in the IODE Ocean Data Standard MG 54-3."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour"
+  ],
+  "identifier": [
+    "SDN:P01::FLAGIODE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-09-11T17:25:44"
+  ],
+  "potential_topics": [
+    "value",
+    "qualifier",
+    "single",
+    "data",
+    "standard",
+    "ocean",
+    "byte",
+    "specified",
+    "encoded"
+  ],
+  "publication_year": [
+    "2014-09-11T17:25:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::FLAGIODE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/FLAGIODE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Data quality flag (IODE)"
+  ],
+  "version": [
+    "1"
+  ]
+}

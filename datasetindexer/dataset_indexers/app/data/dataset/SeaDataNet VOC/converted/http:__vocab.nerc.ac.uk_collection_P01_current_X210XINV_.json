@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Integration over a specified depth range of the difference between unsupported 210Pb activity and supported 210Pb activity"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::X210XINV"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08"
+  ],
+  "potential_topics": [
+    "unsupported",
+    "integration",
+    "activity",
+    "difference",
+    "supported",
+    "specified",
+    "depth",
+    "range"
+  ],
+  "publication_year": [
+    "2015-08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::X210XINV"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/X210XINV/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Excess activity inventory of lead-210 {210Pb CAS 14255-04-0} per unit area of the bed by plating and alpha spectroscopy"
+  ],
+  "version": [
+    "2"
+  ]
+}

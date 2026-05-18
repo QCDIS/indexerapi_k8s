@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::OTMMR1LR"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-27T15:08:34"
+  ],
+  "potential_topics": [
+    "name",
+    "sum",
+    "term",
+    "named",
+    "standard",
+    "quantity",
+    "represented",
+    "phrase",
+    "runoff",
+    "family"
+  ],
+  "publication_year": [
+    "2017-03-27T15:08:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::OTMMR1LR"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/OTMMR1LR/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_ocean_mole_content_of_organic_carbon_due_to_runoff_and_sediment_dissolution"
+  ],
+  "version": [
+    "1"
+  ]
+}

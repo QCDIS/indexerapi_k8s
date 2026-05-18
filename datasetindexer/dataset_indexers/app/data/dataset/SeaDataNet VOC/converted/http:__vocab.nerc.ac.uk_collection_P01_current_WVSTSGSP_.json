@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Statistic parameter computed from any form of significant wave height (e.g. Tucker-Draper, Monk, HRMS*4 or Hm0) and zero crossing period derived from an accelerometer waverider using the formula (2pi/g)*(Hs/Tz**2)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::WVSTSGSP"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11"
+  ],
+  "potential_topics": [
+    "parameter",
+    "wave",
+    "form",
+    "significant",
+    "derived",
+    "statistic",
+    "computed",
+    "zero",
+    "height",
+    "formula",
+    "period",
+    "crossing",
+    "using"
+  ],
+  "publication_year": [
+    "2009-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::WVSTSGSP"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/WVSTSGSP/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant steepness (S2) of waves on the water body by waverider"
+  ],
+  "version": [
+    "1"
+  ]
+}

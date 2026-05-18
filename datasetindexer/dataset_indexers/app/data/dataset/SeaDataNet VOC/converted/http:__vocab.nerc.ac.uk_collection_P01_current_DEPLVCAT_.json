@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Textual information characterising the depth of sampling relative to a specific feature (eg thermocline, nutricline, sub-surface chlorophyll maximum, oxygen minimum)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "oxygen"
+  ],
+  "identifier": [
+    "SDN:P01::DEPLVCAT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-03-26T21:44:42"
+  ],
+  "potential_topics": [
+    "depth",
+    "textual",
+    "relative",
+    "information",
+    "specific",
+    "oxygen",
+    "feature",
+    "chlorophyll",
+    "sampling"
+  ],
+  "publication_year": [
+    "2019-03-26T21:44:42"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DEPLVCAT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DEPLVCAT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of sampling vertical location in the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

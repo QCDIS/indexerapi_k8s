@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation of the shape of micro-litter particles observed in a water sample within categories defined in the EMODnet chemistry micro-litter reporting protocol."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MLITSHPW"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-11-25T22:39:3"
+  ],
+  "potential_topics": [
+    "water",
+    "shape",
+    "text",
+    "reporting",
+    "within",
+    "observed",
+    "sample",
+    "chemistry",
+    "defined"
+  ],
+  "publication_year": [
+    "2017-11-25T22:39:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MLITSHPW"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MLITSHPW/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Shape class of micro-litter particles in the water body by categorisation using EMODnet chemistry reporting protocol"
+  ],
+  "version": [
+    "1"
+  ]
+}

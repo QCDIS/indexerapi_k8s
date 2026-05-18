@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text term decribing the nature of operations at a pollution cleanup site taken from the P28 controlled vocabulary."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::P28TERMX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-07-25T11:47:3"
+  ],
+  "potential_topics": [
+    "controlled",
+    "nature",
+    "pollution",
+    "cleanup",
+    "text",
+    "term",
+    "taken",
+    "site"
+  ],
+  "publication_year": [
+    "2012-07-25T11:47:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::P28TERMX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/P28TERMX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Description of operational status of pollution cleanup site by classification to a term from the NVS P28 controlled vocabulary (SDN:P28::)"
+  ],
+  "version": [
+    "1"
+  ]
+}

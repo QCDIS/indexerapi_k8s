@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "Nuclear Electric Plc"
+  ],
+  "creator": [
+    "Nuclear Electric Plc"
+  ],
+  "description": [
+    "The data set comprises current meter data from the North Channel gathered by Gardline Surveys in 1992 and 1993. These are detailed below:    Latitude    Longitude     Water   Start Date     End Date   (\u00b0 min)   (\u00b0 min)      Depth                                         (m)   54 52.58N   005 11.1W    30    09 Aug 1992   14 Sep 1992   54 51.17N   005 43.36W   26    16 Sep 1992   17 Oct 1992   54 46.36N   005 40.2W    26    16 Sep 1992   17 Oct 1992   54 59.03N   005 11.17W   16    17 Feb 1993   25 Mar 1993   54 29.21N   005 12.08W   25    17 Feb 1993   24 Mar 1993   54 51.58N   005 44.47W   46    17 Feb 1993   21 Mar 1993"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "1079001"
+  ],
+  "instrument": [
+    "Current meters"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents)"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "longitude",
+    "water",
+    "velocity",
+    "mar",
+    "date",
+    "column",
+    "vertical",
+    "channel",
+    "data",
+    "north",
+    "meter",
+    "current"
+  ],
+  "publication_year": [
+    "February to March 1993",
+    "August to October 1992"
+  ],
+  "publisher": [
+    "Nuclear Electric Plc"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/834/"
+  ],
+  "spatial_coverage": [
+    "Irish Sea"
+  ],
+  "temporal_coverage": [
+    "February to March 1993",
+    "From August to October 1992, from February to March 1993",
+    "August to October 1992"
+  ],
+  "title": [
+    "Current meter data from the North Channel (1992-1993)"
+  ],
+  "version": [
+    null
+  ]
+}

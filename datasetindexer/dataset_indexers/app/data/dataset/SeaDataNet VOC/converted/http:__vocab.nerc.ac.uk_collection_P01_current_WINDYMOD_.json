@@ -1,0 +1,87 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The velocity of air resolved along the y-axis of a co-ordinate system (possibly northwards) at a height of 10m above the ground or sea surface as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::WINDYMOD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-02-19T23:47:23"
+  ],
+  "potential_topics": [
+    "surface",
+    "ground",
+    "system",
+    "resolved",
+    "air",
+    "velocity",
+    "sea",
+    "numerical",
+    "height",
+    "predicted",
+    "along"
+  ],
+  "publication_year": [
+    "2020-02-19T23:47:23"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::WINDYMOD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/WINDYMOD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Velocity along y-axis of wind (at 10 metres) in the atmosphere by model prediction"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Encoded scale used to classify the abundance of marine flora and fauna into 7 categories (Superabundant, Abundant, Common, Frequent, Occasional, Rare, Not Found) based on the percent cover or density of organisms on a surface. A variant of the SACFOR scale with the purpose of adding a zero category."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SACFORN1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-09-21T13:59:34"
+  ],
+  "potential_topics": [
+    "scale",
+    "cover",
+    "fauna",
+    "based",
+    "marine",
+    "classify",
+    "abundance",
+    "percent",
+    "encoded",
+    "used"
+  ],
+  "publication_year": [
+    "2018-09-21T13:59:34"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SACFORN1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SACFORN1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Abundance category (SACFORN) of biological entity specified elsewhere"
+  ],
+  "version": [
+    "1"
+  ]
+}

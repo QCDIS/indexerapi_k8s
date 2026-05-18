@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "National Oceanographic Data Centre",
+    "Mikhailov Nickolay"
+  ],
+  "contributor": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "creator": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "description": [
+    "Black Sea 2000 was the first project to implement data management during ESIMO. The purpose of project was the test of new instruments, transmission of the coastal observations to RIHMI-WDC by satellite 'Meteosat' and test new information technology.  This project utilised a method of a coastal polygon. The coastal observations within this polygon were complemented by observations of the ships, current measurements at moored buoy station, and satellite observations. Other partners are: Hydrometeorological Center of Russia,  State Oceanographic Institute,  National Satellite Information Center 'Planeta' Roshydromet,  Southern Branch of IO RAS,  GUNIO"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "35001029"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Air pressure; Wave direction; Wave height estimates; Atmospheric visibility and transparency; Air temperature"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-02-27"
+  ],
+  "potential_topics": [
+    "satellite",
+    "center",
+    "polygon",
+    "air",
+    "oceanographic",
+    "black",
+    "project",
+    "data",
+    "sea",
+    "national",
+    "information",
+    "test",
+    "wave",
+    "coastal"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "World Data Centre",
+    "National Oceanographic Data Centre",
+    "All-Russia Research Institute of Hydrometeorological Information"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2447/"
+  ],
+  "spatial_coverage": [
+    "Black Sea"
+  ],
+  "temporal_coverage": [
+    "01.07.2000 - 30.12.2000"
+  ],
+  "title": [
+    "Marine meteorological observations from Integrated experiment ESIMO- Black Sea 2000"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Data from 69 hydrographic stations sampled in the Canarian-Moroccan area during the February and August 1973 expeditions of the R/V 'Cornide de Saavedra'. Temperature and salinity from 0 to 1,000 metres were recorded with the purpose of studying the characteristics of the marine environment and the upwelling zone of the African coast near the Canary Islands."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "sea surface salinity"
+  ],
+  "identifier": [
+    "8036012"
+  ],
+  "instrument": [
+    "Thermosalinographs; water temperature sensor"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-13"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "velocity",
+    "temperature",
+    "column",
+    "coast"
+  ],
+  "publication_year": [
+    "1973"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2660/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1973"
+  ],
+  "title": [
+    "Hydrographic stations off NW Africa between Gibraltar and Cape Verde during the 1973 Cineca Project"
+  ],
+  "version": [
+    null
+  ]
+}

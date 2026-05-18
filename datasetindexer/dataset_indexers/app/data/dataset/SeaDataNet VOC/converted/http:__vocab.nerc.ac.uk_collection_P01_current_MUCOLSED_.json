@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A BODC binary encoding that packs Munsell hue, value and chroma into a 32-bit integer. The first bit (0) is set to zero unless all 32 bits are set to 1 to signify absent data. The next 7 bits describe 10 * the sub-step of the Hue, ranging from 0.0 to 10.0. The next 4 bits describe Hue as the index of the menomic in the array {\"R\",\"RP\",\"P\",\"PB\",\"B\",\"BG\",\"G\",\"GY\",\"Y\",\"YR\"}. The next 10 bits describe 10 * the Value, ranging from 0.0 to 10.0. The final 10 bits describe 10 * the Chroma value, ranging from 0.0 to 102.3."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::MUCOLSED"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-08-20T09:05:53"
+  ],
+  "potential_topics": [
+    "value",
+    "ranging",
+    "hue",
+    "binary",
+    "next",
+    "bit",
+    "describe",
+    "index",
+    "set",
+    "first"
+  ],
+  "publication_year": [
+    "2013-08-20T09:05:53"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MUCOLSED"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MUCOLSED/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Munsell colour (BODC encoding) of sediment by visual estimation"
+  ],
+  "version": [
+    "2"
+  ]
+}

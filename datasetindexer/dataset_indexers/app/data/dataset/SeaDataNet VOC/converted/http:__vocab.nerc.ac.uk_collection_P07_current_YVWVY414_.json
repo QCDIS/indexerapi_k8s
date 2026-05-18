@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area. The \"atmosphere content\" of a quantity refers to the vertical integral from the surface to the top of the atmosphere. For the content between specified levels in the atmosphere, standard names including \"content_of_atmosphere_layer\" are used. \"Liquid_precipitation\" includes both \"rain\" and \"drizzle\". \"Rain\" means drops of water falling through the atmosphere that have a diameter greater than 0.5 mm. \"Drizzle\" means drops of water falling through the atmosphere that have a diameter typically in the range 0.2-0.5 mm."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::YVWVY414"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-03-09T15:56:07"
+  ],
+  "potential_topics": [
+    "water",
+    "content",
+    "diameter",
+    "standard",
+    "falling",
+    "quantity",
+    "atmosphere"
+  ],
+  "publication_year": [
+    "2020-03-09T15:56:07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::YVWVY414"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/YVWVY414/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_mass_content_of_liquid_precipitation"
+  ],
+  "version": [
+    "1"
+  ]
+}

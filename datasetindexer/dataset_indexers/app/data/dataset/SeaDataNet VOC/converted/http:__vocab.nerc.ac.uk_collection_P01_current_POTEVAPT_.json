@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount of moisture, expressed as equivalent depth of water, which, if available, would be removed from a given land area by the sum of evaporation and plant transpiration."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::POTEVAPT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-06-27T15:54:28"
+  ],
+  "potential_topics": [
+    "removed",
+    "sum",
+    "land",
+    "equivalent",
+    "evaporation",
+    "given",
+    "plant",
+    "amount",
+    "expressed",
+    "area",
+    "depth",
+    "would"
+  ],
+  "publication_year": [
+    "2009-06-27T15:54:28"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::POTEVAPT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/POTEVAPT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Potential evapotranspiration"
+  ],
+  "version": [
+    "1"
+  ]
+}

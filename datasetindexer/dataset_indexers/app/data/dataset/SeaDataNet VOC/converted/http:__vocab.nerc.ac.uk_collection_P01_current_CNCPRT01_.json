@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The mass of very fine particles of solid matter per unit volume of sediment as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P01::CNCPRT01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-05-20T16:44:21"
+  ],
+  "potential_topics": [
+    "unit",
+    "solid",
+    "matter",
+    "fine",
+    "volume",
+    "mass",
+    "numerical",
+    "predicted",
+    "per",
+    "sediment"
+  ],
+  "publication_year": [
+    "2022-05-20T16:44:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNCPRT01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNCPRT01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mass concentration of particles (dust) in the sediment by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

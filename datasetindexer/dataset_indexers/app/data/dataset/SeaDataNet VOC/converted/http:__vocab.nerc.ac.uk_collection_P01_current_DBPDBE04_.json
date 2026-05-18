@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A term indicating the probability (examples: not/impossible, possible, probable, likely, definitely, unknown) that a biological organism identified elsewhere in the data or metadata died from a predatory attack."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DBPDBE04"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-27T09:03:02"
+  ],
+  "potential_topics": [
+    "probability",
+    "organism",
+    "died",
+    "data",
+    "identified",
+    "term",
+    "metadata",
+    "biological",
+    "predatory",
+    "indicating",
+    "elsewhere"
+  ],
+  "publication_year": [
+    "2022-04-27T09:03:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DBPDBE04"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DBPDBE04/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Likelihood category of death from predation of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

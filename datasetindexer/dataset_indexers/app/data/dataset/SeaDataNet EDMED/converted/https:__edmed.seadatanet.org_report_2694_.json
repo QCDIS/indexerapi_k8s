@@ -1,0 +1,94 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Data from the SARP, ECOSARP 91 in April-May 1991, PROSARP 392 in March 1992 and PROSARP 492 in April 1992 expeditions to the Cantabrian and Galician shelves. Approximately 100 stations per expedition, with 3 to 5 sampling depths per station, depending on the hydrographic profiles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "8036045"
+  ],
+  "instrument": [
+    "Fluorometers; CTD; plankton nets; autoanalysers"
+  ],
+  "keywords": [
+    "Particulate total and organic carbon concentrations in the water column; Chlorophyll pigment concentrations in water bodies; Particulate total and organic nitrogen concentrations in the water column; Nitrate concentration parameters in the water column; Nitrite concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Secchi disk depth; Silicate concentration parameters in the water column; Temperature of the water column; Phytoplankton generic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-12"
+  ],
+  "potential_topics": [
+    "water",
+    "phytoplankton",
+    "total",
+    "approximately",
+    "sampling",
+    "data",
+    "organic",
+    "march",
+    "concentration",
+    "april",
+    "per",
+    "particulate"
+  ],
+  "publication_year": [
+    "April 1991",
+    "April 1992"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2694/"
+  ],
+  "spatial_coverage": [
+    "Spain",
+    "Cantabria",
+    "Galicia"
+  ],
+  "temporal_coverage": [
+    "From April 1991 to April 1992",
+    "April 1991",
+    "April 1992"
+  ],
+  "title": [
+    "Hydrographic, nutrient, organic chemistry, and phytoplankton station data on shelf of N/NW Spain (1991-92)"
+  ],
+  "version": [
+    null
+  ]
+}

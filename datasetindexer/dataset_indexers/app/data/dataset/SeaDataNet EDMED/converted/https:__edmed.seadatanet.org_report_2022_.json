@@ -1,0 +1,79 @@
+{
+  "contact": [
+    "Scientific & Technical",
+    "Trevor Alcorn"
+  ],
+  "contributor": [
+    "Marine Institute"
+  ],
+  "creator": [
+    "Marine Institute"
+  ],
+  "description": [
+    "This spatial dataset consists of estimated Spring Pelamis generated energy in GW per hour as created by the Pelamis Wave Model developed by ESBI as part of the Wave Power Atlas."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "f0c308bf-4c5c-11df-9879-0800200c9a66"
+  ],
+  "instrument": [
+    "Wave recorders"
+  ],
+  "keywords": [
+    "Wave direction; Wave height and period statistics; Wave height estimates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04-26"
+  ],
+  "potential_topics": [
+    "height",
+    "spring",
+    "hour",
+    "consists",
+    "dataset",
+    "period",
+    "power",
+    "spatial",
+    "wave",
+    "energy",
+    "per"
+  ],
+  "publication_year": [
+    "2005"
+  ],
+  "publisher": [
+    "Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2022/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "ESBI Pelamis Wave Energy Atlas 2005",
+    "2005"
+  ],
+  "title": [
+    "Spring Pelamis Energy [Gigawatt per hour]"
+  ],
+  "version": [
+    null
+  ]
+}

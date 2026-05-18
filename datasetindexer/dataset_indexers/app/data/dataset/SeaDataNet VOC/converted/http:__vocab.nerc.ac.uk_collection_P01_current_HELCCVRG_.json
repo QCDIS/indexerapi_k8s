@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Encoded scale defined by the HELCOM COMBINE programme to describe the proportion of the sampled area of the seabed covered by a plant or animal identified elsewhere in the metadata"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::HELCCVRG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2016-01-21T13:55:16"
+  ],
+  "potential_topics": [
+    "area",
+    "scale",
+    "seabed",
+    "combine",
+    "identified",
+    "plant",
+    "metadata",
+    "covered",
+    "animal",
+    "elsewhere",
+    "defined",
+    "describe",
+    "proportion",
+    "encoded"
+  ],
+  "publication_year": [
+    "2016-01-21T13:55:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::HELCCVRG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/HELCCVRG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Coverage (HELCOM COMBINE) of biological entity specified elsewhere on the bed"
+  ],
+  "version": [
+    "3"
+  ]
+}

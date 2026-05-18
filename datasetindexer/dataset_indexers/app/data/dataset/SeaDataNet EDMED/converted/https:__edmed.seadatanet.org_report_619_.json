@@ -1,0 +1,88 @@
+{
+  "contact": [],
+  "contributor": [
+    "Aberdeen Marine Laboratory",
+    "Fisheries Research Services"
+  ],
+  "creator": [
+    "Aberdeen Marine Laboratory",
+    "Fisheries Research Services"
+  ],
+  "description": [
+    "The self contained ADCP data files archived are; binary data files downloaded from the instruments; Marine Laboratory Aberdeen (MLA) ADCP standard formatted files created by in-house software; MLA current meter standard files containing u and v components extracted at selected bin levels. To date 170 current meter formatted style files containing approximately 366000 hours of data have been extracted from ADCP data collected between 1994-1997. A standard MLA ADCP formatted file contains all those parameters listed above"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "marine habitat properties",
+    "subsurface temperature",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1043013"
+  ],
+  "instrument": [
+    "Water temperature sensor; current profilers"
+  ],
+  "keywords": [
+    "Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-02"
+  ],
+  "potential_topics": [
+    "water",
+    "velocity",
+    "horizontal",
+    "temperature",
+    "extracted",
+    "column",
+    "containing",
+    "file",
+    "formatted",
+    "vertical",
+    "laboratory",
+    "data",
+    "standard",
+    "marine",
+    "meter",
+    "current"
+  ],
+  "publication_year": [
+    "1994"
+  ],
+  "publisher": [
+    "Aberdeen Marine Laboratory",
+    "Fisheries Research Services"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/619/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1994",
+    "1994 onwards"
+  ],
+  "title": [
+    "FRS Marine Lab Aberdeen NE Atlantic ADCP Data (1994 onwards)"
+  ],
+  "version": [
+    null
+  ]
+}

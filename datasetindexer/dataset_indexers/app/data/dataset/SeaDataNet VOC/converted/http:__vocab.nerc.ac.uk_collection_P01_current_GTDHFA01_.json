@@ -1,0 +1,81 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "This code used to specify Fourier analysis - a term now considered vague and possibly inaccurate - leaving us with duplicate codes. Use GTDHVA01 as the preferred alternative (based on the toss of a coin)"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::GTDHFA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-05-01T13:48:33"
+  ],
+  "potential_topics": [
+    "specify",
+    "vague",
+    "alternative",
+    "leaving",
+    "possibly",
+    "use",
+    "term",
+    "code",
+    "used",
+    "preferred",
+    "toss",
+    "duplicate",
+    "analysis",
+    "inaccurate",
+    "considered"
+  ],
+  "publication_year": [
+    "2014-05-01T13:48:33"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GTDHFA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GTDHFA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Significant height of waves {Hs} on the water body by waverider"
+  ],
+  "version": [
+    "2"
+  ]
+}

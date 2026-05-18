@@ -1,0 +1,4121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="shortcut icon" type="image/png" href="https://static.icos-cp.eu/images/favicon.png"/>
+	<link rel="stylesheet" href="https://static.icos-cp.eu/css/bootstrap/5.3.3/icos-bootstrap.css">
+	<link rel="stylesheet" href="https://static.icos-cp.eu/constant/fontawesome/5.15.3/css/all.min.css">
+	<style>
+	:root {
+		--icos-cyan: #00abc9;
+		--icos-cyan-50: #80d5e4;
+		--icos-cyan-dark: #0092b3;
+		--icos-cyan-grey: #e6ebeb;
+		--icos-cyan-transparent: rgba(0, 171, 201, 0.85);
+		--icos-grey-50: #939598;
+		--icos-grey-75: #636466;
+		--icos-grey-90: #414042;
+		--icos-magenta: #e41c63;
+	}
+
+	html {
+		font-size: 87.5%;
+	}
+
+	body {
+		background-color: var(--icos-grey-75);
+	}
+
+	#cp-main-content{
+		background: #fff;
+		padding: 2rem 0 3rem;
+	}
+
+	h2:not(:first-child) {
+		margin-top: 2rem;
+	}
+
+	.marked-link::before {
+		font-family: "Font Awesome 5 Free";
+		content: "\f105";
+		font-weight: 900;
+		margin: 0 0.3rem;
+		color: white;
+	}
+
+	.external-link::after,
+	a[target=_blank]::after {
+		font-family: "Font Awesome 5 Free";
+		content: "\f35d";
+		font-weight: 900;
+		margin: 0 0.3rem;
+	}
+
+	/** Header **/
+	#cp-header {
+		background-size: cover;
+		line-height: 0;
+		background-image: url(https://static.icos-cp.eu/images/icos-header.jpg);
+	}
+
+	#cp-header img {
+		margin: 26px 0;
+		height: 98px;
+		margin: 42px 15px 38px;
+		height: 70px;
+	}
+
+	#cp-header .layout-container {
+		max-width: 1200px;
+		margin: 0 auto;
+		display: flex;
+		justify-content: space-between;
+	}
+
+	#cp-header #menu-button {
+		margin: auto 20px;
+		font-weight: bold;
+		color: white;
+		background: rgba(255, 255, 255, 0.3);
+		font-size: 24px;
+		border: 2px solid rgba(255, 255, 255, 0.1);
+		line-height: 24px;
+	}
+
+	@media all and (min-width: 800px) {
+		#cp-header #menu-button {
+			display: none;
+		}
+	}
+
+	.btn-primary,
+	.btn-primary:hover,
+	.btn-primary:focus,
+	.btn-primary:disabled,
+	.btn-primary.disabled,
+	.btn-primary:not(:disabled):not(.disabled):active {
+		color: #fff;
+	}
+
+	/** Menu **/
+
+#cp-main-menu {
+	display: none;
+	font-weight: bold;
+	border-bottom: 1px solid #eee;
+	background: #fff;
+}
+
+#cp-main-menu.open {
+	display: block;
+}
+
+#cp-main-menu .account {
+	display: none;
+	cursor: pointer;
+}
+
+#cp-main-menu .account a {
+	display: block;
+}
+
+#cp-main-menu .cart-link {
+	display: none;
+	cursor: pointer;
+	color: var(--icos-cyan);
+}
+
+.cart-link .badge {
+	vertical-align: 1px;
+}
+
+#menu-button {
+	margin: auto 20px;
+	font-weight: bold;
+	color: white;
+	background: rgba(255, 255, 255, 0.3);
+	font-size: 24px;
+	border: 2px solid rgba(255, 255, 255, 0.1);
+	line-height: 24px;
+}
+
+.header-section {
+	display: flex;
+	justify-content: space-between;
+}
+
+.header-section .region-header {
+	margin-right: auto;
+}
+
+.menu-icon {
+	color: white;
+}
+
+#cp-main-menu li {
+	text-transform: uppercase;
+}
+
+#cp-main-menu li li li {
+	text-transform: initial;
+}
+
+@media all and (max-width: 799px) {
+	a:hover {
+		border-bottom-style: none;
+	}
+
+	#cp-main-menu li.open ul {
+		display: block;
+	}
+
+	#cp-main-menu ul {
+		padding: 0;
+		margin: 0;
+	}
+
+	#cp-main-menu ul li {
+		display: block;
+		background: #414042;
+	}
+
+	#cp-main-menu li ul {
+		display: none;
+	}
+
+	#cp-main-menu ul li a {
+		display: block;
+		padding: 1em;
+		text-decoration: none;
+		white-space: nowrap;
+		color: white;
+		border-bottom: 1px solid #525053;
+	}
+
+	#cp-main-menu li.is_topnode ul,
+	#cp-main-menu li.has_subnodes ul {
+		margin-left: 2em;
+	}
+
+	#cp-main-menu .has_subnodes img {
+		width: 0.8em;
+		margin-left: 1em;
+		margin-bottom: 0.2em;
+	}
+
+	#cp-main-menu .is_topnode .menu-icon {
+		float: right;
+		height: 1.6em;
+		cursor: pointer;
+		padding-right: 20px;
+		position: relative;
+		top: 0.8em;
+		color: white;
+		font-size: 1.2em;
+	}
+
+	#cp-main-menu .submenu-icon {
+		margin-left: 1em;
+	}
+
+	.header-links {
+		display: none !important;
+	}
+}
+
+@media all and (min-width: 800px) {
+	#cp-main-menu .menu-icon,
+	#cp-main-menu .submenu-icon {
+		display: none;
+	}
+
+	#cp-main-menu {
+		display: block;
+		max-width: none;
+	}
+
+	#menu-button {
+		display: none;
+	}
+
+	.header-section {
+		display: block;
+	}
+
+	#cp-main-menu ul {
+		display: flex;
+		justify-content: center;
+		position: relative;
+		margin: 0;
+		padding: 0;
+		z-index: 1050;
+	}
+
+	#cp-main-menu li {
+		list-style: none;
+		cursor: pointer;
+		transition: background-color 0.1s ease-out;
+	}
+
+	#cp-main-menu li li {
+		width: 268px;
+		line-height: 1.2;
+	}
+
+	#cp-main-menu li li li {
+		padding: 0;
+		width: auto;
+		line-height: 1;
+	}
+
+	#cp-main-menu li li li li {
+		padding: 0 1.5rem;
+	}
+
+	#cp-main-menu li a {
+		display: block;
+		border: solid transparent;
+		border-width: 5px 0;
+		padding: 0.65rem 1.5rem;
+		transition: border 0.1s ease-out;
+	}
+
+	#cp-main-menu li:hover {
+		background-color: var(--icos-grey-90);
+	}
+
+	#cp-main-menu li:hover a {
+		text-decoration: none;
+	}
+
+	#cp-main-menu .active-trail {
+		border-bottom-color: var(--icos-magenta);
+	}
+
+	#cp-main-menu .is_topnode > ul {
+		max-width: 1100px;
+		visibility: hidden;
+		position: absolute;
+		left: 50px;
+		right: 50px;
+		justify-content: flex-start;
+		padding: 1rem 1rem 1.5rem;
+		background-color: var(--icos-grey-90);
+		z-index: 2;
+		transition: visibility 0.1s ease-out;
+		margin: 0 auto;
+		box-shadow: 0px 1px 1px #333;
+		flex-wrap: wrap;
+	}
+
+	#cp-main-menu .is_topnode:hover > ul {
+		visibility: visible;
+	}
+
+	#cp-main-menu li li a {
+		color: white;
+	}
+
+	#cp-main-menu li li a:hover {
+		text-decoration-line: underline;
+		text-decoration-style: dotted;
+		text-underline-offset: 0.2em;
+		text-decoration-thickness: 0.1em;
+	}
+
+	#cp-main-menu ul ul ul {
+		display: block;
+		margin-bottom: 1rem;
+	}
+
+	#cp-main-menu ul ul ul ul {
+		margin-bottom: 0;
+	}
+
+	#cp-main-menu li li li {
+		font-weight: normal;
+	}
+
+	#cp-main-menu li li li a {
+		padding-top: 0;
+		padding-bottom: 0;
+		color: #eee;
+	}
+
+	#cp-main-menu .account {
+		display: none !important;
+	}
+
+	.header-links .header-link {
+		display: none;
+		color: white;
+		cursor: pointer;
+	}
+
+	.header-link-separator::before {
+		content: "|";
+		margin: 0 1rem;
+		color: white;
+	}
+}
+
+
+	/** Footer **/
+
+	#cp-site-footer {
+		max-width: 1200px;
+		margin: auto;
+		padding: 4rem 1rem;
+		word-wrap: break-word;
+		box-sizing: border-box;
+	}
+	#cp-site-footer .footer-box {
+		margin: 3rem 0;
+	}
+	#cp-site-footer .footer-box a,
+	#cp-site-footer .footer-box a.is-active {
+		text-decoration: none;
+	}
+
+	@media all and (min-width: 780px) {
+		#cp-site-footer .region {
+			width: 33%;
+			padding: 0 0.65%;
+		}
+
+		#cp-site-footer .region:first-child {
+			padding-left: 0;
+		}
+
+		#cp-site-footer .region:last-child {
+			padding-right: 0;
+		}
+	}
+
+	#cp-site-footer h3 {
+		font-size: 1.4285rem;
+		font-weight: bold;
+		margin-top: 2.143rem;
+	}
+
+	#cp-site-footer a {
+		color: #ffffff;
+	}
+
+	.site-footer {
+		font-size: 0.857em;
+		color: #ffffff;
+	}
+
+	.site-footer-container {
+		display: flex;
+	}
+
+	.site-footer h2,
+	.site-footer h3,
+	.site-footer a:hover {
+		color: white;
+	}
+
+	.site-footer h2 {
+		font-size: 1.4285rem;
+		border-bottom: none;
+		text-transform: initial;
+	}
+
+	.site-footer p {
+		font-size: 1.071rem;
+		margin: 0 0 0.5rem;
+	}
+
+	.site-footer .social-media-icon {
+		font-size: 2rem;
+		margin: 1rem 0.2rem;
+	}
+
+	.site-footer .social-media-icon:hover,
+	.site-footer .social-media-icon:active,
+	.site-footer .social-media-icon:focus {
+		border: none;
+	}
+
+	.site-footer .social-media-icon:focus {
+		outline: 1px dotted white;
+	}
+
+</style>
+
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	
+	<script>
+		
+window.addEventListener("load", function(){
+
+	const menuButton = document.getElementById("menu-button");
+
+	if (menuButton !== null) {
+		menuButton.addEventListener('click', function() {
+			document.getElementById('cp-main-menu').classList.toggle('open');
+		});
+	}
+
+	var menuGroups = document.getElementsByClassName("open_menu");
+
+	for(var idx = 0; idx < menuGroups.length; idx++){
+		var elem = menuGroups[idx];
+
+		elem.addEventListener("click", function(event){
+			this.parentElement.parentElement.classList.toggle('open');
+		});
+	}
+
+	function ajaxGet(url, action){
+		var xhr = new XMLHttpRequest();
+		xhr.open("GET", url);
+		xhr.send(null);
+
+		xhr.onreadystatechange = function () {
+			if (xhr.readyState === 4 && xhr.status === 200) {
+				action(xhr);
+			}
+		};
+	}
+
+	ajaxGet('/whoami', function(xhr){
+		var response = JSON.parse(xhr.response);
+
+		if (response.email) {
+			const email = response.email;
+
+			fetch(`https://cpauth.icos-cp.eu/db/users/${email}?keys=${encodeURIComponent('{cart:1}')}`, { credentials: 'include' })
+				.then(response => response.json())
+				.then(data => {
+
+					const cartLinks = document.querySelectorAll('.cart-link');
+					cartLinks.forEach(link => {
+						link.querySelector('.items-number').innerText = data.cart._items.length;
+						link.addEventListener('click', function () {
+							window.location = 'https://data.icos-cp.eu/portal#{"route":"cart"}';
+						});
+						link.style.display = 'block';
+					});
+
+					const accountLinks = document.querySelectorAll('.account-link');
+					accountLinks.forEach(link => {
+						link.addEventListener('click', function(){
+							window.location = 'https://cpauth.icos-cp.eu/';
+						});
+						link.style.display = 'block';
+					});
+
+					const addButton = document.getElementById("meta-add-to-cart-button");
+					const removeButton = document.getElementById("meta-remove-from-cart-button");
+
+					if (addButton) {
+						const objId = addButton.dataset.id;
+						if (data.cart._items.some(i => i._id === objId)) {
+							removeButton.classList.remove('d-none');
+						} else {
+							addButton.classList.remove('d-none');
+						}
+
+						removeButton.addEventListener("click", () => {
+							addButton.classList.remove('d-none');
+							removeButton.classList.add('d-none');
+							const items = data.cart._items.filter(i => i._id != objId)
+							data.cart._items = items;
+							updateProfile(email, data);
+							cartLinks.forEach(link => {
+								link.querySelector('.items-number').innerText = data.cart._items.length;
+							});
+						});
+
+						addButton.addEventListener("click", () => {
+							addButton.classList.add('d-none');
+							removeButton.classList.remove('d-none');
+							data.cart._items.push({"_id": objId})
+							updateProfile(email, data);
+							cartLinks.forEach(link => {
+								link.querySelector('.items-number').innerText = data.cart._items.length;
+							});
+						});
+
+						if (window.location.hash == "#add-to-cart") {
+							history.replaceState(null, "", window.location.href.split('#')[0]);
+							addButton.classList.add('d-none');
+							removeButton.classList.remove('d-none');
+							data.cart._items.push({"_id": objId})
+							updateProfile(email, data);
+							cartLinks.forEach(link => {
+								link.querySelector('.items-number').innerText = data.cart._items.length;
+							});
+						}
+					}
+				});
+
+		} else {
+			const loginLinks = document.querySelectorAll('.login-link');
+			loginLinks.forEach(link => {
+				link.addEventListener('click', () => loginAndRedirect(window.location.href));
+				link.style.display = 'block';
+			});
+
+			const addButton = document.getElementById("meta-add-to-cart-button");
+			if (addButton) {
+				addButton.addEventListener("click", () => loginAndRedirect(window.location.href + "#add-to-cart"));
+				addButton.classList.remove('d-none');
+			}
+		}
+	});
+
+	const updateProfile = (email, data) => {
+		fetch(`https://cpauth.icos-cp.eu/db/users/${email}`, {
+			credentials: 'include',
+			method: 'PATCH',
+			mode: 'cors',
+			headers: new Headers({
+				'Content-Type': 'application/json'
+			}),
+			body: JSON.stringify(data)
+		});
+	};
+
+	const loginAndRedirect = (url) => {
+		window.location = 'https://cpauth.icos-cp.eu/login/?targetUrl=' + encodeURIComponent(url);
+	}
+
+});
+
+	</script>
+	
+
+	
+	
+	<script type="application/ld+json">
+		{
+  "@context": "https://schema.org",
+  "@id": "https://meta.icos-cp.eu/objects/JPMmGQUs3V_6fdGgk9ksYgez",
+  "@type": "Dataset",
+  "acquireLicensePage": "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence",
+  "alternateName": "ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip",
+  "contributor": {
+    "@type": "Organization",
+    "@id": "http://meta.icos-cp.eu/resources/organizations/ICOS-CAL-FCL",
+    "name": "ICOS-CAL-FCL",
+    "email": null
+  },
+  "creativeWorkStatus": "Published",
+  "creator": [{
+    "@id": "http://meta.icos-cp.eu/resources/people/Dagmar_Kubistin",
+    "@type": "Person",
+    "familyName": "Kubistin",
+    "givenName": "Dagmar",
+    "name": "Dagmar Kubistin",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Dagmar_Kubistin"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Christian_Pla%C3%9F-D%C3%BClmer",
+    "@type": "Person",
+    "familyName": "Plaß-Dülmer",
+    "givenName": "Christian",
+    "name": "Christian Plaß-Dülmer",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Christian_Pla%C3%9F-D%C3%BClmer"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Sabrina_Arnold",
+    "@type": "Person",
+    "familyName": "Arnold",
+    "givenName": "Sabrina",
+    "name": "Sabrina Arnold",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Sabrina_Arnold"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Tobias_Kneuer",
+    "@type": "Person",
+    "familyName": "Kneuer",
+    "givenName": "Tobias",
+    "name": "Tobias Kneuer",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Tobias_Kneuer"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Matthias_Lindauer",
+    "@type": "Person",
+    "familyName": "Lindauer",
+    "givenName": "Matthias",
+    "name": "Matthias Lindauer",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Matthias_Lindauer"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Jennifer_M%C3%BCller-Williams",
+    "@type": "Person",
+    "familyName": "Müller-Williams",
+    "givenName": "Jennifer",
+    "name": "Jennifer Müller-Williams",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Jennifer_M%C3%BCller-Williams"
+  }, {
+    "@id": "http://meta.icos-cp.eu/resources/people/Marcus_Schumacher",
+    "@type": "Person",
+    "familyName": "Schumacher",
+    "givenName": "Marcus",
+    "name": "Marcus Schumacher",
+    "sameAs": "http://meta.icos-cp.eu/resources/people/Marcus_Schumacher"
+  }],
+  "dateModified": "2024-06-27T13:24:52Z",
+  "datePublished": "2024-06-27",
+  "description": "Quality-controlled data on molar fraction of atmospheric CO2\nKubistin, D., Plaß-Dülmer, C., Arnold, S., Kneuer, T., Lindauer, M., Müller-Williams, J., Schumacher, M. (2024). ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m), 2015-09-18–2024-03-31, ICOS RI, https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez",
+  "distribution": {
+    "contentSize": "1506334 B",
+    "contentUrl": "https://data.icos-cp.eu/licence_accept?ids=%5B%22JPMmGQUs3V_6fdGgk9ksYgezoRPWuyULCbMWNKsyyFs%22%5D",
+    "encodingFormat": "application/zip",
+    "sha256": "24f32619052cdd5ffa7dd1a093d92c6207b3a113d6bb250b09b31634ab32c85b"
+  },
+  "identifier": "https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez",
+  "inLanguage": {
+    "@type": "Language",
+    "name": "English"
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "data.icos-cp.eu"
+  },
+  "isBasedOn": [{
+    "@type": "CreativeWork",
+    "name": "Previous version",
+    "url": "https://meta.icos-cp.eu/objects/VmknMXciTtyWkcWh9s-n6p78"
+  }, {
+    "@type": "CreativeWork",
+    "name": "Previous version",
+    "url": "https://meta.icos-cp.eu/objects/imeA64MF06xXZ-3eDERVXPDm"
+  }],
+  "isPartOf": ["https://meta.icos-cp.eu/collections/6-uofSbrircs94Kucp0eINpX", "https://meta.icos-cp.eu/collections/jXIGuaTJJapMNE8XKAP4tC_d"],
+  "keywords": ["CO2", "ICOS", "dry air mole fraction"],
+  "license": "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence",
+  "name": "ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m), 2015-09-18–2024-03-31",
+  "producer": {
+    "@type": "Organization",
+    "@id": "http://meta.icos-cp.eu/resources/organizations/ATC",
+    "name": "Atmosphere Thematic Centre",
+    "email": null
+  },
+  "provider": {
+    "@type": "Organization",
+    "@id": "http://meta.icos-cp.eu/resources/organizations/ATC",
+    "name": "Atmosphere Thematic Centre",
+    "email": null
+  },
+  "publisher": {
+    "@id": "data.icos-cp.eu",
+    "@type": "Organization",
+    "logo": "https://static.icos-cp.eu/images/ICOS_RI_logo_rgb.png",
+    "name": "ICOS data portal",
+    "url": "https://data.icos-cp.eu"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "containedInPlace": {
+      "@type": "Country",
+      "identifier": "DE",
+      "name": "Germany"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.8011,
+      "longitude": 11.0246,
+      "elevation": 934.0
+    },
+    "name": "HPB"
+  },
+  "temporalCoverage": "2015-09-18T00:00:00Z/2024-03-31T23:00:00Z",
+  "url": "https://meta.icos-cp.eu/objects/JPMmGQUs3V_6fdGgk9ksYgez",
+  "variableMeasured": [{
+    "@type": "PropertyValue",
+    "description": "time instant, UTC",
+    "name": "TIMESTAMP",
+    "unitText": null
+  }, {
+    "@type": "PropertyValue",
+    "description": "CO2 (dry air mole fraction)",
+    "name": "co2",
+    "unitText": "µmol mol-1"
+  }, {
+    "@type": "PropertyValue",
+    "description": "standard deviation of gas mole fraction",
+    "name": "Stdev",
+    "unitText": "µmol mol-1"
+  }, {
+    "@type": "PropertyValue",
+    "description": "quality flag",
+    "name": "Flag",
+    "unitText": null
+  }, {
+    "@type": "PropertyValue",
+    "description": "number of points",
+    "name": "NbPoints",
+    "unitText": null
+  }]
+}
+	</script>
+
+	<style>
+	.col-md-12 > label::after {
+		content: ":";
+	}
+	.col-md-12 > label{
+		margin-bottom: 5px;
+		vertical-align: top;
+	}
+	iframe {
+		border:solid 1px #ddd;
+		width:100%;
+		height:400px;
+	}
+	.link-box-title::before {
+		font-family: "Font Awesome 5 Free";
+		content: "\f105";
+		font-weight: 900;
+		margin: 0 0.3rem;
+		color: white;
+	}
+	table.instrument-deployment {
+		margin-bottom: 0px;
+	}
+	table.instrument-deployment td {
+		vertical-align: middle;
+		border-bottom-width: 0px;
+	}
+</style>
+
+
+
+	<title>ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip</title>
+
+</head>
+
+<body>
+	<header id="cp-header">
+		<div class="layout-container">
+			<a href=https://www.icos-cp.eu title="Home">
+				<img src=https://static.icos-cp.eu/images/ICOS-logo.svg alt=ICOS Carbon Portal>
+			</a>
+			<div class="header-links d-flex align-items-end flex-column justify-content-end pb-5 pe-3">
+				<ul class="d-flex lh-base">
+					<li class="header-link cart-link">
+						<a><i class="fas fa-shopping-cart"></i> Cart
+						<span class="badge rounded-pill bg-secondary">
+							<span class="items-number">0</span>
+							<span class="visually-hidden">items in cart</span>
+						</span>
+					</a>
+					</li>
+					<li class="header-link header-link-separator account-link">
+						<a><i class="fas fa-user"></i> My Account</a>
+					</li>
+					<li class="header-link login-link">
+						<a><i class="fas fa-sign-in-alt"></i> Log in</a>
+					</li>
+				</ul>
+				<form method="get" action="https://www.icos-cp.eu/search/node" class="input-group">
+					<input type="search" class="form-control" name="keys">
+					<button class="btn btn-light border-0" type="submit"><i class="fas fa-search"></i></button>
+				</form>
+			</div>
+			
+			<div id="menu-button" class="btn btn-default"><span class="glyphicon glyphicon-menu-hamburger"></span><i class="fas fa-bars"></i></div>
+			
+		</div>
+	</header>
+
+	<div id="cp-main-menu">
+		
+	<ul>
+		
+			
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/">
+		
+			<i class="fas fa-home"></i>
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/about">
+		
+			About &amp; contacts
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/icos-in-nutshell">
+		
+			ICOS in a nutshell
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/icos-in-nutshell/mission">
+		
+			Mission
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/icos-in-nutshell/strategy">
+		
+			Strategy
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/icos-in-nutshell/abbreviations">
+		
+			ICOS abbreviations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/organisation-governance">
+		
+			Organisation and governance
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/organisation-governance/structure">
+		
+			Structure of ICOS
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/organisation-governance/icos-eric">
+		
+			ICOS ERIC
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/organisation-governance/member-countries">
+		
+			ICOS member countries
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/organisation-governance/international-cooperation">
+		
+			International cooperation
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/terms-of-use">
+		
+			Terms of Use
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/join-icos">
+		
+			Join ICOS network
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/join-icos/benefits">
+		
+			Benefits of being in ICOS
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/join-icos/process-countries">
+		
+			Process for countries
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/join-icos/process-stations">
+		
+			Process for stations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/opportunities">
+		
+			Opportunities
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/opportunities/careers">
+		
+			Careers
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/opportunities/summer-school">
+		
+			ICOS Summer School
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact">
+		
+			Contact us
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/head-office-central-facilities">
+		
+			Head Office &amp; Central Facilities
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/national-networks">
+		
+			National Networks
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/media">
+		
+			For media
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/invite-speaker">
+		
+			Invite a speaker
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/faq">
+		
+			FAQ
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/feedback">
+		
+			Give us feedback
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/about/contact/services-feedback">
+		
+			User Survey
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/observations">
+		
+			Observations
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/atmosphere">
+		
+			Atmosphere observations
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/atmosphere/stations">
+		
+			Atmosphere stations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/atmosphere/atc">
+		
+			Atmosphere Thematic Centre
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/atmosphere/cal">
+		
+			Central Analytical Laboratories
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ecosystem">
+		
+			Ecosystem observations
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ecosystem/stations">
+		
+			Ecosystem stations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ecosystem/etc">
+		
+			Ecosystem Thematic Centre
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ocean">
+		
+			Ocean observations
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ocean/stations">
+		
+			Ocean stations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/ocean/otc">
+		
+			Ocean Thematic Centre
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/station-network">
+		
+			Station network
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks">
+		
+			National Networks
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/belgium">
+		
+			Belgium
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/czech-republic">
+		
+			Czech Republic
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/denmark">
+		
+			Denmark
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/finland">
+		
+			Finland
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/france">
+		
+			France
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/germany">
+		
+			Germany
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/icos-greece">
+		
+			Greece
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/hungary">
+		
+			Hungary
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/icos-ireland">
+		
+			Ireland
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/italy">
+		
+			Italy
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/netherlands">
+		
+			Netherlands
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/norway">
+		
+			Norway
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/spain">
+		
+			Spain
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/sweden">
+		
+			Sweden
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/switzerland">
+		
+			Switzerland
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/national-networks/united-kingdom">
+		
+			United Kingdom
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/carbon-portal">
+		
+			Carbon Portal
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/head-office">
+		
+			Head Office
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/observations/projects">
+		
+			Projects
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/projects/icos-cities">
+		
+			ICOS Cities
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/projects/nubicos">
+		
+			NUBICOS
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/data-services">
+		
+			Data &amp; Services
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/about-data-portal">
+		
+			ICOS Data
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-products">
+		
+			Main Data Products
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://data.icos-cp.eu/">
+		
+			Data Portal
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/about-data-portal/how-to-use">
+		
+			How to use the ICOS Data Portal
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/about-data-portal/elaborated-products">
+		
+			Elaborated Products
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/about-data-portal/data-license">
+		
+			ICOS data license
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://cpauth.icos-cp.eu/">
+		
+			User account
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/about-data-portal/help">
+		
+			HELP
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/how-to-cite">
+		
+			How to Cite and Acknowledge ICOS data
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/tools">
+		
+			Tools
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/tools/stilt-footprint">
+		
+			STILT Footprint
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://stilt.icos-cp.eu/">
+		
+			STILT results visualisation
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://stilt.icos-cp.eu/worker/">
+		
+			STILT on demand calculator
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/tools/jupyter-notebook">
+		
+			Jupyter Notebook
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://doi.icos-cp.eu/">
+		
+			DOI minting
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://data.icos-cp.eu/stats">
+		
+			Download statistics
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://meta.icos-cp.eu/sparqlclient/">
+		
+			SPARQL endpoint
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/tools/upload-data">
+		
+			Upload to Data Portal
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/forecast">
+		
+			Forecast of backtrajectories
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://pypi.org/project/icoscp/">
+		
+			Python package
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/data-collection">
+		
+			Data collection process
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/data-collection/data-flow">
+		
+			Data flow
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/data-collection/data-levels-quality">
+		
+			Data levels and quality
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://meta.icos-cp.eu/labeling/">
+		
+			Station labelling status
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/network-heatmap">
+		
+			Raw data submission heatmap
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community">
+		
+			Community services
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community/cooperation-tools">
+		
+			Cooperation tools
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community/atc">
+		
+			ATC services
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community/cal">
+		
+			CAL services
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community/etc">
+		
+			ETC services
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/data-services/community/otc">
+		
+			OTC services
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/science-and-impact">
+		
+			Science &amp; Impact
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/climate-change">
+		
+			Climate change
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/climate-change/ghgs">
+		
+			Greenhouse gases
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/climate-change/emission-reduction">
+		
+			Emission reduction
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/science-contribution">
+		
+			ICOS contribution to science
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/science-contribution/scientific">
+		
+			Scientific impact
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/science-contribution/science-done">
+		
+			Science done with ICOS data
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/science-contribution/success-stories">
+		
+			Science success stories
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/behind-scenes-fieldwork-icos-stations">
+		
+			Behind the scenes: Fieldwork at ICOS stations
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/global-carbon-budget">
+		
+			Global Carbon Budget
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/society-impact">
+		
+			ICOS impact to society
+		
+		
+		<span class="open_menu submenu-icon">
+			<i class="fas fa-chevron-right"></i>
+		</span>
+		
+	</a>
+
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/fluxes">
+		
+			FLUXES, The European Greenhouse Gas Bulletin
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/society-impact/socioeconomical">
+		
+			Socioeconomical impact
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/society-impact/technology-innovation">
+		
+			Technology &amp; innovation
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/society-impact/references">
+		
+			ICOS in scientific publications
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/science-and-impact/education">
+		
+			Education related to ICOS
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/resources">
+		
+			Resources
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/resources/brochures">
+		
+			Key publications
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/resources/reports-and-documents">
+		
+			Reports and documents
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/station-map">
+		
+			Maps
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/resources/photo-gallery">
+		
+			Photo gallery and resources
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/resources/videos">
+		
+			Videos
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/resources/logo-templates">
+		
+			Logo and templates
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+			
+	
+	<li class="is_topnode">
+		
+		<div class="menu-item-text">
+			<span class="open_menu menu-icon">
+				<i class="fas fa-chevron-down"></i>
+			</span>
+			
+	<a href="https://www.icos-cp.eu/news-and-events">
+		
+			News &amp; events
+		
+		
+	</a>
+
+		</div>
+		
+		
+			<ul>
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/news-and-events/news">
+		
+			News
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/news-and-events/events">
+		
+			Events
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/news-and-events/newsletters">
+		
+			Newsletters
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/news-and-events/science-conference/icos2024sc">
+		
+			ICOS Science Conference 2024
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/projects/icos-cities/talks">
+		
+			ICOS Cities Talks
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/cp-webinar">
+		
+			Carbon Portal webinars
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+				
+	
+	<li class="">
+		
+			
+	<a href="https://www.icos-cp.eu/news-and-events/icos-coffee">
+		
+			Co2ffee with ICOS
+		
+		
+	</a>
+
+		
+		
+	</li>
+	
+
+			
+			</ul>
+		
+	</li>
+	
+
+		
+		<li class="account cart-link">
+			<a><i class="fas fa-shopping-cart"></i> Cart
+				<span class="badge rounded-pill bg-secondary">
+					<span class="items-number">0</span>
+					<span class="visually-hidden">items in cart</span>
+				</span>
+			</a>
+		</li>
+		<li class="account account-link">
+			<a><i class="fas fa-user"></i> My Account</a>
+		</li>
+		<li class="account login-link">
+			<a><i class="fas fa-sign-in-alt"></i> Log in</a>
+		</li>
+
+	</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+	</div>
+
+	<div id="cp-main-content">
+		<div class="container-fluid">
+			
+	
+	<nav aria-label="breadcrumb">
+		<ol class="breadcrumb bg-light p-2">
+			
+				<li class="breadcrumb-item"><a href="https://www.icos-cp.eu/">Home</a></li>
+			
+				<li class="breadcrumb-item"><a href="https://www.icos-cp.eu/data-services">Data &amp; Services</a></li>
+			
+				<li class="breadcrumb-item"><a href="//data.icos-cp.eu/portal">ICOS Data Portal</a></li>
+			
+		</ol>
+	</nav>
+
+
+	
+		
+
+<div class="row">
+	<h1 class="col-md-8">ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m)</h1>
+	<div class="col-auto ms-md-auto py-2"><div class="d-flex gap-1 flex-shrink-0">
+	
+		<button id="meta-add-to-cart-button" class="btn btn-warning d-none" data-id="https://meta.icos-cp.eu/objects/JPMmGQUs3V_6fdGgk9ksYgez">Add to cart</button>
+		<button id="meta-remove-from-cart-button" class="btn btn-outline-secondary d-none" data-id="https://meta.icos-cp.eu/objects/JPMmGQUs3V_6fdGgk9ksYgez">Remove from cart</button>
+		<a class="btn btn-warning" href="https://data.icos-cp.eu/objects/JPMmGQUs3V_6fdGgk9ksYgez">Download</a>
+	
+</div>
+
+</div>
+</div>
+<div class="d-sm-flex justify-content-between align-items-start  mb-4 pb-2 gap-3">
+	
+		<div class="fs-3 text-muted"> 2015-09-18–2024-03-31</div>
+	
+</div>
+
+
+	<ul class="nav nav-tabs">
+		<li class="nav-item">
+			<a class="nav-link active" aria-current="page">Metadata</a>
+		</li>
+		<li class="nav-item">
+			
+	
+		<a class="nav-link" href="https://data.icos-cp.eu/portal/#%7B%22route%22:%22preview%22,%22preview%22:%5B%22JPMmGQUs3V_6fdGgk9ksYgez%22%5D%7D">Preview</a>
+	
+
+		</li>
+	</ul>
+
+	
+	
+	<div class="row py-3 gy-4">
+		
+		
+			
+		
+		
+
+
+
+
+
+
+
+		
+
+
+		
+
+		<div class="col-md-8">
+			<div class="row gy-2">
+			
+
+			
+				<div class="col-md-3"><label class="fw-bold">PID</label></div>
+<div class="col-md-9 text-break">
+	
+			<span>11676/JPMmGQUs3V_6fdGgk9ksYgez (<a href=https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez>link</a>)</span>
+		
+</div>
+
+
+			
+			
+				<div class="col-md-3"><label class="fw-bold">Description</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">Quality-controlled data on molar fraction of atmospheric CO2</div>
+
+			
+			
+
+	
+
+
+
+			
+			
+	<div class="col-md-3"><label class="fw-bold">Data affiliation</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/projects/icos>ICOS</a>
+
+
+
+	</div>
+
+
+			
+				<div class="col-md-3"><label class="fw-bold">Part of</label></div>
+<div class="col-md-9 text-break"><a href=/collections/6-uofSbrircs94Kucp0eINpX>ICOS Atmosphere Release 2024-1 of Level 2 Greenhouse Gas Mole Fractions of CO2, CH4, N2O, CO, meteorology and 14CO2, and flask samples analysed for CO2, CH4, N2O, CO, H2,  SF6 and 14C</a>
+
+
+</div>
+
+			
+				<div class="col-md-3"><label class="fw-bold">Part of</label></div>
+<div class="col-md-9 text-break"><a href=/collections/jXIGuaTJJapMNE8XKAP4tC_d>ICOS Atmosphere Level 2 data, Hohenpeissenberg, release 2024-1</a>
+
+
+</div>
+
+			
+			
+			
+	<div class="col-md-3"><label class="fw-bold">Citation</label></div>
+<div class="col-md-9 text-break">Kubistin, D., Plaß-Dülmer, C., Arnold, S., Kneuer, T., Lindauer, M., Müller-Williams, J., Schumacher, M. (2024). ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m), 2015-09-18–2024-03-31, ICOS RI, https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez</div>
+
+
+
+	
+	<div class="col-md-3"><label class="fw-bold"></label></div>
+<div class="col-md-9 text-break">
+		<details>
+			<summary class="d-inline-block">
+				<span class="btn-link" style="cursor:pointer; color: var(--bs-link-color);">BibTex</span>
+			</summary>
+			<div class="card bg-light">
+				<div class="card-body">
+					<pre class="user-select-all w-100 m-0">@misc{https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez,
+  author={Kubistin, Dagmar and Plaß-Dülmer, Christian and Arnold, Sabrina and Kneuer, Tobias and Lindauer, Matthias and Müller-Williams, Jennifer and Schumacher, Marcus},
+  title={ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m), 2015-09-18–2024-03-31},
+  year={2024},
+  url={https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez},
+  publisher={Atmosphere Thematic Centre},
+  copyright={http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence},
+  pid={11676/JPMmGQUs3V_6fdGgk9ksYgez}
+}</pre>
+				</div>
+			</div>
+		</details>
+	</div>
+
+
+
+
+	
+	<div class="col-md-3"><label class="fw-bold"></label></div>
+<div class="col-md-9 text-break">
+		<details>
+			<summary class="d-inline-block">
+				<span class="btn-link" style="cursor:pointer; color: var(--bs-link-color);">RIS</span>
+			</summary>
+			<div class="card bg-light">
+				<div class="card-body">
+					<pre class="user-select-all w-100 m-0">TY - DATA
+T1 - ICOS ATC CO2 Release, Hohenpeissenberg (131.0 m), 2015-09-18–2024-03-31
+ID - 11676/JPMmGQUs3V_6fdGgk9ksYgez
+PY - 2024
+UR - https://hdl.handle.net/11676/JPMmGQUs3V_6fdGgk9ksYgez
+PB - Atmosphere Thematic Centre
+AU - Kubistin, Dagmar
+AU - Plaß-Dülmer, Christian
+AU - Arnold, Sabrina
+AU - Kneuer, Tobias
+AU - Lindauer, Matthias
+AU - Müller-Williams, Jennifer
+AU - Schumacher, Marcus
+ER - </pre>
+				</div>
+			</div>
+		</details>
+	</div>
+
+
+
+
+
+
+			
+				<div class="col-md-3"><label class="fw-bold">Previous version</label></div>
+<div class="col-md-9 text-break">
+		<span>
+			
+				<a href=/objects/VmknMXciTtyWkcWh9s-n6p78>view #1</a><span>,</span>
+			
+				<a href=/objects/imeA64MF06xXZ-3eDERVXPDm>view #2</a>
+			
+		</span>
+	
+</div>
+
+			
+			<div class="col-md-3"><label class="fw-bold">File name</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip</div>
+
+			
+				<div class="col-md-3"><label class="fw-bold">Zip contents</label></div>
+<div class="col-md-9 text-break"><details>
+	<summary class="d-inline-block">
+		<span id="zipcontentsexpander" class="btn-link" style="cursor:pointer; color: var(--bs-link-color);">View contents</span>
+	</summary>
+	<div class="card bg-light m-0">
+		<div class="card-body m-0" style="max-height: 30rem; overflow-y: scroll;">
+			<pre id="zipcontentscard" class="m-0" style="white-space: normal;">
+				<table class="table table-borderless table-sm" style="--bs-table-bg: tranparent;">
+					<thead>
+						<tr>
+							<th>File</th>
+							<th class="text-end">Size</th>
+							<th></th>
+						</tr>
+					</thead>
+					<tbody id="zipcontentstablebody">
+						<tr><td>Loading...</td></tr>
+					</tbody>
+				</table>
+			</pre>
+		</div>
+	</div>
+	<script>
+		(function(){
+			const expander = document.getElementById("zipcontentsexpander")
+			const dataHost = "data.icos-cp.eu"
+			const hash = "JPMmGQUs3V_6fdGgk9ksYgez"
+			let firstRender = true
+
+			function formatBytes(bytes, decimals = 2){
+				if (isNaN(bytes)) return ""
+				if (bytes === 0) return '0 Bytes'
+
+				const k = 1024,
+					sizes = ['Bytes', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'],
+					i = Math.floor(Math.log(bytes) / Math.log(k))
+				return parseFloat((bytes / Math.pow(k, i)).toFixed(decimals)) + ' ' + sizes[i]
+			}
+
+			function parseJson(resp){
+				if(resp.status == 200) return resp.json()
+				return resp.text().then(errMsg => Promise.reject(new Error(errMsg)))
+			}
+
+			expander.addEventListener("click", _ => {
+				expander.innerHTML = expander.innerHTML == "Hide contents" ? "View contents" : "Hide contents"
+
+				if (!firstRender) return
+				firstRender = false
+
+				fetch(`https://${dataHost}/zip/${hash}/listContents`)
+					.then(parseJson)
+					.then(
+						json => {
+							const tableBodyHtml = json.map(file => {
+								let splitName = file.name.split('/')
+								let shortenedPath = ""
+								for (i = 0; i < splitName.length - 1; i++) {
+									shortenedPath = `<i class="fas fa-folder-open" title="${splitName[i]}"></i><span class="mx-2 user-select-none"">/</span>`
+								}
+								return (`<tr>
+									<td title=${file.name}>${shortenedPath + splitName.pop()}</td>
+									<td class="text-nowrap text-end">${formatBytes(file.size)}</td>
+									<td class="text-nowrap ps-3 user-select-none text-end"><a href='https://${dataHost}${file.path}'>Download</a></td>
+								</tr>`)
+							}).join("\n")
+							document.getElementById("zipcontentstablebody").innerHTML = tableBodyHtml
+						},
+						err => {
+							document.getElementById("zipcontentscard").innerHTML = `Error: ${err.message}`
+							console.error("ZIP contents fetching/listing error", err)
+						}
+					)
+			})
+		})()
+	</script>
+</details>
+
+
+</div>
+
+			
+			
+				<div class="col-md-3"><label class="fw-bold">File size</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">1 MB (1506334 bytes)</div>
+
+			
+			
+				<div class="col-md-3"><label class="fw-bold">Number of data rows</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">74808</div>
+
+			
+			
+	<div class="col-md-3"><label class="fw-bold">Data type</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/cpmeta/atcCo2L2DataObject>ICOS ATC CO2 Release</a>
+
+
+
+	</div>
+
+
+			<div class="col-md-3"><label class="fw-bold">Data level</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2</div>
+
+
+			
+
+			
+
+			
+				<div class="col-md-3"><label class="fw-bold">Licence</label></div>
+<div class="col-md-9 text-break">
+	<a href=https://data.icos-cp.eu/licence>ICOS CCBY4 Data Licence</a>
+</div>
+
+			
+
+			
+				<h2 class="fs-3 mt-5">Acquisition</h2>
+				
+				
+	<div class="col-md-3"><label class="fw-bold">Station</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/stations/AS_HPB>
+	<span>Hohenpeissenberg</span>
+</a>
+
+	</div>
+
+
+				
+				
+				
+					<div class="col-md-3"><label class="fw-bold">Start time (UTC)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2015-09-18 00:00:00</div>
+
+					<div class="col-md-3"><label class="fw-bold">Stop time (UTC)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2024-03-31 23:00:00</div>
+
+				
+				
+					
+	<div class="col-md-3"><label class="fw-bold">Instrument</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/instruments/ATC_382>CO2-CH4-CO-H2O Picarro Analyzer</a>
+
+
+
+	</div>
+
+
+				
+					
+	<div class="col-md-3"><label class="fw-bold">Instrument</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/instruments/ATC_489>CO2-CH4-CO-H2O Picarro Analyzer</a>
+
+
+
+	</div>
+
+
+				
+					
+	<div class="col-md-3"><label class="fw-bold">Instrument</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/instruments/ATC_271>CO2-CH4-H2O Picarro Analyzer</a>
+
+
+
+	</div>
+
+
+				
+					
+	<div class="col-md-3"><label class="fw-bold">Instrument</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/instruments/ATC_1516>CO2-CH4-H2O Picarro Analyzer</a>
+
+
+
+	</div>
+
+
+				
+				
+					<div class="col-md-3"><label class="fw-bold">Sampling height</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">131.0</div>
+
+				
+			
+
+			
+				<h2 class="fs-3 mt-5">Production</h2>
+				
+	<div class="col-md-3"><label class="fw-bold">File made by</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/organizations/ATC>
+	<span>Atmosphere Thematic Centre</span>
+</a>
+
+	</div>
+
+
+				
+					
+	<div class="col-md-3"><label class="fw-bold">Host organization</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/organizations/ATC>
+	<span>Atmosphere Thematic Centre</span>
+</a>
+
+	</div>
+
+
+				
+				<div class="col-md-3"><label class="fw-bold">Production time (UTC)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2024-06-27 13:24:52</div>
+
+				
+				
+					<div class="col-md-3"><label class="fw-bold">Contributors</label></div>
+<div class="col-md-9 text-break">
+						
+	<a href=/resources/organizations/ICOS-CAL-FCL>ICOS-CAL-FCL</a>
+
+					</div>
+
+				
+				
+				
+			
+
+			<br>
+
+			
+				<h2 class="fs-3 mt-5">Previewable variables</h2>
+				<div class="col-md-12 overflow-auto">
+				<table class="table">
+					<thead>
+						<tr>
+							<th>Name</th>
+							<th>Value type</th>
+							<th>Unit</th>
+							
+									<th>Quantity kind</th>
+								
+							<th>Preview</th>
+							
+						</tr>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>TIMESTAMP</td>
+								<td>time instant, UTC</td>
+								<td></td>
+								
+										<td></td>
+									
+								<td>
+									
+								</td>
+								
+									
+								
+							</tr>
+						
+							<tr>
+								<td>co2</td>
+								<td>CO2 (dry air mole fraction)</td>
+								<td>µmol mol-1</td>
+								
+										<td>portion</td>
+									
+								<td>
+									
+										<a href=https://data.icos-cp.eu/portal/#%7B%22route%22:%22preview%22,%22preview%22:%5B%22JPMmGQUs3V_6fdGgk9ksYgez%22%5D,%22yAxis%22:%22co2%22%7D>Preview</a>
+									
+								</td>
+								
+									
+								
+							</tr>
+						
+							<tr>
+								<td>Stdev</td>
+								<td>standard deviation of gas mole fraction</td>
+								<td>µmol mol-1</td>
+								
+										<td>portion</td>
+									
+								<td>
+									
+										<a href=https://data.icos-cp.eu/portal/#%7B%22route%22:%22preview%22,%22preview%22:%5B%22JPMmGQUs3V_6fdGgk9ksYgez%22%5D,%22yAxis%22:%22Stdev%22%7D>Preview</a>
+									
+								</td>
+								
+									
+								
+							</tr>
+						
+							<tr>
+								<td>Flag</td>
+								<td>quality flag</td>
+								<td></td>
+								
+										<td></td>
+									
+								<td>
+									
+								</td>
+								
+									
+								
+							</tr>
+						
+							<tr>
+								<td>NbPoints</td>
+								<td>number of points</td>
+								<td></td>
+								
+										<td>cardinal number</td>
+									
+								<td>
+									
+										<a href=https://data.icos-cp.eu/portal/#%7B%22route%22:%22preview%22,%22preview%22:%5B%22JPMmGQUs3V_6fdGgk9ksYgez%22%5D,%22yAxis%22:%22NbPoints%22%7D>Preview</a>
+									
+								</td>
+								
+									
+								
+							</tr>
+						
+					</tbody>
+				</table>
+				</div>
+			
+			</div>
+
+			<div class="row gy-2">
+				<h2 class="fs-3 mt-5">Statistics</h2>
+				<div class="col-md-3"><label class="fw-bold">Downloads</label></div>
+<div class="col-md-9 text-break">
+					99
+				</div>
+
+				
+					<div class="col-md-3"><label class="fw-bold">Previews</label></div>
+<div class="col-md-9 text-break">
+						3
+					</div>
+
+				
+			</div>
+
+			<div class="row gy-2">
+				<h2 class="fs-3 mt-5">Submission</h2>
+				
+	<div class="col-md-3"><label class="fw-bold">Submitted by</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/organizations/ATC>
+	<span>Atmosphere Thematic Centre</span>
+</a>
+
+	</div>
+
+
+				
+					<div class="col-md-3"><label class="fw-bold">Publication time (UTC)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2024-06-27 13:24:58</div>
+
+				
+				<div class="col-md-3"><label class="fw-bold">Submission started (UTC)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">2024-06-27 13:24:52</div>
+
+			</div>
+
+			<div class="row gy-2">
+				<h2 class="fs-3 mt-5">Technical information</h2>
+				
+	<div class="col-md-3"><label class="fw-bold">Format</label></div>
+<div class="col-md-9 text-break">
+		<a href=/ontologies/cpmeta/asciiAtcProductTimeSer>ICOS ATC time series</a>
+
+
+
+	</div>
+
+
+				
+					<div class="col-md-3"><label class="fw-bold">Good flag values</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">R, U, O</div>
+
+				
+				
+	<div class="col-md-3"><label class="fw-bold">Encoding</label></div>
+<div class="col-md-9 text-break">
+		<a href=/ontologies/cpmeta/zipEncoding>zip</a>
+
+
+
+	</div>
+
+
+				<div class="col-md-3"><label class="fw-bold">SHA-256 hashsum (hex)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">24f32619052cdd5ffa7dd1a093d92c6207b3a113d6bb250b09b31634ab32c85b</div>
+
+				<div class="col-md-3"><label class="fw-bold">SHA-256 hashsum (base64)</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">JPMmGQUs3V/6fdGgk9ksYgezoRPWuyULCbMWNKsyyFs</div>
+
+			</div>
+		</div>
+
+		<div class="col-md-4">
+			<div class="col-md-12 mb-3">
+	<div class="card bg-light">
+		
+				<div class="card-img-top">
+					
+					<iframe src="/station/?icon=https://static.icos-cp.eu/share/stations/icons/as.png&dobj=/objects/JPMmGQUs3V_6fdGgk9ksYgez"></iframe>
+					
+				</div>
+			
+		<div class="card-body">
+			
+				<div class="row gy-2">
+					
+					 <div class="col-md-3"><label class="fw-bold">Coverage</label></div>
+<div class="col-md-9 text-break" style="white-space: pre-line">Lat: 47.8011, Lon: 11.0246, Alt: 934.0 m</div>
+ 
+					
+						
+						
+	<div class="col-md-3"><label class="fw-bold">Station</label></div>
+<div class="col-md-9 text-break">
+		<a href=/resources/stations/AS_HPB>
+	<span>Hohenpeissenberg</span>
+</a>
+
+	</div>
+
+
+					
+				</div>
+			
+		</div>
+	</div>
+</div>
+
+
+			<div class="row">
+				<div class="col-md-12 mb-3">
+	<div class="card bg-light">
+		
+		<div class="card-body">
+			
+					<div class="row gy-2">
+						<div class="col-md-3"><label class="fw-bold">Metadata</label></div>
+<div class="col-md-9 text-break">
+							<a href=./JPMmGQUs3V_6fdGgk9ksYgez/ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip.json>
+	JSON
+</a>
+
+
+
+ •
+							<a href=./JPMmGQUs3V_6fdGgk9ksYgez/ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip.xml>
+	RDF/XML
+</a>
+
+
+
+ •
+							<a href=./JPMmGQUs3V_6fdGgk9ksYgez/ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip.ttl>
+	RDF/Turtle
+</a>
+
+
+
+ •
+							<a href=./JPMmGQUs3V_6fdGgk9ksYgez/ICOS_ATC_L2_L2-2024.1_HPB_131.0_CTS_CO2.zip.iso.xml>
+	XML (ISO 19115-3:2016)
+</a>
+
+
+
+
+						</div>
+
+						
+							<div class="col-md-3"><label class="fw-bold">Keywords</label></div>
+<div class="col-md-9 text-break">
+								
+	<span class="badge rounded-pill bg-secondary text-light">CO2</span>
+
+	<span class="badge rounded-pill bg-secondary text-light">ICOS</span>
+
+	<span class="badge rounded-pill bg-secondary text-light">dry air mole fraction</span>
+
+							</div>
+
+						
+					</div>
+				
+		</div>
+	</div>
+</div>
+
+			</div>
+
+		</div>
+	</div>
+
+
+
+
+		</div>
+	</div>
+
+	<footer id="cp-site-footer" class="site-footer">
+
+	<img alt="ICOS Logo" src="https://static.icos-cp.eu/images/ICOS-logo.svg" style="height: 70px">
+
+	<div class="site-footer-container">
+		<div class="region region-footer-first">
+			<div class="footer-box">
+				<h3>Resources</h3>
+				<p class="marked-link"><a href="https://www.icos-cp.eu/contact-us">CONTACT</a></p>
+				<p class="marked-link"><a href="https://www.icos-cp.eu/privacy">PRIVACY POLICY</a></p>
+				<p class="marked-link"><a href="https://www.icos-cp.eu/data-services/about-data-portal/data-license">DATA LICENSE</a></p>
+				<p class="marked-link"><a href="https://www.icos-cp.eu/terms-of-use">TERMS OF USE</a></p>
+				<div id="wcb" class="carbonbadge text-start mt-4 wcb-d" style="filter: grayscale(1);"></div>
+				<script src="https://unpkg.com/website-carbon-badges@1.1.3/b.min.js" defer></script>
+			</div>
+		</div>
+
+		<div class="region region-footer-second">
+			<div class="footer-box">
+				<h3>Central Facility websites</h3>
+				<p class="marked-link external-link"><a href="https://icos-atc.lsce.ipsl.fr/">Atmosphere Thematic Centre (ATC)</a></p>
+				<p class="marked-link external-link"><a href="http://www.icos-etc.eu/">Ecosystem Thematic Centre (ETC)</a></p>
+				<p class="marked-link external-link"><a href="https://otc.icos-cp.eu/">Ocean Thematic Centre (OTC)</a></p>
+				<p class="marked-link external-link"><a href="https://www.icos-cal.eu/">Central Analytical Laboratories (CAL)</a></p>
+				<h3 class="marked-link"><a href="https://www.icos-cp.eu/observations/national-networks">National networks</a></h3>
+			</div>
+		</div>
+
+		<div class="region region-footer-third">
+			<div class="footer-box">
+				<h3>ICOS on social media</h3>
+				<p><a class="social-media-icon fab fa-twitter-square" href="https://twitter.com/icos_ri">&nbsp;</a> <a class="social-media-icon fab fa-instagram" href="https://www.instagram.com/icosri/">&nbsp;</a> <a class="social-media-icon fab fa-youtube-square" href="https://www.youtube.com/c/ICOSRI">&nbsp;</a> <a class="social-media-icon fab fa-linkedin" href="https://www.linkedin.com/company/integrated-carbon-observation-system">&nbsp;</a></p>
+				<h3 class="marked-link"><a href="https://www.icos-cp.eu/news-and-events/newsletter">ICOS Newsletter</a></h3>
+				<h3 class="marked-link"><a href="https://fileshare.icos-cp.eu/">Nextcloud – ICOS Fileshare</a></h3>
+			</div>
+		</div>
+	</div>
+
+</footer>
+
+
+	
+
+	<!-- Matomo -->
+	<script>
+		var _paq = window._paq = window._paq || [];
+		/* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+		_paq.push(['trackPageView']);
+		_paq.push(['enableLinkTracking']);
+		(function() {
+			var u="//matomo.icos-cp.eu/";
+			_paq.push(['setTrackerUrl', u+'matomo.php']);
+			_paq.push(['setSiteId', '3']);
+			var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+			g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+		})();
+	</script>
+	<!-- End Matomo Code -->
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

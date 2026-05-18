@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The nominal diameter on a scale of 0-1200 of an individually tracked aliquot of a simulated pollution event by the Meteo France MOTHY model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DIAMETRE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-07-25T11:47:3"
+  ],
+  "potential_topics": [
+    "scale",
+    "pollution",
+    "event",
+    "individually",
+    "tracked",
+    "diameter",
+    "simulated",
+    "nominal"
+  ],
+  "publication_year": [
+    "2012-07-25T11:47:3"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DIAMETRE"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DIAMETRE/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Diameter (MOTHY nominal) of pollution simulation spillet"
+  ],
+  "version": [
+    "1"
+  ]
+}

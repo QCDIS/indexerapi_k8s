@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Name of the equipment used to qualitatively and/or quantitatively measure the composition, properties, structure of substances or samples e.g. microscope, scale, caliper, fish measuring board and more."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "seagrass cover and composition",
+    "fish abundace",
+    "mangrove cover and composition",
+    "invertebrate abundance and distribution",
+    "macroalgal canopy cover and composition"
+  ],
+  "identifier": [
+    "SDN:P01::NMANINST"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-01-17T10:41:36"
+  ],
+  "potential_topics": [
+    "board",
+    "name",
+    "measuring",
+    "used",
+    "qualitatively",
+    "equipment",
+    "measure",
+    "quantitatively",
+    "fish"
+  ],
+  "publication_year": [
+    "2025-01-17T10:41:36"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NMANINST"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NMANINST/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Name of analytical instrument"
+  ],
+  "version": [
+    "1"
+  ]
+}

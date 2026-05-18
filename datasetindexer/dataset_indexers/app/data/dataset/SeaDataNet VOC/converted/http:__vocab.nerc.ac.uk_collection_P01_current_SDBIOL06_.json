@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Text categorisation (e.g. rare, common) of abundance within a sample, image, quadrat or other type of observation of an identified biological object described elsewhere in the metadata."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SDBIOL06"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-11"
+  ],
+  "potential_topics": [
+    "object",
+    "text",
+    "described",
+    "identified",
+    "observation",
+    "abundance",
+    "biological",
+    "within",
+    "elsewhere",
+    "type"
+  ],
+  "publication_year": [
+    "2018-11"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SDBIOL06"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SDBIOL06/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Abundance category of biological entity specified elsewhere"
+  ],
+  "version": [
+    "4"
+  ]
+}

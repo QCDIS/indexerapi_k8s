@@ -1,0 +1,86 @@
+{
+  "contact": [],
+  "contributor": [
+    "CNR",
+    "Institute for the Marine",
+    "Coastal Environment"
+  ],
+  "creator": [
+    "CNR",
+    "Institute for the Marine",
+    "Coastal Environment"
+  ],
+  "description": [
+    "Demersal resources in port of Central Mediterranean fished by some 400 trawlers based in Sicilian ports are assessed by means of SRS trawl-survey + catch-effort sampling statistics from ports."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "OGS-EDMED-91"
+  ],
+  "instrument": [
+    "Unknown"
+  ],
+  "keywords": [
+    "Fish non taxonomy-related abundance per unit volume of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "1992-10-30"
+  ],
+  "potential_topics": [
+    "based",
+    "assessed",
+    "port"
+  ],
+  "publication_year": [
+    "May 1990",
+    "May 1984 to February 1987"
+  ],
+  "publisher": [
+    "CNR",
+    "Institute for the Marine",
+    "Coastal Environment"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/3892/"
+  ],
+  "spatial_coverage": [
+    "North-West",
+    "the Maltese Islands",
+    "Tunisia",
+    "Sicily",
+    "Trapani",
+    "Porto Palo",
+    "Italy"
+  ],
+  "temporal_coverage": [
+    "May 1990",
+    "May 1984 to February 1987",
+    "From May 1984 to February 1987 (first series), from May 1990 to February 1992 (second series, only trawl surveys data)"
+  ],
+  "title": [
+    "Fishing trawl surveys data and catch-effort data in the Channel of Sicily"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "contact": [
+    "Alonso Hernandez"
+  ],
+  "contributor": [
+    "Las Palmas University",
+    "Department of Physics"
+  ],
+  "creator": [
+    "Las Palmas University",
+    "Department of Physics"
+  ],
+  "description": [
+    "The TSM and CCP data present in this collection have been taken by AVHRR sensors (Aboard NOAA satellites) and CZCS (Nimbus 7 satellites). Their selection has been carried out following criteria by the observation of quicklooks available at the satellite data receiving station at Maspalomas (Gran Canaria). Later the data were processed to the parameters quoted herein after eliminating the effects of atmospheric extinction and geometric distortion of the original data. In total 36 CCP pictures are available (9 in 1982, 27 in 1983) and 5 TSM pictures (5 in 1988). The TSM and CCp satellite pictures are in ERDAS format."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "8022002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Chlorophyll pigment concentrations in water bodies; Temperature variation in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-01-14"
+  ],
+  "potential_topics": [
+    "water",
+    "pigment",
+    "satellite",
+    "temperature",
+    "eliminating",
+    "column",
+    "chlorophyll",
+    "data",
+    "available"
+  ],
+  "publication_year": [
+    "26 October 1991",
+    "5 December 1982"
+  ],
+  "publisher": [
+    "Las Palmas University",
+    "Department of Physics"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2622/"
+  ],
+  "spatial_coverage": [
+    "the Canary Islands"
+  ],
+  "temporal_coverage": [
+    "26 October 1991",
+    "From 5 December 1982 to 26 October 1991",
+    "5 December 1982"
+  ],
+  "title": [
+    "Satellite Data (II) - Temperature and colour images of the waters around Canary Islands (1982-91)"
+  ],
+  "version": [
+    null
+  ]
+}

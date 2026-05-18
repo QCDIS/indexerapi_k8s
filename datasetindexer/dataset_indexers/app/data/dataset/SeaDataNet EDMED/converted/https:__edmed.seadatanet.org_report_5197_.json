@@ -1,0 +1,89 @@
+{
+  "contact": [
+    "Kordzadze Avtandil - Professor",
+    "Department of Mathematical Modeling of Geophysical Processes"
+  ],
+  "contributor": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "creator": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "description": [
+    "There are values of precipitation and evaporation over the Black Sea (in units cm/s) in the grid points with 1km spacing. The grid covers the east part of the Black Sea (bounded with Caucasus coastline and meridian 39.08E). The values of the precipitation and evaporation are with one hour time step for the time interval: 13.06.2010, 00:00 h - 16.06.2010, 00:00 h. At the time moment 13.06.2010, 00:00 h the values are real, but at the other time moments (with 1 hour time step) there are prognostic values calculated on the basis of the atmosphere dynamics prognostic model ALADIN."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "IG-GAS-15"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Precipitation and evaporation"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-03-22"
+  ],
+  "potential_topics": [
+    "evaporation",
+    "precipitation",
+    "part",
+    "time",
+    "coastline",
+    "black",
+    "sea",
+    "meridian"
+  ],
+  "publication_year": [
+    "2010"
+  ],
+  "publisher": [
+    "M. Nodia  Institute of Geophysics of Georgian Academy of Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5197/"
+  ],
+  "spatial_coverage": [
+    "the Black Sea",
+    "Caucasus"
+  ],
+  "temporal_coverage": [
+    "2010"
+  ],
+  "title": [
+    "Precipitation and evaporation in the Black Sea, 13-16 June 2010"
+  ],
+  "version": [
+    null
+  ]
+}

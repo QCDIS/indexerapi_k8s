@@ -1,0 +1,85 @@
+{
+  "contact": [
+    "V.A. Katsiki"
+  ],
+  "contributor": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "creator": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "description": [
+    "The project is carried out within the framework of the MED-POL Programme and it aims at monitoring the pollution parameters of the Korinthiakos Gulf. A network of 6 sampling stations and 2 near-shore coastal stations for mussel collection are visited twice a year. Fish samples are collected once a year. Samples are analysed for metals (Cu, Cr, Cd, Ni, Zn, Fe, Mn) with an atomic absorption spectrophotometer and for chlorinated hydrocarbons (PCBs, DDTs, HCH, Aldrin, Endrin, Dieldrin) with a gas chromatograph."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "6010014"
+  ],
+  "instrument": [
+    "CTD; plankton nets; discrete water samplers; sediment grabs; unconsolidated sediment corers"
+  ],
+  "keywords": [
+    "Concentration of polychlorobiphenyls (PCBs) in biota; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Salinity of the water column; Secchi disk depth; Temperature of the water column; Zooplankton non taxonomy-related biomass expressed as carbon per unit volume of the water column; Metal concentrations in biota"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07-20"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "pollution",
+    "metal",
+    "project",
+    "concentration",
+    "monitoring",
+    "per"
+  ],
+  "publication_year": [
+    "2004-2005"
+  ],
+  "publisher": [
+    "Hellenic Centre for Marine Research",
+    "Institute of Oceanography"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1249/"
+  ],
+  "spatial_coverage": [
+    "Korinthiakos Gulf",
+    "Central Greece"
+  ],
+  "temporal_coverage": [
+    "2004-2005"
+  ],
+  "title": [
+    "Marine pollution data of Korinthiakos Gulf (MED-POL Korinthiakos Project) (2004-2005)"
+  ],
+  "version": [
+    null
+  ]
+}

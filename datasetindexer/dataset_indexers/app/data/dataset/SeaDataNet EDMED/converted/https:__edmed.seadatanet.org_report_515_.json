@@ -1,0 +1,103 @@
+{
+  "contact": [
+    "Farrugia Andreina"
+  ],
+  "contributor": [
+    "Malta Centre for Fisheries Sciences"
+  ],
+  "creator": [
+    "Malta Centre for Fisheries Sciences"
+  ],
+  "description": [
+    "Water quality data was collected on a routine basis at a number of fish farm sites by the Department of Fisheries and Aquaculture (Ex National Aquaculture Centre). This forms part of the monitoring programme to check the possible impacts of aquaculture in the marine environment. Two sets of data were submitted to the project. Various parameters are measured on a monthly basis at depths of 1, 10 and 20 metres."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "45008001"
+  ],
+  "instrument": [
+    "Salinity sensor; dissolved gas sensors; pH sensors"
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Chlorophyll pigment concentrations in water bodies; Nitrate concentration parameters in the water column; Raw oxygen sensor output; Phosphate concentration parameters in the water column; Salinity of the water column; Temperature of the water column; Raw temperature and/or salinity instrument output; Alkalinity, acidity and pH of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-03-16"
+  ],
+  "potential_topics": [
+    "department",
+    "water",
+    "salinity",
+    "sensor",
+    "temperature",
+    "farm",
+    "column",
+    "data",
+    "basis",
+    "aquaculture",
+    "concentration",
+    "monitoring"
+  ],
+  "publication_year": [
+    "May\n1998",
+    "April",
+    "February",
+    "May",
+    "January",
+    "July",
+    "1996",
+    "November\n1997",
+    "March"
+  ],
+  "publisher": [
+    "Malta Centre for Fisheries Sciences"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/515/"
+  ],
+  "spatial_coverage": [
+    "Delimara Point"
+  ],
+  "temporal_coverage": [
+    "May\n1998",
+    "April",
+    "February",
+    "1996 : March; May; July; November\n1997 : January; March; May\n1998 : January; February; April; May; July",
+    "May",
+    "January",
+    "July",
+    "1996",
+    "November\n1997",
+    "March"
+  ],
+  "title": [
+    "Hofra z-Zghira Fish Farm monitoring programme (1996-1998)"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Transport across_line means that which crosses a particular line on the Earth's surface; formally this means the integral along the line of the normal component of the transport. \"Iceberg\" means all ice floating in the sea which has formed from calving of land ice, rather than by other processes such as freezing sea water. Transport\", as used here, means \"mass transport\". Positive and negative numbers refer to total northward/eastward and southward/westward transports, respectively."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P07::DI5M9PSX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-05-13T08:28:41"
+  ],
+  "potential_topics": [
+    "transport",
+    "negative",
+    "ice",
+    "sea",
+    "formally",
+    "component",
+    "normal",
+    "line"
+  ],
+  "publication_year": [
+    "2025-05-13T08:28:41"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::DI5M9PSX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/DI5M9PSX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "iceberg_transport_across_line"
+  ],
+  "version": [
+    "2"
+  ]
+}

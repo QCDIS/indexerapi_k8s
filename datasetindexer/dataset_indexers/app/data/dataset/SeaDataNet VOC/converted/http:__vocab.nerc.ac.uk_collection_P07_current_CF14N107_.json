@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "\"Content\" indicates a quantity per unit area.  \"tendency_of_X\" means derivative of X with respect to time. \"Dissolved inorganic iron\" means iron ions, in oxidation states of both Fe2+ and Fe3+, in solution."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CF14N107"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-05-12T12:47:52"
+  ],
+  "potential_topics": [
+    "unit",
+    "respect",
+    "inorganic",
+    "derivative",
+    "oxidation",
+    "per",
+    "iron",
+    "indicates"
+  ],
+  "publication_year": [
+    "2010-05-12T12:47:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CF14N107"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CF14N107/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "tendency_of_ocean_mole_content_of_dissolved_inorganic_iron"
+  ],
+  "version": [
+    "1"
+  ]
+}

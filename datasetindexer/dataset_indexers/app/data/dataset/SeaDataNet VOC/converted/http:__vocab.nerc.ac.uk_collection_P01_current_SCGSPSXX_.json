@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A measure of the sorting of grain sizes in a sample of unconsolidated material, derived from the standard deviation of grain-size distributions. Indicates the uniformity of sediment particles."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SCGSPSXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-02-06T12:34:16"
+  ],
+  "potential_topics": [
+    "uniformity",
+    "deviation",
+    "derived",
+    "sorting",
+    "standard",
+    "unconsolidated",
+    "sample",
+    "measure",
+    "sediment",
+    "indicates"
+  ],
+  "publication_year": [
+    "2025-02-06T12:34:16"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SCGSPSXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SCGSPSXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Grain-size sorting coefficient of particles in sediment"
+  ],
+  "version": [
+    "1"
+  ]
+}

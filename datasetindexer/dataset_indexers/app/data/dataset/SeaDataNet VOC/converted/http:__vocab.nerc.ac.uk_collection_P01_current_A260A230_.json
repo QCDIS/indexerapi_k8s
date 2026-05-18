@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Ratio of absorption of a DNA extract measured at 260nm and 230nm used to assess a DNA sample purity from salt and organic compounds contamination in analyses such as Polymerase Chain Reaction (PCR) analyses."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::A260A230"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07-26T15:45:48"
+  ],
+  "potential_topics": [
+    "absorption",
+    "chain",
+    "organic",
+    "measured",
+    "ratio",
+    "salt",
+    "purity",
+    "assess",
+    "sample",
+    "contamination",
+    "extract",
+    "used"
+  ],
+  "publication_year": [
+    "2015-07-26T15:45:48"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::A260A230"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/A260A230/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Light absorbance ratio (260/230 nm wavelengths) of deoxyribonucleic acid (extract) {DNA CAS 9007-49-2}"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The ocean meridional overturning streamfunction should not include not include the parameterized eddy advection velocity."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean sound",
+    "ocean colour"
+  ],
+  "identifier": [
+    "SDN:P07::CFSN0466"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-02-12T16:53:19"
+  ],
+  "potential_topics": [
+    "eddy",
+    "ocean",
+    "overturning",
+    "parameterized",
+    "include"
+  ],
+  "publication_year": [
+    "2018-02-12T16:53:19"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFSN0466"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFSN0466/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "ocean_meridional_overturning_streamfunction"
+  ],
+  "version": [
+    "2"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Morgan Lopez",
+    "S\u00e9bastien Conil",
+    "Michel Ramonet",
+    "Marc Delmotte",
+    "Olivier Laurent"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric N2O\nRamonet, M., Conil, S., Delmotte, M., Laurent, O., Lopez, M. (2024). ICOS ATC N2O Release, Observatoire p\u00e9renne de l'environnement (120.0 m), 2019-10-16\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/OGliR-lwq-mxtqiaqbXCvXXb"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/OGliR-lwq-mxtqiaqbXCvXXb"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "ICOS",
+    "N2O"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/OGliR-lwq-mxtqiaqbXCvXXb"
+  ],
+  "spatial_coverage": [
+    "France"
+  ],
+  "temporal_coverage": [
+    "2019-10-16T00:00:00Z/2024-03-31T23:00:00Z",
+    "2019-10"
+  ],
+  "title": [
+    "ICOS ATC N2O Release, Observatoire p\u00e9renne de l'environnement (120.0 m), 2019-10-16\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

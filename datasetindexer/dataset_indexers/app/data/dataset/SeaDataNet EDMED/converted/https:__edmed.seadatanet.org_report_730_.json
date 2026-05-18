@@ -1,0 +1,94 @@
+{
+  "contact": [],
+  "contributor": [
+    "Plymouth Marine Laboratory"
+  ],
+  "creator": [
+    "Plymouth Marine Laboratory"
+  ],
+  "description": [
+    "A collaborative EU programme of microbiologists examining the microbiology of the oligotrophic Mediterranean sea during 1993-1996 (5 cruises).  Original data are available for the whole project from the Mediterranean targetted program final reports and databases."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "ocean sound",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "ocean colour",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1053051"
+  ],
+  "instrument": [
+    "Discrete water samplers; ocean colour radiometers; continuous water samplers; particulates samplers; CTD; sediment settling tubes"
+  ],
+  "keywords": [
+    "Bacteria taxonomic abundance in water bodies; Bacteria generic abundance in water bodies; Bacteria generic abundance in sediment; Electrical conductivity of the water column; Bacterial growth; Primary production in the water column; Salinity of the water column; Ocean colour and earth-leaving visible waveband spectral radiation; Temperature of the water column; Bacterial production in the water column; Bacteria taxonomic abundance in sediment; Bacterial consumption in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "water",
+    "taxonomic",
+    "bacteria",
+    "primary",
+    "original",
+    "column",
+    "project",
+    "data",
+    "sea",
+    "production",
+    "microbiology",
+    "bacterial",
+    "abundance",
+    "ocean"
+  ],
+  "publication_year": [
+    "1993-1996"
+  ],
+  "publisher": [
+    "Plymouth Marine Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/730/"
+  ],
+  "spatial_coverage": [
+    "Mediterranean Sea"
+  ],
+  "temporal_coverage": [
+    "1993-1996"
+  ],
+  "title": [
+    "European Microbiology of Particulate Systems"
+  ],
+  "version": [
+    null
+  ]
+}

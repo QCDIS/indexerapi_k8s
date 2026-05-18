@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Ratio of downwelling PAR irradiance at depth divided by downwelling PAR irradiance just below the surface determined from downwelling PAR in air using the protocol of Morel (1978) expressed as percentage."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P09::LGH5"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-26T14:40:44"
+  ],
+  "potential_topics": [
+    "surface",
+    "air",
+    "ratio",
+    "determined",
+    "morel",
+    "protocol",
+    "expressed",
+    "divided",
+    "using",
+    "depth",
+    "par"
+  ],
+  "publication_year": [
+    "2009-04-26T14:40:44"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::LGH5"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/LGH5/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "IMMERGED/SURF IRRADIANCE RATIO"
+  ],
+  "version": [
+    "3"
+  ]
+}

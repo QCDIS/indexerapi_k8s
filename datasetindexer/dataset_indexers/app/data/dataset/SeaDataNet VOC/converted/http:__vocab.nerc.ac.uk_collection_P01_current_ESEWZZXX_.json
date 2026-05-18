@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The component of the wind blowing towards true east. The value could result from any kind of measurement or prediction."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ESEWZZXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-05T12:22:04"
+  ],
+  "potential_topics": [
+    "value",
+    "wind",
+    "could",
+    "result",
+    "true",
+    "component",
+    "kind",
+    "blowing",
+    "measurement",
+    "towards"
+  ],
+  "publication_year": [
+    "2022-04-05T12:22:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ESEWZZXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ESEWZZXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Eastward velocity of wind in the atmosphere"
+  ],
+  "version": [
+    "3"
+  ]
+}

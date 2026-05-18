@@ -1,0 +1,78 @@
+{
+  "contact": [
+    "Scientific & Technical",
+    "Trevor Alcorn"
+  ],
+  "contributor": [
+    "Marine Institute"
+  ],
+  "creator": [
+    "Marine Institute"
+  ],
+  "description": [
+    "This spatial dataset consists of estimated Spring average power flux in Kilowatt(s) as created by the Pelamis Wave Model developed by ESBI as part of the Wave Power Atlas."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "f0c308bd-4c5c-11df-9879-0800200c9a66"
+  ],
+  "instrument": [
+    "Wave recorders"
+  ],
+  "keywords": [
+    "Wave direction; Wave height and period statistics; Wave height estimates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-04-26"
+  ],
+  "potential_topics": [
+    "height",
+    "consists",
+    "flux",
+    "average",
+    "period",
+    "power",
+    "spatial",
+    "wave",
+    "model",
+    "spring"
+  ],
+  "publication_year": [
+    "2005"
+  ],
+  "publisher": [
+    "Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2019/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "ESBI Pelamis Wave Energy Atlas 2005",
+    "2005"
+  ],
+  "title": [
+    "Spring Average Power Flux"
+  ],
+  "version": [
+    null
+  ]
+}

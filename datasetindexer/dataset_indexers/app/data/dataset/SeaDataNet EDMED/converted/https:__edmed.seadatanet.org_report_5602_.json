@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "Research Institute for Nature and Forest"
+  ],
+  "creator": [
+    "Research Institute for Nature and Forest"
+  ],
+  "description": [
+    "This dataset contains the data gathered during a monitoring project, that lasted for more than 10 years, monitoring macrobenthos, sediment, vegetation and waterbirds in the Groot Buitenschoor, a brackish intertidal area on the right bank of the Schelde."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "phytoplankton biomass and diversity",
+    "mangrove cover and composition",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition"
+  ],
+  "identifier": [
+    "443"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Bird counts; Land vegetation; Sediment grain size parameters; Phosphate concentration parameters in the water column; Sediment accumulation rate; Inorganic chemical composition of sediment or rocks; Concentration of polycyclic aromatic hydrocarbons (PAHs) in sediment samples; Zoobenthos taxonomic abundance; Unspecified; Concentration of polychlorobiphenyls (PCBs) in sediment samples; Metal concentrations in biota; Nitrogen concentrations in sediment"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-05-17"
+  ],
+  "potential_topics": [
+    "sediment",
+    "dataset",
+    "concentration",
+    "vegetation",
+    "monitoring"
+  ],
+  "publication_year": [
+    "1989-2002"
+  ],
+  "publisher": [
+    "Research Institute for Nature and Forest"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/5602/"
+  ],
+  "spatial_coverage": [
+    "Belgium"
+  ],
+  "temporal_coverage": [
+    "1989-2002"
+  ],
+  "title": [
+    "Yearly spatial autumn monitoring dataset mudflat Groot Buitenschoor"
+  ],
+  "version": [
+    null
+  ]
+}

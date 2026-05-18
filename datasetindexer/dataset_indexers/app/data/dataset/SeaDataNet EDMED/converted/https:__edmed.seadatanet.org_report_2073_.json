@@ -1,0 +1,83 @@
+{
+  "contact": [
+    "Ari Sein\u00c3\u00a4"
+  ],
+  "contributor": [
+    "Finnish Meteorological Institute"
+  ],
+  "creator": [
+    "Finnish Meteorological Institute"
+  ],
+  "description": [
+    "Distributed along the Finnish coast, the ice and snow thickness measurements at the 20-100 observation stations have been done on daily or weekly basis. Today reported parameters are black ice thickness, snow ice thickness, and snow thickness from about 20 stations. The data series start partly in 1880s and mostly in 1920s."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea ice"
+  ],
+  "identifier": [
+    "19001048"
+  ],
+  "instrument": [
+    "Observers; snow and ice samplers"
+  ],
+  "keywords": [
+    "Snow and ice mass, thickness and extent"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-11-23"
+  ],
+  "potential_topics": [
+    "series",
+    "ice",
+    "snow",
+    "start",
+    "mostly",
+    "thickness",
+    "observation",
+    "data"
+  ],
+  "publication_year": [
+    "1920s",
+    "1880s"
+  ],
+  "publisher": [
+    "Finnish Meteorological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2073/"
+  ],
+  "spatial_coverage": [
+    "Gulf of Bothnia",
+    "Gulf of Finland",
+    "Archipelago Sea"
+  ],
+  "temporal_coverage": [
+    "1920s",
+    "First data series start 1880s and mostly in 1920s.",
+    "1880s"
+  ],
+  "title": [
+    "Sea ice, snow and snow ice thickness at Finnish ice observation stations"
+  ],
+  "version": [
+    null
+  ]
+}

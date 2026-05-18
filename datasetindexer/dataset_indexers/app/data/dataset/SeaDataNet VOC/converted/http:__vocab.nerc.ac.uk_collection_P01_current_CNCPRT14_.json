@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The mass of the non-carbonate fraction of medium-sized particles of granular solid matter per unit volume of the water body as predicted by a numerical model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "particulate matter"
+  ],
+  "identifier": [
+    "SDN:P01::CNCPRT14"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-05-20T16:44:21"
+  ],
+  "potential_topics": [
+    "granular",
+    "unit",
+    "water",
+    "solid",
+    "fraction",
+    "matter",
+    "predicted",
+    "volume",
+    "mass",
+    "numerical",
+    "body",
+    "per"
+  ],
+  "publication_year": [
+    "2022-05-20T16:44:21"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CNCPRT14"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CNCPRT14/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Mass concentration of particles (sand mineral) in the water body by model prediction"
+  ],
+  "version": [
+    "1"
+  ]
+}

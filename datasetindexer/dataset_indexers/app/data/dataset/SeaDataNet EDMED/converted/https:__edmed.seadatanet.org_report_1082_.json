@@ -1,0 +1,96 @@
+{
+  "contact": [
+    "George Zodiatis"
+  ],
+  "contributor": [
+    "Cyprus Oceanography Center"
+  ],
+  "creator": [
+    "Cyprus Oceanography Center"
+  ],
+  "description": [
+    "The CYBO project is a multiyear project aimed to study the seasonal and inter-annual variability of the general circulation of the Cyprus SE Levantine basin, Eastern Mediterranean Sea, simultaneously at the coastal and open deep sea areas. The CYBO cruises were aimed at obtaining reliable and high spatial resolution CTD data from a telescopic grid of stations, with 5-10 nm in the near coastal waters of Cyprus and 15-30nm in the open sea. The seasonal oceanographic cruises were carried out twice a year and data were collected down to 1200 to 1900m depth on board of the multi-purpose surveying vessels."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "oxygen",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "47001001"
+  ],
+  "instrument": [
+    "CTD"
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nutrient concentrations in sediment pore waters; Sea level expressed as pressure; Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-11-27"
+  ],
+  "potential_topics": [
+    "sediment",
+    "dissolved",
+    "water",
+    "level",
+    "cyprus",
+    "seasonal",
+    "oxygen",
+    "column",
+    "project",
+    "data",
+    "ctd",
+    "sea",
+    "aimed",
+    "coastal"
+  ],
+  "publication_year": [
+    "1995"
+  ],
+  "publisher": [
+    "Cyprus Oceanography Center"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1082/"
+  ],
+  "spatial_coverage": [
+    "Cyprus Basin"
+  ],
+  "temporal_coverage": [
+    "1995",
+    "From 1995 onwards"
+  ],
+  "title": [
+    "Cyprus Basin Oceanography (CYBO) Project"
+  ],
+  "version": [
+    null
+  ]
+}

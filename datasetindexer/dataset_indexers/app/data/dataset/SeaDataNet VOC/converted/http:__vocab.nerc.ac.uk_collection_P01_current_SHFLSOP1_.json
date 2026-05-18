@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The 20-minute averaged quantity of heat transferred from the water body to the atmosphere measured by sonic anemometer and using the eddy covariance method. Values are positive where water is warmer than air."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P01::SHFLSOP1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2021-05-25T13:16:36"
+  ],
+  "potential_topics": [
+    "water",
+    "measured",
+    "covariance",
+    "positive",
+    "transferred",
+    "heat",
+    "quantity",
+    "atmosphere",
+    "sonic",
+    "warmer",
+    "using",
+    "anemometer"
+  ],
+  "publication_year": [
+    "2021-05-25T13:16:36"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SHFLSOP1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SHFLSOP1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Sensible heat flux 20-minute mean from the water body by in-situ sonic anemometer and computation using the eddy covariance method"
+  ],
+  "version": [
+    "1"
+  ]
+}

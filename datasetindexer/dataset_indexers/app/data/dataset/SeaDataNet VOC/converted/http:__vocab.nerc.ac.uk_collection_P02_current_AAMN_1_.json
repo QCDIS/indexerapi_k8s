@@ -1,0 +1,74 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Concentrations of both organic (eg amines) and inorganic (eg ammonia and oxides of nitrogen) nitrogen species in all phases of the atmosphere"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P02::AAMN"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-08-18T09:12:08"
+  ],
+  "potential_topics": [
+    "organic",
+    "inorganic",
+    "atmosphere",
+    "nitrogen",
+    "ammonia"
+  ],
+  "publication_year": [
+    "2004-08-18T09:12:08"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P02::AAMN"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P02/current/AAMN/1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of nitrogen species in the atmosphere"
+  ],
+  "version": [
+    null
+  ]
+}

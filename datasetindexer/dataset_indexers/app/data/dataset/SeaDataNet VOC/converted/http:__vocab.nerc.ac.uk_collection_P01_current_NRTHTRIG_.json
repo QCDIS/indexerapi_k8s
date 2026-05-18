@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Cartesian y co-ordinate of a point relative to a datum specified by the Irish National Grid CRS measured using a Trimble DGPS"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NRTHTRIG"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-02-01T18:16:49"
+  ],
+  "potential_topics": [
+    "point",
+    "measured",
+    "datum",
+    "national",
+    "grid",
+    "specified",
+    "using",
+    "relative"
+  ],
+  "publication_year": [
+    "2019-02-01T18:16:49"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NRTHTRIG"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NRTHTRIG/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Northing relative to Irish Grid Reference System by Trimble DGPS and transformation from WGS84 to Irish National Grid Reference System"
+  ],
+  "version": [
+    "3"
+  ]
+}

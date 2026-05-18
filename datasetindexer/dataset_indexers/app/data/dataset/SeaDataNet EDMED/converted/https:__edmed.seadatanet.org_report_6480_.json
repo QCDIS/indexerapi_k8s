@@ -1,0 +1,82 @@
+{
+  "contact": [
+    "Oliver Tully"
+  ],
+  "contributor": [
+    "Marine Institute"
+  ],
+  "creator": [
+    "Marine Institute"
+  ],
+  "description": [
+    "The Shellfish Stocks and Fisheries Review 2011 presents information on the status of selected shellfish stocks in Ireland. In addition data on the fleet (<13m) and landings for all species of shellfish (excluding Nephrops) are presented. The intention of the annual reviews has been to present stock assessment and scientific advice for shellfisheries which may be subject to new management proposals or where scientific advice is required in relation to assessing the environmental impact of shellfisheries especially in conservation areas designated under European Directives. Shellfisheries data coverage has been of around the coastline of the Republic of Ireland. Data collected from 2010 feeds into the 2011 fisheries review. The Shellfish review has been published to provide knowledge and information on the status of Ireland's shellfish resource in 2011. The review has been produced by the Marine Institute and Bord Iascaigh Mhara."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "fish abundace",
+    "marine habitat properties"
+  ],
+  "identifier": [
+    "SD.IE.MI.FEAS.ShellfishStocks.2011"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Date and time; Fish and shellfish catch statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-12-04"
+  ],
+  "potential_topics": [
+    "stock",
+    "fish",
+    "coastline",
+    "date",
+    "status",
+    "catch",
+    "institute",
+    "review",
+    "data",
+    "marine",
+    "present",
+    "shellfish",
+    "advice"
+  ],
+  "publication_year": [
+    "2004-2010"
+  ],
+  "publisher": [
+    "Marine Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6480/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "2004-2010"
+  ],
+  "title": [
+    "Irish Shellfish Stocks and Fisheries Review 2011"
+  ],
+  "version": [
+    null
+  ]
+}

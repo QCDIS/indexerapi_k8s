@@ -1,0 +1,82 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The difference between the density of a water parcel and a density of 1000 kg/m^3, if the water parcel were moved adiabatically to 0 decibars. Calculated from the corresponding absolute salinity and conservative temperature values using the algorithm from IOC, SCOR and IAPSO (2010). TEOS-10: Thermodynamic Properties of Seawater Calculation and Use. UNESCO, Paris."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "subsurface salinity",
+    "marine habitat properties",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::SIGTPR03"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2025-07"
+  ],
+  "potential_topics": [
+    "thermodynamic",
+    "density",
+    "seawater",
+    "water",
+    "salinity",
+    "moved",
+    "calculated",
+    "corresponding",
+    "difference",
+    "conservative",
+    "calculation",
+    "parcel",
+    "using"
+  ],
+  "publication_year": [
+    "2025-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SIGTPR03"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SIGTPR03/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Potential density anomaly {Sigma-0} of the water body by computation from absolute salinity and conservative temperature using UNESCO 2010 algorithm"
+  ],
+  "version": [
+    "1"
+  ]
+}

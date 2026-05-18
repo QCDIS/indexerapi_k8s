@@ -1,0 +1,97 @@
+{
+  "contact": [
+    "Catalano G."
+  ],
+  "contributor": [
+    "CNR",
+    "National Research Council",
+    "Institute of Marine Science"
+  ],
+  "creator": [
+    "CNR",
+    "National Research Council",
+    "Institute of Marine Science"
+  ],
+  "description": [
+    "The general scientific objectives of SESAME Project are to assess and predict changes in the Mediterranean Sea ecosystems as well as changes in the ability of these ecosystems. This dataset was acquired during the cruises SESAME-IT1 and SESAME-IT7 in Adriatic Sea between February and October 2008 using discrete water samplers. The chemical parameters analyzed are: pH, dissolved oxygen, nitrate and nitrite concentration, phosphate and silicate."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "oxygen",
+    "microbe biomass and diversity",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1847"
+  ],
+  "instrument": [
+    "Discrete water samplers"
+  ],
+  "keywords": [
+    "Alkalinity, acidity and pH of the water column; Phosphate concentration parameters in the water column; Nitrate concentration parameters in the water column; Ammonium and ammonia concentration parameters in water bodies; Silicate concentration parameters in the water column; Dissolved oxygen parameters in the water column; Nitrite concentration parameters in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-08"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "sesame",
+    "nitrate",
+    "concentration",
+    "oxygen",
+    "silicate",
+    "column",
+    "project",
+    "nitrite",
+    "sea",
+    "acquired",
+    "chemical"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "CNR",
+    "National Research Council",
+    "Institute of Marine Science"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6613/"
+  ],
+  "spatial_coverage": [
+    "Adriatic Sea"
+  ],
+  "temporal_coverage": [
+    "From 15-FEB-08 to 14-OCT-08"
+  ],
+  "title": [
+    "SESAME-IT1 and SESAME-IT7: Chemical data acquired in Adriatic Sea during the SESAME Project between February and October 2008."
+  ],
+  "version": [
+    null
+  ]
+}

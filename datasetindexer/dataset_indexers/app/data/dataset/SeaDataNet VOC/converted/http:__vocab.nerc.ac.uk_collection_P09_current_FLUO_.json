@@ -1,0 +1,76 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The amount of radiation generated in the water column in response to higher energy radiation transmission expressed relative to an unspecified baseline."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P09::FLUO"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-04-06T20:23:52"
+  ],
+  "potential_topics": [
+    "radiation",
+    "water",
+    "unspecified",
+    "transmission",
+    "energy",
+    "higher",
+    "amount",
+    "expressed",
+    "response",
+    "column",
+    "relative",
+    "generated"
+  ],
+  "publication_year": [
+    "2009-04-06T20:23:52"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::FLUO"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/FLUO/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "FLUORESCENCE"
+  ],
+  "version": [
+    "3"
+  ]
+}

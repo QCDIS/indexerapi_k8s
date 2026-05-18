@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The sonar data are processed to images (including a scale bar) and the bulk crest-to-crest/trough-to-trough wavelength is extracted from the image."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::LAMBDA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-02-21T14:29:58"
+  ],
+  "potential_topics": [
+    "scale",
+    "wavelength",
+    "extracted",
+    "bulk",
+    "data",
+    "processed",
+    "sonar"
+  ],
+  "publication_year": [
+    "2008-02-21T14:29:58"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LAMBDA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LAMBDA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Wavelength of oscillations {bedforms} on the bed by in-situ imaging sonar and visual image interpretation"
+  ],
+  "version": [
+    "1"
+  ]
+}

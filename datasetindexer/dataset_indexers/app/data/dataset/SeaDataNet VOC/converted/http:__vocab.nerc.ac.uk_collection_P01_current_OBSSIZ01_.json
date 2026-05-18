@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The size category or grouping of a biological object (identified elsewhere in the data or metadata) in the sample or observation. These categories may be expressed as text (e.g. \"small\", \"large\") or size intervals (e.g. \">200um\", \"20-20um\"). It is recommended that the result be constrained by a controlled vocabulary such as [S09] (http://vocab.nerc.ac.uk/collection/S09/current/)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::OBSSIZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2024-08-16T09:34:49"
+  ],
+  "potential_topics": [
+    "controlled",
+    "object",
+    "size",
+    "vocabulary",
+    "result",
+    "data",
+    "category",
+    "biological",
+    "expressed",
+    "sample",
+    "constrained",
+    "recommended",
+    "grouping"
+  ],
+  "publication_year": [
+    "2024-08-16T09:34:49"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::OBSSIZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/OBSSIZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Size category of biological entity specified elsewhere"
+  ],
+  "version": [
+    "1"
+  ]
+}

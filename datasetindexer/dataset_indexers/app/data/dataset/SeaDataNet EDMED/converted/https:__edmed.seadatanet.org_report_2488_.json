@@ -1,0 +1,90 @@
+{
+  "contact": [],
+  "contributor": [
+    "Space Research Institute of RAS"
+  ],
+  "creator": [
+    "Space Research Institute of RAS"
+  ],
+  "description": [
+    "The dataset contains all non-conflicting (A)SAR data acquired from April to October, 2006 over the northeastern part of the Black Sea and the eastern part of the Azov Sea\nThe dataset includes Envisat ASAR Wide and Narrow Swath images at VV and VV/VH polarizations"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "mangrove cover and composition",
+    "macroalgal canopy cover and composition",
+    "sea state",
+    "invertebrate abundance and distribution",
+    "seagrass cover and composition",
+    "sea surface height"
+  ],
+  "identifier": [
+    "35007006"
+  ],
+  "instrument": [
+    "Synthetic aperture radars"
+  ],
+  "keywords": [
+    "Radar backscatter"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2010-01-27"
+  ],
+  "potential_topics": [
+    "northeastern",
+    "radar",
+    "part",
+    "black",
+    "dataset",
+    "data",
+    "sea",
+    "wide",
+    "swath",
+    "eastern"
+  ],
+  "publication_year": [
+    "April - October 2006"
+  ],
+  "publisher": [
+    "Space Research Institute of RAS"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2488/"
+  ],
+  "spatial_coverage": [
+    "Black Sea",
+    "Azov Sea"
+  ],
+  "temporal_coverage": [
+    "April - October 2006"
+  ],
+  "title": [
+    "Black Sea - Azov Sea SAR-SSPM dataset (2006)"
+  ],
+  "version": [
+    null
+  ]
+}

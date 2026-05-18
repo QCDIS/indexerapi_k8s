@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The quantity (i.e. number of moles) of organic carbon divided by the quantity of nitrogen in a sample of suspended particulate material."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "dissolved organic carbon",
+    "particulate matter",
+    "inorganic carbon",
+    "stable carbon isotopes"
+  ],
+  "identifier": [
+    "SDN:P01::ISMA1502"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2019-06-04T17:22:56"
+  ],
+  "potential_topics": [
+    "organic",
+    "particulate",
+    "carbon",
+    "quantity",
+    "divided",
+    "sample",
+    "suspended",
+    "number",
+    "nitrogen"
+  ],
+  "publication_year": [
+    "2019-06-04T17:22:56"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ISMA1502"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ISMA1502/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Atomic ratio of organic carbon/nitrogen {Corg/N} in the suspended particulate material"
+  ],
+  "version": [
+    "3"
+  ]
+}

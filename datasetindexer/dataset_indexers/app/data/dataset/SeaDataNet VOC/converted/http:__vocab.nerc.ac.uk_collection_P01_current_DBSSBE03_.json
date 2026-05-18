@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A term indicating the probability (examples: not/impossible, possible, probable, likely, definitely, unknown) that a biological organism identified elsewhere in the data or metadata died following a collision with a ship."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::DBSSBE03"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2022-04-27T09:03:02"
+  ],
+  "potential_topics": [
+    "collision",
+    "organism",
+    "died",
+    "data",
+    "identified",
+    "term",
+    "metadata",
+    "biological",
+    "indicating"
+  ],
+  "publication_year": [
+    "2022-04-27T09:03:02"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::DBSSBE03"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/DBSSBE03/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Likelihood category of death from ship strike of biological entity specified elsewhere"
+  ],
+  "version": [
+    "2"
+  ]
+}

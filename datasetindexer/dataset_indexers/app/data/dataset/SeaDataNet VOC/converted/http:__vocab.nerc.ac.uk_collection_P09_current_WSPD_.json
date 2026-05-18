@@ -1,0 +1,78 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Sustained speed of the wind (distance moved per unit time by a parcel of air) parallel to the ground at a given place and time."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P09::WSPD"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2008-11-10T12:59:25"
+  ],
+  "potential_topics": [
+    "wind",
+    "ground",
+    "unit",
+    "place",
+    "speed",
+    "moved",
+    "parcel",
+    "parallel",
+    "given",
+    "sustained",
+    "time",
+    "per"
+  ],
+  "publication_year": [
+    "2008-11-10T12:59:25"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P09::WSPD"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P09/current/WSPD/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "HORIZONTAL WIND SPEED"
+  ],
+  "version": [
+    "4"
+  ]
+}

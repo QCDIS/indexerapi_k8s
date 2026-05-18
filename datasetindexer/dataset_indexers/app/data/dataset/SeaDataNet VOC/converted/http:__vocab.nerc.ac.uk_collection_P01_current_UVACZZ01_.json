@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The correction applied to an absorption spectrum for a single wavelength to correct for temperature difference between calibration and measurement."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "SDN:P01::UVACZZ01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2014-06-25T12:32:54"
+  ],
+  "potential_topics": [
+    "absorption",
+    "correction",
+    "wavelength",
+    "temperature",
+    "single",
+    "spectrum",
+    "calibration",
+    "correct",
+    "difference",
+    "applied"
+  ],
+  "publication_year": [
+    "2014-06-25T12:32:54"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::UVACZZ01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/UVACZZ01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Light absorbance correction (temperature compensation)"
+  ],
+  "version": [
+    "1"
+  ]
+}

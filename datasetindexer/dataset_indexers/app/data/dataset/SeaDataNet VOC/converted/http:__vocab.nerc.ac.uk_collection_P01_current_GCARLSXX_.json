@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A computationally convenient approximation (root mean square wave height in sampling period multiplied by 4) to significant wave height. Significant wave height is a statistic computed from wave measurements that correspond to the average height of the highest one third of the waves, where wave height is defined as the vertical distance from a wave trough to the following wave crest."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::GCARLSXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2018-07-16T22:06:55"
+  ],
+  "potential_topics": [
+    "mean",
+    "wave",
+    "following",
+    "significant",
+    "multiplied",
+    "computationally",
+    "height",
+    "defined",
+    "one",
+    "convenient",
+    "sampling"
+  ],
+  "publication_year": [
+    "2018-07-16T22:06:55"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::GCARLSXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/GCARLSXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Characteristic wave height of waves {Hrms*4} on the water body by infra-red laser rangefinder (infra-red LIDAR)"
+  ],
+  "version": [
+    "5"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Carbonate system parameter calculated from two of pCO2, DIC, TA and pH that have been directly measured in a sample collected from a water body."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::CLCTWCAL"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-06-20T08:12:28"
+  ],
+  "potential_topics": [
+    "collected",
+    "parameter",
+    "system",
+    "directly",
+    "measured",
+    "water",
+    "two",
+    "sample",
+    "calculated",
+    "carbonate"
+  ],
+  "publication_year": [
+    "2023-06-20T08:12:28"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CLCTWCAL"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CLCTWCAL/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Saturation state of calcite {CCaO3 CAS 13397-26-7} in the water body by computation"
+  ],
+  "version": [
+    "3"
+  ]
+}

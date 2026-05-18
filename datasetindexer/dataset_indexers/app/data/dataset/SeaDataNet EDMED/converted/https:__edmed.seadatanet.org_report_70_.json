@@ -1,0 +1,84 @@
+{
+  "contact": [],
+  "contributor": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "creator": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "description": [
+    "Hallands Vadero is located in the outer part of Laholm Bay. Sampling interval covered 1989-1997. Previously, during the 'Eutrophication Project', phytoplankton was monitored at a close by station 1980-1986. At station Anholt E high frequency sampling started in 1998. Frequency of sampling is 20-25 times per year, with a lower intensity during the winter months. Simultaneous biological sampling is stored in BIOMAD at the Department of Systems Ecology."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution",
+    "microbe biomass and diversity"
+  ],
+  "identifier": [
+    "18001026"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Ammonium and ammonia concentration parameters in water bodies; Air pressure; Air temperature; Cloud cover height and extent; Chlorophyll pigment concentrations in water bodies; Dissolved oxygen parameters in the water column; Wind strength and direction; Nitrate concentration parameters in the water column; Phosphate concentration parameters in the water column; Salinity of the water column; Secchi disk depth; Dissolved total and organic nitrogen concentrations in the water column; Nitrite concentration parameters in the water column; Silicate concentration parameters in the water column; Dissolved total or organic phosphorus concentration in the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-09-27"
+  ],
+  "potential_topics": [
+    "water",
+    "dissolved",
+    "station",
+    "phytoplankton",
+    "total",
+    "air",
+    "lower",
+    "part",
+    "temperature",
+    "sampling",
+    "located",
+    "column",
+    "frequency",
+    "high",
+    "concentration",
+    "biological"
+  ],
+  "publication_year": [
+    "1989 - 1997"
+  ],
+  "publisher": [
+    "Swedish Meteorological and Hydrological Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/70/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1989 - 1997"
+  ],
+  "title": [
+    "Oceanographic data from high frequency stations in the southeast Kattegat (1989-)"
+  ],
+  "version": [
+    null
+  ]
+}

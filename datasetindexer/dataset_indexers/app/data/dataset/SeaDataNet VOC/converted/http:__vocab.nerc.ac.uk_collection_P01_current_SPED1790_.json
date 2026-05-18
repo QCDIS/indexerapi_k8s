@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The speed at which individual specimens or groups of seabass are moving through the water at a specified time."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::SPED1790"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2012-02-29T11:36:25"
+  ],
+  "potential_topics": [
+    "water",
+    "speed",
+    "moving",
+    "individual",
+    "specified"
+  ],
+  "publication_year": [
+    "2012-02-29T11:36:25"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::SPED1790"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/SPED1790/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Swimming speed of Dicentrarchus labrax (ITIS: 170317: WoRMS 126975)"
+  ],
+  "version": [
+    "1"
+  ]
+}

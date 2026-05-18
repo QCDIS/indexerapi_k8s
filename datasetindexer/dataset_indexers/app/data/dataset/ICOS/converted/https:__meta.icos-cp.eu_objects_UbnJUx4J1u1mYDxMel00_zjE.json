@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [],
+  "creator": [
+    "Morgan Lopez",
+    "S\u00e9bastien Conil",
+    "Michel Ramonet",
+    "Marc Delmotte",
+    "Olivier Laurent"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nRamonet, M., Conil, S., Delmotte, M., Laurent, O., Lopez, M. (2024). ICOS ATC CH4 Release, Observatoire p\u00e9renne de l'environnement (10.0 m), 2016-08-18\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/UbnJUx4J1u1mYDxMel00_zjE"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/UbnJUx4J1u1mYDxMel00_zjE"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:34:40Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/UbnJUx4J1u1mYDxMel00_zjE"
+  ],
+  "spatial_coverage": [
+    "France"
+  ],
+  "temporal_coverage": [
+    "2016-08",
+    "2016-08-18T00:00:00Z/2024-03-31T23:00:00Z"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Observatoire p\u00e9renne de l'environnement (10.0 m), 2016-08-18\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "Graham Jackson"
+  ],
+  "contributor": [
+    "Defence Evaluation Research Agency"
+  ],
+  "creator": [
+    "Defence Evaluation Research Agency"
+  ],
+  "description": [
+    "The data set resulted from a thermistor chain survey to investigate the temporal and spatial scales for remote sensing studies and to examine the detailed structure of the Marginal ice zone. Data collected included thermistor chain, navigation, surface meteorology, XBT, CTD and shipborne ADCP.  Data were collected by the Applied Oceanography Section of the Sonar Performance Division at DRA, Portland. Thermistor chain, XBT, navigation and meteorology data are stored in the DRA archive system and have been processed to the DRA standard MIDAS user data file format. These data have been screened for format and data errors and corrected to produce a 'clean' data set. The CTD and ADCP data are also stored in the division archive."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "subsurface temperature",
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "1025021"
+  ],
+  "instrument": [
+    "Meteorological packages; bathythermographs; CTD; satellite positioning systems; current profilers; thermistor chains"
+  ],
+  "keywords": [
+    "Air pressure; Air temperature; Electrical conductivity of the water column; Wind strength and direction; Vertical velocity of the water column (currents); Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "electrical",
+    "water",
+    "archive",
+    "velocity",
+    "air",
+    "temperature",
+    "strength",
+    "navigation",
+    "set",
+    "column",
+    "vertical",
+    "chain",
+    "data",
+    "format",
+    "division",
+    "stored",
+    "collected",
+    "wind"
+  ],
+  "publication_year": [
+    "19 June to 30 July 1990"
+  ],
+  "publisher": [
+    "Defence Evaluation Research Agency"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/331/"
+  ],
+  "spatial_coverage": [
+    "East Greenland",
+    "Iceland"
+  ],
+  "temporal_coverage": [
+    "19 June to 30 July 1990",
+    "From 19 June to 30 July 1990"
+  ],
+  "title": [
+    "Oceanographic data collected for the Greenland-Iceland-Faroes experiment (1990)"
+  ],
+  "version": [
+    null
+  ]
+}

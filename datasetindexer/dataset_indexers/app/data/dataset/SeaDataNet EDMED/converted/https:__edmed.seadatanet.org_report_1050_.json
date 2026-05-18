@@ -1,0 +1,93 @@
+{
+  "contact": [
+    "Atanas Palazov"
+  ],
+  "contributor": [
+    "Institute of Oceanology",
+    "Bulgarian National Oceanographic Data Centre"
+  ],
+  "creator": [
+    "Institute of Oceanology",
+    "Bulgarian National Oceanographic Data Centre"
+  ],
+  "description": [
+    "CTD data are collected during seasonal cruises with Research Vessel of the Institute of Oceanology Akademik. The aim of the expeditions is to monitor the sea water hydrophysical parameters in the Western part of the Black Sea. CTD data included from six profiles with 45 stations as well as 4 offshore sites. All collected data are delivered to the Oceanographic Data Center."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "sea state",
+    "subsurface temperature",
+    "sea surface height"
+  ],
+  "identifier": [
+    "38001002"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Salinity of the water column; Temperature of the water column; Temperature variation in the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-07-23"
+  ],
+  "potential_topics": [
+    "water",
+    "western",
+    "temperature",
+    "part",
+    "oceanographic",
+    "black",
+    "column",
+    "institute",
+    "data",
+    "sea",
+    "collected",
+    "oceanology"
+  ],
+  "publication_year": [
+    "1997 - 2011"
+  ],
+  "publisher": [
+    "Institute of Oceanology",
+    "Bulgarian National Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/1050/"
+  ],
+  "spatial_coverage": [
+    "the Black Sea"
+  ],
+  "temporal_coverage": [
+    "1997 - 2011"
+  ],
+  "title": [
+    "Western Black Sea CTD Data set (1997 -2011)"
+  ],
+  "version": [
+    null
+  ]
+}

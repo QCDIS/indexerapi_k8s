@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "Alvaro Fernandez"
+  ],
+  "contributor": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "creator": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "description": [
+    "Includes the data of the larval culture experiences in the Vigo Culture Plant (Galicia, NW Spain), with different larval and prey densities. With the use of different enrichings was obtained a final survival of 7 - 14 per cent."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "oxygen",
+    "microbe biomass and diversity",
+    "invertebrate abundance and distribution",
+    "dissolved organic carbon",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "8036176"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "Dissolved oxygen parameters in the water column; Nitrite concentration parameters in the water column; Primary production in the water column; Salinity of the water column; Temperature of the water column; Zooplankton biovolume; Phytoplankton taxonomic abundance in water bodies"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-09-23"
+  ],
+  "potential_topics": [
+    "water",
+    "taxonomic",
+    "zooplankton",
+    "final",
+    "different",
+    "temperature",
+    "plant",
+    "oxygen",
+    "obtained",
+    "prey",
+    "nitrite",
+    "larval",
+    "culture"
+  ],
+  "publication_year": [
+    "1 September 1986"
+  ],
+  "publisher": [
+    "IEO-CSIC",
+    "Spanish Oceanographic Institute"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/2825/"
+  ],
+  "spatial_coverage": [
+    "Galicia"
+  ],
+  "temporal_coverage": [
+    "From 1 September 1986 onwards",
+    "1 September 1986"
+  ],
+  "title": [
+    "Turbot larval culture experiments at Vigo Culture Plant, NW Spain"
+  ],
+  "version": [
+    null
+  ]
+}

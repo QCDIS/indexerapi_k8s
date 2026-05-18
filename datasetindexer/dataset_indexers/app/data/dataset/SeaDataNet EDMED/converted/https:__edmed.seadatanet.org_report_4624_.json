@@ -1,0 +1,78 @@
+{
+  "contact": [
+    "Eric"
+  ],
+  "contributor": [
+    "Ifremer, Scientific Information Systems"
+  ],
+  "creator": [
+    "Ifremer, Scientific Information Systems"
+  ],
+  "description": [
+    "Navigation data which does not come from the IFREMER nor IPEV Research Vessel cruises and are compiled by UNEP for the EMODNET 1 project (lot 1 : Hydro)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "NAVI13"
+  ],
+  "instrument": [
+    "Satellite positioning systems"
+  ],
+  "keywords": [
+    "Date and time; Horizontal spatial co-ordinates"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2011-01-24"
+  ],
+  "potential_topics": [
+    "research",
+    "navigation",
+    "vessel",
+    "date",
+    "project",
+    "compiled",
+    "data",
+    "spatial",
+    "come"
+  ],
+  "publication_year": [
+    "1989"
+  ],
+  "publisher": [
+    "Ifremer, Scientific Information Systems"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/4624/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    "1989 - present",
+    "1989"
+  ],
+  "title": [
+    "NAVIGATION DATA NOT IFREMER NOR IPEV R. V. CRUISES"
+  ],
+  "version": [
+    null
+  ]
+}

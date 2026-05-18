@@ -1,0 +1,75 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Computed from phi size distribution determined by sieving and settling tube method"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution"
+  ],
+  "identifier": [
+    "SDN:P01::LDGSSSXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2004-12"
+  ],
+  "potential_topics": [
+    "phi",
+    "size",
+    "distribution",
+    "method",
+    "sieving",
+    "computed",
+    "determined",
+    "tube",
+    "settling"
+  ],
+  "publication_year": [
+    "2004-12"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::LDGSSSXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/LDGSSSXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Grain-size logarithmic standard deviation in sediment by sieving and settling tube method and computation from phi size distribution"
+  ],
+  "version": [
+    "1"
+  ]
+}

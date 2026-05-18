@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The specification of a physical process by the phrase due_to_process means that the quantity named is a single term in a sum of terms which together compose the general quantity named by omitting the phrase. The optical thickness is the integral along the path of radiation of a volume scattering/absorption/attenuation coefficient. The radiative flux is reduced by a factor exp(-optical_thickness) on traversing the path. The atmosphere optical thickness applies to radiation passing through the entire atmosphere. \"Aerosol\" means the suspended liquid or solid particles in air (except cloud droplets). \"atmosphere_optical_thickness_due_to_water_in_ambient_aerosol\" refers to the optical thickness due to the water that is associated with aerosol particles due to hygroscopic growth in ambient air, affecting the particle's radius and refractive index. It corresponds to the difference between the total dry aerosol optical thickness and the total ambient aerosol optical thickness."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "ocean surface heat flux"
+  ],
+  "identifier": [
+    "SDN:P07::CFV7N44"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-01-07T15:23:09"
+  ],
+  "potential_topics": [
+    "due",
+    "thickness",
+    "aerosol",
+    "named",
+    "quantity",
+    "optical",
+    "atmosphere",
+    "phrase",
+    "total",
+    "radiation",
+    "path"
+  ],
+  "publication_year": [
+    "2015-01-07T15:23:09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV7N44"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV7N44/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "atmosphere_optical_thickness_due_to_water_in_ambient_aerosol"
+  ],
+  "version": [
+    "2"
+  ]
+}

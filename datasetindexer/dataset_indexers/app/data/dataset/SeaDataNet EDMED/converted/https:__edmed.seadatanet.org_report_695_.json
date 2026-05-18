@@ -1,0 +1,88 @@
+{
+  "contact": [],
+  "contributor": [
+    "Plymouth Marine Laboratory"
+  ],
+  "creator": [
+    "Plymouth Marine Laboratory"
+  ],
+  "description": [
+    "Standard techniques for deploying the instruments above were used during cruises in the area. Details of the data collected are given in some dozen cruise reports and ROSCOP/CSR returns."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "microbe biomass and diversity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1053014"
+  ],
+  "instrument": [
+    "Sea level recorders; current meters; bathythermographs; CTD; thermistor chains"
+  ],
+  "keywords": [
+    "Electrical conductivity of the water column; Vertical velocity of the water column (currents); Salinity of the water column; Horizontal velocity of the water column (currents); Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-12-01"
+  ],
+  "potential_topics": [
+    "conductivity",
+    "water",
+    "salinity",
+    "velocity",
+    "deploying",
+    "temperature",
+    "used",
+    "column",
+    "vertical",
+    "cruise",
+    "data",
+    "given",
+    "collected"
+  ],
+  "publication_year": [
+    "1980"
+  ],
+  "publisher": [
+    "Plymouth Marine Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/695/"
+  ],
+  "spatial_coverage": [
+    "Celtic Sea",
+    "Biscay"
+  ],
+  "temporal_coverage": [
+    "From 1980 onwards",
+    "1980"
+  ],
+  "title": [
+    "PML physical oceanography in the Bay of Biscay and Celtic Sea (1980-)"
+  ],
+  "version": [
+    null
+  ]
+}

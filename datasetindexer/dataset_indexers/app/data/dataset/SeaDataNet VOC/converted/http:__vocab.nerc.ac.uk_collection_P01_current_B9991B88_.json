@@ -1,0 +1,79 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Indeterminatre purple probiscus emerging from a ~1cm diameter hole in the sea bed"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface salinity",
+    "sea state",
+    "sea surface height",
+    "sea level",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea ice",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::B9991B88"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-06-19T18:05:38"
+  ],
+  "potential_topics": [
+    "diameter",
+    "sea",
+    "purple",
+    "bed",
+    "emerging",
+    "hole"
+  ],
+  "publication_year": [
+    "2017-06-19T18:05:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::B9991B88"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/B9991B88/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of Polychaeta (ITIS: 914166: WoRMS 883) [Size: length ~20cm Morphology: probiscus-like Colour: purple] on the bed by image analysis"
+  ],
+  "version": [
+    "2"
+  ]
+}

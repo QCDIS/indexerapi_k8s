@@ -1,0 +1,73 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Specific means per unit mass. \"Turbulent kinetic energy\" is the kinetic energy of all eddy-induced motion that is not resolved on the grid scale of the model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P07::H4NYWUZ1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-07"
+  ],
+  "potential_topics": [
+    "scale",
+    "unit",
+    "resolved",
+    "kinetic",
+    "per",
+    "energy",
+    "specific",
+    "grid",
+    "motion"
+  ],
+  "publication_year": [
+    "2023-07"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::H4NYWUZ1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/H4NYWUZ1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "specific_turbulent_kinetic_energy_of_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

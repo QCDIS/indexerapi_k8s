@@ -1,0 +1,105 @@
+{
+  "contact": [
+    "Contracts Office",
+    "CEFAS"
+  ],
+  "contributor": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "creator": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "description": [
+    "Initially surveys were limited to the known major nursery grounds in September in the north east Irish Sea and Bristol Channel to assess the relative abundance of pre-recruit plaice and sole. In 1993 the September survey area was extended to cover the rest of the Irish Sea and Celtic Sea to provide additional biological information of flatfish populations. A new survey in March was introduced at the same time to provide similar biological data.  Data are collected on other fish and commercial shell fisheries."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface stress",
+    "sea surface temperature",
+    "sea level",
+    "sea surface salinity",
+    "sea ice",
+    "sea surface currents",
+    "microbe biomass and diversity",
+    "sea state",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "fish abundace",
+    "sea surface height"
+  ],
+  "identifier": [
+    "1029062"
+  ],
+  "instrument": [
+    "Pelagic trawl nets; benthos samplers; salinity sensor"
+  ],
+  "keywords": [
+    "Fish morphology, age and physiology; Fish taxonomy-related abundance per unit area of the bed; Fish taxonomy-related counts; Fishery characterisation; Salinity of the water column; Temperature of the water column; Zoobenthos taxonomic abundance; Zoobenthos taxonomy-related counts; Fish and shellfish catch statistics"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-05-22"
+  ],
+  "potential_topics": [
+    "water",
+    "survey",
+    "salinity",
+    "area",
+    "fish",
+    "data",
+    "sea",
+    "north",
+    "march",
+    "fishery",
+    "abundance",
+    "biological"
+  ],
+  "publication_year": [
+    "March",
+    "1988",
+    "September each year",
+    "1993"
+  ],
+  "publisher": [
+    "Centre for Environment, Fisheries and Aquaculture Science",
+    "Lowestoft Laboratory"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/441/"
+  ],
+  "spatial_coverage": [
+    "Irish Sea",
+    "Celtic Sea"
+  ],
+  "temporal_coverage": [
+    "September each year",
+    "1988",
+    "From 1988 onwards (September each year, but also March from 1993)",
+    "1993",
+    "March"
+  ],
+  "title": [
+    "Near Westerly Groundfish Surveys (1988-)"
+  ],
+  "version": [
+    null
+  ]
+}

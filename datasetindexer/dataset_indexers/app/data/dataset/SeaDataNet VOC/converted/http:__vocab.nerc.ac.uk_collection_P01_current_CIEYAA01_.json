@@ -1,0 +1,69 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "A numeric specifying the luminance or brightness of sediment colour as defined by the CIE 1931 colour space."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CIEYAA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-09-18T10:14:04"
+  ],
+  "potential_topics": [
+    "brightness",
+    "numeric",
+    "specifying",
+    "defined",
+    "sediment"
+  ],
+  "publication_year": [
+    "2013-09-18T10:14:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CIEYAA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CIEYAA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "CIE tristimulus value Y (CIE 1931 XYZ colour space) of the sediment by calculated using CIE algorithm with 2 degree standard observer and D65 illuminant"
+  ],
+  "version": [
+    "1"
+  ]
+}

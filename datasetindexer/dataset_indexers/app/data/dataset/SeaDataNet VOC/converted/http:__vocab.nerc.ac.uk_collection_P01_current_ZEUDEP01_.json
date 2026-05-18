@@ -1,0 +1,85 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The depth of the surface layer of a water body where light is sufficient to support photosynthesis. The operational definition of the euphotic zone in lake and ocean sciences is the depth at which photosynthetic available radiation (PAR) is 1% of its surface value (1%LD) as measured just below the surface."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "microbe biomass and diversity",
+    "sea surface salinity",
+    "sea surface height",
+    "ocean surface heat flux",
+    "surface currents",
+    "ocean surface stress",
+    "invertebrate abundance and distribution",
+    "sea surface stress",
+    "sea surface temperature",
+    "sea surface currents"
+  ],
+  "identifier": [
+    "SDN:P01::ZEUDEP01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [],
+  "potential_topics": [
+    "value",
+    "surface",
+    "support",
+    "definition",
+    "water",
+    "light",
+    "sufficient",
+    "body",
+    "layer",
+    "lake",
+    "available",
+    "depth",
+    "radiation",
+    "operational"
+  ],
+  "publication_year": [],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ZEUDEP01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ZEUDEP01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Depth of euphotic zone (1% light depth) relative to water surface in the water body"
+  ],
+  "version": [
+    "1"
+  ]
+}

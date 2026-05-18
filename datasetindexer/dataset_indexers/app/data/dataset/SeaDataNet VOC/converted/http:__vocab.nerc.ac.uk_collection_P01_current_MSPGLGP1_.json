@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Geographic coordinates indicating the location of geomorphological features identified using terms defined in the Nanson et al., (2023) geomorphology classification scheme."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::MSPGLGP1"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2023-07-04T08:53:38"
+  ],
+  "potential_topics": [
+    "geographic",
+    "identified",
+    "indicating",
+    "defined",
+    "using",
+    "classification",
+    "location"
+  ],
+  "publication_year": [
+    "2023-07-04T08:53:38"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::MSPGLGP1"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/MSPGLGP1/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Location (geographic coordinates) of geomorphological feature by classification to a term from Nanson et al. (2023)"
+  ],
+  "version": [
+    "1"
+  ]
+}

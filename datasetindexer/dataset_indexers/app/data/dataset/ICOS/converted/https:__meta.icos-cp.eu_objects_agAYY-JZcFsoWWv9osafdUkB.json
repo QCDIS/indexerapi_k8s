@@ -1,0 +1,75 @@
+{
+  "contact": [
+    "https://data.icos-cp.eu/licence_accept?ids=%5B%22agAYY-JZcFsoWWv9osafdUkBcnEAMUbJKoiygv6qHMc%22%5D"
+  ],
+  "contributor": [],
+  "creator": [
+    "Marc Delmotte",
+    "Michel Ramonet",
+    "Morgan Lopez"
+  ],
+  "description": [
+    "Quality-controlled data on molar fraction of atmospheric CH4\nRamonet, M., Delmotte, M., Lopez, M. (2024). ICOS ATC CH4 Release, Saclay (60.0 m), 2017-05-31\u20132024-03-31, ICOS RI, https://hdl.handle.net/11676/agAYY-JZcFsoWWv9osafdUkB"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "https://hdl.handle.net/11676/agAYY-JZcFsoWWv9osafdUkB"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    "dry air mole fraction",
+    "CH4",
+    "ICOS"
+  ],
+  "language": [
+    "@type",
+    "name"
+  ],
+  "modification_date": [
+    "2024-06-27T13:38:13Z"
+  ],
+  "potential_topics": [
+    "icos",
+    "air",
+    "dry",
+    "fraction",
+    "mole"
+  ],
+  "publication_year": [
+    "2024-06-27"
+  ],
+  "publisher": [],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "ICOS"
+  ],
+  "rights": [
+    "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence"
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://meta.icos-cp.eu/objects/agAYY-JZcFsoWWv9osafdUkB"
+  ],
+  "spatial_coverage": [
+    "France"
+  ],
+  "temporal_coverage": [
+    "2017-05-31T00:00:00Z/2024-03-31T23:00:00Z",
+    "2017-05-31T00:00:00Z/2024"
+  ],
+  "title": [
+    "ICOS ATC CH4 Release, Saclay (60.0 m), 2017-05-31\u20132024-03-31"
+  ],
+  "version": [
+    null
+  ]
+}

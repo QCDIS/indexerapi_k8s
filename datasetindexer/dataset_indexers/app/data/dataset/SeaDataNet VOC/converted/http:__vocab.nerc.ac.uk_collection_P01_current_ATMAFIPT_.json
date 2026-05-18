@@ -1,0 +1,70 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Flow injection gas diffusion analysis of teflon filter"
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::ATMAFIPT"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2015-08-17T15:38:2"
+  ],
+  "potential_topics": [
+    "injection",
+    "flow",
+    "diffusion",
+    "filter",
+    "gas",
+    "analysis"
+  ],
+  "publication_year": [
+    "2015-08-17T15:38:2"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::ATMAFIPT"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/ATMAFIPT/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Concentration of trimethylamine {CAS 75-50-3} per unit volume of the atmosphere [aerosol phase] by filtration with Teflon filter and flow-injection gas diffusion"
+  ],
+  "version": [
+    "2"
+  ]
+}

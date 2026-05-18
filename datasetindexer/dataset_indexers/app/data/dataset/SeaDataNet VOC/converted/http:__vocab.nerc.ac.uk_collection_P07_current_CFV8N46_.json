@@ -1,0 +1,77 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "Mole fraction is used in the construction mole_fraction_of_X_in_Y, where X is a material constituent of Y.  \"Inorganic bromine\",sometimes referred to as Bry, describes a family of chemical species which result from the degradation of bromine-containing source gases (halons, methyl bromide, VSLS) and natural inorganic bromine sources such as volcanoes, sea-salt and other aerosols.  mole_fraction_of_inorganic_bromine is the sum of all species belonging to the family that are represented within a given model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "invertebrate abundance and distribution",
+    "inorganic carbon"
+  ],
+  "identifier": [
+    "SDN:P07::CFV8N46"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2009-07-06T16:30:46"
+  ],
+  "potential_topics": [
+    "sum",
+    "inorganic",
+    "source",
+    "result",
+    "fraction",
+    "methyl",
+    "material",
+    "family",
+    "describes",
+    "referred"
+  ],
+  "publication_year": [
+    "2009-07-06T16:30:46"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P07::CFV8N46"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P07/current/CFV8N46/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "mole_fraction_of_total_inorganic_bromine_in_air"
+  ],
+  "version": [
+    "1"
+  ]
+}

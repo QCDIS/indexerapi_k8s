@@ -1,0 +1,91 @@
+{
+  "contact": [
+    "the BODC Requests Team"
+  ],
+  "contributor": [
+    "British Oceanographic Data Centre"
+  ],
+  "creator": [
+    "British Oceanographic Data Centre"
+  ],
+  "description": [
+    "A novel temperature dataset for northern high latitude Seas (ATLAS) is a dataset of three-dimensional temperature derived from combining quality controlled Argo float measurements with marine mammal mounted Satellite Relay Data Loggers (SRDLs) profiles.  Using data values gathered from across the North Atlantic region, a 1\u00c3\u00971 degree gridded temperature dataset of the average monthly values from January 2004 to December 2008, with 15 vertical layers between 0\u00e2\u0080\u0093700 m was produced.  Built as complementary to existing ship\u00e2\u0080\u0090based fields, the ATLAS dataset is a community resource to help determine the impacts of climate change on the Labrador and Nordic Seas regions.  The data were collated by the National Oceanography Centre (NOC) and are made available from the British Oceanographic Data Centre (BODC)."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [
+    "sea surface temperature",
+    "sea surface salinity",
+    "subsurface salinity",
+    "invertebrate abundance and distribution",
+    "subsurface temperature"
+  ],
+  "identifier": [
+    "1048ATLAS"
+  ],
+  "instrument": [
+    "Salinity sensor; Argos doppler-localised transmitters; CTD; water temperature sensor"
+  ],
+  "keywords": [
+    "Salinity of the water column; Temperature of the water column"
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2017-03-30"
+  ],
+  "potential_topics": [
+    "water",
+    "salinity",
+    "temperature",
+    "novel",
+    "oceanographic",
+    "dataset",
+    "column",
+    "high",
+    "data",
+    "northern",
+    "atlas",
+    "latitude",
+    "december",
+    "january"
+  ],
+  "publication_year": [
+    "December 2008",
+    "January 2004"
+  ],
+  "publisher": [
+    "British Oceanographic Data Centre"
+  ],
+  "related_identifier": [
+    null
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "https://edmed.seadatanet.org/report/6585/"
+  ],
+  "spatial_coverage": [
+    "Atlantic"
+  ],
+  "temporal_coverage": [
+    "From January 2004 to December 2008",
+    "December 2008",
+    "January 2004"
+  ],
+  "title": [
+    "ATLAS: A Novel Temperature Dataset for Northern High LAtitude Seas. 2004-2008"
+  ],
+  "version": [
+    null
+  ]
+}

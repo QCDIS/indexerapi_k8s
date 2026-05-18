@@ -1,0 +1,71 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "One of the numeric colour opponent dimensions which is used to describe chromaticity of sediment colour as defined by the CIELAB 1976 colour space."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::CIEBAA01"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2013-09-18T10:14:04"
+  ],
+  "potential_topics": [
+    "one",
+    "opponent",
+    "numeric",
+    "defined",
+    "describe",
+    "sediment",
+    "used"
+  ],
+  "publication_year": [
+    "2013-09-18T10:14:04"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::CIEBAA01"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/CIEBAA01/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "CIELAB coordinate b* (CIELAB 1976 colour space) of the sediment by calculated using CIE algorithm with 2 degree standard observer and D65 illuminant"
+  ],
+  "version": [
+    "1"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "contact": [],
+  "contributor": [
+    "NVS"
+  ],
+  "creator": [
+    "National Oceanography Centre"
+  ],
+  "description": [
+    "The number of individuals counted within a colony of an organism identified elsewhere in the data model."
+  ],
+  "discipline": [
+    null
+  ],
+  "essential_variables": [],
+  "identifier": [
+    "SDN:P01::NCOLIVXX"
+  ],
+  "instrument": [
+    null
+  ],
+  "keywords": [
+    null
+  ],
+  "language": [
+    null
+  ],
+  "modification_date": [
+    "2020-05-12T18:28:09"
+  ],
+  "potential_topics": [
+    "organism",
+    "identified",
+    "data",
+    "within",
+    "counted",
+    "colony",
+    "elsewhere",
+    "number"
+  ],
+  "publication_year": [
+    "2020-05-12T18:28:09"
+  ],
+  "publisher": [
+    "National Oceanography Centre"
+  ],
+  "related_identifier": [
+    "SDN:P01::NCOLIVXX"
+  ],
+  "repo": [
+    "SeaDataNet"
+  ],
+  "rights": [
+    null
+  ],
+  "size": [
+    null
+  ],
+  "source": [
+    "http://vocab.nerc.ac.uk/collection/P01/current/NCOLIVXX/"
+  ],
+  "spatial_coverage": [],
+  "temporal_coverage": [
+    null
+  ],
+  "title": [
+    "Count of colonial individuals per colony of biological entity specified elsewhere"
+  ],
+  "version": [
+    "1"
+  ]
+}
